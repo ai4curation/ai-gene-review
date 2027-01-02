@@ -10567,3 +10567,124 @@ assert sum(v == 'x' for v, _ in new) == 804
 assert sorted((u, v, r.split('**')[1]) for (u, r), (v, _) in zip(old, new) if u != v) == sorted((' ', 'x', g) for g in genes)
 print('Verified checkpoint 804 and both merged reviews')
 ```
+
+<a id="completion-checkpoint-808-2027-01-02-160952-utc"></a>
+
+## Completion checkpoint 808 (2027-01-02T16:09:52Z)
+
+Four verified merges bring the total to 808 of 2,876 genes, with 2,068 remaining. The table separates current and retired source annotations from proposed additions. Each queue build tested the delivered commit. The recorded input hashes cover that commit. Separate hashes identify earlier versions of files changed upstream between review and merge, including the quotation checks and the optional evidence role field.
+
+| Gene | Status | Current | Retired | Proposed | Evidence |
+|---|---|---:|---:|---:|---|
+| [CDK5RAP2](https://github.com/ai4curation/ai-gene-review/pull/11744) | DRAFT | 112 | 0 | 0 | [Approval](https://github.com/ai4curation/ai-gene-review/pull/11744#pullrequestreview-6585482448) · [PR checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53181395742) · [Queue checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53293441271) · [Merge](https://github.com/ai4curation/ai-gene-review/commit/44859883a419ec85be94b4b6d04eba93323cc933) |
+| [CHM](https://github.com/ai4curation/ai-gene-review/pull/11780) | DRAFT | 50 | 0 | 0 | [Approval](https://github.com/ai4curation/ai-gene-review/pull/11780#pullrequestreview-6587897316) · [PR checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53244116784) · [Queue checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53311646131) · [Merge](https://github.com/ai4curation/ai-gene-review/commit/174dffe3b1ab2ea2609911c2e6d9a3969665b4d1) |
+| [BRAF](https://github.com/ai4curation/ai-gene-review/pull/11651) | DRAFT | 278 | 0 | 0 | [Approval](https://github.com/ai4curation/ai-gene-review/pull/11651#pullrequestreview-6588885942) · [PR checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53267392823) · [Queue checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53312007207) · [Merge](https://github.com/ai4curation/ai-gene-review/commit/36337da69a66bcbc02f0188101f841c88a1ac5a3) |
+| [CDK4](https://github.com/ai4curation/ai-gene-review/pull/11688) | DRAFT | 250 | 0 | 0 | [Approval](https://github.com/ai4curation/ai-gene-review/pull/11688#pullrequestreview-6589070819) · [PR checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53272627405) · [Queue checks](https://github.com/ai4curation/ai-gene-review/actions/runs/53312908181) · [Merge](https://github.com/ai4curation/ai-gene-review/commit/f5196e2f3bb304891dfc1cc905733090ec3981d1) |
+
+**CDK5RAP2** — The review distinguishes anchoring and activation of the γ-tubulin ring complex from the neuronal phenotypes seen in organoids.
+
+**CHM** — REP1 presents Rab proteins for prenylation. Inhibition of GDP release from Rab5 in vitro leaves the physiological scope of that activity unresolved.
+
+**BRAF** — The two FNIP associations are supported by co-precipitation. Hsp90 may mediate them, so direct contact remains unresolved.
+
+**CDK4** — The two FNIP associations also place CDK4 in Hsp90 complexes. Twenty-five generic interaction records remain undecided.
+
+The receipts under `tmp/` refer to local campaign records. To check the public data, run the following with PyYAML at this checkpoint from the repository root, with all four merges, their parents and the reviewed heads available. In a full clone, fetch any missing reviewed heads with `git fetch --no-tags origin refs/pull/11744/head refs/pull/11780/head refs/pull/11651/head refs/pull/11688/head`.
+
+```python
+import hashlib, json, re, subprocess, yaml
+from collections import Counter
+from pathlib import Path
+
+assert __debug__, 'Run with assertions enabled'
+base = '256c34a7133fd743969341066b434af426ff8d37'
+project = Path('projects/CLINGEN_MENDELIAN.md')
+queue = project.with_suffix('') / 'publication-queue.json'
+journal = queue.parent / 'review-progress.md'
+
+def git(*args):
+    return subprocess.check_output(['git', *args])
+
+def read(rev, path):
+    return git('show', rev + ':' + str(path))
+
+assert hashlib.sha256(project.read_bytes()).hexdigest() == 'c40fdafadc18eee570e03cd68e4f4510c21d818d0b4653cfbbb2352ecdccf505'
+assert hashlib.sha256(queue.read_bytes()).hexdigest() == '782c72b2ffe94098652751dd97597d0e2a2484f172d656f6b4d7c3a8a6c1a2b5'
+before = json.loads(read(base, queue))
+after = json.loads(queue.read_bytes())
+updates = after['completion_updates']
+assert len(updates) == 205 and updates[:-1] == before['completion_updates']
+assert before['genes'] == after['genes']
+update = updates[-1]
+assert update['counts']['completed'] == 808 and update['counts']['remaining'] == 2068
+assert update['completion_cutoff_main'] == base
+assert update['logical_predecessor_checkpoint'] == updates[-2]['counts']['completed'] == 804
+assert update['recorded_utc'] == after['latest_completion_snapshot_utc']
+assert update['new_distinct_campaign_genes'] == update['new_distinct_original_genes'] == 4
+assert update['new_gene_acceptances'] == 0 and update['completion_credit'] is False
+genes = ['CDK5RAP2', 'CHM', 'BRAF', 'CDK4']
+assert [v['gene'] for v in update['new_completed_genes']] == genes
+for i, item in enumerate(update['new_completed_genes'], 805):
+    e = item['durable_merge_evidence']
+    rev = e['actual_merge']
+    assert e['accepted_ordinal'] == i and e['tested_checkout'] == rev
+    assert e['required_merge_queue_build']['conclusion'] == e['required_pr_build']['conclusion'] == 'success'
+    assert e['exact_head_approval']['commit_id'] == e['reviewed_head']
+    assert e['exact_head_approval']['state'] == 'APPROVED'
+    git('merge-base', '--is-ancestor', rev, base)
+    assert git('show', '-s', '--format=%T', rev).decode().strip() == e['actual_merge_tree']
+    assert git('show', '-s', '--format=%P', rev).decode().split() == e['actual_parents']
+    paths = git('diff', '--name-only', rev + '^', rev).decode().splitlines()
+    assert sorted(paths) == sorted(f['path'] for f in e['delivered_files'])
+    hashes = e['validation_inputs'].copy()
+    for path, earlier in e['reviewed_head_input_deltas'].items():
+        assert earlier != hashes[path]
+        assert hashlib.sha256(read(e['reviewed_head'], path)).hexdigest() == earlier
+    for f in e['delivered_files'] + e['retained_inputs']:
+        assert hashes.setdefault(f['path'], f['sha256']) == f['sha256']
+    with subprocess.Popen(['git', 'cat-file', '--batch'], stdin=subprocess.PIPE, stdout=subprocess.PIPE) as proc:
+        for path, digest in hashes.items():
+            proc.stdin.write((rev + ':' + path + '\n').encode())
+            proc.stdin.flush()
+            oid, kind, size = proc.stdout.readline().split()
+            assert kind == b'blob'
+            data = proc.stdout.read(int(size))
+            assert hashlib.sha256(data).hexdigest() == digest, path
+            assert proc.stdout.read(1) == b'\n'
+        proc.stdin.close()
+    assert proc.returncode == 0
+    raw = read(rev, e['review_path'])
+    assert raw == read(base, e['review_path'])
+    review = yaml.safe_load(raw)
+    assert review['gene_symbol'] == e['gene'] == item['gene']
+    assert review['id'] == e['uniprot'] and review['status'] == e['review_status']
+    for key in ('alternative_products', 'core_functions'):
+        assert len(review.get(key, [])) == e[key]
+    rows = review['existing_annotations']
+    new = [r for r in rows if r['review']['action'] == 'NEW']
+    native = [r for r in rows if r['review']['action'] != 'NEW']
+    current = [r for r in native if not r.get('retired')]
+    retired = [r for r in native if r.get('retired')]
+    assert len(rows) == e['total_contexts'] and len(native) == e['native_contexts']
+    assert len(current) == e['current_contexts'] and len(retired) == e['historical_retired_contexts']
+    assert len(new) == e['new_annotations'] == e['authored_new_contexts']
+    for group, key in [(rows,'all_context_actions'), (current,'current_actions'),
+                       (retired,'retired_context_actions'), (new,'authored_new_actions')]:
+        assert Counter(r['review']['action'] for r in group) == e[key]
+    assert e['actions'] == e['current_actions']
+original = read(base, journal)
+assert journal.read_bytes().startswith(original)
+suffix = journal.read_bytes()[len(original):].decode()
+assert suffix.startswith('\n<a id="' + update['journal_anchor'] + '"></a>\n\n## Completion checkpoint 808 (' + update['recorded_utc'] + ')')
+assert '#' + update['journal_anchor'] + ')' in project.read_text()
+def rows(text):
+    return re.findall(r'^- \[([ x])\] (\*\*.+)$', text, re.M)
+old = rows(read(base, project).decode())
+new = rows(project.read_text())
+assert len(old) == len(new) == 2876
+assert [r for _, r in old] == [r for _, r in new]
+assert sum(v == 'x' for v, _ in old) == 804
+assert sum(v == 'x' for v, _ in new) == 808
+assert sorted((u, v, r.split('**')[1]) for (u, r), (v, _) in zip(old, new) if u != v) == sorted((' ', 'x', g) for g in genes)
+print('Verified checkpoint 808 and all four merged reviews')
+```
