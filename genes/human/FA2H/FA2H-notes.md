@@ -88,3 +88,134 @@ The next feedback pass requested a repository-checkable hierarchy and questioned
 The [ontology evidence directory](ontology-evidence/README.md) contains the actual QuickGO responses and HTTP receipts saved at 09:21 UTC on 2026-10-25, an exact readable projection with full ancestor lists, and an offline verifier. Both GO:0006679 and GO:0006682 are explicit direct `is_a` children of GO:0046513, which is an `is_a` child of GO:0030148. Neither branch is an ancestor of the other. No release version was supplied in these captured records; URLs, times and hashes identify the actual snapshot. No normal ontology cache is rewritten.
 
 The user-directed `MODIFY` actions, independent branch citations and all accepted biological judgments remain unchanged. The complete review YAML is byte-identical to published head 989f3ec3713c0b513272c0975adc5578be34afb9: 60 source contexts (12 ACCEPT, 16 MODIFY, 31 KEEP_AS_NON_CORE, 1 UNDECIDED), 24 references, two natural products and one core. No new annotation or quotation is added. The source guide labels the earlier skin UNDECIDED checkpoint historical and updates its propagation-context count from two to three. All prior notes remain as chronology; cache flags, external-original access and actual-reading scope are unchanged.
+
+
+## 2027-01-02 — The nine papers the review did not cite (issue 8342)
+
+Issue 8342 handed over nine FA2H papers found while curating FAHN in dismech, none of
+them cited by this review. All nine are now cached in `publications/`. Four came back
+with full text (PMID:40862740, PMID:35445918, PMID:36589738, PMID:21366909); five are
+abstract-only (PMID:29438993, PMID:19171550, PMID:16998236, PMID:31837835,
+PMID:24359114). PMID:19171550 is in PMC but the fetcher received HTTP 403, so its
+Results were not read. Each paper is now either cited for a specific claim or recorded
+below as not adding one.
+
+### Cited on annotation rows
+
+**PMID:16998236** (mouse brain 2-hydroxylation) is the most useful of the nine, and the
+2026-10-25 database journal above had already flagged it as uncited background. Two
+results earn citations. Anti-FA2H antibodies inhibit mouse brain 2-hydroxylase activity,
+which attributes the bulk of that activity to FA2H rather than to an unidentified enzyme
+— something no human expression assay can do. And the developmental series puts free
+2-hydroxy fatty acids upstream of the galactolipid acyl chains
+[source: PMID:16998236 "Together, these data provide evidence that FA2H is the major fatty acid 2-hydroxylase in brain and that 2-hydroxylation of free fatty acids is the first step in the synthesis of 2-hydroxy galactolipids."].
+It is cited on the `GO:0120520` IDA row, the `GO:0006682` IEA row, the `GO:0120521`
+UNDECIDED row and the core function. On `GO:0120521` it is recorded as a developmental
+correlation, not a substrate-competition assay: it does not close the ceramide-bound
+substrate question either way.
+
+**PMID:31837835** and **PMID:24359114** both measure human variant activity in cell-based
+assays, and are cited together on the `GO:0120520` IDA row and the core function
+[source: PMID:24359114 "Measurement of enzymatic functions revealed a significant reduction in the enzymatic activity of FA2H associated with p.L130F and p.L77R."].
+PMID:31837835 reports 60-80% activity for p.Val149Leu and almost none for p.His260Gln,
+and says explicitly that residual activity does not track severity — which is why these
+are used as activity evidence and not as a genotype-phenotype model.
+
+**PMID:40862740** is the first human-cell myelin phenotype and is cited on the
+`GO:0032286` row
+[source: PMID:40862740 "In summary, the FA2H-deficient cell line displayed disrupted myelinated axonal architecture, characterised by irregular internode lengths and reduced, disorganised node density."].
+Two limits are recorded on the row rather than hidden. The coculture measures de novo
+myelination over roughly 40 days, so it is formation and not maintenance of established
+myelin, and it therefore corroborates the human relevance of the lipid requirement
+without replacing the mouse maintenance experiments. And the comparison is one patient
+line against a separate control line, not an isogenic corrected pair.
+
+A discrepancy internal to that paper is worth recording, since it concerns the paper and
+not any annotation resource: its abstract reports reduced p62 expression, whereas its
+Results report a markedly stronger p62 band and significantly higher p62 levels in the
+FA2H-deficient line under basal conditions. The handoff issue repeated the abstract's
+wording. The claims recorded here follow the Results.
+
+**PMID:21366909** (Fa2h/Cgt double knockout) is cited on the `GO:0006679` IEA row as
+central-nervous-system genetic evidence that the 2-hydroxy acyl chains of brain
+glucosylceramide require Fa2h, complementing the skin-based PMID:21628453 support
+[source: PMID:21366909 "Unexpectedly, NFA-GlcCer levels in total brain of Fa2h-/-/Cgt-/-mice were strongly reduced compared to HFA-GlcCer levels in Cgt-/- mice (Figure 2A)."].
+Its compensation and myelin-compaction findings are recorded as context only: the
+comparison is Fa2h-/-/Cgt-/- against Cgt-/-, so it says nothing about Fa2h-/- myelin on
+its own.
+
+### The new PNS myelin row, and a correction to the handoff
+
+**PMID:35445918** prompted the one new annotation. The issue suggested a peripheral
+myelin maintenance row and asked that PMID:21491498 be weighed against it, on the reading
+that it reports peripheral nerves largely spared at 12 months. The paper in fact reports
+the opposite direction, mildly
+[source: PMID:21491498 "We found evidence of a low level of demyelination and remyelination in the peripheral nerves of 12-month-old Fa2h−/− mice."],
+so the two papers agree that there is a real but late and modest PNS phenotype rather
+than disagreeing.
+
+What settled it was the comparator check. Querying `GO:0032287` by term id returns 1053
+annotations, so the query can return positives; mouse Fa2h (UniProtKB:Q5MPP0) carries the
+term by IMP from PMID:18815260 and rat Q2LAM0 by ISO, alongside the structural PNS myelin
+proteins PRX, PLEC, NDRG1, PALS1 and SH3TC2. Human FA2H carries only `GO:0032286`, by
+IBA. So GO has already judged that PMID:18815260 — a paper this review already cites —
+supports the PNS term for the mouse ortholog, and its absence on the human entry is a
+propagation gap: PAINT placed an IBD for the CNS term but not the PNS one, which is an
+absence rather than a negative assertion. The new row is therefore an ISS transfer from
+the mouse experiment, not an argument with the tree.
+
+The evidence on both sides is quoted on the row itself. For it:
+[source: PMID:18815260 "Aged FA2H −/− mice, however, showed scattered axon and myelin sheath degeneration in the spinal cord and morphologically similar, but significantly more pronounced, lesions in peripheral nerves, indicating that FA2H is indispensable for long-term myelin sheath and axon maintenance."]
+and the direct Schwann-lineage step
+[source: PMID:17901466 "FA2H-directed RNA interference (RNAi) by short-hairpin RNA expression resulted in a reduction of cellular 2-hydroxy fatty acids and 2-hydroxy GalCer in D6P2T Schwannoma cells, providing direct evidence that FA2H-dependent fatty acid 2-hydroxylation is required for the formation of 2-hydroxy galactolipids in peripheral nerve myelin."].
+Tempering it, the structural change is small and appears only in old animals
+[source: PMID:35445918 "The number of SLIs was significantly increased by 22% in 17-month-old (p = 0.0154, t-test) but not in young (4-month-old; p = 0.7873) Fa2h−/− mice (Fig. 4B)."],
+and PMID:18815260 found sciatic nerve conduction velocity unaffected at 6 to 7 months.
+That is why the row is proposed as non-core biology and not as a second core function,
+and `core_functions` is unchanged. A `suggested_questions` entry asks whether the
+peripheral contribution reaches clinical significance in humans, where no nerve-conduction
+or biopsy series has been reported.
+
+### Recorded, no row added
+
+**PMID:29438993** (PGRMC1). The interaction is confirmed by bimolecular fluorescence
+complementation, but a bare protein-binding row would be uninformative. The regulatory
+result is the interesting part, and it does not belong to FA2H
+[source: PMID:29438993 "Moreover, the PGRMC1 inhibitor AG-205 significantly reduced synthesis of hydroxylated ceramide and glucosylceramide in FA2H-expressing cells."]:
+AG-205 inhibits PGRMC1, not FA2H, so the lipid change shows a PGRMC1 requirement for full
+hydroxylated-ceramide output rather than an FA2H activity, and any regulation term would
+sit on PGRMC1. It is carried forward as a `suggested_questions` entry about whether
+PGRMC1 chaperones heme to the cytochrome-b5 domain, which is plausible (PGRMC1 is itself
+a heme-binding protein) and untested. Whether this paper belongs in the PGRMC1 review is
+a separate deliverable of issue 8342 and a separate gene folder; it is not decided here.
+
+**PMID:19171550** (cAMP-induced cell-cycle exit in D6P2T cells). Declined, for three
+reasons. It is one partially silenced rat cell line, with no rescue and no second model.
+The readout is the response to an exogenous cAMP analogue, not proliferation control in
+an unperturbed cell
+[source: PMID:19171550 "Under these conditions, db-cAMP no longer induced cell cycle exit, and cells continued to grow and divide."].
+Most importantly, FA2H performs no step of the cell-cycle machinery: the effect runs
+through the bulk abundance of hydroxylated sphingolipids, so this is necessity for a cAMP
+response rather than participation in cell-cycle regulation. The paper's own framing of
+FA2H as a negative regulator of the cell cycle overstates what a partial knockdown in one
+line shows. Worth revisiting if a rescue experiment or a second cell type appears.
+
+**PMID:36589738** (Drosophila dfa2h). Declined for a human row. The cross-species rescue
+is good evidence that dfa2h is a functional ortholog of human FA2H
+[source: PMID:36589738 "Overexpression of human FA2H rescued movement abnormalities (Figure 4A), flight ability (Figure 4B), and wing positioning (Figure 4C) in flies with dfa2h loss."],
+but that is a statement about the fly gene. Lifespan, climbing and flight are organismal
+readouts in a species with no myelin, and the autophagy and mitochondrial changes are the
+same downstream consequences already discussed on the `GO:0032286` row.
+
+**The autophagy theme** recurs in three of these papers (PMID:40862740, PMID:36589738 and
+the patient fibroblasts in the latter) and is deliberately not annotated in any of them.
+FA2H catalyses no step of autophagosome-lysosome fusion; altered sphingolipid composition
+changing autophagic flux is a downstream consequence, and a reproducible downstream
+consequence is still a consequence. The note is here so that a later curator sees the
+decision rather than the gap.
+
+### Not in the handoff
+
+PMID:28467360 (nimodipine raising FA2H expression in Neuro2a cells) was excluded by the
+issue as being about a drug regulating FA2H rather than about what FA2H does. Agreed; it
+is not cached or cited.
