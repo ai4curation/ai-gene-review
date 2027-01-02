@@ -17,6 +17,38 @@ papers, six carry full text (PMID:19119025, PMID:21263072, PMID:22638925, PMID:2
 PMID:35948544, PMID:36104323); the other twelve are abstract-only, which constrains how
 confidently individual experimental rows can be second-guessed.
 
+> **Correction (2026-12-31): provider deep research was not run, not unavailable.**
+>
+> The statement above is wrong on its central point and is corrected here rather than quietly
+> rewritten, because it is a claim about how this review was produced. A working deep-research
+> provider **does** exist in this repository and needs no additional API key:
+> `just deep-research-claude-code <organism> <GENE>` (the `deep-research-claude-code` recipe in
+> `project.justfile`, which runs `scripts/deep_research_wrapper.py` with the `claude-code` provider
+> against the local Claude Code login). The provider is demonstrated by artifact rather than by
+> assertion, and by merged artifacts rather than by an unmerged sibling pull request: `main` already
+> carries 80 `*-deep-research-claude-code.md` files.
+>
+> **The accurate statement is that provider deep research was never run for this gene — not that it
+> was unavailable.** The distinction matters: as written, the note tells a later curator that the
+> tooling was broken, when in fact a documented step of the review workflow was skipped.
+>
+> **Why it was skipped.** The reviewing session confirmed that no `PERPLEXITY_API_KEY`,
+> `FUTUREHOUSE_API_KEY` or `OPENAI_API_KEY` was set and concluded from those absences that no
+> provider worked, without ever enumerating the available `just` recipes. That is a clean negative
+> obtained from the wrong query — which reads like a finding and is not one, and is the specific
+> failure this project's own guidance warns about.
+>
+> **What is unchanged.** No file was ever fabricated under a `-deep-research-*` provider name, which
+> `CLAUDE.md` forbids and which remains correct here. The synthesis in this file is genuinely the
+> reviewer's own, assembled from the sources it lists (cached publications, the UniProt flat file, the
+> PANTHER extract and, where applicable, cached Reactome entries and live ontology queries), and no
+> curation verdict in the review rests on the mistaken availability claim.
+>
+> **Current state.** The research gap is still open: a later attempt to run the provider for this gene
+> was refused by the permission classifier of the session doing the curation, so it has not been
+> filled. Backfilling it is a maintainer follow-up, and `CLAUDE.md` asks that missing research be
+> generated rather than regenerated over existing output.
+
 ## 1. What the protein is
 
 Tapasin is a 448-residue type I single-pass ER membrane glycoprotein: signal peptide
@@ -261,8 +293,10 @@ rows, per the maintainer ruling that names `membrane` as the example of that act
 
 ## 5. What I did not do
 
-- No deep-research provider file was created (none is possible here), and nothing I wrote is
-  named `-deep-research-*`.
+- No deep-research provider file was created, and nothing I wrote is named `-deep-research-*`.
+  (The parenthesis here originally read `none is possible here`; see the correction in section 0
+  — the `claude-code` provider was available and was never run, so the research was skipped
+  rather than impossible.)
 - No source defects were recorded. The two candidates I considered — the paralog-only seeding
   of the `GO:0023024` IBA, and the cross-species WITH/FROM on the PMID:12047747 IPI rows — both
   fail the depth test in CLAUDE.md: the propagated claim is true for this gene, and the
