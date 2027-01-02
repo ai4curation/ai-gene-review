@@ -2,10 +2,11 @@
 
 Public biology services ask callers to space requests out and to back off when
 told to. :class:`PoliteClient` does both, and treats an incomplete answer as an
-error: a body shorter than the server announced is fetched again, and raises if
-it is still short. Nothing here returns ``None`` or a partial result.
+error: a body that is cut short or damaged is fetched again, and raises if that
+does not help. Nothing here returns ``None`` or a partial result.
 
-A client is for one thread; it keeps its request spacing in memory.
+Request spacing is shared by every client and thread in the process. A client
+itself holds one ``requests.Session``, so give each thread its own.
 """
 
 from __future__ import annotations
@@ -13,6 +14,8 @@ from __future__ import annotations
 import hashlib
 import json
 import os
+import socket
+import threading
 import time
 from collections.abc import Callable, Mapping, Sequence
 from dataclasses import asdict, dataclass, field
@@ -30,15 +33,30 @@ T = TypeVar("T")
 Params = Mapping[str, Any] | Sequence[tuple[str, str]] | None
 
 #: Statuses worth asking again for. Every other error status raises at once.
-RETRY_STATUSES = frozenset({429, 500, 502, 503, 504})
+RETRY_STATUSES = frozenset({408, 429, 500, 502, 503, 504})
 #: Failures of the connection rather than of the request.
 TRANSIENT_ERRORS = (
     requests.ConnectionError,
     requests.Timeout,
     requests.exceptions.ChunkedEncodingError,  # the body stopped early
+    requests.exceptions.ContentDecodingError,  # the compressed body was damaged
 )
 #: Sent with every request. It names the software only, never the person running it.
 USER_AGENT = f"aigr-bio/{__version__}"
+
+_pace_lock = threading.Lock()
+#: Start time of the latest request to each host, which may still be ahead of us.
+_last_start: dict[str, float] = {}
+
+
+def _claim_turn(host: str, interval: float) -> float:
+    """Claim the next free moment for a request to ``host``; return the seconds until then."""
+    with _pace_lock:
+        now = time.monotonic()
+        last = _last_start.get(host)
+        start = now if last is None else max(now, last + interval)
+        _last_start[host] = start
+    return start - now
 
 
 class RetryLater(requests.HTTPError):
@@ -54,7 +72,7 @@ class RetryLater(requests.HTTPError):
 
 
 class CacheMismatch(RuntimeError):
-    """A file is already at the destination, but it is not a complete copy of this URL."""
+    """A file is already at the destination, but its record does not match this URL and its size."""
 
 
 def retry_after_seconds(value: str | None) -> float | None:
@@ -76,6 +94,22 @@ def retry_after_seconds(value: str | None) -> float | None:
         return None
 
 
+def is_hopeless(error: BaseException) -> bool:
+    """Whether asking again cannot help: a certificate problem, or a host name that is not found.
+
+    >>> is_hopeless(requests.exceptions.SSLError("certificate verify failed"))
+    True
+    >>> is_hopeless(requests.ConnectionError("connection reset"))
+    False
+    """
+    current: BaseException | None = error
+    while current is not None:
+        if isinstance(current, (requests.exceptions.SSLError, socket.gaierror)):
+            return True
+        current = current.__cause__ or current.__context__
+    return False
+
+
 @dataclass(frozen=True)
 class Download:
     """Where a downloaded file came from. Stored beside the file as ``<name>.source.json``.
@@ -87,7 +121,7 @@ class Download:
     url: str
     sha256: str
     size: int
-    #: UTC time of the original fetch, also when the file is reused.
+    #: UTC time of the original fetch, unchanged when the file is reused.
     retrieved: str
     #: The response's ``Last-Modified``, ``ETag`` and any ``*release*`` headers, lower-cased.
     headers: dict[str, str]
@@ -107,54 +141,53 @@ def _reuse(dest: Path, url: str) -> Download:
             f"{dest} exists without {record.name}, so its source is unknown; "
             "pass refresh=True to replace it"
         )
-    data = json.loads(record.read_text(encoding="utf-8"))
-    if data["url"] != url:
+    try:
+        saved = Download(path=dest, reused=True, **json.loads(record.read_text(encoding="utf-8")))
+    except (ValueError, TypeError) as error:
         raise CacheMismatch(
-            f"{dest} was downloaded from {data['url']}, not {url}; "
+            f"{record} is not a readable source record ({error}); pass refresh=True to replace it"
+        ) from error
+    if saved.url != url:
+        raise CacheMismatch(
+            f"{dest} was downloaded from {saved.url}, not {url}; "
             "use another path or pass refresh=True"
         )
     size = dest.stat().st_size
-    if size != data["size"]:
+    if size != saved.size:
         raise CacheMismatch(
-            f"{dest} has {size} bytes but {data['size']} were downloaded; "
+            f"{dest} has {size} bytes but {saved.size} were downloaded; "
             "pass refresh=True to replace it"
         )
-    return Download(path=dest, reused=True, **data)
+    return saved
 
 
 @dataclass
 class PoliteClient:
     """GET with a minimum interval per host and bounded retries.
 
-    ``min_intervals`` maps a host (``"rest.uniprot.org"``) to the seconds to leave
-    between two calls to it. Waits double from ``backoff_seconds`` unless the server
-    sends ``Retry-After``. No retry waits longer than ``max_wait``: a server asking for
-    more raises :class:`RetryLater` instead of stalling the caller.
+    Two calls to one host start at least ``default_interval`` seconds apart;
+    ``min_intervals`` sets another value for a host (``{"rest.uniprot.org": 0.5}``).
+
+    Waits before a retry double from ``backoff_seconds``, or last as long as
+    ``Retry-After`` asks if that is longer. None is longer than ``max_wait``: a server
+    asking for more raises :class:`RetryLater` instead of stalling the caller.
     """
 
     min_intervals: dict[str, float] = field(default_factory=dict)
+    default_interval: float = 0.1
     max_attempts: int = 5
     backoff_seconds: float = 2.0
     max_wait: float = 300.0
-    timeout: float = 30.0
+    timeout: float = 60.0
     user_agent: str = USER_AGENT
     sleep: Callable[[float], None] = time.sleep
     session: requests.Session = field(default_factory=requests.Session)
     #: Requests sent so far, retries included.
     calls: int = field(default=0, init=False)
-    _last_call: dict[str, float] = field(default_factory=dict, init=False, repr=False)
 
     def __post_init__(self) -> None:
         if self.max_attempts < 1:
             raise ValueError("max_attempts must be at least 1")
-
-    def _wait_turn(self, host: str) -> None:
-        last = self._last_call.get(host)
-        if last is not None:
-            remaining = self.min_intervals.get(host, 0.0) - (time.monotonic() - last)
-            if remaining > 0:
-                self.sleep(remaining)
-        self._last_call[host] = time.monotonic()
 
     def _send(
         self,
@@ -173,7 +206,9 @@ class PoliteClient:
         while True:
             attempt += 1
             delay = min(self.backoff_seconds * 2 ** (attempt - 1), self.max_wait)
-            self._wait_turn(host)
+            pause = _claim_turn(host, self.min_intervals.get(host, self.default_interval))
+            if pause > 0:
+                self.sleep(pause)
             self.calls += 1
             try:
                 with self.session.get(
@@ -186,9 +221,9 @@ class PoliteClient:
                     if asked is not None:
                         if asked > self.max_wait:
                             raise RetryLater(url, asked, self.max_wait, response)
-                        delay = asked
-            except TRANSIENT_ERRORS:
-                if attempt == self.max_attempts:
+                        delay = max(delay, asked)
+            except TRANSIENT_ERRORS as error:
+                if attempt == self.max_attempts or is_hopeless(error):
                     raise
             self.sleep(delay)
 
@@ -201,7 +236,7 @@ class PoliteClient:
         """
 
         def read(response: requests.Response) -> requests.Response:
-            response.content  # noqa: B018 - reads the body, which requests then keeps
+            response.content  # reads the body, which requests then keeps
             return response
 
         return self._send(full_url(url, params), headers, read)
@@ -231,14 +266,18 @@ class PoliteClient:
 
         A file already at ``dest`` is reused only if its record names the same URL and
         the same size; otherwise :class:`CacheMismatch` is raised. ``refresh`` fetches
-        again whatever is there. ``dest`` appears only once the download is complete.
+        again whatever is there. ``dest`` changes only once the download is complete, and
+        an empty body raises ``ValueError``, without a retry.
         """
         dest = Path(dest)
         source = full_url(url, params)
         if dest.exists() and not refresh:
             return _reuse(dest, source)
         dest.parent.mkdir(parents=True, exist_ok=True)
-        part = dest.with_name(f"{dest.name}.{os.getpid()}.part")
+        record = _record_path(dest)
+        suffix = f".{os.getpid()}-{threading.get_ident()}.part"
+        part = dest.with_name(dest.name + suffix)
+        record_part = record.with_name(record.name + suffix)
 
         def read(response: requests.Response) -> Download:
             digest, size = hashlib.sha256(), 0
@@ -259,15 +298,17 @@ class PoliteClient:
 
         try:
             result = self._send(source, headers, read)
-            # Drop the old file first, so that a crash here leaves nothing at dest
-            # rather than an old file beside a new record.
-            dest.unlink(missing_ok=True)
             data = asdict(result)
             del data["path"], data["reused"]
-            _record_path(dest).write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+            record_part.write_text(json.dumps(data, indent=2) + "\n", encoding="utf-8")
+            # Both files are complete now. The old record goes first, so that stopping
+            # between these steps leaves a file without a record, never with a wrong one.
+            record.unlink(missing_ok=True)
             part.replace(dest)
+            record_part.replace(record)
         finally:
             part.unlink(missing_ok=True)
+            record_part.unlink(missing_ok=True)
         return result
 
 
