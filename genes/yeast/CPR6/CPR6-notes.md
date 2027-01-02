@@ -131,3 +131,48 @@ Also tightened the stale PAINT comments to cite the checked cache path
 from "HSP82/HSC82" to cytosolic Hsp90 because the refreshed exact rows name HSP82 but
 not HSC82, and grounded the RPD3 `REMOVE` row with the exact `PMID:8873448` abstract
 snippet that says Cpr6 and Cpr7 were identified through interaction with Rpd3.
+
+## 2027-01-02 PR #3738 review follow-up: cytoplasm rows and missing quotes
+
+Addressed the first two bullets of the 2026-12-14 pre-review on head `4dbe95`.
+
+**Cytoplasm (five rows, plus both core functions).** All five `GO:0005737` rows were
+`ACCEPT`, and both `core_functions` entries named cytoplasm as a location. In a
+eukaryote `GO:0005737` contains every organelle, so it says little more than "not
+nuclear, not extracellular" and is not a core location. The five rows are now
+`KEEP_AS_NON_CORE` and cytoplasm has been dropped from both `core_functions.locations`;
+the core activities are left with no location rather than a misleading one, because
+nothing in this review establishes a narrower compartment.
+
+None of the five was refined to `GO:0005829 cytosol`. The IBA and the UniProt
+`GO_REF:0000044` IEA rows are propagated and stop at cytoplasm by construction. The two
+high-throughput rows (PMID:11914276 epitope tagging, PMID:14562095 GFP fusions) are
+cached abstract-only, so neither the per-protein call nor the staining pattern is
+quotable here; a GFP call reported as "cytoplasm" does not on its own distinguish
+cytosol from an organelle pool. The one direct row, PMID:9191025, reports only
+[source: PMID:9191025 "Cyp40 is predominantly cytoplasmic"]
+without describing the staining, so the assay as cached does not resolve cytosol
+either. Whether the Huh et al.
+images show the diffuse pattern that would support a `NEW` cytosol row is left for the
+author; no such row was added here.
+
+**Quotes.** Four rows that the reviewer flagged as unsupported now carry verbatim
+abstract quotes: the two `GO:0003755` IDA rows (the Cpr6 PPIase measurements in
+PMID:10942767 and PMID:9191025), the `GO:0042026` IDA row, and the `GO:0043022`
+ribosome-binding row, which also gains the carboxy-terminal truncation result showing
+the interaction is specific.
+
+**Two flagged rows deliberately carry no quote.** For the PMID:11805837 and PMID:15766533
+`GO:0005515` MODIFY rows, the reviewer asked for the CPR6-Hsp90 partner result "from
+each screen or its interaction table". Both cached records are abstract-only and name
+neither Cpr6 nor Hsp82 -- the pair sits in the complex-membership and interaction
+tables -- so the `reason` now says explicitly that the partner identity comes from each
+row's own `supporting_entities` (`UniProtKB:P02829`) and that anchoring it needs the
+full text. PMID:15766533 does carry a quotable statement that the screen was built by
+affinity-purifying Hsp90 complexes, which is why every physical hit in it has Hsp90 as
+the partner; that is recorded for what it shows and not as gene-level support.
+
+**Not done here.** The reviewer's suggestion to mark the `GO:0016853 isomerase activity`
+IEA row `TOO_GENERAL` cannot be applied on this branch: `TOO_GENERAL` is not in this
+branch's `ActionEnum`, which predates it, so writing it would fail validation. The row
+is left `ACCEPT` for the author to revisit once the branch carries the current schema.
