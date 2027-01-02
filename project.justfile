@@ -1893,6 +1893,17 @@ sync-signed-excerpts source *args:
     uv run linkml-reference-validator excerpts sync --source "$1" --signed-excerpts-dir signed_excerpts \
         --config "{{ref_validator_config}}" "${@:2}"
 
+# Example: just residue-control-baseline --prune-control-baseline
+#          just residue-control-baseline interpro/panther/PTHR24173/PTHR24173-review.yaml
+# Measure or shrink conf/residue_control_baseline.yaml, the list of residue-site
+# controls whose declared position a pairwise alignment with the site's anchor
+# places elsewhere. With no arguments it reports; --prune-control-baseline drops
+# entries whose control now places correctly. The file only shrinks.
+[group('QC')]
+[positional-arguments]
+residue-control-baseline *args:
+    uv run python -m ai_gene_review.validation.family_residue_validator "$@"
+
 # List kept MF terms whose GO EC class contradicts the protein's UniProt EC
 # (e.g. a "synthase" term on a "synthetase"). Same rule as the ec_class_conflict
 # warning in `just validate`; writes reports/ec-class-conflicts.tsv (git-ignored).

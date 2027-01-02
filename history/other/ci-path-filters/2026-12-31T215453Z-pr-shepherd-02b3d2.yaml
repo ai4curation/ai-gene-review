@@ -1,0 +1,34 @@
+history_version: 1
+target:
+  kind: other
+  slug: ci-path-filters
+  path: .github/ci-path-filters.yaml
+session:
+  id: 2026-12-31T215453Z-pr-shepherd-02b3d2
+  timestamp: '2026-12-31T21:54:53Z'
+  actors:
+  - type: ai_agent
+    name: pr-shepherd
+    model: claude-opus-5
+    agent_tool: claude-code
+    reasoning_effort: high
+links:
+  issues: []
+  prs:
+  - https://github.com/ai4curation/ai-gene-review/pull/9678
+  urls: []
+events:
+- type: EDIT
+  outcome: changed
+  summary: List conf/residue_control_baseline.yaml in the CI path filters; test the
+    mixed stray/valid arm
+  details: |
+    Review follow-up on PR 9678, closing the one critical item in the 2026-12-29 re-review.
+
+    conf/residue_control_baseline.yaml was tracked but not listed in .github/ci-path-filters.yaml, so tests/test_merge_group_ci.py::test_every_conf_file_is_infra failed on this branch; the branch touches src/**, so the filter fires and Build and test would fail on it. Reproduced the failure here before the fix (the test reported exactly that one file as extra) and confirmed all 33 merge-group tests pass after it. Added the entry alphabetically, between conf/render.yaml and conf/specificity_fingerprints.yaml, with a comment in the form the clade-node baseline entry directly above already uses: the baseline decides which CONTROL_CORRESPONDENCE failures block in every family review, so a change re-validates all families, and it only shrinks.
+
+    This is the CI-scoping route rather than the author's option 1 (drop the baseline and make CONTROL_CORRESPONDENCE advisory), which would also satisfy the test by deleting the file. That option is a decision about how strict the new check should be, which is the author's to make, not a shepherd's; listing the file leaves it open.
+
+    Also took the reviewer's optional note on the untested arm: test_one_stray_entry_does_not_suppress_its_control_s_valid_entries covers the mixed stray/valid case, where the existing test covers only the all-stray arm. The reviewer's point was that the all-stray test would also pass a guard that returned early on any stray entry, so the new test pins the half that separates them - the valid entry is still placed, and only it. Confirmed by mutation: with the filter changed to empty `entries` whenever any entry is stray, the new test fails and the existing one still passes. The source change was reverted; only the test is added.
+
+    No source behaviour changed. pytest over tests/test_family_residue_validator.py and tests/test_merge_group_ci.py: 170 passed. ruff clean on both touched modules.
