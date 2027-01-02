@@ -8,7 +8,7 @@ ARF5/MONOPTEROS is a B3-domain AUXIN RESPONSE FACTOR (ARF) transcription factor 
 sequence-specific transcriptional **activator**. It binds auxin response elements (AuxREs; the
 5'-TGTCTC-3' motif) in the promoters of auxin-responsive genes and activates their transcription.
 ARF5 is one of only ~5 of the 23 Arabidopsis ARFs that act as transcriptional activators (the rest are
-repressors) [PMID:21734647 "sequence analysis and transient assays suggest that most of the 23 ARFs act as transcriptional repressors, while only 5 (ARF5, 6, 7, 8 and 19) of them are activators"].
+repressors) [source: PMID:21734647 "sequence analysis and transient assays suggest that most of the 23 ARFs act as transcriptional repressors, while only 5 (ARF5, 6, 7, 8 and 19) of them are activators"].
 
 It is essential for embryonic apical-basal axis (body axis) formation, root meristem initiation, and
 vascular patterning, and acts post-embryonically in vascular development, leaf vascular patterning,
@@ -27,11 +27,11 @@ flower primordium initiation, and meristem maintenance.
   transcriptional factors that bind specifically to the DNA sequence 5'-TGTCTC-3' found in the
   auxin-responsive promoter elements (AuxREs). Seems to act as transcriptional activator."
 - Cloning paper established MP encodes a TF with NLS and a DBD similar to auxin-promoter-binding domain
-  [PMID:9482737 "The predicted protein product contains functional nuclear localization sequences and a DNA binding domain highly similar to a domain shown to bind to control elements of auxin inducible promoters"].
+  [source: PMID:9482737 "The predicted protein product contains functional nuclear localization sequences and a DNA binding domain highly similar to a domain shown to bind to control elements of auxin inducible promoters"].
 - Structural basis: ARF DBDs homodimerize for cooperative DNA binding, critical for in vivo function
-  [PMID:24485461 "We show that ARF DNA-binding domains also homodimerize to generate cooperative DNA binding, which is critical for in vivo ARF5/MP function"]. ARF5 homodimer binds AuxRE pairs with characteristic spacing ("molecular caliper" model).
+  [source: PMID:24485461 "We show that ARF DNA-binding domains also homodimerize to generate cooperative DNA binding, which is critical for in vivo ARF5/MP function"]. ARF5 homodimer binds AuxRE pairs with characteristic spacing ("molecular caliper" model).
 - Direct in vivo target binding: ChIP shows MP binds AuxRE-containing fragments in the DRN promoter
-  [PMID:19369397 "Chromatin immunoprecipitation experiments show that MP binds in vivo to two AuxRE-spanning fragments in the DRN promoter"]. Other direct targets include LFY, ANT, AIL6, FIL, TMO3.
+  [source: PMID:19369397 "Chromatin immunoprecipitation experiments show that MP binds in vivo to two AuxRE-spanning fragments in the DRN promoter"]. Other direct targets include LFY, ANT, AIL6, FIL, TMO3.
 - cis-regulatory binding in Y1H network for secondary cell wall genes (e.g. IRX14/AT1G71930)
   [PMID:25533953].
 
@@ -39,10 +39,10 @@ flower primordium initiation, and meristem maintenance.
 
 ARF5 forms homodimers and heterodimers with Aux/IAA repressors.
 - Interacts with IAA12/BODENLOS (BDL) — Y2H, inhibits MP in root meristem initiation
-  [PMID:12101120 "BODENLOS and MONOPTEROS interact in the yeast two-hybrid assay and the two genes are coexpressed in early embryogenesis, suggesting that BODENLOS inhibits MONOPTEROS action in root meristem initiation"].
-- Interacts with IAA17/AXR3 (heterodimerization via domain III) [PMID:11283339 "heterodimerization of the revertant forms of IAA17/AXR3 with IAA3/SHY2, another Aux/IAA protein, and ARF1 or ARF5/MP proteins is affected only by changes in domain III"].
+  [source: PMID:12101120 "BODENLOS and MONOPTEROS interact in the yeast two-hybrid assay and the two genes are coexpressed in early embryogenesis, suggesting that BODENLOS inhibits MONOPTEROS action in root meristem initiation"].
+- Interacts with IAA17/AXR3 (heterodimerization via domain III) [source: PMID:11283339 "heterodimerization of the revertant forms of IAA17/AXR3 with IAA3/SHY2, another Aux/IAA protein, and ARF1 or ARF5/MP proteins is affected only by changes in domain III"].
 - IntAct: IAA1 (P49677), IAA12 (Q38830), IAA13 (Q38831), IAA14 (Q38832), IAA19 (O24409), self (P93024).
-- Large-scale interactome confirms ARF5 interacts with many Aux/IAAs and homodimerizes [PMID:22096563 "the transcription activator ARF5 stood out among the tested ARFs to interact with 10 Aux/IAA proteins"; PMID:21734647].
+- Large-scale interactome confirms ARF5 interacts with many Aux/IAAs and homodimerizes [source: PMID:22096563 "the transcription activator ARF5 stood out among the tested ARFs to interact with 10 Aux/IAA proteins"] (PMID:21734647).
 - IAA19 (MSG2) interaction reported in [PMID:14729917] context (ARF-Aux/IAA interaction via CTD; this paper is primarily on ARF7/NPH4 but IntAct used it for ARF5-IAA19).
 - IAA14/SLR interaction context [PMID:16236149] (IntAct, Q38832).
 - Self-dimerization / identical protein binding [PMID:24485461 (structural homodimer), PMID:21734647, PMID:22096563].
@@ -54,21 +54,21 @@ transcriptional repressors / co-binds with chromatin remodelers) and GO:0042802 
 binding" (homodimerization is functionally meaningful for DNA binding per PMID:24485461).
 
 PMID:26460543 protein-binding annotation: MP recruits SWI/SNF chromatin remodeling ATPases (BRM/SYD)
-[PMID:26460543 "the MONOPTEROS transcription factor recruits SWI/SNF chromatin remodeling ATPases to increase accessibility of the DNA for induction of key regulators of flower primordium initiation"]. The TAIR annotation links AT2G28290 (SYD) and AT2G46020 (BRM).
+[source: PMID:26460543 "the MONOPTEROS transcription factor recruits SWI/SNF chromatin remodeling ATPases to increase accessibility of the DNA for induction of key regulators of flower primordium initiation"]. The TAIR annotation links AT2G28290 (SYD) and AT2G46020 (BRM).
 
 ## Regulation by Aux/IAA / auxin
 
 In low auxin, Aux/IAA proteins (e.g. BDL/IAA12) bound to the MP C-terminal domain recruit TOPLESS
 co-repressor and HDA19 histone deacetylase, blocking activation; auxin triggers Aux/IAA degradation,
 freeing MP and allowing SWI/SNF recruitment [PMID:26460543]. MP autoregulates its own expression and
-that of BDL [PMID:21478855 "the Arabidopsis ARF protein MONOPTEROS (MP) controls its own expression and the expression of its AUX/IAA inhibitor BODENLOS (BDL)"].
+that of BDL [source: PMID:21478855 "the Arabidopsis ARF protein MONOPTEROS (MP) controls its own expression and the expression of its AUX/IAA inhibitor BODENLOS (BDL)"].
 
 ## Biological processes (mostly developmental, pleiotropic)
 
 - Embryonic body/longitudinal axis formation; root meristem initiation [PMID:9482737, PMID:8904808, PMID:12101120].
-- Vascular strand formation / xylem & phloem patterning [PMID:8904808 "the vascular strands in all analyzed organs are distorted"; PMID:9482737]; leaf vascular tissue pattern formation.
-- Cell axialization / cell file formation [PMID:8904808 "the MP gene promotes cell axialization and cell file formation at multiple stages of plant development"].
-- Embryo & meristem development, antagonism with AMP1 [PMID:17553903 "auxin-derived positional information through MP carves out meristematic niches by locally overcoming a general differentiation-promoting activity involving AMP1"].
+- Vascular strand formation / xylem & phloem patterning [source: PMID:8904808 "the vascular strands in all analyzed organs are distorted"] (PMID:9482737); leaf vascular tissue pattern formation.
+- Cell axialization / cell file formation [source: PMID:8904808 "the MP gene promotes cell axialization and cell file formation at multiple stages of plant development"].
+- Embryo & meristem development, antagonism with AMP1 [source: PMID:17553903 "auxin-derived positional information through MP carves out meristematic niches by locally overcoming a general differentiation-promoting activity involving AMP1"].
 - Flower primordium initiation [PMID:26460543]; flower development [PMID:17553903].
 - Response to auxin (auxin-activated signaling) — UniProt keyword "Auxin signaling pathway".
 
@@ -151,3 +151,22 @@ which correctly captures the PB1-domain-mediated ARF5-Aux/IAA interaction. Updat
 ARF-ARF homodimerization (where the partner IS a DNA-binding TF) remains covered by
 the existing GO:0042802 "identical protein binding" annotations, so no redundant
 ARF-ARF term was created. Validation: ✓ Valid.
+
+
+## 2026-10-26 native auxin-system evidence audit
+
+All seeded annotation payloads were preserved, including term IDs, evidence types, original sources, supporting entities and flags. The review evaluates biological claims independently of inert relationship fields. No new annotation row was added. Available genuine prior research reports were used for discovery; primary text and curated record statements were preferred for evidence. The actual Falcon and perplexity-lite fallback attempts failed (authorization/quota errors), as recorded in `.cache/module-audit-logs/auxin-fetch/`; no provider report was fabricated. Normal publication fetching and normal ReferenceFetcher URL recovery supplied the sources below. Canonical PMID records were not hand-edited to insert recovered text.
+
+The annotation-reviewer workflow was applied to every row. Bare protein-binding rows are refined only where the interaction and functional partner class support a more informative term; removal of an otherwise uninformative binding row does not dispute the measured interaction. True general transcription terms are refined rather than rejected. Nuclear evidence does not establish absence from cytoplasm.
+MP is an activator, supported by direct DNA recognition and native target regulation, rather than an undifferentiated ARF-family transcription factor [PMID:24485461; PMID:19369397]. The latter reports “MP binds in vivo to two AuxRE-spanning fragments in the DRN promoter”. The supported core is GO:0001216, with GO:0001222 for Aux/IAA corepressor binding and the existing cis-regulatory binding core retained. Generic binding rows for characterized Aux/IAA partners are refined to corepressor binding; the BRM/SYD interaction is refined to transcription coregulator binding because MP recruits these remodelers to target loci [PMID:26460543]. The 2005 IAA14 abstract foregrounds ARF7/19, which is not evidence that the curator's ARF5 interaction is wrong; independently demonstrated MP–BODENLOS binding supports the functional class [PMID:12101120].
+
+DBD homodimerization and PB1-mediated interaction assays are distinguished; an interaction-screen row need not have tested the same interface as a later DBD structure. Broad hormone response is refined to auxin response, and broad transcription regulation to the demonstrated positive direction. Developmental patterning claims remain supported context-specific roles, not excluded merely because they are outputs of transcription. Existing proposed domain-binding and auxin-signaling rows are preserved; they were not newly created in this session. Provider-summary quotations were replaced by available primary support without deleting their reference provenance.
+
+A specific caution is retained: auxin-sensitive regulation is not a claim that all MP target loci use an invariant TPL/HDA19 complex or that every AuxRE is TGTCTC. Receptor-associated catalytic findings in other panel members are not transferred to MP.
+
+Validation and source-closure results are recorded in `.cache/module-audit-logs/auxin-arf-tpl-final-report.md`; the committed helper history identifies this curation session.
+
+
+### Partner-matched source follow-up, 2026-10-26
+
+Independent QA identified that the canonical PMID:14729917 extraction is truncated despite its full-text flag. The parent recovered the complete public source normally at `publications/url_https___pmc.ncbi.nlm.nih.gov_articles_PMC341911_.md`. Its Results/Figure 9B directly support ARF5 CTD binding to IAA19 and additional Aux/IAAs (bars 12–17). The existing binding row now uses the target-specific Results sentence. The self-binding summary distinguishes the paper’s CTD constructs from the independent DBD homodimer structure. All existing actions and raw annotation payloads are unchanged. Yeast binding capacity is not equated to a shared native developmental phenotype or an obligatory TPL-containing complex. Canonical PMID provenance is retained alongside the recovered full-source file.

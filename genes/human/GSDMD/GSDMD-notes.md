@@ -37,8 +37,7 @@ downstream by NINJ1.
 GSDMD-NT binds inner-leaflet acidic phospholipids and cardiolipin; it does NOT bind
 phosphatidylcholine/phosphatidylethanolamine (outer leaflet), which is why secreted
 GSDMD-NT kills bacteria (which expose cardiolipin/PG) but spares neighboring mammalian
-cells from the outside [PMID:27281216 "Pore-forming activity and structural autoinhibition
-of the gasdermin family"].
+cells from the outside "Pore-forming activity and structural autoinhibition of the gasdermin family" (PMID:27281216).
 - Binds: PI4P, PI(4,5)P2, PI(3,4,5)P3, phosphatidic acid, phosphatidylserine, cardiolipin.
 - The specific lipid-binding GO terms (PI4P, PI(4,5)P2, PS, PA, cardiolipin binding) are
   all mechanistically supported by the same body of biochemistry.
@@ -47,8 +46,7 @@ of the gasdermin family"].
 
 Cryo-EM shows GSDMD-NT forms a ring-shaped transmembrane β-barrel pore that is 31- to
 34-fold symmetric, with the 33-subunit pore measuring ~215 Å inner and ~310 Å outer
-diameter [PMID:33883744 "GSDMD assemblies are 31- to 34-fold symmetric ... The 33-subunit
-GSDMD pore has inner and outer diameters of around 215 Å and 310 Å, respectively"]. Note
+diameter [source: PMID:33883744 "GSDMD assemblies are 31- to 34-fold symmetric ... The 33-subunit GSDMD pore has inner and outer diameters of around 215 Å and 310 Å, respectively"]. Note
 that the 26- to 28-fold / 27-subunit, 180 Å–inner pore in the same paper is **GSDMA3**,
 not GSDMD. UniProt's widely quoted "10-15 nm inner diameter" derives from the earlier
 liposome/AFM measurements of PMID:27281216 ("Most gasdermin pores had an inner diameter
@@ -66,8 +64,7 @@ large, non-selective conduit ("wide pore channel activity", GO:0022829).
 - Cleaved by CASP1 at Asp275 (canonical inflammasome) and by CASP4/CASP5 (non-canonical,
   cytosolic LPS). CASP8 cleaves upon TAK1 inactivation (Yersinia YopJ).
 - Palmitoylation at Cys191 by ZDHHC5/ZDHHC9 directs membrane translocation/pore formation
-  [PMID:38530158 "The palmitoylation of gasdermin D directs its membrane translocation and
-  pore formation", full text available].
+  "The palmitoylation of gasdermin D directs its membrane translocation and pore formation" (PMID:38530158) (full text available).
 - Succination at Cys191 by fumarate (Krebs cycle metabolite) modulates activity.
 - Ubiquitination by TRAF1/TRAF2; O-GlcNAcylation by OGT reduces cleavage.
 - Microbial evasion: cleaved/inactivated by enteroviral 3C proteases; ubiquitinated by

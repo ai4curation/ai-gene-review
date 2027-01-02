@@ -7,11 +7,11 @@
 ## Core function (verified)
 - Mitochondrial-matrix **assembly chaperone for respiratory Complex III** (cytochrome bc1 / ubiquinol-cytochrome c reductase). Non-catalytic.
 - Specifically a **UQCRFS1 (Rieske Fe-S protein) chaperone**: binds and stabilises UQCRFS1 in the mitochondrial matrix prior to its [2Fe-2S] cluster insertion, translocation and incorporation into the late CIII dimeric intermediate in the inner membrane.
-  - [PMID:23168492 "human LYRM7, which we propose to be renamed MZM1L (MZM1-like), works as a human Rieske Fe-S protein (UQCRFS1) chaperone, binding to this subunit within the mitochondrial matrix and stabilizing it prior to its translocation and insertion into the late CIII dimeric intermediate within the mitochondrial inner membrane"]
-  - [PMID:23168492 "LYRM7/MZM1L is a novel human CIII assembly factor involved in the UQCRFS1 insertion step, which enables formation of the mature and functional CIII enzyme"]
+  - [source: PMID:23168492 "human LYRM7, which we propose to be renamed MZM1L (MZM1-like), works as a human Rieske Fe-S protein (UQCRFS1) chaperone, binding to this subunit within the mitochondrial matrix and stabilizing it prior to its translocation and insertion into the late CIII dimeric intermediate within the mitochondrial inner membrane"]
+  - [source: PMID:23168492 "LYRM7/MZM1L is a novel human CIII assembly factor involved in the UQCRFS1 insertion step, which enables formation of the mature and functional CIII enzyme"]
 - LYR motif engages the Fe-S transfer cochaperone HSC20/HSCB (Q8IWL3): the UQCRFS1-LYRM7 intermediate recruits HSC20-HSPA9-ISCU to deliver the [2Fe-2S] cluster to UQCRFS1.
-  - [PMID:28380382 "a transient subcomplex involved in CIII assembly, composed of LYRM7 bound to UQCRFS1, interacts with components of an Fe-S transfer complex, consisting of HSC20, its cognate chaperone HSPA9, and the holo-scaffold ISCU. Binding of HSC20 to the LYR motif of LYRM7 in a pre-assembled UQCRFS1-LYRM7 intermediate in the mitochondrial matrix facilitates Fe-S cluster transfer to UQCRFS1"]
-  - [PMID:24606901 "members of the LYR motif family which assist assembly of complexes II or III, SDHAF1 and LYRM7, respectively, are HSC20 binding partners"]
+  - [source: PMID:28380382 "a transient subcomplex involved in CIII assembly, composed of LYRM7 bound to UQCRFS1, interacts with components of an Fe-S transfer complex, consisting of HSC20, its cognate chaperone HSPA9, and the holo-scaffold ISCU. Binding of HSC20 to the LYR motif of LYRM7 in a pre-assembled UQCRFS1-LYRM7 intermediate in the mitochondrial matrix facilitates Fe-S cluster transfer to UQCRFS1"]
+  - [source: PMID:24606901 "members of the LYR motif family which assist assembly of complexes II or III, SDHAF1 and LYRM7, respectively, are HSC20 binding partners"]
 
 ## Localisation (verified)
 - Mitochondrial matrix (IDA, PMID:23168492; UniProt SUBCELLULAR LOCATION: Mitochondrion matrix). Also mitochondrial membrane (IDA, PMID:23168492 — consistent with association with the inner-membrane CIII intermediate). HTP mito proteome PMID:34800366.

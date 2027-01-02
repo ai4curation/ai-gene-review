@@ -10,22 +10,22 @@ section below; it is based on PubMed searches and the cached papers cited inline
 ### What is in unicellular relatives of animals
 
 - The choanoflagellate genome has p53-family genes
-  [PMID:18273011 "Members of the metazoan p53, Myc and Sox/TCF families were identified"].
+  [source: PMID:18273011 "Members of the metazoan p53, Myc and Sox/TCF families were identified"].
   The authors suggest a role in cell-type differentiation, but this is speculation
-  [PMID:18273011 "These transcription factors may have had early and critical roles in the evolution of metazoan ancestors by regulating the differential expression of genes to allow multiple cell types to exist in a single organism, and their study in choanoflagellates is a promising future direction."].
+  [source: PMID:18273011 "These transcription factors may have had early and critical roles in the evolution of metazoan ancestors by regulating the differential expression of genes to allow multiple cell types to exist in a single organism, and their study in choanoflagellates is a promising future direction."].
 - Monosiga has two family members, one with and one without a SAM domain
-  [PMID:17924139 "both a p53- and a p63/p73-type sequence are present in the unicellular choanoflagellate, Monosiga brevicollis"].
+  [source: PMID:17924139 "both a p53- and a p63/p73-type sequence are present in the unicellular choanoflagellate, Monosiga brevicollis"].
   Abstract only. The "p53-type" label means "no SAM domain". It does not show
   orthology to vertebrate TP53, which arose much later (below).
 - Homologs are also found in Filasterea (*Capsaspora*), Ichthyosporea and Corallochytrea
-  [PMID:31861340 "we present a detailed characterization of p53 family homologs in remote members of the Holozoa group, in the unicellular clades Filasterea, Ichthyosporea and Corallochytrea"].
+  [source: PMID:31861340 "we present a detailed characterization of p53 family homologs in remote members of the Holozoa group, in the unicellular clades Filasterea, Ichthyosporea and Corallochytrea"].
   The DNA-binding domain is conserved, including the DNA-contact arginines R248 and R273 and two zinc ligands
-  [PMID:31861340 "The positive charge of the key DNA binding amino acid residues 248 and 273 of the human canonical p53 sequence is conserved in all remote homologs"];
-  [PMID:31861340 "two of four zinc-coordinated amino acid residues, particularly C176 and C238, are 100% conserved in all remote homologs"].
+  [source: PMID:31861340 "The positive charge of the key DNA binding amino acid residues 248 and 273 of the human canonical p53 sequence is conserved in all remote homologs"];
+  [source: PMID:31861340 "two of four zinc-coordinated amino acid residues, particularly C176 and C238, are 100% conserved in all remote homologs"].
   But there is no transactivation domain
-  [PMID:31861340 "None have homology with the p53 family transactivation domain"],
+  [source: PMID:31861340 "None have homology with the p53 family transactivation domain"],
   and no experiments have been done
-  [PMID:31861340 "The biological role of the remote homologs found in Holozoa is unclear."].
+  [source: PMID:31861340 "The biological role of the remote homologs found in Holozoa is unclear."].
   The family is restricted to Holozoa; the reported *Entamoeba* homolog was rejected as a false positive (same paper, Discussion).
 - I found no experimental study of any choanoflagellate, *Capsaspora* or
   ichthyosporean p53-family protein (PubMed searches: "p53 family evolution
@@ -35,17 +35,17 @@ section below; it is based on PubMed searches and the cached papers cited inline
 
 - Sea anemone nvp63 binds the p53 response element and mediates UV-induced death of
   gametes, not somatic cells
-  [PMID:17848985 "ultraviolet (UV) irradiation at low levels selectively induces programmed cell death in early gametes but not somatic cells of adult N. vectensis polyps. We demonstrate with RNA interference that nvp63 mediates this cell death in vivo."];
-  [PMID:17848985 "In summary, nvp63 bound to the consensus DNA sequence recognized by hup53 and transactivated target gene transcription in vitro."].
+  [source: PMID:17848985 "ultraviolet (UV) irradiation at low levels selectively induces programmed cell death in early gametes but not somatic cells of adult N. vectensis polyps. We demonstrate with RNA interference that nvp63 mediates this cell death in vivo."];
+  [source: PMID:17848985 "In summary, nvp63 bound to the consensus DNA sequence recognized by hup53 and transactivated target gene transcription in vitro."].
   The authors read this as an ancestral germ-cell-protective pathway
-  [PMID:17848985 "The genotoxic stress induced and nvp63 mediated apoptosis in N. vectensis gametes reveals an evolutionary ancient germ cell protective pathway which relies on p63-like proteins and is conserved from cnidarians to vertebrates."].
+  [source: PMID:17848985 "The genotoxic stress induced and nvp63 mediated apoptosis in N. vectensis gametes reveals an evolutionary ancient germ cell protective pathway which relies on p63-like proteins and is conserved from cnidarians to vertebrates."].
 - Fly and nematode p53 proteins also kill mainly germ cells after DNA damage
-  [PMID:20081368 "the early p53 proteins, like their human counterparts, are responsible for DNA damage-induced cellular apoptosis, albeit restricted to the germ cell compartment in model organisms such as the nematode and fruit fly"].
+  [source: PMID:20081368 "the early p53 proteins, like their human counterparts, are responsible for DNA damage-induced cellular apoptosis, albeit restricted to the germ cell compartment in model organisms such as the nematode and fruit fly"].
   The same abstract places p53 and its inhibitor Mdm2 in placozoans
-  [PMID:20081368 "We have found that the p53 gene and the Mdm2 gene are present in Placozoans"]. Abstract only;
+  [source: PMID:20081368 "We have found that the p53 gene and the Mdm2 gene are present in Placozoans"]. Abstract only;
   I did not read the primary Drosophila or C. elegans papers.
 - Vertebrate p53 is a later duplication of a p63/p73-like ancestor
-  [PMID:20516129 "This p63/p73 common ancestor gene is found in almost all invertebrates and first duplicates to produce a p53 gene and a p63/p73 ancestor in cartilaginous fish."].
+  [source: PMID:20516129 "This p63/p73 common ancestor gene is found in almost all invertebrates and first duplicates to produce a p53 gene and a p63/p73 ancestor in cartilaginous fish."].
   Abstract only (review). Its claim that the family is "first detected" in sea
   anemones is out of date given PMID:17924139 and PMID:31861340.
 
@@ -89,3 +89,20 @@ QuickGO withFrom queries (2026-10-01; taxonUsage=descendants):
   extrapolations from animals (PMID:31861340 "The biological role of the remote homologs found in Holozoa is unclear.").
 - Changes to the human TP53 rows: none. These node placements do not contradict the
   human annotations, and GO:0042771 sits on a node that does not reach choanoflagellates by IBA.
+
+## 2026-11-06 ORGANELLES ER batch 4 (endoplasmic reticulum rows)
+
+Row: GO:0005783 IEA (GO_REF:0000044, SL-0095), the only ER row. No sub-compartment or MAM rows.
+
+- UniProt: "Endoplasmic reticulum {ECO:0000269|PubMed:17170702}" (curated). PMID:17170702 (Synoviolin; cached text lacks the results figures): [source: PMID:17170702 "Synoviolin sequestrated and metabolized p53 in the cytoplasm"].
+- Independent: PMID:25624484 (Giorgi et al. 2015 PNAS; fetched, abstract-only): [source: PMID:25624484 "Here we show that, in the cytoplasm, WT p53 localizes at the ER and at specialized contact domains between the ER and mitochondria (mitochondria-associated membranes)."] and [source: PMID:25624484 "WT p53 directly binds to the sarco/ER Ca(2+)-ATPase (SERCA) pump at the ER"].
+- The old ACCEPT cited PMID:14744935 ("Endoplasmic reticulum stress induces p53 cytoplasmic localization"), which is about cytoplasm, not ER; replaced.
+- Outcome: ACCEPT -> KEEP_AS_NON_CORE (recruited regulatory pool of a soluble nuclear TF). Root only; no NEW MAM (GO:0044233) row because it rests on one abstract-only study of a recruited pool. Mitochondrion rows untouched.
+
+## 2026-12-08 small-GTPase BP cleanup
+
+The `PMID:9054499` `GO:0007265` Ras protein signal transduction row was changed
+from `ACCEPT` to `MARK_AS_OVER_ANNOTATED`. The 1997 Ras paper places p53
+downstream of oncogenic Ras as a senescence effector, not as a component of the
+generic Ras switch branch; `GO:2000774` `positive regulation of cellular
+senescence` is already asserted on p53-specific evidence.

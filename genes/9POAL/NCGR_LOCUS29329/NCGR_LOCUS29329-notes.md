@@ -26,7 +26,7 @@ Bifunctional AK-HSD enzymes catalyze the first (AK) and third (HSD) steps in the
 
 ## Plant AK-HSD Biology
 
-In plants like Arabidopsis, bifunctional AK-HSD enzymes (AK-HSDH I and II) are well-characterized [PMID:26175505 "Analysis of Loss-of-Function Mutants in Aspartate Kinase and Homoserine Dehydrogenase Genes Points to Complexity in the Regulation of Aspartate-Derived Amino Acid Contents"]. Key features:
+In plants like Arabidopsis, bifunctional AK-HSD enzymes (AK-HSDH I and II) are well-characterized [source: file:9POAL/NCGR_LOCUS29329/NCGR_LOCUS29329-deep-research-falcon.md "Analysis of Loss-of-Function Mutants in Aspartate Kinase and Homoserine Dehydrogenase Genes Points to Complexity in the Regulation of Aspartate-Derived Amino Acid Contents"] (PMID:26175505). Key features:
 
 - All aspartate pathway steps (except final methionine methylation) occur in the chloroplast
 - AK-HSD enzymes are subject to feedback inhibition by threonine via ACT domains
@@ -35,7 +35,7 @@ In plants like Arabidopsis, bifunctional AK-HSD enzymes (AK-HSDH I and II) are w
 
 ## Genome Context
 
-The *M. lutarioriparius* genome was assembled at chromosome scale (2.07 Gb, 57,710 genes) [PMID:33911077 "Chromosome-scale assembly and analysis of biomass crop Miscanthus lutarioriparius genome"]. This is a C4 grass used as a biomass energy crop. The NCGR_LOCUS29329 sequence is from WGS preliminary data.
+The *M. lutarioriparius* genome was assembled at chromosome scale (2.07 Gb, 57,710 genes) "Chromosome-scale assembly and analysis of biomass crop Miscanthus lutarioriparius genome" (PMID:33911077). This is a C4 grass used as a biomass energy crop. The NCGR_LOCUS29329 sequence is from WGS preliminary data.
 
 ## Notes on Annotation Quality
 

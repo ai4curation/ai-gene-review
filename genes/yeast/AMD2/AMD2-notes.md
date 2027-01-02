@@ -22,7 +22,7 @@ Status: **dark / understudied gene** — no direct biochemical or genetic charac
   miconazole** (SGD locus S000002650; https://www.yeastgenome.org/locus/S000002650). These are
   chemogenomic/HTP-screen phenotypes, not a defined biochemical role.
 - The gene was first identified as a *putative* amidase from genomic sequence by Chang & Abelson 1990
-  [PMID:2263500 "Identification of a putative amidase gene in yeast Saccharomyces cerevisiae."] — a
+  "Identification of a putative amidase gene in yeast Saccharomyces cerevisiae." (PMID:2263500) — a
   one-page sequence note; abstract-only in cache; no enzymatic assay reported.
 
 ### NOT known (knowledge gaps — the primary deliverable)
@@ -88,9 +88,8 @@ The falcon/Edison report (`AMD2-deep-research-falcon.md`, 1668 s runtime) reinfo
 - **AMD2 is not a classical acetamidase.** Wild-type S. cerevisiae S288C does not grow on acetamide
   as a nitrogen source and requires a heterologous acetamidase (A. nidulans amdS or Y. lipolytica
   YlAMD1). Verified directly in Hamilton et al. 2020 (PMC full text)
-  [PMID:32024536 "Control transformations failed to form colonies while YlAMD1-transformed cells gave
-  rise to well-defined colonies on acetamide plates"] and
-  [PMID:32024536 "amdS can be recycled through counterselection with fluoroacetamide"]. S288C is the
+  [source: PMID:32024536 "Control transformations failed to form colonies while YlAMD1-transformed cells gave rise to well-defined colonies on acetamide plates"] and
+  [source: PMID:32024536 "amdS can be recycled through counterselection with fluoroacetamide"]. S288C is the
   exact strain used, and it is described in that paper's Table 1 as
   "Mat-alpha ... ATCC 204508 strain S288C" — the reference proteome strain that carries AMD2. So the
   native genome (with AMD2) does not confer acetamidase activity. This matches the PANTHER-subfamily
@@ -109,3 +108,28 @@ All AS-family biochemistry statements (Ser-cisSer-Lys triad, generic R-CO-NH2 + 
 reaction, family substrate diversity: FAAH/NAE, plant AMI1/IAM, malonamidase E2, peptide amidase) are
 consistent with the UniProt/InterPro record and general enzymology; they are used only as framing, with
 the concrete review anchored to UniProt + GOA + PMID:2263500 + PMID:32024536.
+
+## ND literature-search citations (2026-11-02)
+
+The MF and BP ND rows now cite the falcon deep-research report, which searched the AMD2 literature
+and finds no direct test of AMD2's activity, substrate or pathway. The CC ND row is left uncited on
+purpose: the same report says AMD2 localizes to the cytoplasm in the Huh et al. 2003 genome-wide GFP
+study. If that study reports YDR242W, the CC ND is stale (literature on this gene in this species
+identifies a location) and should become REMOVE with `nd_case: STALE` plus an IDA cytoplasm row, not
+an accepted ND with a citation. The paper is not in the cache, so this needs checking first.
+
+## ND literature-search citations (2026-11-06)
+
+- `existing_annotations[2]` GO:0005575 cellular_component (ND) left uncited again and flagged as
+  possibly stale. `AMD2-deep-research-falcon.md` states that AMD2 "is annotated as localizing to
+  the **cytoplasm** based on the global GFP localization study" of Huh et al. 2003 (Nature
+  425:686-691). A genome-wide GFP screen that localizes YDR242W is literature on this gene in
+  this species, so the CC ND would be stale; the Huh et al. data for YDR242W still need checking
+  before the row is re-actioned.
+- 2026-12-13 resolution: NOT STALE, ACCEPT (nd_case TRUE_GAP). Checked the Huh et al. 2003
+  data [PMID:14562095] directly: the YeastGFP dataset file (https://yeastgfp.yeastgenome.org/allOrfData.txt,
+  downloaded 2026-12-13) has the row "YDR242W AMD2 tagged, not visualized, not TAP visualized,
+  abundance not visualized, empty localization summary". In the Huh et al. GFP screen AMD2 was tagged
+  but not visualized, so the screen assigns it no location. The falcon report's "cytoplasm" claim is not
+  supported by the Huh data; UniProt P22580 carries no SUBCELLULAR LOCATION line and does not cite
+  PMID:14562095, and SGD re-dated its CC ND on 2021-08-25 with no HDA/IDA localization for AMD2.

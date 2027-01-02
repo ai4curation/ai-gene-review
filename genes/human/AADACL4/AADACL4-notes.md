@@ -30,11 +30,8 @@ does not resolve further.
 The only review that discusses AADACL4 at all places it explicitly among the
 uncharacterised half of the mammalian metabolic serine hydrolases, in a section headed
 "Representative examples of poorly characterized hydrolases"
-[PMID:21696217 "AADAC is highly homologous to several related lipases, AADACL1, 2, and 4,
-the latter two of which remain completely unannotated."] and
-[PMID:21696217 "Candidate endogenous substrates, selective inhibitors, or knockout mice
-have not, to our knowledge, been described for AADAC or the related enzymes AADACL2 and
-AADACL4."]. The `AADACL1` in that sentence is NCEH1/KIAA1363, so the review is naming the
+[source: PMID:21696217 "AADAC is highly homologous to several related lipases, AADACL1, 2, and 4, the latter two of which remain completely unannotated."] and
+[source: PMID:21696217 "Candidate endogenous substrates, selective inhibitors, or knockout mice have not, to our knowledge, been described for AADAC or the related enzymes AADACL2 and AADACL4."]. The `AADACL1` in that sentence is NCEH1/KIAA1363, so the review is naming the
 AADAC/NCEH1 clade AADACL4 belongs to.
 
 The affinage deep-research record is empty (`n_discoveries: 0`, `citation_count: 0`, and no
@@ -58,17 +55,14 @@ inherited from a silent provider record.
 
 UniProt annotates `ACT_SITE 193/347/377` (ECO:0000250 from mouse Nceh1 Q8BLF1) and a
 `MOTIF 119..121` described as
-[file:human/AADACL4/AADACL4-uniprot.txt "Involved in the stabilization of the negatively"]
+[source: file:human/AADACL4/AADACL4-uniprot.txt "Involved in the stabilization of the negatively"]
 charged intermediate by the formation of the oxyanion hole. I verified these against the
 sequence and against the family rather than taking the propagated positions on trust
 (`AADACL4-bioinformatics/analyze_catalytic_machinery.py`):
 
-- [file:human/AADACL4/AADACL4-bioinformatics/RESULTS.md "Triad residues in sequence order:
-  **SDH**"] — the annotated positions really are Ser, Asp, His.
-- [file:human/AADACL4/AADACL4-bioinformatics/RESULTS.md "Nucleophile elbow pentapeptide
-  around Ser193: `GESVG`"] — the nucleophile sits in a canonical G-x-S-x-G elbow.
-- [file:human/AADACL4/AADACL4-bioinformatics/RESULTS.md "Residues 119-121: `HGG` (the GDXG
-  oxyanion-hole motif)"].
+- [source: file:human/AADACL4/AADACL4-bioinformatics/RESULTS.md "Triad residues in sequence order: **SDH**"] — the annotated positions really are Ser, Asp, His.
+- [source: file:human/AADACL4/AADACL4-bioinformatics/RESULTS.md "Nucleophile elbow pentapeptide around Ser193: `GESVG`"] — the nucleophile sits in a canonical G-x-S-x-G elbow.
+- [source: file:human/AADACL4/AADACL4-bioinformatics/RESULTS.md "Residues 119-121: `HGG` (the GDXG oxyanion-hole motif)"].
 - All 7 relatives above the 31.3% identity cut (AADACL3, AADACL2, human/rat/mouse AADAC,
   human/mouse NCEH1) project their own annotated triads onto exactly residues 193/347/377 of
   AADACL4 by global alignment, with matching residue identity — 7 of 7. The cut is applied to
@@ -98,10 +92,8 @@ signature already produces on the same protein.
 
 ### The membrane call is prediction-only, and deliberately unrefined
 
-UniProt says [file:human/AADACL4/AADACL4-uniprot.txt "SUBCELLULAR LOCATION: Membrane
-{ECO:0000305}; Single-pass type II"] membrane protein, resting on
-`TRANSMEM 5..25 ECO:0000255` [file:human/AADACL4/AADACL4-uniprot.txt "Helical;
-Signal-anchor for type II membrane protein"]. Two things are worth recording.
+UniProt says [source: file:human/AADACL4/AADACL4-uniprot.txt "SUBCELLULAR LOCATION: Membrane {ECO:0000305}; Single-pass type II"] membrane protein, resting on
+`TRANSMEM 5..25 ECO:0000255` [source: file:human/AADACL4/AADACL4-uniprot.txt "Helical; Signal-anchor for type II membrane protein"]. Two things are worth recording.
 
 First, within a set of paralogs that share the catalytic register exactly, UniProt's
 N-terminal calls diverge and all of them are ECO:0000255 sequence-analysis predictions:
@@ -123,8 +115,7 @@ anchor, which is exactly why all these calls are ECO:0000255, and no licensed pr
 (SignalP/Phobius/DeepTMHMM) was run for this review.
 
 Second, the `GO:0016020` IBA's own donors disagree about which membrane:
-[file:human/AADACL4/AADACL4-bioinformatics/RESULTS.md "Distinct specific locations across
-the donors: **4**"] — mouse Aadac and human AADAC are ER/microsomal membrane, mouse Nceh1
+[source: file:human/AADACL4/AADACL4-bioinformatics/RESULTS.md "Distinct specific locations across the donors: **4**"] — mouse Aadac and human AADAC are ER/microsomal membrane, mouse Nceh1
 is plasma membrane. So `membrane` is the correct call at that node too; refining it to
 `endoplasmic reticulum membrane` would mean picking one donor over the other with no
 AADACL4 data to justify it. Both membrane rows (the IBA and the UniProt-SubCell IEA) make
@@ -137,11 +128,9 @@ cytosolic or soluble protein.
 
 ### Expression and tractability
 
-- [file:human/AADACL4/AADACL4-uniprot.txt "HPA; ENSG00000204518; Tissue enhanced
-  (choroid)."]
-- [file:human/AADACL4/AADACL4-uniprot.txt "Bgee; ENSG00000204518; Expressed in omental fat
-  pad and 34 other cell types or tissues."]
-- [file:human/AADACL4/AADACL4-uniprot.txt "Pharos; Q5VUY2; Tdark."]
+- [source: file:human/AADACL4/AADACL4-uniprot.txt "HPA; ENSG00000204518; Tissue enhanced (choroid)."]
+- [source: file:human/AADACL4/AADACL4-uniprot.txt "Bgee; ENSG00000204518; Expressed in omental fat pad and 34 other cell types or tissues."]
+- [source: file:human/AADACL4/AADACL4-uniprot.txt "Pharos; Q5VUY2; Tdark."]
 - BioGRID-ORCS: 7 hits in 1138 CRISPR screens — no coherent fitness signal.
 - IntAct holds exactly one record for Q5VUY2: an anti-tag co-immunoprecipitation
   association with a **rabies virus phosphoprotein** (miscore 0.35, source
@@ -152,10 +141,7 @@ cytosolic or soluble protein.
 ### One non-human lead, flagged rather than used
 
 Chicken `AADACL4B` is among the genes upregulated during keratinocyte differentiation and
-enriched in interscale epidermis [PMID:34997067 "Many of the genes upregulated during
-differentiation of back skin keratinocytes28, such as KRT9L4, LOR1, KRT9L3, BDH1L, EDQM2,
-SPTSSB, EDQM1, AADACL4B, LIPML2, and ELOVL4 (Table 2) were enriched in interscale versus
-scale epidermis."]. A skin-barrier lipid-ester role would fit an intact GDXG hydrolase, and
+enriched in interscale epidermis [source: PMID:34997067 "Many of the genes upregulated during differentiation of back skin keratinocytes28, such as KRT9L4, LOR1, KRT9L3, BDH1L, EDQM2, SPTSSB, EDQM1, AADACL4B, LIPML2, and ELOVL4 (Table 2) were enriched in interscale versus scale epidermis."]. A skin-barrier lipid-ester role would fit an intact GDXG hydrolase, and
 AADACL2 — the secreted paralog — is a skin gene (UniProt Q6P093 cross-references
 `HPA; ENSG00000197953; Tissue enriched (skin).`). But the `B` suffix signals a
 bird-specific duplicate, the orthology to human AADACL4 is not established here, and this
@@ -236,8 +222,7 @@ ECO:0000255 topology prediction.
 
 Neither IBA row is self-referential: PTN009058710 and PTN009058713 are ancestral nodes and
 Q5VUY2 does not appear in either WITH/FROM list. Note also
-[file:human/AADACL4/AADACL4-uniprot.txt "PAN-GO; Q5VUY2; 0 GO annotations based on
-evolutionary models."] — the PAN-GO human reference-genome effort records no
+[source: file:human/AADACL4/AADACL4-uniprot.txt "PAN-GO; Q5VUY2; 0 GO annotations based on evolutionary models."] — the PAN-GO human reference-genome effort records no
 evolutionary-model annotation for this protein, while GOA carries two GO_Central IBA rows.
 That discrepancy is raised in `suggested_questions` rather than being resolved here.
 

@@ -7,9 +7,9 @@
   heterocyst-forming (diazotrophic) cyanobacterium. NCBITaxon:103690.
 - **Family / classification:**
   - TCDB `1.V.1.1.1` — "the filamentous cyanobacterial septal pore (septum) family"
-    [file:NOSS1/FraD/FraD-uniprot.txt "TCDB; 1.V.1.1.1; the filamentous cyanobacterial septal pore (septum) family."].
+    [source: file:NOSS1/FraD/FraD-uniprot.txt "TCDB; 1.V.1.1.1; the filamentous cyanobacterial septal pore (septum) family."].
   - NCBIfam `NF037953` ("frad") — dedicated FraD HMM
-    [file:NOSS1/FraD/FraD-uniprot.txt "NCBIfam; NF037953; frad; 1."].
+    [source: file:NOSS1/FraD/FraD-uniprot.txt "NCBIfam; NF037953; frad; 1."].
   - Pfam `PF17310` (DUF5357); InterPro `IPR020360`.
 
 ## Function summary
@@ -26,7 +26,7 @@ molecular exchange.
   152–172) embedded in the cytoplasmic membrane.
 - **Large C-terminal periplasmic domain** (aa 173–343) that forms the SJ periplasmic
   anchoring module.
-  [PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."]
+  [source: PMID:42424141 "Structural modeling positions SepN as the plug-forming component and FraD as a membrane-spanning anchor with a periplasmic domain."]
 
 ### Role in the septal junction
 - FraD provides the transmembrane and periplasmic **anchor** of the SJ; five FraD
@@ -42,11 +42,11 @@ molecular exchange.
 - `∆fraD`: filament fragmentation under N-deprivation, loss of SJ plug/cap, uncontrolled
   molecular exchange, strongly reduced septal nanopore number, enlarged septa, and
   **failure to grow diazotrophically** despite forming (non-functional) heterocysts.
-  [PMID:20487302 "Single mutants of these genes showed filament fragmentation under nitrogen deprivation and did not grow diazotrophically, although they formed heterocysts."]
+  [source: PMID:20487302 "Single mutants of these genes showed filament fragmentation under nitrogen deprivation and did not grow diazotrophically, although they formed heterocysts."]
 - FraD (and FraC) localize to the intercellular septa and are needed for proper SepJ
   localization and for intercellular calcein transfer.
-  [PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa."]
-  [PMID:20487302 "The fraC and fraD mutants showed an impaired localization of SepJ at the intercellular septa and were hampered in the intercellular transfer of the fluorescent probe calcein."]
+  [source: PMID:20487302 "As shown with GFP fusions, FraC and FraD are also located at the intercellular septa."]
+  [source: PMID:20487302 "The fraC and fraD mutants showed an impaired localization of SepJ at the intercellular septa and were hampered in the intercellular transfer of the fluorescent probe calcein."]
 - Domain dissection (Cell Reports 2026): the **transmembrane region** is essential for SJ
   assembly and closure; the **periplasmic extension** contributes to nanopore
   organization, structural stability, and SJ **reopening** after stress. `fraD∆TM`
@@ -54,12 +54,12 @@ molecular exchange.
   `fraD∆PP` (TM domain, no periplasmic domain) can close but not reliably reopen SJs and
   **still fails to grow diazotrophically** (reduced nitrogenase activity, aberrant
   heterocyst septa).
-  [PMID:42424141 "Functional analyses demonstrate that the FraD periplasmic domain is required for proper nanopore formation, SJ assembly, and diazotrophic growth."]
+  [source: PMID:42424141 "Functional analyses demonstrate that the FraD periplasmic domain is required for proper nanopore formation, SJ assembly, and diazotrophic growth."]
 
 ### Operon / discovery
 - `fraC` (`alr2392`) is constitutively expressed as an operon with the downstream
   `alr2393` (`fraD`) and `alr2394` (`fraE`).
-  [PMID:20487302 "was constitutively expressed as an operon together with two downstream genes,"]
+  [source: PMID:20487302 "was constitutively expressed as an operon together with two downstream genes,"]
 - The founding `fraD` mutant was isolated as a short-filament / fragmentation mutant of
   Anabaena (Nostoc) PCC 7120 [PMID:7883709]. Note UniProt ref [2] (PMID:7883709) sequenced
   only aa 1–172 and carries a sequence conflict at 164–172.
@@ -83,7 +83,7 @@ FraD is the founding/reference member of a small, taxonomically restricted famil
 The family is confined to **filamentous, heterocyst-forming / multicellular cyanobacteria**
 (Nostocales and relatives); there is no known homolog outside this lineage. FraD and its
 partner **SepN co-occur** phylogenetically — SepN is essentially never found without FraD
-[PMID:36470860 "SepN always co-occurs with FraD."]. The absence of the family from
+[source: PMID:36470860 "SepN always co-occurs with FraD."]. The absence of the family from
 unicellular cyanobacteria and all other bacteria is consistent with its dedicated role in
 septal-junction-based multicellular cell-cell communication rather than a housekeeping
 membrane function.

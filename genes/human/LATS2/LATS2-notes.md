@@ -1,0 +1,42 @@
+# LATS2 notes
+
+## Source scope
+
+Deep-research providers were unavailable in this checkout, so this review was synthesized manually from the cached primary literature, Reactome Hippo events, UniProt/InterPro seed evidence, and the production GO-CAM model.
+
+LATS2 was cloned as the human KPM kinase, a Warts/LATS-family Ser/Thr kinase with an immune-complex autophosphorylation activity [source: PMID:10871863 "Immune complex kinase assay of HA-tagged kpm showed that kpm had kinase activity and phosphorylated itself in vitro"]. A separate early characterization cloned the human and mouse genes and placed human HsLats2 in the nucleus by fractionation immunoblotting [source: PMID:10673337 "Immunoblotting analysis of fractionated cell lysates showed HsLats2 to be a nuclear protein"].
+
+The core Hippo role is LATS2 phosphorylation of YAP/TAZ downstream of MST/SAV/MOB. Zhao et al. showed that LATS2, but not a kinase-inactive mutant, directly phosphorylates human YAP2, especially S127, and that endogenous Lats2 from high-density NIH3T3 cells has elevated YAP kinase activity [source: PMID:17974916 "Lats2 directly phosphorylates YAP2 on S127 and other serine residues in the HXRXXS motifs"]. Reactome captures the same cytosolic reactions for YAP S127 and TAZ S89 phosphorylation [source: Reactome:R-HSA-2028583 "Cytosolic phospho-LATS2, complexed with MOB1, catalyzes the phosphorylation of YAP on serine residue 127"] [source: Reactome:R-HSA-2028661 "Cytosolic phospho-LATS2, complexed with MOB1, catalyzes the phosphorylation of WWTR1 (TAZ) on serine residue 89"]. Qi et al. added the WWC organizer mechanism in which WWC proteins bind LATS1/2 and SAV1 to bring MST1/2 to LATS for activation [source: PMID:35429439 "WWC proteins (WWC1/2/3) directly interact with LATS1/2 and SAV1"].
+
+Other LATS2 functions look real but less central to the Hippo kinase module. Ectopic mouse Lats2 inhibited the G1/S transition and CDK2 activity in NIH3T3/v-ras cells, and the same abstract reports that LATS2 becomes localized to the mitotic apparatus during mitosis [source: PMID:12853976 "Cell cycle profile analysis demonstrated that ectopic expression of Lats2 inhibited the G1/S transition"]. An Ajuba paper supports centrosomal LATS2 and spindle organization through gamma-tubulin recruitment [source: PMID:16413547 "LATS2 was localized to the centrosomes throughout the cell cycle"]. The androgen receptor paper supports a non-core AR transcriptional modulation role [source: PMID:15131260 "LATS2 functions as a modulator of AR by inhibiting androgen-regulated gene expression"]. The 2024 inflammasome paper supports a non-core MTOC/NLRP3 activity [source: PMID:39173637 "where LATS1/2, pre-recruited to MTOC during priming, phosphorylates NLRP3"].
+
+## Matrix stiffness and LATS2 kinase output
+
+Li et al. compared human HCT116, DU145 and HSC-3 cells on soft and stiff substrates. Figure S4D measures the regulatory phosphosites on each kinase [source: PMID:34465890 "markedly increased phosphorylation at LATS1 T1079 and LATS2 T1041"]. The supplementary legend gives the comparison [PMID:34465890; not found word for word in our copy: Cells were cultured on stiff (40 kPa) or soft (1 kPa) PAAm matrix for 24 h]. The phosphosite response places LATS2 downstream of the mechanical input. These assays leave the identity of the primary force sensor open.
+
+The paper also tests what LATS2 can do downstream. Figure S4E compares purified active and inactive LATS2 on the PRPS substrates [PMID:34465890; not found word for word in our copy: purified WT Flag-LATS2 or kinase-dead Flag-LATS2 K697A proteins]. Figure S4I repeats the assay with bacterially purified LATS2. Figure S4H tests PRPS phosphosite mutants with LATS2, whereas Figure 3B assays LATS1. The authors report activity on PRPS1 Ser285 and PRPS2 Thr285 [source: PMID:34465890 "phosphorylation of PRPS1 S285 or PRPS2 T285, which is mediated by low stiffness-activated large tumor suppressor (LATS)1/2 kinases"]. Figure 3E uses a double knockout in mouse fibroblasts, so it leaves the contribution of each paralog in intact cells unresolved.
+
+The existing contact-inhibition annotation concerns growth at high cell density. Li et al. varied substrate rigidity and measured a metabolic kinase output. The human YAP1 and EMD reviews also propose GO:0071260 on direct measurements of the responding protein, respectively nuclear import and phosphorylation. [YAP1 review](../YAP1/YAP1-ai-review.yaml) · [EMD review](../EMD/EMD-ai-review.yaml)
+
+## GO-CAM 65a1f4f800003542
+
+The GO-CAM activity for LATS2 in model `65a1f4f800003542` uses `GO:0004674` protein serine/threonine kinase activity, `GO:0035329` hippo signaling, and `GO:0005737` cytoplasm.
+
+The gene review agrees with that activity. Reactome and the YAP phosphorylation literature support the more precise `GO:0005829` cytosol for the YAP/TAZ phosphorylation reactions, so the synthesized `core_functions` entry records cytosol; this is a child of the GO-CAM cytoplasm location rather than a contradiction.
+
+## Main curation calls
+
+- Accepted the serine/threonine kinase, Hippo signaling and contact-inhibition rows as LATS2's core function.
+- Refined generic protein kinase and hormone-mediated signaling rows to protein serine/threonine kinase activity and androgen receptor signaling pathway.
+- Kept nuclear, centrosomal/spindle, G1/S, organ-growth, apoptotic, and NLRP3 rows as non-core because they are supported but are peripheral relative to the conserved YAP/TAZ phosphorylation function.
+- Kept both canonical Wnt regulation rows as non-core after checking the individual siLATS2 condition in Figure 5B of Varelas et al. and the independent LATS2 rescue in Li et al.
+- Removed all bare `GO:0005515` protein binding rows under the project policy for generic protein binding.
+
+
+## LATS2 in canonical Wnt signaling
+
+Varelas et al. compared individual LATS1, LATS2, MST1 and MST2 knockdowns in HEK293T cells exposed to control or Wnt3A-conditioned medium. Figure 5B measures TOPflash transcription. The authors report an increase with each knockdown and the largest responses after depletion of LATS1 or MST2. Figure 5C measures AXIN2 in MDA-MB-231 cells after LATS1 or MST2 depletion. That experiment does not isolate LATS2. The paper's abstract gives pathway context, while Figure 5B supplies the evidence for the LATS2 IMP. [Varelas et al., Figure 5](https://doi.org/10.1016/j.devcel.2010.03.007)
+
+Li et al. independently tested specificity. [source: PMID:24360964 "Western blot analysis confirmed that LATS2, but not LATS1, was efficiently depleted (Fig. 1D)."] [source: PMID:24360964 "The restoration of LATS2 expression abolished enhanced β-catenin/Tcf-mediated transcription induced by LATS2 siRNA (Fig. S1F)."] In a second cell line the readout was endogenous gene expression. [source: PMID:24360964 "The restoration of LATS2 or LATS2N in HCT116/LATS2sh cells suppressed the expression of AXIN2 and MMP7, confirming the specificity of LATS2 shRNA (Fig. 7F)."] The authors also tested a kinase-domain deletion. [source: PMID:24360964 "To further confirm our results, we deleted the entire kinase domain (amino acid 626 to 1042) of LATS2 and found that the N-terminal fragment (amino acid 1–625) of LATS2 (LATS2N) also strongly inhibited β-Cat-induced transcription (Fig. 1G)."] The binding assay tested disruption of the complex directly. [source: PMID:24360964 "Finally, we performed in vitro binding assays by using human GST-β-catenin fusion proteins and in vitro-translated full-length LATS2, BCL9 and BCL9L."] [source: PMID:24360964 "While GST-β-catenin, but not GST, formed a complex with BCL9, the addition of LATS2 disrupted the BCL9 and β-catenin complex in a dose-dependent fashion (Fig. 5E)."] Li et al. subsequently published a correction. The reporter, rescue and Figure 5E binding results supply independent readouts. [Li et al.](https://pubmed.ncbi.nlm.nih.gov/24360964/) · [Published correction](https://pubmed.ncbi.nlm.nih.gov/32553156/)
+
+Both imported GO:0090090 rows describe the same experimentally supported role. The BHF-UCL IMP records the Wnt3A response to perturbing LATS2. The ARBA row is supported independently by the human experiments. Neither paper tested matrix stiffness in these Wnt assays. These results support a secondary role for LATS2 without extending it to every PTHR24356 kinase or assigning Wnt repression to the core YAP/TAZ phosphorylation reaction.

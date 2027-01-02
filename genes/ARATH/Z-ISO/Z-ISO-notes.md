@@ -10,18 +10,16 @@
   PTHR35988:SF2 "15-CIS-ZETA-CAROTENE ISOMERASE, CHLOROPLASTIC" [file:ARATH/Z-ISO/Z-ISO-uniprot.txt].
 - Two alternative-splicing isoforms; isoform 1 (Q9SAC0-1) is the major, active form; isoform 2
   (Q9SAC0-2, VSP_041999/VSP_042000) has an altered/truncated C-terminus and is reported inactive
-  in the heterologous assay [file:ARATH/Z-ISO/Z-ISO-deep-research-falcon.md "one fewer predicted
-  membrane span and lacks detectable activity in the heterologous assay"].
+  in the heterologous assay [source: file:ARATH/Z-ISO/Z-ISO-deep-research-falcon.md "one fewer predicted membrane span and lacks detectable activity in the heterologous assay"].
 
 ## Function (what it does)
 
 - Z-ISO catalyses the cis-to-trans isomerization of the central 15-cis (15-15') double bond of
   9,9',15-tri-cis-zeta-carotene to give 9,9'-di-cis-zeta-carotene (Rhea:30967, ChEBI:48717 ->
-  ChEBI:48716; EC 5.2.1.12) [file:ARATH/Z-ISO/Z-ISO-uniprot.txt "Reaction=9,9',15-tri-cis-zeta-carotene
-  = 9,9'-di-cis-zeta-carotene;"]. Note: I verified the ChEBI labels via OLS — CHEBI:48717 =
+  ChEBI:48716; EC 5.2.1.12) [source: file:ARATH/Z-ISO/Z-ISO-uniprot.txt "Reaction=9,9',15-tri-cis-zeta-carotene = 9,9'-di-cis-zeta-carotene;"]. Note: I verified the ChEBI labels via OLS — CHEBI:48717 =
   9,9',15-tri-cis-zeta-carotene (substrate), CHEBI:48716 = 9,9'-di-cis-zeta-carotene (product).
 - Directly proven experimentally in the identification paper: functional expression in E. coli
-  [PMID:20335404 "15-cis double bond in 9,15,9'-tri-cis-zeta-carotene, proving that Z-ISO encoded"]
+  [source: PMID:20335404 "15-cis double bond in 9,15,9'-tri-cis-zeta-carotene, proving that Z-ISO encoded"]
   (abstract-only cache; full_text_available: false). This is the source of the IDA GO:0090471 row.
 - Pathway position: acts between the two plastid poly-cis desaturases PDS and ZDS. PDS makes
   9,9',15-tri-cis-zeta-carotene; Z-ISO isomerizes its 15-cis bond so that ZDS can act; ZDS then
@@ -29,7 +27,7 @@
   [file:modules/carotene_backbone_biosynthesis.yaml, ziso_step; connections PDS->Z-ISO->ZDS].
 - Physiological importance: essential for light-independent ("dark") carotenoid synthesis and
   improves efficiency in the light; light can only partially photoisomerize the 15-cis bond
-  [PMID:20335404 "Z-ISO was found to be important for both light-exposed and" (dark) tissues].
+  [source: PMID:20335404 "Z-ISO was found to be important for both light-exposed and (dark) tissues"].
   Disruption phenotype: "Lacks carotenoids in the dark and exhibits delayed greening when exposed
   to light" [file:ARATH/Z-ISO/Z-ISO-uniprot.txt].
 
@@ -37,9 +35,7 @@
 
 - Beltrán et al. 2015 (Nat Chem Biol) showed plant Z-ISO is a bona fide, independently acting
   enzyme and integral membrane protein whose isomerization depends on a ferrous heme b cofactor
-  with redox-regulated axial-ligand switching [PMID:26075523 "Z-ISO is a bona fide enzyme and
-  integral membrane protein"; "isomerization depends upon a ferrous heme b cofactor that undergoes"
-  redox-regulated ligand switching]. IMPORTANT CAVEAT: the decisive biochemistry used protein
+  with redox-regulated axial-ligand switching [source: PMID:26075523 "Z-ISO is a bona fide enzyme and integral membrane protein"] [source: PMID:26075523 "isomerization depends upon a ferrous heme b cofactor that undergoes redox-regulated ligand switching"]. IMPORTANT CAVEAT: the decisive biochemistry used protein
   "isolated Z-ISO from Zea mays" [PMID:26075523]; transfer to Arabidopsis Q9SAC0 rests on
   orthology/conservation. The deep-research report agrees the Arabidopsis protein itself has not
   been characterized to that depth [file:ARATH/Z-ISO/Z-ISO-deep-research-falcon.md].
@@ -58,8 +54,7 @@
   chloroplast call is consistent with the transit peptide, the plastid-restricted pathway, and
   UniProt, so ACCEPT and support from the UniProt subcellular line rather than a body quote.
 - Exact plastid sub-membrane (envelope vs thylakoid) is unresolved
-  [file:ARATH/Z-ISO/Z-ISO-deep-research-falcon.md "The most defensible annotation is therefore
-  chloroplast/plastid integral membrane, without assigning a unique membrane compartment"].
+  [source: file:ARATH/Z-ISO/Z-ISO-deep-research-falcon.md "The most defensible annotation is therefore chloroplast/plastid integral membrane, without assigning a unique membrane compartment"].
 
 ## Annotation-by-annotation decisions
 

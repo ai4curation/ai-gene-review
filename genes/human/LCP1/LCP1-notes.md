@@ -1,0 +1,7 @@
+# LCP1 literature notes
+
+L-plastin isolated from human T cells bound and bundled filamentous actin. Calcium inhibited bundling. A direct comparison of all three human plastins showed that a single filament could still bind when calcium inhibited cross-linking. [PMID:1491005](https://pubmed.ncbi.nlm.nih.gov/1491005/) and [PMID:28694070](https://pubmed.ncbi.nlm.nih.gov/28694070/).
+
+Buschow's doctoral thesis, chapter 3, Table 1, lists L-plastin as entry 8.1 in the B-cell exosome proteome. This is the author's proteomic inventory. The published article also identifies B cells as the source of the exosomes. [Table 1, pp. 65–66](https://dspace.library.uu.nl/bitstream/handle/1874/15375/full.pdf#page=66) and [PMID:20458337](https://pubmed.ncbi.nlm.nih.gov/20458337/).
+
+QuickGO annotation UniProtKB:P13796!476915384 has the extension part_of(CL:0000639). The Cell Ontology identifies CL:0000639 as a basophil cell of the pars distalis of the adenohypophysis. On 20 December 2026, 525 of the 636 human GO:0070062 rows referencing PMID:20458337 carried this extension. The other 111 had no extension. All 636 were assigned by UniProt. The cell-type discrepancy concerns the extension only. [Cell Ontology](https://purl.obolibrary.org/obo/CL_0000639) and [QuickGO reference query](https://www.ebi.ac.uk/QuickGO/services/annotation/search?reference=PMID%3A20458337&goId=GO%3A0070062&goUsage=exact&taxonId=9606).

@@ -25,18 +25,18 @@ unknown. These notes record what is KNOWN vs NOT-KNOWN with provenance.
 - Ubp11p was assayed directly for deubiquitinating activity. In the synthetic-substrate
   study, yeast Ubps 1p, 2p, 3p, 6p, **11p**, and 15p and Yuh1p were "expressed in
   Escherichia coli" and their catalytic capacities assessed against ubiquitin fusions
-  [PMID:10527495 "yeast \nUbps 1p, 2p, 3p, 6p, 11p, and 15p and Yuh1p"]. This is the basis
+  [source: PMID:10527495 "yeast Ubps 1p, 2p, 3p, 6p, 11p, and 15p and Yuh1p"]. This is the basis
   of the SGD **IDA** annotation to GO:0004843 (cysteine-type deubiquitinase activity).
   - Nuance on specificity: in that same study, **isopeptidase** activity
     (cleavage of ubiquitin-(εN)-lysine) was "only associated with Yuh1p, Unp,
-    Ubp1p, and Ubp2p" [PMID:10527495 "isopeptidase activity \n[ubiquitin-(epsilonN)-lysine cleavage] was only \nassociated with Yuh1p, Unp, \nUbp1p, and Ubp2p"]. UBP11 was NOT in the
+    Ubp1p, and Ubp2p" [source: PMID:10527495 "isopeptidase activity [ubiquitin-(epsilonN)-lysine cleavage] was only associated with Yuh1p, Unp, Ubp1p, and Ubp2p"]. UBP11 was NOT in the
     isopeptidase-positive set — i.e., its in vitro activity profile against these
     particular synthetic substrates was limited. This does not negate the deubiquitinase
     MF (it cleaves ubiquitin fusions / linear extensions) but flags that the physiological
     linkage/substrate specificity is undefined.
 - Family-level confirmation: of the 17 potential yeast DUB genes, "14 of the 17 Dubs have
   now been shown to have ubiquitin-cleaving activity" including Ubp11p
-  [PMID:11076031 "14 of the 17 Dubs have now been shown to have \nubiquitin-cleaving activity"].
+  [source: PMID:11076031 "14 of the 17 Dubs have now been shown to have ubiquitin-cleaving activity"].
 
 ## Biological process / phenotype / localization (NOT KNOWN)
 
@@ -46,7 +46,7 @@ unknown. These notes record what is KNOWN vs NOT-KNOWN with provenance.
 - Amerik, Li & Hochstrasser systematically deleted each of the 17 yeast DUB genes:
   "none of the mutants is lethal or strongly growth defective under standard conditions,
   although a number have detectable abnormalities"
-  [PMID:11076031 "none of the \nmutants is lethal or strongly growth defective under standard \nconditions"]. So *ubp11Δ* has no strong single-mutant phenotype — the classic
+  [source: PMID:11076031 "none of the mutants is lethal or strongly growth defective under standard conditions"]. So *ubp11Δ* has no strong single-mutant phenotype — the classic
   signature of a redundant / condition-specific DUB.
 - The GOA localization terms (nucleus GO:0005634, cytosol GO:0005829) are **IBA only**
   (phylogenetic propagation from the USP family), not experimentally determined for
@@ -133,3 +133,22 @@ localization, substrate, or pathway has been established.
 Searches for 2025-2026 UBP11 literature did not find a new paper that
 establishes an in-vivo substrate or non-redundant pathway for Ubp11. The review
 therefore keeps the existing conservative BP-dark model.
+
+## ND literature-search citations (2026-11-06)
+
+- existing_annotations[8], GO:0005575 cellular_component (ND, GO_REF:0000015), ACCEPT: the ND may be stale. UBP11-deep-research-falcon.md reports that a systematic localization study of budding-yeast DUBs places Ubp11 in the cytoplasm (cited through the Suresh et al. 2020 review). If the underlying screen is confirmed, it identifies a location for this gene product in S. cerevisiae. The primary study is not cached, so a curator should check it before adding a CC annotation. The review action was left unchanged.
+
+### Resolution (2026-12-13)
+
+Suresh et al. 2020 [PMID:33081638] is a review; its DUB table lists UBP11 as `mitochondria`, not
+cytoplasm (the falcon summary misread it). The primary screen is Weill et al. 2018 [PMID:29988094],
+Supplementary table 1 (Europe PMC supplementary files for PMC6076999), row for YKR098C: tagging
+type SWAT, NOP1pr-GFP `mitochondria`, TEF2pr-mCherry `mitochondria`, NATIVEpr-GFP `punctate`,
+known C' localization `below threshold`. Huh et al. 2003 [PMID:14562095], yeastgfp dataset, row
+for YKR098C: `tagged / not visualized / TAP visualized / abundance: low signal`. SGD has no CC
+annotation from any of these papers.
+Deciding sentence: UBP11 was not visualized in Huh 2003 and its native-promoter call in Weill 2018
+is an unresolved punctate pattern; the mitochondrial call comes only from overexpressed N-terminal
+fusions, so no location for the endogenous protein is established. The CC ND stays ACCEPT (not
+stale), nd_case TRUE_GAP. This is the borderline case of the five: two fluorophores agree on
+mitochondria, and native-level colocalization would settle it.

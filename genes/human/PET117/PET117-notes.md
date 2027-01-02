@@ -17,22 +17,22 @@ predominantly coiled-coil fold, consistent with a small coiled-coil scaffold/cha
 - **Ortholog prediction + mitochondrial localization (IDA):** PET117 (LOC100303755) is the
   human ortholog of yeast PET117 ("Assembly of COX"), and GFP-tagged human PET117 co-localizes
   with a mitochondrial marker in live HEK293 cells.
-  [PMID:22356826 "AURKAIP1-, C7orf44-, C12orf62- and PET117-GFP) co-localize with the mitochondrial marker"]
+  [source: PMID:22356826 "AURKAIP1-, C7orf44-, C12orf62- and PET117-GFP) co-localize with the mitochondrial marker"]
   The same study co-purified the COX assembly factor COX17 with PET117-TAP as bait, linking it
-  to the COX assembly machinery. [PMID:22356826 "When using PET100, PET117, C7orf44 and C12orf62 as bait, the COX17 protein was co-purified"]
+  to the COX assembly machinery. [source: PMID:22356826 "When using PET100, PET117, C7orf44 and C12orf62 as bait, the COX17 protein was co-purified"]
 
 - **Role in module-based COX assembly (IDA):** In a quantitative-MS reconstruction of the human
   COX assembly pathway, PET117 acts together with the highly conserved PET100 chaperone (and the
   newly identified MR-1S) to assist COX biogenesis.
-  [PMID:28199844 "works with the highly conserved PET100 and PET117 chaperones to assist COX biogenesis in higher eukaryotes"]
+  [source: PMID:28199844 "works with the highly conserved PET100 and PET117 chaperones to assist COX biogenesis in higher eukaryotes"]
   Abstract-only cache; the annotation is an experimental IDA made by a curator with full-text access.
 
 - **COX1 synthesis regulation via TACO1 (IDA):** PET117 depletion reduces the mitochondrial
   oxygen consumption rate and impairs mitochondrial function; PET117 stabilizes the COX1
   translational activator TACO1 and prevents its ubiquitination, thereby supporting COX1 (a
   mtDNA-encoded core subunit) synthesis.
-  [PMID:37247699 "PET117, a chaperone protein involved in complex IV assembly, in the regulation"]
-  [PMID:37247699 "Depletion of PET117 reduced mitochondrial oxygen consumption rate and impaired mitochondrial function"]
+  [source: PMID:37247699 "PET117, a chaperone protein involved in complex IV assembly, in the regulation"]
+  [source: PMID:37247699 "Depletion of PET117 reduced mitochondrial oxygen consumption rate and impaired mitochondrial function"]
   Abstract-only cache.
 
 - **High-throughput mitochondrial proteome (HTP):** PET117 is a member of the high-confidence
@@ -42,7 +42,7 @@ predominantly coiled-coil fold, consistent with a small coiled-coil scaffold/cha
   type 19 (MC4DN19; MIM 619063), an autosomal recessive disorder with global developmental
   delay, developmental regression, and complex IV deficiency; the reported variant deletes the
   C-terminal residues 58–81 (PMID:28386624, not in GOA/cache but recorded in UniProt).
-  [file:human/PET117/PET117-uniprot.txt "Missing (in MC4DN19)"]
+  [source: file:human/PET117/PET117-uniprot.txt "Missing (in MC4DN19)"]
   (A pituitary/other phenotype has also been discussed in the broader literature; the
   canonical UniProt disease is the MC4DN19 neurodevelopmental phenotype.)
 

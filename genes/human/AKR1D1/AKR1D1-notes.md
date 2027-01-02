@@ -5,21 +5,19 @@
   4-dehydrogenase; Delta(4)-3-ketosteroid 5-beta-reductase; Delta(4)-3-oxosteroid
   5-beta-reductase; gene synonym SRD5B1. EC 1.3.1.3.
 - 326 aa, cytosolic (SUBCELLULAR LOCATION: Cytoplasm ECO:0000269|PubMed:7508385).
-- Highly expressed in liver; also testis, weakly colon [file:human/AKR1D1/AKR1D1-uniprot.txt
-  "Highly expressed in liver. Expressed in testis and"].
+- Highly expressed in liver; also testis, weakly colon [source: file:human/AKR1D1/AKR1D1-uniprot.txt "Highly expressed in liver. Expressed in testis and"].
 
 ## Core molecular function
 - NADPH-dependent stereospecific reduction of the C4-C5 (Delta4) double bond of
   3-oxo-Delta4 steroids to the 5-beta configuration, producing the A/B cis-ring
   junction characteristic of bile acids.
-  [file:human/AKR1D1/AKR1D1-uniprot.txt "Catalyzes the stereospecific NADPH-dependent reduction of the"
-   ... "C4-C5 double bond of bile acid intermediates and steroid hormones"]
+  [source: file:human/AKR1D1/AKR1D1-uniprot.txt "Catalyzes the stereospecific NADPH-dependent reduction of the"] [source: file:human/AKR1D1/AKR1D1-uniprot.txt "C4-C5 double bond of bile acid intermediates and steroid hormones"]
 - The specific, informative MF term is **GO:0047787 Delta4-3-oxosteroid 5beta-reductase
   activity** (present in GOA as IEA GO_REF:0000120 via EC:1.3.1.3 + RHEA). This is the
   CORE MF. The GOA also carries family-level GO:0004032 aldose reductase (NADPH) activity
   (IBA) — this is an over-annotation / less-informative parent-family activity; human
   AKR1D1 has only 50% identity to aldose reductase and is a 5-beta-reductase, not an
-  aldose reductase [PMID:7508385 abstract: "50% overall identity with ... human aldose reductase"].
+  aldose reductase [source: PMID:7508385 "50% overall identity with ... human aldose reductase"] (abstract).
 - Broad steroid substrate range C18–C27: bile acid intermediates (7alpha-hydroxy- and
   7alpha,12alpha-dihydroxy-cholest-4-en-3-one), and steroid hormones (testosterone,
   cortisol, cortisone, progesterone, androstenedione, aldosterone, corticosterone).
@@ -29,18 +27,17 @@
 - Bile acid biosynthesis (GO:0006699): reduces the CYP7A1/CYP8B1 products
   7alpha-hydroxy-4-cholesten-3-one and 7alpha,12alpha-dihydroxy-4-cholesten-3-one to the
   5beta-cholestan-3-one intermediates, giving bile acids their 5beta (cis) A/B ring.
-  [PMID:7508385 "high activity toward the bile acid intermediates 7 alpha,12 alpha-dihydroxy-4-cholesten-3-one and 7 alpha-hydroxy-4-cholesten-3-one"; "more important for bile acid biosynthesis than for metabolism of steroid hormones"]
+  [source: PMID:7508385 "high activity toward the bile acid intermediates 7 alpha,12 alpha-dihydroxy-4-cholesten-3-one and 7 alpha-hydroxy-4-cholesten-3-one"] [source: PMID:7508385 "more important for bile acid biosynthesis than for metabolism of steroid hormones"]
   Reactome models 6 5beta-reduction steps in bile acid synthesis (R-HSA-192033, -192067,
   -193746, -193755, -193821, -193824) plus 3 pathway-level nodes (R-HSA-193368, -193775,
   -193807).
 - Steroid hormone metabolism (androgen/C21 steroid) — secondary; the human enzyme has a
-  narrower steroid-hormone activity than rat [PMID:7508385 "substrate specificity of the
-  human enzyme is considerably narrower than that of the rat enzyme"].
+  narrower steroid-hormone activity than rat [source: PMID:7508385 "substrate specificity of the human enzyme is considerably narrower than that of the rat enzyme"].
 
 ## Disease
 - Congenital bile acid synthesis defect type 2 (CBAS2, MIM:235555; AKR1D1 deficiency):
   neonatal jaundice, intrahepatic cholestasis, hepatic failure; low chenodeoxycholic and
-  cholic acid. [file:human/AKR1D1/AKR1D1-uniprot.txt "A condition characterized by jaundice, intrahepatic cholestasis and"]
+  cholic acid. [source: file:human/AKR1D1/AKR1D1-uniprot.txt "A condition characterized by jaundice, intrahepatic cholestasis and"]
 
 ## Annotation decisions summary
 - KEEP AS CORE: GO:0047787 (Delta4-3-oxosteroid 5beta-reductase activity, the specific MF);
@@ -80,7 +77,7 @@ Identity: the authoritative HGNC snapshot has approved AKR1D1, HGNC:388, previou
 
 ### Primary evidence and reaction boundaries
 
-Cached full human studies PMID:21255593 and PMID:18407998 were independently read. The kinetic study uses purified human recombinant enzyme, TLC product comparison with authentic standards, cofactor fluorescence titration, substrate kinetics and inhibition assays. It directly identifies 5beta products for the tested C18-C27 substrates except aldosterone; aldosterone turnover is observed but its product is inferred because an authentic standard was unavailable. Substrate inhibition varies by structure, and the authors discuss how single-concentration/cell preparations contributed to older discrepancies. These results support direct participation in androgen and C21 hormone metabolism alongside bile acid synthesis, without measuring each substrate's share of flux in vivo. [PMID:21255593](https://pmc.ncbi.nlm.nih.gov/articles/PMC3056882/), "5β-Reduced products were identified directly with all the C18-C27 steroid substrates except for aldosterone."
+Cached full human studies PMID:21255593 and PMID:18407998 were independently read. The kinetic study uses purified human recombinant enzyme, TLC product comparison with authentic standards, cofactor fluorescence titration, substrate kinetics and inhibition assays. It directly identifies 5beta products for the tested C18-C27 substrates except aldosterone; aldosterone turnover is observed but its product is inferred because an authentic standard was unavailable. Substrate inhibition varies by structure, and the authors discuss how single-concentration/cell preparations contributed to older discrepancies. These results support direct participation in androgen and C21 hormone metabolism alongside bile acid synthesis, without measuring each substrate's share of flux in vivo. [PMID:21255593](https://pmc.ncbi.nlm.nih.gov/articles/PMC3056882/). Product formation was demonstrated across the tested steroid panel apart from aldosterone; this does not establish every derivative in those carbon-number ranges.
 
 PMID:18407998 structures resolve NADP+/steroid complexes and the Tyr58/Glu120 environment; mutant assays use testosterone reduction. Steroid binding is retained as integral substrate recognition. These experiments explain double-bond reduction while retaining the 3-oxo group, not a universal negative result for every sugar or alcohol-forming substrate. [PMID:18407998](https://pmc.ncbi.nlm.nih.gov/articles/PMC2423251/), "Each steroid carbonyl accepts hydrogen bonds from catalytic residues Tyr 58 and Glu 120 ."
 
@@ -294,3 +291,109 @@ and 403. No identifier replacement or retirement is established. The normal-cach
 source gate remains unresolved, and this follow-up does not complete AKR1D1 in the
 campaign. No additional fetch was performed. All annotation actions, machine
 source fields, products and the steroid-reductase core remain unchanged.
+
+## 2026-10-05 - OpenScientist redox follow-up
+
+Evaluated `AKR1D1-hypotheses/aldose-monooxygenase-and-alcohol-reduction-specificity/openscientist.md`.
+The focused report usefully highlighted residue-level specialization and AKR
+reaction-class constraints, but its broad removal posture still goes beyond
+directly checked target evidence for weak side activities.
+
+PMID:22437839 was fetched and registered as target-specific support that the
+Glu120/His120 switch distinguishes AKR1D1 5-beta-reductase chemistry from the
+AKR1C hydroxysteroid dehydrogenase reaction geometry. GO:0047086 was removed
+because AKR1D1 transfers hydride to the C4-C5 double bond and offers no
+oxygen-insertion mechanism for ketosteroid monooxygenase activity, even though
+the exact AKR1C1/C2/C3 donor assays from PMID:21232532 still need full-text
+review. Ancestral aldose reduction remains unresolved because purified AKR1D1
+negative aldose assays were not located.
+
+
+## 2026-10-09 — R-HSA-193755 recovered from an official historical release
+
+The missing event is now available as authentic historical source material. The
+complete [Reactome release 89 human SBML archive](https://download.reactome.org/89/homo_sapiens.3.1.sbml.tgz)
+contains reaction `reaction_193755` in pathway member `R-HSA-193775.sbml`.
+Its exact title, input/output entities, AKR1D1 catalyst mapped to UniProt P51857,
+cytosol compartment, and literature links were read directly from the XML.
+The [unaltered source member](../../../reactome/R-HSA-193755-source/Reactome-v89-R-HSA-193775.sbml)
+and [machine-generated extraction/provenance](../../../reactome/R-HSA-193755-source/provenance.json)
+are retained alongside the [generated cache](../../../reactome/R-HSA-193755.md).
+The archive SHA256 is `d3c99ec42c7fcf5a582b67d6a4a4dcdadbe5e448d5c6b2c4fe81338e763bca61`;
+the member SHA256 is `4eda3a450b1b457917234329d64bf2feaf29addbc0716e569b2aa738866369fd`.
+The XML identifies itself as release 89, generated in June 2024. The cache uses
+the existing Reactome formatter with machine-extracted stable ID, title and
+summary. No current API success is implied: the release-97 ContentService and
+detail page still return 404 for this event, and no deletion or replacement
+history has been recovered.
+
+The archived equation's input is a Delta4 steroid and its output is the saturated
+5beta steroid while the 3-one remains. This supports the existing refinement to
+[GO:0047787](https://www.ebi.ac.uk/QuickGO/term/GO:0047787), rather than the alcohol/ketone
+chemistry of [GO:0008106](https://www.ebi.ac.uk/QuickGO/term/GO:0008106).
+Historical labels drifted: release 89 exports GO:0004033 and EC 1.1.1, whereas
+the later indexed event labels GO:0008106. The original GOA term, qualifier,
+TAS evidence and Reactome ID remain untouched. The source summary itself uses
+cholesten inconsistently in one product sentence; the title and explicit output
+entity identify the saturated cholestan product. The cache preserves that source
+text rather than silently repairing it.
+
+The event links [PMID:7508385](https://pubmed.ncbi.nlm.nih.gov/7508385/) and
+[PMID:12543708](https://pubmed.ncbi.nlm.nih.gov/12543708/). The former was inspected
+as an abstract: human cDNA expressed in COS cells supports reduction of related
+7alpha-hydroxy and 7alpha,12alpha-dihydroxy bile acid precursors. The latter is a
+broad 2003 review, accessed only as an abstract. Neither access scope establishes
+an independently inspected primary assay of this exact 24(S)-hydroxylated triol.
+Selected full Methods and Results of [PMID:21255593](https://pubmed.ncbi.nlm.nih.gov/21255593/)
+support the molecular-function class using purified human AKR1D1, NADPH, product
+comparison and substrate-dependent kinetics; their general substrate-range
+result is not substituted for an exact-substrate assay. Historical reaction
+identity and human enzyme activity are therefore supported, with the exact
+substrate assay limitation retained.
+
+The archived AKR1D1 species is located in cytosol (GO:0005829). Its steroid
+input starts in the ER membrane; this does not locate the enzyme there or
+establish transport by AKR1D1. The source explicitly leaves the translocation
+mechanism unresolved. Both affected annotation actions remain unchanged:
+MODIFY for the enzyme-class mapping and ACCEPT for cytosol. No NEW function,
+other annotation change, or current-event replacement is proposed.
+
+This entry supersedes the earlier search-only provenance description. It
+provides the durable, machine-derived event evidence requested by the prior
+review. The archived cache and original SBML address that historical source
+gate; successful retrieval of the current API is not claimed or required to
+verify this archived event. DRAFT remains the status calculated by the normal
+validation workflow. Campaign completion still requires this follow-up to
+receive review approval and merge. No further repeated live retrieval is
+necessary to assess the historical event supplied here.
+
+## 2026-10-09 — focused citation follow-up to PR #4465
+
+The recovered [Reactome reaction](../../../reactome/R-HSA-193755.md) now has
+a brief direct localization excerpt on its cytosol annotation. The same source
+already supplies the reaction-catalyst excerpt on the molecular-function
+refinement. Both passages were checked against the unchanged historical cache.
+
+The molecular-function refinement also now quotes the specific double-bond
+reduction chemistry described in the abstract of
+[PMID:21255593](https://pubmed.ncbi.nlm.nih.gov/21255593/). The core-function
+evidence retains the single product-identification excerpt from that study.
+Repeated copies of that product-range excerpt elsewhere in the YAML were
+consolidated, while their citations and all biological reasons remain. The
+notes' duplicate was paraphrased above. This keeps the two complementary
+anchors available without repeating the same quotation throughout the review;
+it does not imply that the historical 24(S)-triol was directly assayed in that
+paper. The exact-substrate limitation remains in the affected reason.
+
+This is a bounded citation edit: all original source fields, products, reference
+identities, actions, reasons, replacement terms and core-function terms remain
+unchanged. No publication cache, Reactome cache, archive member or provenance
+record was edited. The two edited sources' excerpts were counted across YAML
+and notes; unrelated inherited excerpts were outside this consolidation. The
+archival source directory remains a companion to the flat Reactome cache,
+containing the unaltered enclosing pathway member and machine-extracted
+provenance, with their hashes retained for integrity checks.
+
+## 2026-10-09 — per-annotation evidence anchors
+
+The broad steroid-reduction and steroid-metabolism decisions now carry complementary short anchors from the authentic [PMID:20522910 abstract](https://pubmed.ncbi.nlm.nih.gov/20522910/), which identifies human AKR1D1 and its steroid/sterol double-bond reduction. The primary product-identification excerpt from PMID:21255593 was relocated from the core evidence list to the hormone-metabolism annotation; its core citation and other core anchors remain. This preserves the exact aldosterone limitation without duplicating the excerpt. Every biological decision and reason is unchanged. The three annotations identified by the reviewer now each have a local verbatim anchor. No source cache or prior history was edited.

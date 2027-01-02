@@ -26,7 +26,7 @@ style: |
 
 # Antimicrobial resistance
 
-Reviewing 30 resistance determinants and bridging CARD's ontology to GO
+Reviewing 35 resistance determinants and bridging CARD's ontology to GO, alongside Rhea
 
 <span class="small">AI Gene Review · projects/ANTIMICROBIAL_RESISTANCE · 2026</span>
 
@@ -37,8 +37,9 @@ Reviewing 30 resistance determinants and bridging CARD's ontology to GO
 ## Bottom line
 
 - Resistance enzymes are well understood, but GO usually holds only a generic term like **transferase activity**, or nothing.
-- We reviewed **30 determinants** in 21 species (140 rows, **47 NEW**) and built a validated **ARO→GO mapping** (23 mappings, 9 gaps).
-- Applied to **4,182** CARD-linked UniProt entries it yields **630 candidate GO annotations**; a spot check found 4/6 correct, so they are **curator leads**.
+- We reviewed **35 determinants** in 26 species and built a validated **ARO→GO mapping** (46 GO rows, 20 gaps).
+- Applied to **4,182** CARD-linked UniProt entries it yields **1,784 candidate GO annotations**; they are **curator leads**.
+- For enzymes, **Rhea + GO's rhea2go** already reaches **81%** of those entries. The gaps are **52 Rhea reactions with no GO term** and enzymes with no Rhea reaction. aro2go stays complete: it is the only route for mechanisms, processes and entries without Rhea.
 
 ---
 
@@ -86,6 +87,47 @@ Reviewing 30 resistance determinants and bridging CARD's ontology to GO
 
 ---
 
+## Two routes into GO: Rhea for enzymes
+
+![h:300](rhea-coverage.svg)
+
+- UniProt curates **Rhea** reactions on 3,441 CARD entries; GO's **rhea2go** turns them into MF terms (as for MphA/B).
+- Tet(X) Q06DK7 has RHEA:50004 and EC 1.14.13.231 but gets only *monooxygenase activity*: no GO term carries the xref.
+- aro2go adds an MF that rhea2go/ec2go do not entail to **343** entries, and a BP to **4,176**.
+
+---
+
+## Rhea reactions with no GO term (52)
+
+| Rhea | Reaction (genes) | CARD entries |
+|---|---|---:|
+| RHEA:63228 | spectinomycin 9-O-adenylylation (aadA, spc) | 16 |
+| RHEA:42772 | 16S rRNA m7G1405 (RmtA–H, Sgm) | 11 |
+| RHEA:42632 | 23S rRNA m8A2503 (Cfr) | 6 |
+| RHEA:58696/58712 | rifampicin monooxygenase (Rox, Iri) | 3 |
+| RHEA:61564/61456 | tetracycline destructase (Tet(50/55/56)) | 3 |
+| RHEA:874xx | GTP-dependent macrolide 2'-phosphorylation (MphB/J/K) | 3 |
+| RHEA:42776, 46900, 57000, 61444/50004 | m1A1408 (KamB, NpmA); lipid A PEtN (MCR-1/2); streptothricin acetylation (Sat); Tet(X) | 2 each |
+| RHEA:26064, 56304, 836xx, 63236 | Hph, Rph, Knt, AadK | 1 each |
+
+<span class="small">Each now has a drafted GO term request naming its Rhea reaction, or an xref request (GO:0050073 for the GTP Mph reactions). GO:0043838 turned out to be the EptB Kdo enzyme, so MCR/EptA get a new lipid A term. Disagreements also show up ARO placements: ugd/ArnA/PmrF under "pmr phosphoethanolamine transferase", erm(32) under Erm A2058.</span>
+
+---
+
+## Enzymes without a Rhea reaction
+
+| Gene (UniProt) | UniProt has | What is missing |
+|---|---|---|
+| AAC(2')-Ic (P9WQG9) | EC 2.3.1.- | UniProt only: GO:0047921 already carries EC 2.3.1.59 / RHEA:24516 |
+| Vat(D) (P50870) | EC 2.3.1.- | Rhea reaction, full EC, GO term (streptogramin A O-acetyltransferase) |
+| VanY(B) (Q47746) | EC 3.4.17.- | EC 3.4.17.14 fits GO:0009046 (EC xref only); Rhea has no reaction for that EC |
+| EptA (P30845) | EC 2.7.-.- | EC 2.7.8.43, RHEA:46896/46904; new GO term (GO:0043838 is EptB's Kdo enzyme) |
+| FosB (Q81EF2) | EC 2.5.1.- | Rhea reaction, full EC, GO term (fosfomycin bacillithiol-S-transferase) |
+
+<span class="small">Five new full reviews (December 2026). 741 CARD entries have no Rhea reaction; most are not enzymes (efflux, Qnr, ribosomal protection, regulators).</span>
+
+---
+
 ## Gene reviews: where GO has no term
 
 ![h:430](cfr-review-table.jpg)
@@ -94,7 +136,7 @@ Reviewing 30 resistance determinants and bridging CARD's ontology to GO
 
 ---
 
-## Results across 30 reviews
+## Results across the first 30 reviews
 
 | Action | Rows |
 |---|---|
@@ -111,8 +153,9 @@ Reviewing 30 resistance determinants and bridging CARD's ontology to GO
 
 ## Status and next steps
 
-- ✅ 30 gene reviews, SSSOM mapping set, pipeline, annotation-gain report and spot review.
-- ⬜ Submit the missing leaf MF terms (tetracycline monooxygenase, erythromycin esterase, rifampin ADP-ribosyltransferase, lincosamide nucleotidyltransferase, FosB, Cfr).
+- ✅ 35 gene reviews, SSSOM mapping set, pipeline, annotation-gain report with Rhea/rhea2go coverage, spot review.
+- ⬜ File the 18 GO term requests, each naming its Rhea reaction and EC, plus Rhea xrefs on GO:0050073; move ARO:3004112 off GO:0043838.
+- ⬜ Ask UniProt for Rhea/full EC on reviewed enzymes that lack them (AAC(2'), Vat, VanY, EptA, FosB); ask CARD about ugd/ArnA/PmrF and erm(32) placement.
 - ⬜ Next families: mph(C/E/G), erm(B/C), mef(A/E), ere(A), CTX-M / KPC.
 
-**Read more:** `projects/ANTIMICROBIAL_RESISTANCE.md` · `projects/ANTIMICROBIAL_RESISTANCE/aro2go.sssom.yaml` · `uniprot2aro2go.py`
+**Read more:** `projects/ANTIMICROBIAL_RESISTANCE.md` · `projects/ANTIMICROBIAL_RESISTANCE/aro2go.sssom.yaml` · `uniprot2aro2go.py` · `rhea_coverage.py`

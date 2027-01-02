@@ -17,7 +17,7 @@ retrocopy study; and the current QuickGO record for GO:0000049.
 Uechi et al. identified RPL36AL as an expressed autosomal copy of X-linked
 RPL36A. Its coding region lacks introns, supporting origin by retrotransposition,
 and gene-specific northern blotting and PCR found broad expression
-[PMID:12490704 "RPL36AL is ubiquitously expressed."]. The paper calls the
+[source: PMID:12490704 "RPL36AL is ubiquitously expressed."]. The paper calls the
 autosomal copies functional on the basis of intact coding sequence and
 expression but explicitly states that their biological role was unresolved.
 Accordingly, expression alone is not used as proof of ribosome incorporation.
@@ -35,16 +35,13 @@ function.
 
 Hountondji et al. directly studied RPL36AL in mammalian and human ribosomes. The
 2012 work placed RPL36AL Lys53 next to the CCA-end of tRNA specifically in the
-P/E hybrid state [PMID:22865768 "this crosslink is specific for a tRNA at the P/E
-hybrid site"]. This establishes that RPL36AL is present in the large subunit and
+P/E hybrid state [source: PMID:22865768 "this crosslink is specific for a tRNA at the P/E hybrid site"]. This establishes that RPL36AL is present in the large subunit and
 contacts a physiological ribosomal ligand.
 
 The 2014 full-text study extended the result in two ways. First, it measured
 direct binding between purified recombinant human RPL36AL and full-length or
 3-prime-truncated tRNAs by surface plasmon resonance. The measured dissociation
-constants were 1.23-3.02 nM [PMID:25191528 "The KD values in the nanomolar range
-reflect high tRNA-binding affinities with full length and truncated tRNA
-species."]. Poly(A), poly(U), and their mixture failed to bind in the reported
+constants were 1.23-3.02 nM [source: PMID:25191528 "The KD values in the nanomolar range reflect high tRNA-binding affinities with full length and truncated tRNA species."]. Poly(A), poly(U), and their mixture failed to bind in the reported
 controls. Second, periodate-crosslinking experiments recovered endogenous
 RPL36AL next to P-site tRNA in assembled human 80S ribosomes, including
 termination-state complexes containing eRF1.
@@ -65,8 +62,7 @@ function of the ribosome-bound protein, and no such term is proposed.
 
 The 2024 HEK293T mutagenesis study showed that double substitutions in a conserved
 human eL42 motif reduce polysomes and impair deacylated tRNA dissociation from the
-E site [PMID:37716853 "cooperative interactions implicating the eL42 residues
-Q45, Q51, and K53 play a critical role"]. The abstract does not state an
+E site [source: PMID:37716853 "cooperative interactions implicating the eL42 residues Q45, Q51, and K53 play a critical role"]. The abstract does not state an
 accession, and all mentioned residues are shared by RPL36A and RPL36AL. The study
 is useful mechanistic context but is not used to make a paralog-specific
 translational-elongation annotation.

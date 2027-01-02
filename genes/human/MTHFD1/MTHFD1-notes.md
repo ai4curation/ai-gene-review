@@ -13,9 +13,8 @@ domains:
   methenyltetrahydrofolate cyclohydrolase.
 - Larger C-terminal domain (residues ~310-935): formyltetrahydrofolate synthetase (formate--THF ligase).
 
-[file:human/MTHFD1/MTHFD1-uniprot.txt "The N-terminal methylenetetrahydrofolate dehydrogenase and
-methenyltetrahydrofolate cyclohydrolase (D/C) domain carries both the"] and
-[file:human/MTHFD1/MTHFD1-uniprot.txt "The larger C-terminal formyltetrahydrofolate synthetase domain"].
+[source: file:human/MTHFD1/MTHFD1-uniprot.txt "The N-terminal methylenetetrahydrofolate dehydrogenase and methenyltetrahydrofolate cyclohydrolase (D/C) domain carries both the"] and
+[source: file:human/MTHFD1/MTHFD1-uniprot.txt "The larger C-terminal formyltetrahydrofolate synthetase domain"].
 
 ## Three catalytic reactions (from UniProt CATALYTIC ACTIVITY)
 
@@ -37,9 +36,8 @@ synthetase; also 5,10-methenyl-THF -> 10-formyl-THF via the cyclohydrolase); 5,1
 **thymidylate** synthesis (via thymidylate synthase) and for **serine/glycine** and, downstream of
 5-methyl-THF, **methionine/homocysteine remethylation**.
 
-UniProt FUNCTION [file:human/MTHFD1/MTHFD1-uniprot.txt "differentially required in nucleotide and amino
-acid biosynthesis,"] and [file:human/MTHFD1/MTHFD1-uniprot.txt "being required for purine biosynthesis"].
-PATHWAY: [file:human/MTHFD1/MTHFD1-uniprot.txt "One-carbon metabolism; tetrahydrofolate interconversion."]
+UniProt FUNCTION [source: file:human/MTHFD1/MTHFD1-uniprot.txt "differentially required in nucleotide and amino acid biosynthesis,"] and [source: file:human/MTHFD1/MTHFD1-uniprot.txt "being required for purine biosynthesis"].
+PATHWAY: [source: file:human/MTHFD1/MTHFD1-uniprot.txt "One-carbon metabolism; tetrahydrofolate interconversion."]
 
 Core catalytic and pathway assignments:
 - GO:0004488 methylenetetrahydrofolate dehydrogenase (NADP+) activity — IDA PMID:1881876, PMID:10828945, PMID:18767138 [MTHFD1-goa.tsv lines 25,31,32].
@@ -57,22 +55,19 @@ Core catalytic and pathway assignments:
 - **PMID:1881876** (Hum & MacKenzie 1991, Protein Eng): expressed D/C domain (res 1-301) and
   synthetase domain (304-935) separately in E. coli; both fold into active enzymes. Establishes the
   three activities and two-domain architecture. Supports GO:0004488, GO:0004477, GO:0004329.
-  Quote: [PMID:1881876 "Both domains formed active enzymes thereby demonstrating their ability to fold independently."]
+  Quote: [source: PMID:1881876 "Both domains formed active enzymes thereby demonstrating their ability to fold independently."]
 - **PMID:10828945** (Schmidt et al. 2000, Biochemistry): crystal structures of the human D/C
   domain (DC301) with NADP and inhibitors; identifies catalytic residues (Lys56, Tyr52, Ser49,
   Cys147) and proposes reaction mechanism for dehydrogenase + cyclohydrolase. Supports GO:0004488,
-  GO:0004477. Quote: [PMID:10828945 "we propose a reaction mechanism for both activities, the
-  dehydrogenase and the cyclohydrolase."]
+  GO:0004477. Quote: [source: PMID:10828945 "we propose a reaction mechanism for both activities, the dehydrogenase and the cyclohydrolase."]
 - **PMID:18767138** (Christensen et al. 2009, Hum Mutat): p.Arg653Gln variant; measured enzyme
   activity/stability and formate flux; in Mthfd1-KO cells transfected with R653Q, formate
   incorporation into DNA reduced (de novo purine synthesis disrupted). Supports GO:0004329,
-  GO:0004488, and GO:0006164 (purine biosynthesis). Quote: [PMID:18767138 "indicating a disruption
-  of de novo purine synthesis."]
+  GO:0004488, and GO:0006164 (purine biosynthesis). Quote: [source: PMID:18767138 "indicating a disruption of de novo purine synthesis."]
 - **PMID:25633902** (Burda et al. 2015, J Inherit Metab Dis): four new MTHFD1-deficiency patients;
   patient fibroblasts show severely reduced methionine formation from [14C]-formate, responsive to
   folic/folinic acid. Supports GO:0046655 (folic acid metabolism), GO:0071265 (methionine
-  biosynthesis), and the synthetase activity IMP GO:0004329. Quote: [PMID:25633902 "Patient
-  fibroblast studies revealed severely reduced methionine formation from [(14)C]-formate"].
+  biosynthesis), and the synthetase activity IMP GO:0004329. Quote: [source: PMID:25633902 "Patient fibroblast studies revealed severely reduced methionine formation from [(14)C]-formate"].
 
 ## Disease
 

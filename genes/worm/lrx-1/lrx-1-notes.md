@@ -33,8 +33,8 @@ While specific functional data for lrx-1 is limited, related lipoprotein recepto
 
 ### LRP-1 and LRP-2
 - Major lipoprotein receptors in C. elegans with well-characterized functions
-- LRP-1 essential for molting and cuticle shedding [PMID:9876188 "mutations confer a striking defect, an inability to shed and degrade all of the old cuticle at each of the larval molts"]
-- LRP-2 regulates glutamatergic signaling and GLR-1 receptor trafficking [PMID:37179968 "lrp-2 loss-of-function mutants have defects in glutamatergic mechanosensory nose-touch behavior"]
+- LRP-1 essential for molting and cuticle shedding [source: PMID:9876188 "mutations confer a striking defect, an inability to shed and degrade all of the old cuticle at each of the larval molts"]
+- LRP-2 regulates glutamatergic signaling and GLR-1 receptor trafficking [source: PMID:37179968 "lrp-2 loss-of-function mutants have defects in glutamatergic mechanosensory nose-touch behavior"]
 - Both involved in vulval development and Wnt signaling [PMID:32550404]
 
 ### Functional Context from LRP Family
@@ -62,7 +62,7 @@ Based on protein structure and interactions:
 - Developmental or physiological role undefined
 
 ## Notes on Gene Discovery
-- Originally identified in C. elegans genome sequencing project [PMID:9851916 "Genome sequence of the nematode C. elegans: a platform for investigating biology"]
+- Originally identified in C. elegans genome sequencing project "Genome sequence of the nematode C. elegans: a platform for investigating biology" (PMID:9851916)
 - Named "LRP X(Cross)-hybridizing" suggesting it was identified through cross-hybridization with LRP probes
 - Currently only TrEMBL (unreviewed) UniProt entry, not Swiss-Prot reviewed
 
@@ -79,3 +79,15 @@ Based on protein structure and interactions:
 - Likely contains novel C. elegans-specific cysteine-rich domains
 - Probable secreted protein of unknown function
 - UniProt correctly notes "lacks conserved residues" for LDL domains
+
+## 2026-10-10 - Bioinformatics report audit
+
+The older unprefixed `bioinformatics/RESULTS.md` file was reviewed and left
+uncited. It is a preliminary artifact that is superseded by the reproducible
+`lrx-1-bioinformatics/RESULTS.md` analysis, which is already declared as
+`file:worm/lrx-1/lrx-1-bioinformatics/RESULTS.md` in `lrx-1-ai-review.yaml` and
+used for the secreted-protein, non-LRP-family, and topology decisions. The
+20-line `bioinformatics/ANALYSIS_RESULTS.md` stub was deleted rather than
+retained because its only specific LRP-family, LDL-receptor-domain, and
+vesicular-trafficking claims were the stale preliminary inferences rejected by
+the maintained analysis.

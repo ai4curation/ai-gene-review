@@ -26,36 +26,18 @@ The molecular function of EFM6 is firmly established — this gene is NOT functi
 only its physiological/biological role is unknown.
 
 - **EFM6 methylates eukaryotic elongation factor 1A (eEF1A; TEF1/TEF2) at Lys390.**
-  [PMID:26115316 Jakobsson et al. 2015, "we here show that the YNL024C gene is required for
-  methylation of eEF1A at Lys390, the only of these methylations for which the responsible
-  MTase has not yet been identified"].
-- Genetic dependence: [PMID:26115316, "Lys390 was found in a partially monomethylated state
-  in wild-type yeast cells but was exclusively unmethylated in a ynl024cΔ strain"].
-- Overexpression drives higher methylation: [PMID:26115316, "over-expression of Ynl024c
-  caused a dramatic increase in Lys390 methylation, with trimethylation becoming the
-  predominant state"]. Also [PMID:26115316, "when Ynl024c was overexpressed ... the di- and
-  tri-methylated forms of Lys390 in eEF1A were the dominant species (>70% of total)"].
-- Direct catalysis in vitro (crude extract, GTP-dependent): [PMID:26115316, "when GTP was
-  present, a markedly stronger, Ynl024c-specific labelling was observed in the 50 kDa region
-  of the ynl024cΔ yeast extract"] and [PMID:26115316, "Taken together, these results suggest
-  that the Ynl024c protein is capable of directly methylating eEF1A ... but reflect KMT
-  activity of Ynl024c on eEF1A"].
+  [source: PMID:26115316 "we here show that the YNL024C gene is required for methylation of eEF1A at Lys390, the only of these methylations for which the responsible MTase has not yet been identified"] (Jakobsson et al. 2015).
+- Genetic dependence: [source: PMID:26115316 "Lys390 was found in a partially monomethylated state in wild-type yeast cells but was exclusively unmethylated in a ynl024cΔ strain"].
+- Overexpression drives higher methylation: [source: PMID:26115316 "over-expression of Ynl024c caused a dramatic increase in Lys390 methylation, with trimethylation becoming the predominant state"]. Also [source: PMID:26115316 "when Ynl024c was overexpressed ... the di- and tri-methylated forms of Lys390 in eEF1A were the dominant species (>70% of total)"].
+- Direct catalysis in vitro (crude extract, GTP-dependent): [source: PMID:26115316 "when GTP was present, a markedly stronger, Ynl024c-specific labelling was observed in the 50 kDa region of the ynl024cΔ yeast extract"] and [source: PMID:26115316 "Taken together, these results suggest that the Ynl024c protein is capable of directly methylating eEF1A ... but reflect KMT activity of Ynl024c on eEF1A"].
 - High substrate specificity for eEF1A (does NOT methylate yeast Hsp70, unlike its closest
-  human homolog METTL21A): [PMID:26115316, "the lysine in Ssa1/Ssb1/Ssb2 that correspond to
-  the target site of human METTL21A in Hsp70 was exclusively found as unmethylated in cells
-  overexpressing Ynl024c ... demonstrating that the enzyme is highly specific for eEF1A"] and
-  [PMID:26115316, "yeast Hsp70 proteins are unmethylated ... consequently, that Ynl024c is
-  likely not a functional orthologue of human METTL21A"].
-- Domain/motif analysis (bioinformatics in the same paper): [PMID:26115316, "an alignment of
-  Ynl024c with the human METTL21 proteins clearly demonstrates that Ynl024c harbours hallmark
-  conserved motifs found in 7BS MTases, i. e. Motif I, Motif post I and Motif II ... Ynl024c
-  possesses the characteristic DXXY ... motif"]. Predicted catalytic residues Asp170/Tyr173
+  human homolog METTL21A): [source: PMID:26115316 "the lysine in Ssa1/Ssb1/Ssb2 that correspond to the target site of human METTL21A in Hsp70 was exclusively found as unmethylated in cells overexpressing Ynl024c ... demonstrating that the enzyme is highly specific for eEF1A"] and
+  [source: PMID:26115316 "yeast Hsp70 proteins are unmethylated ... consequently, that Ynl024c is likely not a functional orthologue of human METTL21A"].
+- Domain/motif analysis (bioinformatics in the same paper): [source: PMID:26115316 "an alignment of Ynl024c with the human METTL21 proteins clearly demonstrates that Ynl024c harbours hallmark conserved motifs found in 7BS MTases, i. e. Motif I, Motif post I and Motif II ... Ynl024c possesses the characteristic DXXY ... motif"]. Predicted catalytic residues Asp170/Tyr173
   (DXXY), Trp143, Asp115 (post-I) [PMID:26115316].
 - Cytoplasmic localization (global GFP study): [PMID:14562095 Huh et al. 2003] — HDA evidence
   in GOA; consistent with a translation-machinery-associated enzyme.
-- Putative-MTase prediction (genome-wide bioinformatics, basis of ISS): [PMID:12872006 Katz,
-  Dlakić, Clarke 2003, "automatic assignment of S-adenosylmethionine (AdoMet)-dependent
-  methyltransferase functionality to genomic open reading frames"]; abstract-only.
+- Putative-MTase prediction (genome-wide bioinformatics, basis of ISS): [source: PMID:12872006 "automatic assignment of S-adenosylmethionine (AdoMet)-dependent methyltransferase functionality to genomic open reading frames"] (Katz, Dlakić, Clarke 2003); abstract-only.
 
 ## Separating EFM6 from the other EFM methyltransferases
 
@@ -76,26 +58,19 @@ uniquely attributed to YNL024C/EFM6.
 
 Closest human homolog is METTL21A (HSPA-KMT; e=2e-17), but EFM6 is NOT its functional
 ortholog (see Hsp70 result above). Lys390-equivalent (Lys392) in human/rabbit eEF1A is
-unmethylated [PMID:26115316, "Lys392 was exclusively detected as unmethylated ... mammalian
-METTL21 enzymes do not target this site"] — so the modification and, by extension, EFM6's
+unmethylated [source: PMID:26115316 "Lys392 was exclusively detected as unmethylated ... mammalian METTL21 enzymes do not target this site"] — so the modification and, by extension, EFM6's
 in-vivo role are not conserved to mammals.
 
 ## NOT known (genuine knowledge gaps)
 
-- **Physiological/biological role of eEF1A-Lys390 methylation is unknown.** [PMID:26115316,
-  "the precise function of Efm6-mediated eEF1A methylation does remain an enigma and further
-  studies are required to reveal its role"]. No downstream biological process can be assigned
+- **Physiological/biological role of eEF1A-Lys390 methylation is unknown.** [source: PMID:26115316 "the precise function of Efm6-mediated eEF1A methylation does remain an enigma and further studies are required to reveal its role"]. No downstream biological process can be assigned
   → BP is legitimately ND.
-- No growth/fitness phenotype tied to the methylation: [PMID:26115316, "simultaneous
-  mutations of the four lysine methylation sites to arginine does not affect the proliferation
-  rate of the resulting mutant yeast strain nor the enzymatic properties of the eEF1A protein
-  in vitro"].
+- No growth/fitness phenotype tied to the methylation: [source: PMID:26115316 "simultaneous mutations of the four lysine methylation sites to arginine does not affect the proliferation rate of the resulting mutant yeast strain nor the enzymatic properties of the eEF1A protein in vitro"].
 - The modification is low-occupancy (~20% mono in WT; a separate study ~5%) [PMID:26115316] —
   functional significance of such low stoichiometry is unclear.
 - Recombinant soluble Efm6 could not be purified; direct activity shown only from crude
   extracts, so kinetics / a fully reconstituted single-protein assay are lacking
-  [PMID:26115316, "We were unable to purify recombinant soluble Efm6 protein showing activity
-  on eEF1A"].
+  [source: PMID:26115316 "We were unable to purify recombinant soluble Efm6 protein showing activity on eEF1A"].
 - Whether EFM6 has additional substrates beyond eEF1A is untested (only Hsp70 excluded;
   eEF1A found via candidate approach).
 - Regulation (whether Lys390 methylation responds to stimuli / cell state, possible demethylase)
@@ -180,3 +155,14 @@ methylation", DOI:10.1080/15476286.2018.1440875). Extra context NOT added to the
   review's choice not to manufacture a generic biological-process annotation.
 - Searched again for recent direct EFM6/YNL024C literature. No newer paper superseding the
   eEF1A-Lys390 assignment or establishing a downstream biological process was found.
+
+## ND literature-search citations (2026-11-06)
+
+- `existing_annotations[6]` GO:0008150 biological_process (ND) not cited, flagged as possibly
+  stale. The yeast paper PMID:26115316 identifies Efm6 as the methyltransferase responsible for
+  eEF1A Lys390 methylation in vivo (loss of the methylation in efm6 deletion), which is
+  literature on this gene in this species supporting a process term such as peptidyl-lysine
+  (mono)methylation / protein methylation. Only the downstream physiological role of the mark
+  is unknown, so the root BP ND may be stale.
+
+- Resolution (2026-12-13): BP ND is STALE; set to REMOVE (nd_case STALE) and added NEW GO:0018026 peptidyl-lysine monomethylation (IMP, PMID:26115316) [source: PMID:26115316 "In contrast, Lys390 in eEF1A from ynl024cΔ cells was exclusively detected in the unmethylated state"]. Comparator: SGD annotates EFM5 to GO:0018023 peptidyl-lysine trimethylation (IMP/IDA). The BP_DARK knowledge gap (physiological role of the mark) is left for the main curator.

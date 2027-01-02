@@ -5,12 +5,12 @@ UniProt: P61960 (UFM1_HUMAN). 85 aa precursor; mature chain 1..83 after removal 
 ## Core identity
 UFM1 is a metazoan-specific ubiquitin-like protein modifier (Ubl). It is itself the **tag/modifier**, NOT an enzyme. Its molecular function is `protein tag activity` (GO:0031386) — it is covalently conjugated via an isopeptide bond from its C-terminal Gly-83 to lysine residues of substrate proteins.
 
-- [PMID:15071506 "The C-terminally processed Ufm1 is activated by a novel E1-like enzyme, Uba5, by forming a high-energy thioester bond. Activated Ufm1 is then transferred to its cognate E2-like enzyme, Ufc1, in a similar thioester linkage."] — establishes the E1(UBA5)→E2(UFC1)→substrate cascade; UFM1 is the conjugated modifier.
+- [source: PMID:15071506 "The C-terminally processed Ufm1 is activated by a novel E1-like enzyme, Uba5, by forming a high-energy thioester bond. Activated Ufm1 is then transferred to its cognate E2-like enzyme, Ufc1, in a similar thioester linkage."] — establishes the E1(UBA5)→E2(UFC1)→substrate cascade; UFM1 is the conjugated modifier.
 - UniProt FUNCTION: "Ubiquitin-like modifier which can be covalently attached via an isopeptide bond to lysine residues of substrate proteins as a monomer or a lysine-linked polymer." Ufmylation requires E1 UBA5, E2 UFC1, E3 UFL1.
 
 ## Principal substrate / biological role
-- **RPL26 (uL24) is the principal target of UFMylation**, on ER-bound ribosomes. [PMID:30626644 "a largely uncharacterized ribosomal protein, RPL26, is the principal target of UFM1 conjugation. RPL26 UFMylation and de-UFMylation is catalyzed by enzyme complexes tethered to the cytoplasmic surface of the ER and UFMylated RPL26 is highly enriched on ER membrane-bound ribosomes and polysomes."]
-- UFMylation facilitates co-translational protein biogenesis at the ER and 60S ribosomal subunit recycling from the ER. [PMID:38383785 "UFM1 E3 ligase promotes recycling of 60S ribosomal subunits from the ER."]
+- **RPL26 (uL24) is the principal target of UFMylation**, on ER-bound ribosomes. [source: PMID:30626644 "a largely uncharacterized ribosomal protein, RPL26, is the principal target of UFM1 conjugation. RPL26 UFMylation and de-UFMylation is catalyzed by enzyme complexes tethered to the cytoplasmic surface of the ER and UFMylated RPL26 is highly enriched on ER membrane-bound ribosomes and polysomes."]
+- UFMylation facilitates co-translational protein biogenesis at the ER and 60S ribosomal subunit recycling from the ER. "UFM1 E3 ligase promotes recycling of 60S ribosomal subunits from the ER." (PMID:38383785)
 - ER-phagy (reticulophagy) and response to ER stress depend on ER-resident UFMylation [PMID:32160526 genome-wide ER-phagy screen — ER-resident UFMylation].
 
 ## Self-ufmylation / poly-UFM1
@@ -35,3 +35,11 @@ The GOA `protein binding` IPI rows are mostly with UBA5 (Q9GZZ9; the E1 — the 
 - protein binding IPI rows: KEEP_AS_NON_CORE (UBA5) or MODIFY/MARK_AS_OVER_ANNOTATED for uninformative singletons.
 - Brain development, ER-phagy, ER stress, neg reg apoptosis, neg reg nuclear import, ER signaling: KEEP_AS_NON_CORE (downstream/substrate-specific) — keep ufmylation as the core.
 </content>
+
+## 2026-11-06 ORGANELLES ER batch 4 (endoplasmic reticulum rows)
+
+- Rows: GO:0005783 IEA (GO_REF:0000107, Ensembl projection from mouse) and ISS (GO_REF:0000024, from mouse P61961), both located_in. Both were KEEP_AS_NON_CORE.
+- Source: mouse Ufm1 GO:0005783 IDA from PMID:21494687 (QuickGO, 2026-11-06). Full text read: endogenous UFM1 in MIN6 fractions with GDH, LAMP2, BiP and HSPA8 markers [source: PMID:21494687 "It is clear that UFBP1 was present in the same fraction as BiP, indicative for ER localization"] [source: PMID:21494687 "UFM1 partially co-localized with UFBP1 in the ER, but a significant amount of UFM1 protein was detected in the cytosolic fraction"]. Mouse and human UniProt list only Nucleus and Cytoplasm.
+- Site of the principal function: [source: PMID:30626644 "UFMylated RPL26 is highly enriched on ER membrane-bound ribosomes and polysomes"] (abstract).
+- Topology: 85-residue soluble modifier, held at the ER cytosolic face through UFBP1/DDRGK1 and the ER-tethered ligase; stays at root, no membrane or lumen row.
+- Outcome: both rows KEEP_AS_NON_CORE -> ACCEPT, because the core activity (RPL26 UFMylation) is shown at the ER and core_functions already names the ER (this also clears two "location not reflected" validator warnings). Alternative: KEEP_AS_NON_CORE, since most free UFM1 is cytosolic/nuclear. Old reasons that cited a quote about the ligase complexes were replaced by quotes about UFM1 itself.

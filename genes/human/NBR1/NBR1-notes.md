@@ -11,34 +11,34 @@ UniProt: Q14596 (NBR1_HUMAN), 966 aa. HGNC:6746. Located head-to-head with BRCA1
 
 ## Core function: ubiquitin-binding selective autophagy receptor
 NBR1 is a ubiquitin-binding autophagy cargo receptor that, like its functional partner SQSTM1/p62, bridges ubiquitinated cargo to ATG8/LC3 on the forming autophagosome.
-- [PMID:19250911 "NBR1 (neighbor of BRCA1 gene 1)... is an autophagy receptor"] — NBR1 contains PB1, ZZ, two LIR/ATG8-binding regions, and a UBA domain; interacts with SQSTM1, MAP1LC3A/B/C, GABARAP, GABARAPL1, GABARAPL2; required for autophagosomal degradation of ubiquitinated substrates; Asp-50 (p62 binding) and Tyr-732 (ATG8 binding) mutants characterized.
-- [PMID:19427866 "the nbr1 UBA domain binds to lysine-48 and -63 linked polyubiquitin-B chains. Nbr1 also binds to the autophagic effector protein LC3-A... Ubiquitin-binding... is required to target nbr1 to LC3 and polyubiquitin-positive bodies"]. Also binds USP8 and p14/Robld3 (endosomal trafficking).
-- [PMID:24692539 "Solution structure of the UBA domain... and its interaction with ubiquitin and polyubiquitin"] — F929A complete loss of ubiquitin binding; structural basis of UBA-Ub binding. (Not cached; verified via PubMed and UniProt features.)
-- [PMID:34471133 "define the roles of the human cargo receptors p62, NBR1 and TAX1BP1 in ubiquitin condensate formation and autophagy initiation"] — in vitro reconstitution; NBR1 (with p62/TAX1BP1) drives ubiquitin condensate formation and autophagy initiation. Interacts with TAX1BP1. full_text_available: true.
+- [source: PMID:19250911 "NBR1 (neighbor of BRCA1 gene 1)... is an autophagy receptor"] — NBR1 contains PB1, ZZ, two LIR/ATG8-binding regions, and a UBA domain; interacts with SQSTM1, MAP1LC3A/B/C, GABARAP, GABARAPL1, GABARAPL2; required for autophagosomal degradation of ubiquitinated substrates; Asp-50 (p62 binding) and Tyr-732 (ATG8 binding) mutants characterized.
+- [source: PMID:19427866 "the nbr1 UBA domain binds to lysine-48 and -63 linked polyubiquitin-B chains. Nbr1 also binds to the autophagic effector protein LC3-A... Ubiquitin-binding... is required to target nbr1 to LC3 and polyubiquitin-positive bodies"]. Also binds USP8 and p14/Robld3 (endosomal trafficking).
+- [PMID:24692539; quoted from the paper, not in our copy: Solution structure of the UBA domain... and its interaction with ubiquitin and polyubiquitin] — F929A complete loss of ubiquitin binding; structural basis of UBA-Ub binding. (Not cached; verified via PubMed and UniProt features.)
+- "Reconstitution defines the roles of p62, NBR1 and TAX1BP1 in ubiquitin condensate formation and autophagy initiation." (PMID:34471133) — in vitro reconstitution; NBR1 (with p62/TAX1BP1) drives ubiquitin condensate formation and autophagy initiation. Interacts with TAX1BP1. full_text_available: true.
 - [PMID:33226137] — receptor-mediated clustering of FIP200; NBR1 flux used as a selective-autophagy readout; NBR1 interacts with TAX1BP1.
 
 ## Aggrephagy / protein aggregation
-- [PMID:24879152 "NBR1... binds UB/ubiquitin and the autophagosome-conjugated MAP1LC3/LC3 proteins, thereby ensuring ubiquitinated protein degradation... NBR1 phosphorylation by GSK3 at Thr586 prevents the aggregation of ubiquitinated proteins"] — NBR1 promotes formation of ubiquitinated protein aggregates; GSK3A phosphorylation at Thr-586 inhibits this; relevant to inclusion body myositis. Supports aggrephagy (GO:0035973) and the dual aggregate-formation function noted in UniProt.
+- [source: PMID:24879152 "binds UB/ubiquitin and the autophagosome-conjugated MAP1LC3/LC3"] — NBR1 promotes formation of ubiquitinated protein aggregates; GSK3A phosphorylation at Thr-586 inhibits this; relevant to inclusion body myositis. Supports aggrephagy (GO:0035973) and the dual aggregate-formation function noted in UniProt.
 - [PMID:20417604] — Alfy/WDFY3 scaffolds selective macroautophagy of aggregated proteins with p62/NBR1-positive proteins (NBR1 contextually a cargo partner). Background/context, NBR1 named in network.
 
 ## Pexophagy (peroxisome turnover)
 - Reactome R-HSA-9664873 "Pexophagy"; reactions R-HSA-9664867/9664880/9664881 (NBR1 binds MAP1LC3B; MAP1LC3B binds ATM:Ub-p-PEX5:SQSTM1:NBR1; NBR1 binds ATM:Ub-p-PEX5:SQSTM1). NBR1 (with p62) is the receptor for ubiquitinated PEX5 / peroxisomal membrane proteins → peroxisomal membrane localization (GO:0005778) is functionally grounded.
 
 ## Innate immunity / antiviral selective autophagy
-- [PMID:35914352 "NBR1 mediates autophagic degradation of IRF3 to negatively regulate type I interferon production"] — NBR1 binds IRF3 (both unphosphorylated and phosphorylated) and targets it for autophagic degradation; negatively regulates type I IFN. Interacts with IRF3; induced upon viral infection.
-- [PMID:33577621 "PB1 protein of influenza A virus inhibits the innate immune response by targeting MAVS for NBR1-mediated selective autophagic degradation"] — NBR1 recognizes ubiquitinated MAVS (K27-linked) and delivers it to autophagosomes; influenza PB1 hijacks this; NBR1 deficiency impairs MAVS degradation. Verified via PubMed (not cached). Supports antiviral innate immune response / selective autophagy roles.
+- "NBR1 mediates autophagic degradation of IRF3 to negatively regulate type I interferon production" (PMID:35914352) — NBR1 binds IRF3 (both unphosphorylated and phosphorylated) and targets it for autophagic degradation; negatively regulates type I IFN. Interacts with IRF3; induced upon viral infection.
+- [source: PMID:33577621 "PB1 protein of influenza A virus inhibits the innate immune response by targeting MAVS for NBR1-mediated selective autophagic degradation"] — NBR1 recognizes ubiquitinated MAVS (K27-linked) and delivers it to autophagosomes; influenza PB1 hijacks this; NBR1 deficiency impairs MAVS degradation. Verified via PubMed (not cached). Supports antiviral innate immune response / selective autophagy roles.
 
 ## SRBD1 clearance / cellular senescence
-- [PMID:38169523 "Selective Autophagy Receptor NBR1... Directing the Clearance of SRBD1"] — NBR1 interacts with SRBD1 and clears it via the autophagic-lysosomal pathway, retarding nucleus pulposus cell senescence. full_text_available: true.
+- [source: PMID:38169523 "Selective Autophagy Receptor NBR1... Directing the Clearance of SRBD1"] — NBR1 interacts with SRBD1 and clears it via the autophagic-lysosomal pathway, retarding nucleus pulposus cell senescence. full_text_available: true.
 
 ## FGFR / endosomal signaling
-- [PMID:19822672 "Neighbor of BRCA1 (NBR1)... interacts and colocalizes with Spred2... Attenuation of FGF signaling by Spred2 is dependent on the interaction with NBR1... redirecting the trafficking of activated receptors to the lysosomal degradation pathway"] — NBR1 as late endosomal protein in FGFR down-regulation. Supports late endosome (GO:0005770) localization.
+- [source: PMID:19822672 "Neighbor of BRCA1 (NBR1)... interacts and colocalizes with Spred2... Attenuation of FGF signaling by Spred2 is dependent on the interaction with NBR1... redirecting the trafficking of activated receptors to the lysosomal degradation pathway"] — NBR1 as late endosomal protein in FGFR down-regulation. Supports late endosome (GO:0005770) localization.
 
 ## Bone / osteoblast / MAPK (mouse-derived, ISS/IEA from Ensembl Compara to mouse ortholog P97432/Q501R9)
 The negative regulation of osteoblast differentiation (GO:0045668), regulation of bone mineralization (GO:0030500), regulation of stress-activated MAPK cascade (GO:0032872) and MAPK binding (GO:0051019) annotations originate from BHF-UCL ISS and Ensembl Compara IEA, ultimately tracing to mouse Nbr1 work (Whitehouse et al.; p38 MAPK scaffold / osteoblast studies). NBR1 functions as a p38/MAPK scaffold and a truncated-NBR1 transgenic mouse shows increased bone mass via osteoblast effects. These are real but secondary/pleiotropic roles, supported only by ISS/IEA in human → KEEP_AS_NON_CORE.
 
 ## Th2 / PB1 signalling adapter
-- [PMID:20808283 "NBR1 is a new PB1 signalling adapter in Th2 differentiation and allergic airway inflammation in vivo"] — T-cell-specific NBR1-deficient mice; impaired Th2 differentiation. PB1-domain adapter role; pleiotropic/immune developmental role (no GO term currently annotated from it; it is one of the IPI protein-binding sources).
+- "NBR1 is a new PB1 signalling adapter in Th2 differentiation and allergic airway inflammation in vivo" (PMID:20808283) — T-cell-specific NBR1-deficient mice; impaired Th2 differentiation. PB1-domain adapter role; pleiotropic/immune developmental role (no GO term currently annotated from it; it is one of the IPI protein-binding sources).
 
 ## Sarcomere / M band / titin
 - UniProt: Cytoplasm, myofibril, sarcomere, M line (by similarity to mouse Q501R9). Interacts with titin/TTN and TRIM55 [PMID:15802564]. Basis of M band (GO:0031430) IEA-SubCell. Real but tissue-specific (cardiac/skeletal muscle) → KEEP_AS_NON_CORE.
@@ -56,3 +56,12 @@ Many GO:0005515 protein binding annotations from interactome/specific studies: P
 - GO:0061753 substrate localization to autophagosome
 - GO:0032480 negative regulation of type I interferon production
 - GO:0140374 antiviral innate immune response
+
+## 2026-11-21 ORGANELLES peroxisome/lysosome batch 1
+
+- Lysosome (GO:0005764) EXP (PMID:19250911) and IEA (SL-0158) rows: UniProt's curated note on the
+  same paper reads "Is targeted to lysosomes for degradation"; the abstract reports NBR1 degraded by
+  autophagy in a LIR-dependent way. Autophagic cargo, no lysosomal function: both changed
+  KEEP_AS_NON_CORE -> MARK_AS_OVER_ANNOTATED (degradation endpoint is not a location). Full text not
+  read (abstract-only in cache; cell.com PDF returned 403). Autophagosome and peroxisome rows out of
+  scope.

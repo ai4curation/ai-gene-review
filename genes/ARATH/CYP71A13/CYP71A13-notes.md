@@ -1,17 +1,17 @@
 # CYP71A13 (At2g30770, UniProt O49342) — curation notes
 
 ## Identity
-- Cytochrome P450 71A13, Arabidopsis thaliana; N-terminal single-pass membrane anchor (UniProt FT TRANSMEM 2..20), heme-thiolate Cys (BINDING 439). PANTHER PTHR47955:SF15 (CYP71A2-like). Tandem paralog of CYP71A12 (At2g30750), ~90% identity [PMID:24151049 "The Arabidopsis P450 CYP71A12 shares 89.5% amino acid identity with CYP71A13"].
+- Cytochrome P450 71A13, Arabidopsis thaliana; N-terminal single-pass membrane anchor (UniProt FT TRANSMEM 2..20), heme-thiolate Cys (BINDING 439). PANTHER PTHR47955:SF15 (CYP71A2-like). Tandem paralog of CYP71A12 (At2g30750), ~90% identity [source: PMID:24151049 "The Arabidopsis P450 CYP71A12 shares 89.5% amino acid identity with CYP71A13"].
 
 ## Catalytic function
-- Original characterization: recombinant CYP71A13 converts indole-3-acetaldoxime (IAOx) to indole-3-acetonitrile (IAN); cyp71A13 mutants make greatly reduced camalexin; IAN feeding rescues [PMID:17573535 "CYP71A13 expressed in Escherichia coli converted IAOx to indole-3-acetonitrile (IAN)"; "Exogenously supplied IAN restored camalexin production in cyp71A13 mutant plants"]. Basis of EC 4.8.1.3 / RHEA:23156 / GO:0047720.
-- Klein et al. 2013 (yeast microsomes with ATR1): reaction is strictly NADPH-dependent and also oxidative; CYP71A13 produces, in the presence of Cys/GSH, Cys-IAN, via a proposed alpha-hydroxy-IAN (cyanohydrin) -> dehydro-IAN electrophile [PMID:24151049 "the formation of both IAN and IAL is strictly dependent on the presence of both CYP71A13 and the cofactor NADPH"; "These data establish that CYP71A13 catalyzes the conversion of IAOx to an electrophile capable of accepting the thiol group of L-cysteine or glutathione"]. Three P450s (CYP79B2, CYP71A13, CYP71B15) suffice to reconstitute camalexin in vitro. So CYP71A13 is a genuine heme monooxygenase, not only a dehydratase; the IAOx-dehydratase term captures the IAN-forming part of the reaction only.
+- Original characterization: recombinant CYP71A13 converts indole-3-acetaldoxime (IAOx) to indole-3-acetonitrile (IAN); cyp71A13 mutants make greatly reduced camalexin; IAN feeding rescues [source: PMID:17573535 "CYP71A13 expressed in Escherichia coli converted IAOx to indole-3-acetonitrile (IAN)"] [source: PMID:17573535 "Exogenously supplied IAN restored camalexin production in cyp71A13 mutant plants"]. Basis of EC 4.8.1.3 / RHEA:23156 / GO:0047720.
+- Klein et al. 2013 (yeast microsomes with ATR1): reaction is strictly NADPH-dependent and also oxidative; CYP71A13 produces, in the presence of Cys/GSH, Cys-IAN, via a proposed alpha-hydroxy-IAN (cyanohydrin) -> dehydro-IAN electrophile [source: PMID:24151049 "the formation of both IAN and IAL is strictly dependent on the presence of both CYP71A13 and the cofactor NADPH"] [source: PMID:24151049 "These data establish that CYP71A13 catalyzes the conversion of IAOx to an electrophile capable of accepting the thiol group of L-cysteine or glutathione"]. Three P450s (CYP79B2, CYP71A13, CYP71B15) suffice to reconstitute camalexin in vitro. So CYP71A13 is a genuine heme monooxygenase, not only a dehydratase; the IAOx-dehydratase term captures the IAN-forming part of the reaction only.
 - Mucha et al. 2019 (abstract): indole-3-cyanohydrin "is synthesized by CYP71A12 and especially CYP71A13" [PMID:31511315].
 - Kinetics: catalytic efficiency on IAOx ~0.029 uM-1 s-1 for CYP71A13 vs ~0.066 for CYP71A12 [PMID:25953104].
 - No GO MF term exists for the oxidative IAOx -> cyanohydrin/dehydro-IAN step (OLS search for "indoleacetaldoxime" returns only GO:0047720). Mechanism still partly proposed, so no new-term proposal made; raised as a question.
 
 ## Biological process
-- Camalexin biosynthesis: cyp71a13 ~2.2% of WT camalexin after UV; cyp71a12 cyp71a13 double KO essentially camalexin-deficient [PMID:25953104 "In cyp71a12 cyp71a13 double mutants, only traces of camalexin are synthesized, showing that dehydration of IAOx by CYP71A12 and CYP71A13 is essential for IAN synthesis as a camalexin precursor."]. CYP71A13 is the dominant isoform for camalexin in leaves; CYP71A12 for ICOOH derivatives [PMID:31411742 "CYP71A12, but not CYP71A13, is the major enzyme responsible for the accumulation of ICA"].
+- Camalexin biosynthesis: cyp71a13 ~2.2% of WT camalexin after UV; cyp71a12 cyp71a13 double KO essentially camalexin-deficient [source: PMID:25953104 "In cyp71a12 cyp71a13 double mutants, only traces of camalexin are synthesized, showing that dehydration of IAOx by CYP71A12 and CYP71A13 is essential for IAN synthesis as a camalexin precursor."]. CYP71A13 is the dominant isoform for camalexin in leaves; CYP71A12 for ICOOH derivatives [source: PMID:31411742 "CYP71A12, but not CYP71A13, is the major enzyme responsible for the accumulation of ICA"].
 - Defense: cyp71A13 susceptible to Alternaria brassicicola [PMID:17573535]; UV-C-induced resistance to Botrytis lost in cyp71A13 [PMID:19154205]; infection defects with P. cucumerina / C. tropicale [PMID:31411742]. All downstream of camalexin production — the enzyme acts upstream of defense by making the phytoalexin.
 - Rhizobacterium (P. fluorescens SS101) induced resistance to Pst requires camalexin; cyp71A13 among tested mutants [PMID:23073694]. Root-specific camalexin also controls PGPR growth promotion (CYP71A27 paper, cyp71A12/A13 as comparators) [PMID:31311863].
 
@@ -60,3 +60,22 @@ CYP71A12, CYP71A13 and CYP71B15 fusions colocalizing with the ER lumenal marker 
 the catalytic centre facing the cytosol. The ER lumen IDA was therefore changed from UNDECIDED to
 MODIFY -> GO:0005789 endoplasmic reticulum membrane: the organelle call is sound, the lumen call
 over-reads a confocal colocalization.
+
+## 2026-10-09: combined with independent review
+
+Reconciled with an independent review (PR 4451; all 24 GOA rows matched one-to-one, no GOA drift, no NEW rows in either).
+
+Decisions changed relative to the merged review:
+- GO:1902494 catalytic complex (NAS, PMID:31511315): ACCEPT -> KEEP_AS_NON_CORE, and `in_complex` dropped from core_functions. The metabolon association is real, but it is a dynamic, pathogen-induced assembly; CYP71A13 is active alone with reductase [PMID:24151049]. This matches the CYP71A12, CYP71B15 and CYP79B2 reviews.
+
+Decisions kept from the merged review where the two differed:
+- GO:0005788 ER lumen IDA (PMID:33831160 -> PMID:31511315): kept MODIFY -> GO:0005789 ER membrane. The independent review used UNDECIDED because it could not read Mucha 2019. The merged review's MODIFY rests on a later full-text reading of PMC6881122 (RFP-HDEL colocalization, Suppl. Fig. 4; the text says P450 catalytic centres face the cytosol), recorded in the 2026-10-02 section above. The sibling CYP71A12 review does the same. On 2026-10-09 the PubMed full-text tool returned the abstract only, so the full text was not re-read.
+- GO:0009682 ISR (IBA and IMP): kept MARK_AS_OVER_ANNOTATED (the independent review used KEEP_AS_NON_CORE). QuickGO definition checked 2026-10-09: "...systemic resistance to disease that does not depend upon salicylic acid signaling". PMID:23073694 reports that the SS101-induced resistance is SA-dependent.
+- GO:0016020 membrane (IEA, NAS): kept ACCEPT (the independent review used MODIFY -> ER membrane). The ER membrane term is already supplied by the ER lumen MODIFY.
+- GO:0004497 monooxygenase (ACCEPT vs non-core), GO:0005506 iron ion binding (non-core vs over-annotated), GO:0020037 heme binding (non-core vs ACCEPT): kept the merged decisions. Both versions are defensible, and the sibling reviews are themselves mixed. Added the 18O2-incorporation quote [PMID:24151049] to the monooxygenase row.
+
+Added from the independent review:
+- PMID:26352477 (Rajniak 2015, full text cached): cyp71A13 mutants are more susceptible to Pst ("Notably, the adult leaves and seedlings of the camalexin pathway mutants cyp71A13 and pad3 are also more susceptible to Pst infection compared to WT"). Added as support on the defense response to bacterium IMP row. The same paper shows 4-OH-ICN is made by CYP71A12, not CYP71A13.
+- A suggested question on CYP71A12 compensation per tissue, and a kinetic product-partitioning experiment.
+- Both reviews independently raised the missing GO term for the cyanohydrin/dehydro-IAN-forming activity [PMID:24151049]. It is kept as a single suggested question.
+- The independent review's deep-research quotes cited a falcon file that is not in the repo. None were carried over.

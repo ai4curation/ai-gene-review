@@ -9,7 +9,7 @@ never invents function.
 
 ## Provenance rule for these notes
 
-Every substantive claim carries inline `[PMID:xxxx "verbatim quote"]` or a `[file:...]`
+Every substantive claim carries inline `[source: PMID:xxxx "verbatim quote"]` or a `[file:...]`
 provenance pointer. Domain reasoning done inline (see "Domain / pseudoenzyme analysis") is my
 own analysis of the UniProt record and a pairwise alignment I ran locally.
 
@@ -22,7 +22,7 @@ own analysis of the UniProt record and a pairwise alignment I ran locally.
 - **GPM2 (P37012, PMG2_YEAST)** and **GPM3 (Q12326)** are homologous ORFs detected during the
   genome-sequencing project; both are reported to be non-functional homologs.
 - Heinisch et al. 1998 is the definitive characterization of GPM2 + GPM3:
-  [PMID:9544241 "Our previous data indicated that GPM1 encodes the only functional phosphoglycerate mutase in yeast. However, in the course of the yeast genome sequencing project, two homologous sequences, designated GPM2 and GPM3, were detected."]
+  [source: PMID:9544241 "Our previous data indicated that GPM1 encodes the only functional phosphoglycerate mutase in yeast. However, in the course of the yeast genome sequencing project, two homologous sequences, designated GPM2 and GPM3, were detected."]
 
 ## What is KNOWN about GPM3
 
@@ -30,30 +30,30 @@ own analysis of the UniProt record and a pairwise alignment I ran locally.
    - UniProt SIMILARITY: "Belongs to the phosphoglycerate mutase family. BPG-dependent PGAM subfamily."
    - Domain architecture from the UniProt DR block: Pfam PF00300 (His_Phos_1), CDD cd07067
      (HP_PGM_like), Gene3D 3.40.50.1240 (Phosphoglycerate mutase-like), PANTHER PTHR11931,
-     PROSITE PS00175 (PG_MUTASE). `[file:yeast/GPM3/GPM3-uniprot.txt]`
+     PROSITE PS00175 (PG_MUTASE). [file:yeast/GPM3/GPM3-uniprot.txt]
 
 2. **The catalytic residues of the dPGM active site are conserved in GPM3.**
-   - Heinisch: [PMID:9544241 "Key residues in the deduced amino acid sequence, shown to be involved in catalysis for Gpm1 (i.e. His8, Arg59, His181) are conserved in both enzymes."]
+   - Heinisch: [source: PMID:9544241 "Key residues in the deduced amino acid sequence, shown to be involved in catalysis for Gpm1 (i.e. His8, Arg59, His181) are conserved in both enzymes."]
    - My own inline alignment confirms this (see Domain analysis below).
 
 3. **GPM3 has NO detectable phosphoglycerate mutase activity, even when forced to express.**
-   - [PMID:9544241 "Higher level expression under the control of the yeast PFK2 promoter partially complemented the gpm1 defects, without restoring detectable enzymatic activity."]
+   - [source: PMID:9544241 "Higher level expression under the control of the yeast PFK2 promoter partially complemented the gpm1 defects, without restoring detectable enzymatic activity."]
    - Under its own (weak) promoter it does not complement a gpm1 deletion at all:
-     [PMID:9544241 "Overexpression of the genes under control of their own promoters in a gpm1 deletion mutant did not complement for any of the phenotypes."]
+     [source: PMID:9544241 "Overexpression of the genes under control of their own promoters in a gpm1 deletion mutant did not complement for any of the phenotypes."]
 
 4. **Deleting GPM3 (alone or with GPM2) has no detectable phenotype.**
-   - [PMID:9544241 "Nevertheless, deletion of either GPM2 or GPM3, or the two deletions in concert, did not produce any obvious lesions for growth on a variety of different carbon sources, nor did they change the levels of key intermediary metabolites."]
+   - [source: PMID:9544241 "Nevertheless, deletion of either GPM2 or GPM3, or the two deletions in concert, did not produce any obvious lesions for growth on a variety of different carbon sources, nor did they change the levels of key intermediary metabolites."]
 
 5. **The protein is expressed (at low abundance) and is cytoplasmic.**
    - Expression: UniProt MISCELLANEOUS "Present with 3730 molecules/cell in log phase SD medium"
      with evidence `ECO:0000269|PubMed:14562106` — i.e. the Ghaemmaghami et al. 2003 global protein
-     expression study. `[file:yeast/GPM3/GPM3-uniprot.txt]`
+     expression study. [file:yeast/GPM3/GPM3-uniprot.txt]
    - Localization: GOA records `located_in cytoplasm` (GO:0005737, HDA) from the Huh et al. 2003
-     genome-wide GFP-localization study [PMID:14562095, "Global analysis of protein localization in budding yeast."].
+     genome-wide GFP-localization study "Global analysis of protein localization in budding yeast." (PMID:14562095).
    - PE level 1 (evidence at protein level) in UniProt, consistent with the two proteomic datasets.
 
 6. **Evolutionary origin: gene duplication, probable non-functional homolog.**
-   - [PMID:9544241 "We conclude that both genes evolved from duplication events and that they probably constitute non-functional homologues in yeast."]
+   - [source: PMID:9544241 "We conclude that both genes evolved from duplication events and that they probably constitute non-functional homologues in yeast."]
 
 ## What is NOT known about GPM3 (the gap)
 
@@ -201,3 +201,24 @@ Rechecked the three GPM3 IBA rows against the current cached PTHR11931 PAINT exp
   metabolic-model, and incidental high-throughput mentions but no newer primary
   study assigning a direct substrate, molecular function, or biological process
   to GPM3.
+
+## 2026-10-01 GOA / PAINT refresh
+
+Refetched `Q12326` from GOA and UniProt, refreshed the PTHR11931 PAINT export,
+and reread the cached Heinisch, Huh, and Ghaemmaghami records. The live GOA set
+is still the same ten rows: three PANTHER IBA rows, four IEA rows from
+InterPro/UniProt mappings, the Huh `GO:0005737 cytoplasm` HDA row, and the two
+SGD ND placeholders. The 2026-10-01 PTHR11931 export still places the GPM3 IBA
+activity, cytosol, and obsolete-canonical-glycolysis assertions at
+`PTN002630707`, with the functional yeast mutase `GPM1` among the descendant
+evidence.
+
+Copied the exact current GOA `WITH/FROM` lists into `supporting_entities` for
+all seven IBA/IEA rows, and updated the two labels that drifted in GOA:
+`GO:0061621` is now emitted as `obsolete canonical glycolysis`, and
+`GO:0006096` as `glycolysis`. These are label/metadata refreshes only. The
+actions remain unchanged: direct GPM3 evidence still contradicts the inferred
+mutase and glycolysis activities, while the cytoplasm/cytosol localizations and
+the no-data MF/BP placeholders remain appropriate. PubMed and Europe PMC checks
+on `GPM3`/`YOL056W`/`Q12326` did not uncover a newer primary GPM3 paper that
+assigns a substrate, molecular function, or biological process.

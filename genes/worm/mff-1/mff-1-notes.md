@@ -8,7 +8,7 @@ Gene: mff-1. Human ortholog: MFF (mitochondrial fission factor). 158 aa.
 - UniProt Q19343 is `mff-1 {ECO:0000313|WormBase:F11C1.2}`, ORF F11C1.2, "Mitochondrial fission factor",
   family Tango11 (Mff/Tango-11, IPR008518). TCDB 8.A.166.1.1 "mitochondrial fission factor (mff) family".
 - Primary literature explicitly identifies this gene:
-  [PMID:21248201 "C. elegans has two Fis1 homologues, encoded by fis-1 and fis-2, and two Mff homologues, encoded by mff-1(F11C1.2) and mff-2(F55F8.6)"].
+  [source: PMID:21248201 "C. elegans has two Fis1 homologues, encoded by fis-1 and fis-2, and two Mff homologues, encoded by mff-1(F11C1.2) and mff-2(F55F8.6)"].
   So F11C1.2 = mff-1 is confirmed by ORF name in the primary literature. mff-2 = F55F8.6 is the paralog.
 
 ## Protein architecture
@@ -25,44 +25,34 @@ Gene: mff-1. Human ortholog: MFF (mitochondrial fission factor). 158 aa.
 ## KNOWN (experimental, C. elegans-specific)
 
 ### Mitochondrial and peroxisome fission — genuine role, redundant with mff-2
-- [PMID:24196833 "mff-1 and mff-2 single mutants have weak effects, and that the Mff double mutant has a
-  mitochondrial fission defect similar to but not as strong as the drp-1 defect"] — direct genetic
+- [source: PMID:24196833 "mff-1 and mff-2 single mutants have weak effects, and that the Mff double mutant has a mitochondrial fission defect similar to but not as strong as the drp-1 defect"] — direct genetic
   evidence that mff-1 (with mff-2) is required for normal mitochondrial fission. Single mff-1 mutant =
   weak (redundancy with mff-2); Mff double mutant = strong fission defect (approaching drp-1).
-- [PMID:24196833 "Analogous results were obtained with a peroxisome marker, showing punctate peroxisomes
-  in wild-type and Fis1 mutants and tubular peroxisomes in drp-1 mutant and Mff double mutants"] and
-  [PMID:24196833 "We conclude that C. elegans Mff homologues affect mitochondrial and peroxisome fission,
-  whereas Fis1 homologues have no obvious effects"] — supports both mitochondrial fission AND peroxisome
+- [source: PMID:24196833 "Analogous results were obtained with a peroxisome marker, showing punctate peroxisomes in wild-type and Fis1 mutants and tubular peroxisomes in drp-1 mutant and Mff double mutants"] and
+  [source: PMID:24196833 "We conclude that C. elegans Mff homologues affect mitochondrial and peroxisome fission, whereas Fis1 homologues have no obvious effects"] — supports both mitochondrial fission AND peroxisome
   localization/peroxisome fission for MFF (worm), and contrasts sharply with fis-1/fis-2 (no obvious
   fission role).
 - Alleles: mff-1(tm2955), mff-2(tm3041) (Mitani/NBRP); quadruple fis-1 fis-2 mff-1 mff-2 mutant made.
 
 ### Mitochondrial outer membrane localization — experimentally supported
-- [PMID:21248201 "Blots were probed with antibodies for EAT-3 (an inner membrane marker), MOMA-1, MFF-1
-  (an outer membrane marker), and F1β subunit of the ATP synthase complex (a mitochondrial matrix
-  marker)"] — MFF-1 is used as a bona fide mitochondrial outer membrane marker (anti-MFF-1 antibody).
-- [PMID:21248201 "MOMA-1 is digested when no detergent is added, like MFF-1, while EAT-3 and F1β are
-  protease protected"] — in a protease-protection assay on intact mitochondria, MFF-1 is digested without
+- [source: PMID:21248201 "Blots were probed with antibodies for EAT-3 (an inner membrane marker), MOMA-1, MFF-1 (an outer membrane marker), and F1β subunit of the ATP synthase complex (a mitochondrial matrix marker)"] — MFF-1 is used as a bona fide mitochondrial outer membrane marker (anti-MFF-1 antibody).
+- [source: PMID:21248201 "MOMA-1 is digested when no detergent is added, like MFF-1, while EAT-3 and F1β are protease protected"] — in a protease-protection assay on intact mitochondria, MFF-1 is digested without
   detergent, i.e. it is exposed to the cytosol / anchored in the OM (consistent with tail-anchored OM
   topology, N-terminus cytosol-facing).
-- GFP/CFP-tagged mff-1 expressed in muscle cells [PMID:24196833 "Full-length fis-1, fis-2, mff-1, and
-  mff-2 cDNAs were cloned in the pPD96.52 expression vector"].
+- GFP/CFP-tagged mff-1 expressed in muscle cells [source: PMID:24196833 "Full-length fis-1, fis-2, mff-1, and mff-2 cDNAs were cloned in the pPD96.52 expression vector"].
 
 ### Mitophagy / stress-induced fission (non-core, downstream)
-- [PMID:24196833 "significantly reduced number of spots in Mff double and Fis1 Mff quadruple mutant
-  strains"] and [PMID:24196833 "their number is reduced by Mff mutations and eliminated by the Pink1
-  mutation"] — Mff (mff-1/mff-2) contributes to formation of mitophagosomes (LGG-1/mito colocalizing
+- [source: PMID:24196833 "significantly reduced number of spots in Mff double and Fis1 Mff quadruple mutant strains"] and [source: PMID:24196833 "their number is reduced by Mff mutations and eliminated by the Pink1 mutation"] — Mff (mff-1/mff-2) contributes to formation of mitophagosomes (LGG-1/mito colocalizing
   spots); loss of Mff reduces (but does not abolish) mitophagosome number. This is a downstream
   consequence of the fission role, not a distinct molecular function.
-- [PMID:24196833 "Mff acts upstream of the Fis1-dependent step in this process"] — places Mff early in
+- [source: PMID:24196833 "Mff acts upstream of the Fis1-dependent step in this process"] — places Mff early in
   the fission→mitophagy sequence (Drp1 first binds Mff, then Fis1).
 
 ## NOT known / important worm-specific nuances
 
 - **DRP-1 recruitment in worm is NOT strictly Mff-dependent** (unlike mammals). This is the key divergence
   from the mammalian paradigm and from the UniProt RuleBase "promotes recruitment of DNM1L" statement:
-  [PMID:24196833 "We conclude that Mff affects fission, but Mff and Fis1 are not essential for fission or
-  for Drp1 recruitment to mitochondria in C. elegans"]. CFP::DRP-1 still forms fission-marking spots and
+  [source: PMID:24196833 "We conclude that Mff affects fission, but Mff and Fis1 are not essential for fission or for Drp1 recruitment to mitochondria in C. elegans"]. CFP::DRP-1 still forms fission-marking spots and
   fractionates to mitochondria normally in Mff double/quadruple mutants. Worm lacks MiD49/MiD51.
   => The "positive regulation of protein targeting to membrane" (DRP-1 recruitment) annotation is
   inferred from mammalian orthology (UniRule) and is only partially supported in worm — DRP-1 can reach

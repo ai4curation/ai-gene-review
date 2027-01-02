@@ -1,0 +1,13 @@
+# Cryptosporidium parvum Iowa II enolase
+
+## Sequence and recombinant activity
+
+Mi et al. report that their Iowa isolate oocyst cDNA has 100% nucleotide identity to XM_626138. The versioned RefSeq transcript XM_626138.1 names cgd5_1960 and its CDS translation XP_626138.1. I compared that translation with the sequence in the frozen Q5CRP8 entry. Both contain 449 residues and have SHA-256 `3df92e5a1ef15dea2ef0a45aa7706a45cf0e88bcdfcbfdc79712c59749d889ae` for uppercase amino acids without whitespace. The match identifies the catalytic sequence. Q5CRP8 carries a Fragment flag and FT NON_TER at residue 1, so it does not establish the native translation start. The authors' recombinant protein converted 2-phosphoglycerate to phosphoenolpyruvate. [RefSeq transcript](https://www.ncbi.nlm.nih.gov/nuccore/XM_626138.1) · [Mi et al.](https://pubmed.ncbi.nlm.nih.gov/28569179/)
+
+UniProt uses a PIRSR rule for the cofactor and dimer annotations. The paper's sequence comparison identified the conserved metal-binding region. The repository sequence reader confirmed Ser41, Asp255, Glu304 and Asp331 on Q5CRP8. The three acidic positions have predicted magnesium-binding features. The metal-ion concentration series measures enzyme activity. It does not determine metal occupancy, affinity or stoichiometry. The native oligomeric state of CpEno is inferred from family conservation. McAlister and Holland resolved active dimers in yeast extracts. [Mi et al.](https://pubmed.ncbi.nlm.nih.gov/28569179/) · [Yeast dimer study](https://pubmed.ncbi.nlm.nih.gov/6282834/)
+
+## Where the enzyme acts
+
+Entrala and Mascaró recovered oocyst glycolytic activities in the non-sedimentable fraction. Their paper identifies the species and the oocyst stage without specifying Iowa II. This fractionation and the PTHR11902:SF1 assignment in the frozen UniProt record support a cytosolic site for the glycolytic enzyme. Mi et al. separately detected native antigen around fixed oocysts with antiserum directed against recombinant CpEno. The staining supports cell surface localization. Its spatial resolution does not identify a specific layer of the oocyst wall. Surface turnover and sporozoite localization remain unmeasured. [Fractionation study](https://pubmed.ncbi.nlm.nih.gov/9198281/) · [Immunolocalization study](https://pubmed.ncbi.nlm.nih.gov/28569179/)
+
+QuickGO comparators P00924 and P06733 carry cytosol. A0A509AQ68 and P06733 carry cell surface. Their annotations were used to check representation. The location decisions for CpEno use the parasite studies and the reviewed family scope. All five imported rows are electronic, and the GO-CAM index has no Iowa II cgd5_1960 or Q5CRP8 activity.

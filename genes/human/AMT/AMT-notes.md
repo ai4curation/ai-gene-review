@@ -23,7 +23,7 @@ Catalytic activity (UniProt/RHEA:16945; EC 2.1.2.10):
 N6-[(R)-S8-aminomethyldihydrolipoyl]-L-lysyl-[protein] + (6S)-5,6,7,8-tetrahydrofolate
 = N6-[(R)-dihydrolipoyl]-L-lysyl-[protein] + (6R)-5,10-methylene-5,6,7,8-tetrahydrofolate + NH4(+)
 
-[PMID:16051266 "T-protein, a component of the glycine cleavage system, catalyzes the formation of ammonia and 5,10-methylenetetrahydrofolate from the aminomethyl moiety of glycine attached to the lipoate cofactor of H-protein"]
+[source: PMID:16051266 "T-protein, a component of the glycine cleavage system, catalyzes the formation of ammonia and 5,10-methylenetetrahydrofolate from the aminomethyl moiety of glycine attached to the lipoate cofactor of H-protein"]
 
 Reactome R-HSA-5693977 ("AMT transfers NH2CH2 from GCSH:SAMDLL to THF") describes the same
 reaction: AMT degrades the H-protein-bound aminomethyl moiety to ammonia + GCSH-reduced-lipoate,
@@ -49,8 +49,8 @@ Deficiency of AMT causes **nonketotic hyperglycinemia (NKH) / glycine encephalop
 Many pathogenic missense variants (H42R, G47R, R94W, N145I, E211K, R222C, R265C, G269D,
 D276H, R296C, R320H) reduce/abolish aminomethyltransferase activity.
 
-[PMID:9600239 "Nonketotic hyperglycinemia (NKH) is caused by a mutation in the genes encoding the components of the glycine cleavage multi-enzyme system"]
-[PMID:9600239 "T-protein activity was deficient in the liver specimen from one propositus"]
+[source: PMID:9600239 "Nonketotic hyperglycinemia (NKH) is caused by a mutation in the genes encoding the components of the glycine cleavage multi-enzyme system"]
+[source: PMID:9600239 "T-protein activity was deficient in the liver specimen from one propositus"]
 
 ## Annotation review summary
 
@@ -107,3 +107,8 @@ The earlier speculative GO:0008483 discussion is outside the 17 seeded assertion
 The authored YAML and complete historical-plus-appended notes cite four distinct PMIDs (16051266, 34800366, 8188235, 9600239), all normal caches present, and two Reactome IDs (5693977, 6783984), both present. Each explicit DOI maps to one of those same PMIDs. PMC8664129 maps to PMID34800366. RCSB1WSR/1WSV point to PMID16051266. No genuine provider report exists to extend the census. Unused UniProt bibliography and references merely listed on a visited webpage are not asserted as new evidence. The unnumbered 1994 correction remains an explicitly unresolved source-access limit rather than a fabricated cache request.
 
 The full `just validate human AMT` run passed with no curation warnings. Source preservation and 33 case-sensitive, whitespace-normalized supporting quotations passed independently; no quotation required case folding. Rendering and scaffolded-history validation passed. Status is COMPLETE because all seeded decisions and reference assessments are finished and the actual citation census is closed; the explicit assay-access limits above remain part of the scientific assessment. No separate full-text cache is claimed for the three abstract-only papers.
+
+## 2026-11-10 glycine cleavage module completion pass (Claude, AI-assisted)
+
+- Every row now carries a verbatim supporting quote; truncated UniProt quotes were completed to the end of the claim.
+- Broad parent rows shared across the module's P/H/T/L reviews were harmonized: glycine metabolic/catabolic process (and amino acid metabolic process) -> MODIFY to GO:0019464; for the L proteins 2-oxoglutarate metabolic process and tricarboxylic acid cycle -> MODIFY to GO:0120551, generic oxidoreductase parents -> MODIFY to GO:0004148, FAD binding ACCEPT.

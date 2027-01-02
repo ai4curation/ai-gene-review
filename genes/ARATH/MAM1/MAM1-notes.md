@@ -1,12 +1,12 @@
 # MAM1 (At5g23010, Q9FG67) review notes
 
 ## Activity
-- Condensing enzyme of the first two Met chain-elongation cycles: [PMID:14740211 "MAM1, one of two similar genes in the A. thaliana ecotype Columbia, encodes a MAMS catalyzing the condensing reactions of the first two elongation cycles but not those of further cycles."]
-- Neofunctionalized from MAMa/MAM2: [PMID:16754868 "Thus, Col-0 MAM1 controls the committed step in both the first and second round of methionine carbon chain elongation"].
-- NO IPMS activity: [PMID:14740211 "However, the MAM1 protein does not show activity with the substrates of any of these other enzymes, and was chromatographically separable from isopropylmalate synthase in extracts of A. thaliana."] and no E. coli IPMS complementation [PMID:15155874 "Only the expression of MAML-3 restored the ability of the mutant to grow in the absence of Leu."]. True IPMSs are IPMS1/IPMS2 [PMID:17189332].
+- Condensing enzyme of the first two Met chain-elongation cycles: [source: PMID:14740211 "MAM1, one of two similar genes in the A. thaliana ecotype Columbia, encodes a MAMS catalyzing the condensing reactions of the first two elongation cycles but not those of further cycles."]
+- Neofunctionalized from MAMa/MAM2: [source: PMID:16754868 "Thus, Col-0 MAM1 controls the committed step in both the first and second round of methionine carbon chain elongation"].
+- NO IPMS activity: [source: PMID:14740211 "However, the MAM1 protein does not show activity with the substrates of any of these other enzymes, and was chromatographically separable from isopropylmalate synthase in extracts of A. thaliana."] and no E. coli IPMS complementation [source: PMID:15155874 "Only the expression of MAML-3 restored the ability of the mutant to grow in the absence of Leu."]. True IPMSs are IPMS1/IPMS2 [PMID:17189332].
 
 ## Genetics
-- GSL-ELONG / GSM1 locus; missense mutants lack C4 glucosinolates [PMID:11706188 "Two allelic mutants deficient in four-carbon side-chain glucosinolates were shown to contain independent missense mutations within this gene."]; gsm1-1 = TU1 [PMID:17369439 "gsm 1 - 1 = TU1 ) lacking a functional MAM1 allele"].
+- GSL-ELONG / GSM1 locus; missense mutants lack C4 glucosinolates [source: PMID:11706188 "Two allelic mutants deficient in four-carbon side-chain glucosinolates were shown to contain independent missense mutations within this gene."]; gsm1-1 = TU1 [source: PMID:17369439 "gsm 1 - 1 = TU1 ) lacking a functional MAM1 allele"].
 
 ## Curation decisions
 - REMOVE: IBA GO:0003852 2-isopropylmalate synthase activity and IBA GO:0009098 L-leucine biosynthetic process (paralog over-propagation from PTN000031336; target-specific evidence of loss). propagation_review added.
@@ -27,3 +27,10 @@ grouping term"). No gene product in any species carries GO:0033322. Read togethe
 convention to annotate the chain-elongation enzymes to glucosinolate biosynthetic process
 (GO:0019761), which this gene already carries, not a gap to fill. The question is kept as a
 suggested_question for GO.
+
+
+## 2026-10-25 independent chain-elongation audit
+
+Re-examined every existing annotation and core against the primary studies and exact GO reactions; preserved all machine-sourced fields and prior rows. Normal fetch-gene and fetch-gene-pmids completed. The default Falcon attempt for this panel (MAM1) failed authentication and perplexity-lite failed insufficient quota; no fabricated provider report was created. Existing provider reports were contextual only; primary sources govern decisions. Plant proteins do not require bacterial fitness fetches.
+
+Correct broad terms now refine to supported descendants. IIL1 and SSU3 catalytic claims refer to heterodimers, with contributes_to in cores; catalytic-site ownership alone does not establish autonomous subunit activity. MAM1 lacks measured IPMS activity, whereas MAM3 retains a weak non-core activity without established native leucine-pathway participation. IMDH1 biochemical comparisons distinguish its specialized methylthioalkylmalate substrate from 3-isopropylmalate; IPMDH2 structural data are not direct IMDH1 structures. BCAT3 terminal transamination is distinct from unelongated methionine transamination and does not establish exclusivity over all chain lengths.

@@ -10,8 +10,7 @@ human CDC27 and yeast CDC20/CDH1/PDS1 reviews as comparators.
 - Essential TPR subunit of the APC/C; orthologue of human ANAPC6/CDC16 and *S. pombe*
   Cut9. Not to be confused with *S. pombe* cdc16 (septation-initiation network GAP),
   a completely unrelated protein
-  [file:yeast/CDC16/CDC16-deep-research-falcon.md "It is important not to confuse
-  this protein with the unrelated *Schizosaccharomyces pombe* gene named **cdc16**"].
+  [source: file:yeast/CDC16/CDC16-deep-research-falcon.md "It is important not to confuse this protein with the unrelated *Schizosaccharomyces pombe* gene named **cdc16**"].
 - 840 aa, 14 TPR repeats (UniProt FT REPEAT 229..737), disordered N-terminus
   carrying the Cdc28 sites (S44, S59, S95, S103, T115, T406; PMID:10871279, not
   cached). PANTHER PTHR12558 "CELL DIVISION CYCLE 16,23,27", subfamily SF9.
@@ -21,67 +20,46 @@ human CDC27 and yeast CDC20/CDH1/PDS1 reviews as comparators.
 1. **Structural subunit, no catalysis.** Cdc16 is one of the three TPR subunits
    (Cdc27, Cdc16, Cdc23) that with Apc4/Apc5 and Apc1 form the TPR lobe / "arc
    lamp"; catalysis is in Apc2 (cullin) + Apc11 (RING).
-   [PMID:16481473 "the three TPR subunits display a sequential binding dependency,
-   with Cdc27 the most peripheral, Cdc23 the most internal, and Cdc16 between"]
-   [PMID:21186364 "the arc lamp domain consists of the TPR proteins Cdc16, Cdc23,
-   Cdc27 and, in case of the vertebrate APC/C, presumably also Apc7"]
-   [file:yeast/CDC16/CDC16-deep-research-falcon.md "Cdc16 is **not an enzyme by
-   itself** and has no known substrate-specific catalytic reaction."]
+   [source: PMID:16481473 "the three TPR subunits display a sequential binding dependency, with Cdc27 the most peripheral, Cdc23 the most internal, and Cdc16 between"]
+   [source: PMID:21186364 "the arc lamp domain consists of the TPR proteins Cdc16, Cdc23, Cdc27 and, in case of the vertebrate APC/C, presumably also Apc7"]
+   [source: file:yeast/CDC16/CDC16-deep-research-falcon.md "Cdc16 is **not an enzyme by itself** and has no known substrate-specific catalytic reaction."]
 2. **Assembly dependencies.** cdc16Δ APC/C loses Cdc16 and Cdc27 (and Cdc26); the
    TPR subcomplex is stable without Apc1; Swm1/Apc13 and Cdc26 stabilise the
    Cdc16/Cdc27 pair.
-   [PMID:16481473 "cdc16 Δ strains lacked both Cdc16 and Cdc27"]
-   [PMID:16481473 "Our data suggest that Cdc26 associates directly with Cdc16"]
-   [PMID:15060174 "Our data suggest that Cdc16, Cdc27, Apc9, Swm1/Apc13, and Cdc26
-   form a stable subcomplex whose association with the APC/C requires Cdc23."]
+   [source: PMID:16481473 "cdc16 Δ strains lacked both Cdc16 and Cdc27"]
+   [source: PMID:16481473 "Our data suggest that Cdc26 associates directly with Cdc16"]
+   [source: PMID:15060174 "Our data suggest that Cdc16, Cdc27, Apc9, Swm1/Apc13, and Cdc26 form a stable subcomplex whose association with the APC/C requires Cdc23."]
 3. **Required for coactivator binding and for any activity.**
-   [PMID:16481473 "Complexes from cdc16 Δ and cdc23 Δ strains also showed no Cdh1
-   interaction."]
-   [PMID:16481473 "cdc16 Δ APC lacks any measurable activity"]
-   [PMID:16481473 "Our data suggest that the essential role of Cdc16 in APC function
-   is not in binding the IR of Cdh1, since IR mutants retain activity, whereas APC
-   from cdc16 Δ strains do not."]
+   [source: PMID:16481473 "Complexes from cdc16 Δ and cdc23 Δ strains also showed no Cdh1 interaction."]
+   [source: PMID:16481473 "cdc16 Δ APC lacks any measurable activity"]
+   [source: PMID:16481473 "Our data suggest that the essential role of Cdc16 in APC function is not in binding the IR of Cdh1, since IR mutants retain activity, whereas APC from cdc16 Δ strains do not."]
 4. **Direct contact with Doc1/Apc10** (the substrate co-receptor with the
    coactivator) — photo-crosslinking from Doc1 S128/K129/R182 to Cdc16; Doc1 IR
    tail (F244) goes to Cdc27.
-   [PMID:21186364 "In crosslinking experiments we identified Cdc27, Cdc16 and Apc1
-   as binding partners of Doc1."]
-   [PMID:21186364 "Our results suggest that substrates are recruited to the APC/C by
-   binding to a bipartite substrate receptor composed of a coactivator protein and
-   Doc1."]
+   [source: PMID:21186364 "In crosslinking experiments we identified Cdc27, Cdc16 and Apc1 as binding partners of Doc1."]
+   [source: PMID:21186364 "Our results suggest that substrates are recruited to the APC/C by binding to a bipartite substrate receptor composed of a coactivator protein and Doc1."]
 5. **Founding APC/C biochemistry.** Cdc16p/Cdc23p/Cdc27p complex required for
    anaphase and cyclin proteolysis; APC/C composition by MS.
-   [PMID:8895471 "containing the tetratricopeptide repeat proteins Cdc16p, Cdc23p,
-   and Cdc27p."]
-   [PMID:9469814 "including the previously identified proteins Apc1p, Cdc16p,
-   Cdc23p, Cdc26p, and"]
-   [PMID:12477395 "total number of identified APC subunits to 13 in both yeasts"]
+   [source: PMID:8895471 "containing the tetratricopeptide repeat proteins Cdc16p, Cdc23p, and Cdc27p."]
+   [source: PMID:9469814 "including the previously identified proteins Apc1p, Cdc16p, Cdc23p, Cdc26p, and"]
+   [source: PMID:12477395 "total number of identified APC subunits to 13 in both yeasts"]
 6. **Phospho-regulation.** Cdc28 phosphorylates Cdc16/Cdc23/Cdc27; the combined
    phospho-site mutant loses Cdc20-dependent but not Cdh1-dependent activity
    (Rudner & Murray 2000, PMID:10871279 not cached; captured via UniProt and the
    deep research).
-   [file:yeast/CDC16/CDC16-uniprot.txt "Phosphorylated by CDC28, which is required
-   for the early mitotic"]
-   [file:yeast/CDC16/CDC16-deep-research-falcon.md "Simultaneous substitution of
-   candidate Cdk1 sites across these three TPR subunits makes APC/C resistant to
-   normal phosphorylation and compromises its mitotic Cdc20-dependent activity"]
+   [source: file:yeast/CDC16/CDC16-uniprot.txt "Phosphorylated by CDC28, which is required for the early mitotic"]
+   [source: file:yeast/CDC16/CDC16-deep-research-falcon.md "Simultaneous substitution of candidate Cdk1 sites across these three TPR subunits makes APC/C resistant to normal phosphorylation and compromises its mitotic Cdc20-dependent activity"]
 7. **Meiosis.** Cdc16-myc co-IPs Ama1-HA; cdc16-1 diploids arrest before meiosis I;
    Pds1 stabilised in meiotic cdc16 cells.
-   [PMID:11114178 "Ama1p-HA was detected in the Cdc16-myc immunoprecipitates,
-   indicating that these two proteins interact in vivo"]
-   [PMID:11114178 "Pds1p was stabilized in the cdc16 mutant, indicating that, similar
-   to vegetative cells, the APC/C is required for Pds1p destruction during meiosis."]
+   [source: PMID:11114178 "Ama1p-HA was detected in the Cdc16-myc immunoprecipitates, indicating that these two proteins interact in vivo"]
+   [source: PMID:11114178 "Pds1p was stabilized in the cdc16 mutant, indicating that, similar to vegetative cells, the APC/C is required for Pds1p destruction during meiosis."]
 8. **Localisation.** Nuclear (Huh 2003 via UniProt; GFP screen of Dastidar 2012),
    cytosolic under hypoxia.
-   [PMID:22932476 "YKL022CCDC16Subunit of the anaphase-promoting complex/cyclosome"
-   — Table 1, "Nuclear proteins that relocalized to the cytosol in response to
-   hypoxia in a shorter time period"]
+   [PMID:22932476; not found word for word in our copy: YKL022CCDC16Subunit of the anaphase-promoting complex/cyclosome] [source: PMID:22932476 "Nuclear proteins that relocalized to the cytosol in response to hypoxia in a shorter time period"] (Table 1)
 9. **Re-replication claim.** cdc16-ts arrests re-fire origins per Heichman &
    Roberts; contested by Pichler et al. 1997; no mechanism.
-   [PMID:9660930 "that CDC16 is required to prevent inappropriate firing of
-   replication origins."]
-   [PMID:9660930 "in cdc16 mutants is largely chromosomal, as we originally
-   reported."]
+   [source: PMID:9660930 "that CDC16 is required to prevent inappropriate firing of replication origins."]
+   [source: PMID:9660930 "in cdc16 mutants is largely chromosomal, as we originally reported."]
 
 ## Annotation decisions (36 rows)
 

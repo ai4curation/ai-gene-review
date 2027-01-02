@@ -82,6 +82,19 @@ def test_matrix_mode_round_trips():
     ]
 
 
+@pytest.mark.parametrize("turns", [0, -5, "40 --foo", True, 4.5])
+def test_matrix_rejects_invalid_max_turns(turns):
+    cfg = {"workflows": {"x": {"matrix": [{"model": "m", "max_turns": turns}]}}}
+    with pytest.raises(resolver.ConfigError):
+        resolver.resolve_matrix(cfg, "x")
+
+
+def test_curation_scanner_tiers_set_max_turns(config):
+    """The workflow interpolates `matrix.max_turns`; every tier must define it."""
+    matrix = resolver.resolve_matrix(config, "curation-scanner")
+    assert all(isinstance(entry.get("max_turns"), int) for entry in matrix)
+
+
 def test_single_model_mode_rejects_matrix_workflow():
     cfg = {"workflows": {"fan-out": {"matrix": [{"model": "claude-opus-5"}]}}}
     with pytest.raises(resolver.ConfigError):
@@ -401,3 +414,14 @@ def test_no_action_manifest_field_contains_a_github_expression():
         "GitHub expression in an action manifest field; it is evaluated at load "
         "time and will break the action:\n" + "\n".join(offenders)
     )
+
+
+def test_duplicate_search_tool_allowlists_stay_in_sync():
+    command = (REPO_ROOT / ".claude/commands/dedupe.md").read_text()
+    workflow = (WORKFLOW_DIR / "claude-issue-triage.yml").read_text()
+    command_tools = re.search(r"^allowed-tools: (.+)$", command, re.MULTILINE)
+    workflow_tools = re.search(r'--allowedTools "([^"]+)"', workflow)
+    assert command_tools and workflow_tools
+    assert {tool.strip() for tool in command_tools[1].split(",")} == {
+        tool.strip() for tool in workflow_tools[1].split(",")
+    }

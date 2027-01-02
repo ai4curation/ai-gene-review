@@ -1,0 +1,15 @@
+# PTHR46375 family evidence
+
+## Release and current classification
+
+The current human entries are KBTBD13 (C9JR72, SF3) and KLHL42 (Q9P2K6, SF4). The release 19.0 node PTN000697629 spans 12 amniote leaves in PTHR46375. PTN002915601, the source of the four KLHL42 gains, spans 15 vertebrate leaves in PTHR45972. The current mapping and release tree therefore answer different questions. See family.tsv, members.tsv and RESULTS.md for the accession and node lookups.
+
+## Experimental comparisons
+
+Human KBTBD13 forms a CUL3 complex. [PMID:22542517](https://pubmed.ncbi.nlm.nih.gov/22542517/) “In this study, we show that KBTBD13 interacts with Cullin 3 (Cul3) and the BTB domain mediates this interaction.” KLHL42 is also a CUL3 partner. [PMID:19261606](https://pubmed.ncbi.nlm.nih.gov/19261606/) “In seeking to elucidate additional biological roles for Cul3 we performed a two-hybrid screen and identified Ctb9/KLHDC5 as a Cul3-interacting protein.”
+
+The muscle phenotype has direct human force and relaxation evidence. [PMID:27074222](https://pubmed.ncbi.nlm.nih.gov/27074222/) “We investigated the sarcomere length-dependence of force, a functional assay that provides insights into the contractile strength of muscle fibers as well as the length of the thin filaments, in muscle fibers from 51 patients with thin filament myopathy caused by mutations in NEB, ACTA1, TPM2, TPM3, TNNT1, KBTBD13, KLHL40, and KLHL41.” [PMID:27074222](https://pubmed.ncbi.nlm.nih.gov/27074222/) “Lower force generation at the sarcomere level was observed in muscle fibers from patients of all genotypes that were studied.” [PMID:31671076](https://pubmed.ncbi.nlm.nih.gov/31671076/) “A combination of transcranial magnetic stimulation-induced muscle relaxation, muscle fiber- and sarcomere-contractility assays, low-angle x-ray diffraction, and superresolution microscopy revealed that the impaired muscle-relaxation kinetics in NEM6 patients are caused by structural changes in the thin filament, a sarcomeric microstructure.”
+
+The comparative study included a GFP-labeled zebrafish model. [PMID:31671076](https://pubmed.ncbi.nlm.nih.gov/31671076/) “Using homology modeling and binding and contractility assays with recombinant KBTBD13, Kbtbd13-knockout and Kbtbd13R408C-knockin mouse models, and a GFP-labeled Kbtbd13-transgenic zebrafish model, we discovered that KBTBD13 binds to actin - a major constituent of the thin filament - and that mutations in KBTBD13 cause structural changes impairing muscle-relaxation kinetics.” Its abstract leaves the tagged paralog unspecified. The SF5 and SF6 sequence comparisons in family.tsv do not assign its experimental outcome to sister paralogs.
+
+The endocrine-pancreas screen measured zebrafish β-cell phenotypes. [PMID:26963759](https://pubmed.ncbi.nlm.nih.gov/26963759/) “Using transgenic zebrafish in which β-cell mass could be rapidly visualized in vivo, we systematically suppressed the expression of orthologs of genes found at T2D-associated genomic loci.” It does not test recognition of human katanin or PPP2R5E by fish orthologs.

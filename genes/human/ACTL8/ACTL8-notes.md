@@ -8,22 +8,22 @@ Working journal for the PAINT + affinage review. Provenance is recorded inline a
 UniProt Q9H568 (ACTL8_HUMAN, Swiss-Prot, 366 aa) has **no FUNCTION comment at all**. The
 functional content of the entry is three lines:
 
-- `[file:human/ACTL8/ACTL8-uniprot.txt "CC   -!- SIMILARITY: Belongs to the actin family. {ECO:0000305}."]`
+- [source: file:human/ACTL8/ACTL8-uniprot.txt "SIMILARITY: Belongs to the actin family. {ECO:0000305}."]
   — ECO:0000305 is a curator inference, not experimental.
-- `[file:human/ACTL8/ACTL8-uniprot.txt "CC   -!- SUBCELLULAR LOCATION: Cytoplasm, cytoskeleton {ECO:0000250}."]`
+- [source: file:human/ACTL8/ACTL8-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm, cytoskeleton {ECO:0000250}."]
   — ECO:0000250 is *by similarity*, and **no source entry is cited after the ECO code**, so the
   similarity is untraceable. This matters because GOA converts this line into an IEA annotation
   (`GO:0005856 cytoskeleton`, GO_REF:0000044, WITH `UniProtKB-SubCell:SL-0090`).
-- `[file:human/ACTL8/ACTL8-uniprot.txt "CC   -!- TISSUE SPECIFICITY: Strongly expressed in testis and pancreas. Weak"]`
+- [source: file:human/ACTL8/ACTL8-uniprot.txt "TISSUE SPECIFICITY: Strongly expressed in testis and pancreas. Weak"]
   attributed to `ECO:0000269|PubMed:15905330`, corroborated by
-  `[file:human/ACTL8/ACTL8-uniprot.txt "DR   HPA; ENSG00000117148; Tissue enriched (testis)."]`.
+  [source: file:human/ACTL8/ACTL8-uniprot.txt "HPA; ENSG00000117148; Tissue enriched (testis)."].
 
 `PE 1: Evidence at protein level` — so the protein is detected (proteomics, and IHC, see §4).
 There is no *functional or biochemical* data. The distinction matters: this is not a gene with no
 data, it is a gene with no molecular-function data.
 
 The entry also records one interaction:
-`[file:human/ACTL8/ACTL8-uniprot.txt "CC       Q9H568; Q9Y5P4: CERT1; NbExp=3; IntAct=EBI-10306917, EBI-739994;"]`
+[source: file:human/ACTL8/ACTL8-uniprot.txt "Q9H568; Q9Y5P4: CERT1; NbExp=3; IntAct=EBI-10306917, EBI-739994;"]
 
 An `AltName: Full=Cancer/testis antigen 57; Short=CT57` reflects its identification in the
 CT-antigen survey PMID:15905330.
@@ -182,9 +182,9 @@ ceramides inside its steroidogenic acute regulatory lipid transfer (START) domai
 row on isoform Q9Y5P4-2.
 
 Both references are CCSB yeast two-hybrid maps, and the second explicitly builds on the first:
-`[PMID:32296183 "we previously generated HI-II-14 consisting of ~14,000 PPIs involving 4,000 proteins from screening ~40% of the genome-by-genome search space"]`
+[source: PMID:32296183 "we previously generated HI-II-14 consisting of ~14,000 PPIs involving 4,000 proteins from screening ~40% of the genome-by-genome search space"]
 and
-`[PMID:32296183 "yeast two-hybrid (Y2H) represents the only binary PPI assay that can be operated at sufficient throughput to systematically screen the human proteome for binary PPIs"]`.
+[source: PMID:32296183 "yeast two-hybrid (Y2H) represents the only binary PPI assay that can be operated at sufficient throughput to systematically screen the human proteome for binary PPIs"].
 
 So this is one Y2H interaction detected twice by the same laboratory using the same assay class on
 an expanded search space, not two independent lines of evidence. No orthogonal or functional
@@ -195,9 +195,9 @@ non-vesicular ceramide transfer. Treated as an unreplicated-by-orthogonal-method
 
 `GO:0030855 epithelial cell differentiation`, IEP, PMID:21492153 — a Caco-2 differentiation
 proteomics study:
-`[PMID:21492153 "Two-dimensional gel analysis yielded 53 proteins that were"]` …
-`[PMID:21492153 "differently regulated during the differentiation process"]`, of which
-`[PMID:21492153 "34 proteins that were identified by matrix-assisted laser"]` desorption
+[source: PMID:21492153 "Two-dimensional gel analysis yielded 53 proteins that were"] …
+[source: PMID:21492153 "differently regulated during the differentiation process"], of which
+[source: PMID:21492153 "34 proteins that were identified by matrix-assisted laser"] desorption
 ionization-time of flight analysis.
 
 The annotation therefore records *differential abundance during differentiation*, which is an
@@ -213,15 +213,15 @@ Five studies, four tumour types (breast, gastric, oral squamous, lung adenocarci
 independent laboratories - PMID:31962007 and PMID:35116946 share a Beijing thoracic-surgery group
 and both use A549, so they count once. Direction is consistent throughout. Verbatim:
 
-- TNBC: `[PMID:33883901 "silencing ACTL8 dramatically inhibited the proliferation in MDA-MB-231 and BT-549 cells relative Control and si-NC groups"]`;
-  `[PMID:33883901 "the numbers of invasive and migrated cells were markedly repressed after ACTL8 silencing"]`;
-  `[PMID:33883901 "silencing ACTL8 significantly reduced the phosphorylation level of PI3K, AKT and mTOR in MDA-MB-231 and BT-549 cells when compared with Control and si-NC groups"]`.
-- Lung adenocarcinoma: `[PMID:31962007 "shACTL8 had a significant impact on proliferation, cell cycle progression, apoptosis, migration and invasion, angiogenesis and epithelial to mesenchymal transition (EMT) in A549 cells."]`;
-  `[PMID:31962007 "nude mice revealed that ACTL8-knockdown inhibited A549 cell tumor growth."]`
-- Gastric cancer: `[PMID:39322809 "ACTL8 knockdown markedly reduced GC cell proliferation and inhibited migration and invasion."]`
-- Oral SCC: `[PMID:35051678 "knockdown of ACTL8 significantly inhibited the growth and mobility, arrested cell cycle and promoted apoptosis of TCA-83 and CAL27 cells"]`
-- Lung adenocarcinoma transcriptomics: `[PMID:35116946 "cell proliferation was significantly inhibited in ACTL8 knockdown A549 cells"]`
-- HNSCC protein-level detection: `[PMID:41129177 "ACTL8 exhibited moderate cytoplasmic staining in a focal pattern (Figure 1C)."]`
+- TNBC: [source: PMID:33883901 "silencing ACTL8 dramatically inhibited the proliferation in MDA-MB-231 and BT-549 cells relative Control and si-NC groups"];
+  [source: PMID:33883901 "the numbers of invasive and migrated cells were markedly repressed after ACTL8 silencing"];
+  [source: PMID:33883901 "silencing ACTL8 significantly reduced the phosphorylation level of PI3K, AKT and mTOR in MDA-MB-231 and BT-549 cells when compared with Control and si-NC groups"].
+- Lung adenocarcinoma: [source: PMID:31962007 "shACTL8 had a significant impact on proliferation, cell cycle progression, apoptosis, migration and invasion, angiogenesis and epithelial to mesenchymal transition (EMT) in A549 cells."];
+  [source: PMID:31962007 "nude mice revealed that ACTL8-knockdown inhibited A549 cell tumor growth."]
+- Gastric cancer: [source: PMID:39322809 "ACTL8 knockdown markedly reduced GC cell proliferation and inhibited migration and invasion."]
+- Oral SCC: [source: PMID:35051678 "knockdown of ACTL8 significantly inhibited the growth and mobility, arrested cell cycle and promoted apoptosis of TCA-83 and CAL27 cells"]
+- Lung adenocarcinoma transcriptomics: [source: PMID:35116946 "cell proliferation was significantly inhibited in ACTL8 knockdown A549 cells"]
+- HNSCC protein-level detection: [source: PMID:41129177 "ACTL8 exhibited moderate cytoplasmic staining in a focal pattern (Figure 1C)."]
 
 **PMID:32125225 (endometrial cancer) is RETRACTED** — the cached record carries
 `pubmed_publication_types: - Retracted Publication` and `Retraction in Biosci Biotechnol Biochem.
@@ -230,7 +230,7 @@ EMT claims come from it alone) without noting the retraction. Nothing in this re
 it is listed with `is_invalid: true` so the next reviewer does not re-import it.
 
 The interpretive point that must not be lost: ACTL8 is a cancer/testis antigen, so in every one of
-these systems it is **ectopically expressed**. `[PMID:41129177 "In our institutional cohort of de novo tumors, we find high expression of testis-selective ACTL8."]`
+these systems it is **ectopically expressed**. [source: PMID:41129177 "In our institutional cohort of de novo tumors, we find high expression of testis-selective ACTL8."]
 Knocking down a protein that the tissue does not normally express tells you what it does when
 present, which is a real result, but it is not the gene's evolved physiological role. Its function
 in testis — the one tissue where it is normally abundant — has never been studied. So the tumour
@@ -417,9 +417,15 @@ two rows making the same argument and believed I had changed both.**
 
 All 18 original annotation rows were screened. The local sequence/contact analysis remains useful, but its QuickGO human-recipient lists are not a PAINT topology reconstruction. Cached PTHR11937 confirms IBDs PTN002631484, PTN002631586 and PTN007551913; it does not establish a misplaced ACTL8 leaf. Low canonical-contact conservation also cannot prove absence of all filament structure because the analysis's ACTR3 control scores lower and still occupies an Arp2/3 branch position. Neuronal, filament, membrane, kinase-binding, NuA4 and motility claims are UNDECIDED, while compatible broad cytoplasmic/cytoskeletal inferences remain non-core. Complex membership can transfer phylogenetically; donor count, lower identity and missing target assays are not proof of failure. Source comments, questions and experiments were rewritten accordingly, without editing the generated analysis.
 
-PMID:41621692 explicitly reports direct Momordin Ic binding by SPR/TSA and MYC rescue in its PubMed abstract. The prior statement that no ligand had been measured, and the reference's assertion that the abstract lacked these results, were incorrect. Detailed controls and the endogenous function remain unresolved. The two NEW migration/proliferation proposals were withdrawn pending mechanistic adjudication: repeated knockdown phenotypes and a cancer context are informative, but do not yet identify the work done by ACTL8 rather than viability/metabolic consequences. This does not mean disease-context functions are intrinsically ineligible. Phenotypes remain documented in the description and references (PMID:33883901,39322809,35051678,31962007,35116946,41621692). No physiological core MF is invented to silence a validation warning. The coordinating reviewer queued one neutral OpenScientist assessment of these claims; no duplicate request was launched.
+PMID:41621692 explicitly reports direct Momordin Ic binding by SPR/TSA and MYC rescue in its PubMed abstract. The prior statement that no ligand had been measured, and the reference's assertion that the abstract lacked these results, were incorrect. Detailed controls and the endogenous function remain unresolved. The two NEW migration/proliferation proposals were withdrawn pending mechanistic adjudication: repeated knockdown phenotypes and a cancer context are informative, but do not yet identify the work done by ACTL8 rather than viability/metabolic consequences. This does not mean disease-context functions are intrinsically ineligible. Phenotypes remain documented in the description and references (PMID:33883901,39322809,35051678,31962007,35116946,41621692). No physiological core MF is invented to silence a validation warning. The coordinating reviewer queued one neutral OpenScientist assessment of these claims; that focused report was evaluated on 2026-10-05.
 
 
 ## Recovery PR localization follow-up (2026-09-22)
 
 Preserve superseded donor-specific analysis where present, replace rebutted report passages with actual supporting evidence, and clarify location or process scope. PAINT rows support inherited assertions as phylogenetic judgments, not direct target experiments.
+
+## OpenScientist follow-up (2026-10-05)
+
+The focused OpenScientist report for the inherited ACTL8 actin-family rows was useful as a stress test but not as decisive evidence. It correctly kept PMID:32125225 excluded and emphasized that the oncology literature only supports indirect migration/proliferation phenotypes, but it did not answer the actual PAINT node question. The report added useful leads on PS00432 loss, global pairwise identities, PANTHER SF208 placement and HPA brain absence; those data still require a PANTHER tree or node-to-subfamily mapping, not currently cached in this repository, to test whether SF208 descends from PTN002631586 or PTN007551913, plus target-specific evidence for loss of each assertion. Its statement that GO:0030855 was ACTL8's only experimental GOA row is false because GOA also has two GO:0005515 IPI rows, and its proposed "generalization" from GO:0048870 cell motility to GO:0030335 positive regulation of cell migration would jump into the regulation branch rather than generalizing the inherited term. The report also surfaced PMID:30535476; after fetching the full text, that paper was recorded as another indirect tumor-cell knockdown study rather than direct localization evidence.
+
+The unresolved PAINT rows now cite the report as an evaluated low-quality lead rather than a pending decision point.

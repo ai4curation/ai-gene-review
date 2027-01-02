@@ -3,8 +3,8 @@
 ## Identity and overview
 
 - UniProt **P78330** (SERB_HUMAN), gene symbol **PSPH** (HGNC:9577), 225 aa, human (NCBITaxon:9606) [file:human/PSPH/PSPH-uniprot.txt].
-- Recommended name: **Phosphoserine phosphatase** (PSP/PSPase); EC **3.1.3.3** [file:human/PSPH/PSPH-uniprot.txt "RecName: Full=Phosphoserine phosphatase"].
-- Belongs to the **HAD-like hydrolase superfamily, SerB family** [file:human/PSPH/PSPH-uniprot.txt "Belongs to the HAD-like hydrolase superfamily. SerB family."]. InterPro IPR004469 (PSP); CDD cd04309 (HAD_PSP_eu); PANTHER PTHR43344.
+- Recommended name: **Phosphoserine phosphatase** (PSP/PSPase); EC **3.1.3.3** [source: file:human/PSPH/PSPH-uniprot.txt "RecName: Full=Phosphoserine phosphatase"].
+- Belongs to the **HAD-like hydrolase superfamily, SerB family** [source: file:human/PSPH/PSPH-uniprot.txt "Belongs to the HAD-like hydrolase superfamily. SerB family."]. InterPro IPR004469 (PSP); CDD cd04309 (HAD_PSP_eu); PANTHER PTHR43344.
 
 ## Core molecular function — catalysis
 
@@ -19,7 +19,7 @@ PSPH catalyzes the **last, irreversible step of de novo L-serine biosynthesis (t
 
 ## Mechanism / catalytic residues (HAD phosphoaspartate mechanism)
 
-- Active site Asp20 is the nucleophile; a phosphoaspartyl (or glutamyl) enzyme intermediate forms [PMID:9188776 "an aspartyl- or a glutamyl-phosphate was formed"].
+- Active site Asp20 is the nucleophile; a phosphoaspartyl (or glutamyl) enzyme intermediate forms [source: PMID:9188776 "an aspartyl- or a glutamyl-phosphate was formed"].
 - UniProt annotates ACT_SITE 20 (Nucleophile) and ACT_SITE 22 (Proton donor); BINDING sites for Mg2+ (Asp20, Asp22, Asn179 [FT residues]), O-phospho-L-serine (Thr52/Ser53 region, 109-111, 158, 182), and product L-serine [file:human/PSPH/PSPH-uniprot.txt].
 - Mutagenesis (PMID:12213811) confirms catalytic importance: E29Q "Loss of L-phosphoserine phosphatase activity"; R65A/K "Loss of ... activity"; T182S "Reduces ... by about 99%"; R202A "Reduces ... by about 99%" [file:human/PSPH/PSPH-uniprot.txt].
 
@@ -47,8 +47,8 @@ PSPH catalyzes the **last, irreversible step of de novo L-serine biosynthesis (t
 ## Biological process — serine biosynthesis and downstream
 
 - Core BP: **L-serine biosynthetic process (GO:0006564)**, IMP from PMID:14673469 (disease variants reduce activity and cause serine deficiency), plus IBA and IEA. Well supported.
-- L-serine is a precursor for protein synthesis, other amino acids (e.g. glycine), nucleotide metabolism, glutathione, and phospholipids; it can be racemized to D-serine, an NMDA-receptor co-agonist neuromodulator [file:human/PSPH/PSPH-uniprot.txt "L-serine can then be used ... or can be racemized to D-serine, a neuromodulator"; PMID:12213811 "HPSP regulates the levels of glycine and d-serine, the putative co-agonists for the glycine site of the NMDA receptor in the brain"].
-- GO:0006563 "L-serine metabolic process" (IDA, PMID:15291819) is a correct-but-more-general parent of the biosynthetic process; kept as non-core (redundant with GO:0006564).
+- L-serine is a precursor for protein synthesis, other amino acids (e.g. glycine), nucleotide metabolism, glutathione, and phospholipids; it can be racemized to D-serine, an NMDA-receptor co-agonist neuromodulator [source: file:human/PSPH/PSPH-uniprot.txt "L-serine can then be used ... or can be racemized to D-serine, a neuromodulator"] [source: PMID:12213811 "HPSP regulates the levels of glycine and d-serine, the putative co-agonists for the glycine site of the NMDA receptor in the brain"].
+- GO:0006563 "L-serine metabolic process" (IDA, PMID:15291819) is a correct-but-more-general parent of the biosynthetic process; refined by MODIFY to GO:0006564 (see the 2026-11-03 completion pass below).
 
 ## Disease
 
@@ -69,3 +69,18 @@ PSPH catalyzes the **last, irreversible step of de novo L-serine biosynthesis (t
 4. **Protein homodimerization activity (GO:0042803)** — obligate homodimer; dimerization is required for full catalytic activity.
 
 Localization: cytosol (GO:0005829).
+
+## 2026-11-03 completion pass (PTHR43344 reference protein for the bacterial aspartate-to-threonine module)
+
+Every row now has verbatim support. Action/reason consistency fixes: the three GO:0042802 identical
+protein binding IPI rows, the IBA cytoplasm row and the IDA GO:0006563 L-serine metabolic process row
+argued that a more specific term already carried by the gene was the informative one, so they are now
+MODIFY to GO:0042803 protein homodimerization activity, GO:0005829 cytosol and GO:0006564 L-serine
+biosynthetic process respectively (previously KEEP_AS_NON_CORE). The rat-transfer response rows stay
+MARK_AS_OVER_ANNOTATED with no supported_by quote: the argument is that they are Ensembl Compara
+(GO_REF:0000107) transfers of rat response phenotypes with no human data, recorded in the row reasons and
+the GO_REF:0000107 reference review; an enzymatic FUNCTION quote briefly added here did not bear on that
+claim and was removed (PR #5927 review). The GO:0006563 refinement is supported by the UniProt CC:PATHWAY
+statement alone. Status promoted to
+COMPLETE. No deep-research provider file exists for this gene; the review rests on cached publications
+and the UniProt record.

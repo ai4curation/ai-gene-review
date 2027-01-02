@@ -13,13 +13,13 @@
 
 ### Literature (whole literature is from one lab, Zhang N, Sun Yat-sen Univ.)
 - PMID:33406399 (Huang et al. 2021 Cell Metab; abstract-only in cache, no PMC). Primary paper.
-  [PMID:33406399 "MP31, a micropeptide encoded by the upstream open reading frame (uORF) of phosphatase and tensin homolog (PTEN) acting as a \"circuit breaker\" that limits lactate-pyruvate conversion in mitochondria by competing with mitochondrial lactate dehydrogenase (mLDH) for nicotinamide adenine dinucleotide (NAD+)"]
-  - Mouse homolog KO: [PMID:33406399 "Knocking out the MP31 homolog in mice enhanced global lactate metabolism, manifesting as accelerated oxidative phosphorylation (OXPHOS) and increased lactate consumption and production"]
+  [source: PMID:33406399 "MP31, a micropeptide encoded by the upstream open reading frame (uORF) of phosphatase and tensin homolog (PTEN) acting as a ... circuit breaker ... that limits lactate-pyruvate conversion in mitochondria by competing with mitochondrial lactate dehydrogenase (mLDH) for nicotinamide adenine dinucleotide (NAD+)"]
+  - Mouse homolog KO: [source: PMID:33406399 "Knocking out the MP31 homolog in mice enhanced global lactate metabolism, manifesting as accelerated oxidative phosphorylation (OXPHOS) and increased lactate consumption and production"]
   - Tumour suppressor in astrocyte cKO; recombinant peptide crosses BBB.
   - Erratum PMID:33535099 (not cached; erratum only).
 - PMID:37280112 (Huang et al. 2023 Neuro Oncol; full text in PMC). Second paper.
-  - [PMID:37280112 "MP31, a phosphatase and tensin homolog (PTEN) uORF-translated and mitochondria-localized micropeptide"]
-  - recalls first paper: [PMID:37280112 "We reported that MP31 restricted lactate oxidation in GBM cells by interacting with mitochondrial LDHB."]
+  - [source: PMID:37280112 "MP31, a phosphatase and tensin homolog (PTEN) uORF-translated and mitochondria-localized micropeptide"]
+  - recalls first paper: [source: PMID:37280112 "We reported that MP31 restricted lactate oxidation in GBM cells by interacting with mitochondrial LDHB."]
   - New: MP31 competes with V-ATPase A1 for LDHB binding -> lysosomal alkalinization, block of
     mitophagosome-lysosome fusion, MMP loss, ROS. These are downstream/indirect cellular
     phenotypes of overexpression in GBM cells and KO in normal human astrocytes; no direct
@@ -46,3 +46,16 @@
 - No NEW terms: mitophagy/lysosome phenotypes are indirect.
 - Evidence caveat: single laboratory; no independent replication; human peptide detected in brain;
   low/absent in GBM.
+
+## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
+
+Rows: GO:0005739 IDA (PMID:33406399) and IEA (GO_REF:0000044, SL-0173), both located_in, both ACCEPT.
+
+Checks:
+- Evidence is about the uORF peptide itself (own UniProt entry C0HLV8; projects/MICROPROTEINS.md), not PTEN or
+  PTEN-L: [source: file:human/MLDHR/MLDHR-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion {ECO:0000269|PubMed:33406399}."]
+- PMID:33406399 abstract-only; PMID:37280112 (full text) uses MitoTracker staining, no sub-mitochondrial assay.
+- No UniProt transit peptide or TM feature. The 31-aa sequence (MWRDSLCAAAGYALGAGTRLRSVLSSRKLQP) is Arg-rich and
+  acid-free, so a presequence is conceivable, but that is one uncorroborated line.
+
+Outcome: both rows stay ACCEPT (rule 2; site of the core activity), reasons record the check. Stays at root.

@@ -10,10 +10,10 @@ Functions as a homodimer. Ubiquitinates chaperone-bound misfolded/damaged client
 (with E2s e.g. UBE2D, UBE2N/UBE2V1) and targets them for proteasomal degradation
 ("triage" factor). Also modulates the HSP70/HSP90 chaperone cycle.
 
-- [file:human/STUB1/STUB1-uniprot.txt "FUNCTION: E3 ubiquitin-protein ligase which targets misfolded chaperone substrates towards proteasomal degradation"]
-- [file:human/STUB1/STUB1-uniprot.txt "Modulates the activity of several chaperone complexes, including Hsp70, Hsc70 and Hsp90"]
-- [file:human/STUB1/STUB1-uniprot.txt "The TPR domain is essential for ubiquitination mediated by"]
-- [file:human/STUB1/STUB1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus. Mitochondrion."]
+- [source: file:human/STUB1/STUB1-uniprot.txt "FUNCTION: E3 ubiquitin-protein ligase which targets misfolded chaperone substrates towards proteasomal degradation"]
+- [source: file:human/STUB1/STUB1-uniprot.txt "Modulates the activity of several chaperone complexes, including Hsp70, Hsc70 and Hsp90"]
+- [source: file:human/STUB1/STUB1-uniprot.txt "The TPR domain is essential for ubiquitination mediated by"]
+- [source: file:human/STUB1/STUB1-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm. Nucleus. Mitochondrion."]
 
 ## Disease
 - SCAR16 [MIM:615768] autosomal-recessive spinocerebellar ataxia (ataxia + hypogonadism),
@@ -42,3 +42,11 @@ Functions as a homodimer. Ubiquitinates chaperone-bound misfolded/damaged client
   term); those with HSP70/HSC70/HSP90 partners MODIFY to Hsp70/Hsp90/heat-shock protein
   binding. HSP-partner PMIDs identified from goa WITH column (P11142=HSPA8, P07900=HSP90AA1,
   P08238=HSP90AB1, P0DMV8/9=HSPA1A/B).
+
+## 2026-11-03 ORGANELLES batch 4 (mitochondrion rows)
+
+- Rows: GO:0005739 IEA (GO_REF:0000120, SL-0173 + rat A6HD62) and ISS (GO_REF:0000024, WITH rat A6HD62; GOA lists the ISS row twice with different dates, one review entry). All located_in, all KEEP_AS_NON_CORE (unchanged; reasons extended).
+- Human UniProt: [source: file:human/STUB1/STUB1-uniprot.txt "Mitochondrion {ECO:0000250|UniProtKB:A6HD62}"]; stress-induced relocation note.
+- Rat source: A6HD62 has one IDA, PMID:29934347 (QuickGO), plus its own SL-0173 IEA. Neurons, TOM20 co-staining [source: PMID:29934347 "We observed increased overlap of CHIP with TOM20-positive mitochondria as early as 3 h after acute stress"]; [source: PMID:29934347 "CHIP does not contain a canonical mitochondrial targeting sequence"].
+- WITH/FROM is a true orthologue, so no source defect.
+- Outcome: root only; stress-induced pool of a cytosolic E3 ligase acting in mitophagy; co-staining only, no fractionation or protease protection, so no sub-compartment.

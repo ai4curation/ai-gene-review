@@ -4,7 +4,7 @@ UniProt: Q8RX66 | Locus: AT5G28290 | 568 AA
 
 ## Gene Family Context
 
-NEK3 is one of seven NIMA-related kinase (NEK) family members in Arabidopsis thaliana. The family was systematically characterized by Vigneault et al. 2007 [PMID:17886359 "We retrieved seven members in Arabidopsis thaliana, nine in Populus trichocarpa and six in Oryza sativa"]. The plant NEK family originated from a single NEK6-like ancestral gene through segmental duplication events [PMID:26354760, DOI:10.1007/s10265-015-0751-6 "plant NEK genes are diverged from a single NEK6-like gene"].
+NEK3 is one of seven NIMA-related kinase (NEK) family members in Arabidopsis thaliana. The family was systematically characterized by Vigneault et al. 2007 [source: PMID:17886359 "We retrieved seven members in Arabidopsis thaliana, nine in Populus trichocarpa and six in Oryza sativa"]. The plant NEK family originated from a single NEK6-like ancestral gene through segmental duplication events [source: PMID:26354760 "plant NEK genes are diverged from a single NEK6-like gene"] (DOI:10.1007/s10265-015-0751-6).
 
 ## Key Literature Findings
 

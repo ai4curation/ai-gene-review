@@ -1,0 +1,9 @@
+# TRMT5 and guanosine-37 methylation
+
+Brulé and colleagues expressed human TRMT5 and tested tRNA transcripts. G37 was methylated at N1 using SAM. The preceding nucleotide could vary, and the enzyme also accepted I37 in vitro. The latter result leaves open whether any native human I37 substrate is modified by TRMT5. [PMID:15248782](https://pubmed.ncbi.nlm.nih.gov/15248782/)
+
+In two unrelated patients, mitochondrial tRNA G37 was hypomodified. Knockdown reproduced the defect and re-expression rescued it. Endogenous TRMT5 in HeLa cells co-fractionated with mtSSB1 and was protected from protease. An intact outer membrane alone can protect proteins in either internal compartment. Access to the mitochondrial tRNA substrate supports matrix activity. In yeast, Trm5 purified with a mitochondrial initiator tRNA substrate produced m1G, and the mitochondrial form was protease-protected. [PMID:26189817](https://pubmed.ncbi.nlm.nih.gov/26189817/) · [PMID:17652090](https://pubmed.ncbi.nlm.nih.gov/17652090/)
+
+Nuclear protein staining is compatible with an additional tRNA maturation role. Yeast nuclear Trm5 modifies spliced tRNA(Phe) after retrograde import. Which tRNAs the human nucleoplasmic or nucleolar pools modify has not been established by the cited human experiments. [Human Protein Atlas](https://www.proteinatlas.org/ENSG00000126814-TRMT5/subcellular) · [PMID:21670254](https://pubmed.ncbi.nlm.nih.gov/21670254/)
+
+In human TRMT5-knockout cells, rescue with enzyme lacking the mitochondrial targeting sequence increased G37 methylation on cytosolic tRNAs. This identifies a functional extramitochondrial pool. The TRMT5-dependent m1G37 step on tRNA(Phe) initiates the conserved pathway to wybutosine. The human experiments distinguish RNA substrates by origin but leave the nuclear or cytosolic site of that reaction open. [PMID:40749163](https://pubmed.ncbi.nlm.nih.gov/40749163/) · [PMID:21670254](https://pubmed.ncbi.nlm.nih.gov/21670254/)

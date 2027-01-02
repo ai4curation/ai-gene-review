@@ -63,19 +63,14 @@ PANTHER PTHR31392:SF1 members in S. cerevisiae + C. albicans
 
 Family biology (established for the *characterized* members, NOT MNT4):
 - The *S. cerevisiae* genome has five type II membrane proteins similar to the
-  alpha-1,3-mannosyltransferase Mnn1p [PMID:10521541 abstract: *"The genome of Saccharomyces cerevisiae
-  contains five genes that encode type II transmembrane proteins with significant amino acid similarity
-  to the alpha-1,3-mannosyltransferase Mnn1p."*].
+  alpha-1,3-mannosyltransferase Mnn1p [source: PMID:10521541 "The genome of Saccharomyces cerevisiae contains five genes that encode type II transmembrane proteins with significant amino acid similarity to the alpha-1,3-mannosyltransferase Mnn1p."] (abstract: *).
 - **MNN1** adds terminal alpha-1,3-mannose to N- and O-linked glycans in the Golgi.
 - **MNT2 and MNT3** (with MNN1) add the 4th and 5th alpha-1,3-linked mannoses of O-linked glycans
-  [PMID:10521541 abstract: *"the MNT2 (YGL257c) and MNT3 (YIL014w) genes in combination with MNN1 have
-  overlapping roles in the addition of the fourth and fifth alpha-1,3-linked mannose residues to form
-  Man4 and Man5 oligosaccharides"*].
+  [source: PMID:10521541 "the MNT2 (YGL257c) and MNT3 (YIL014w) genes in combination with MNN1 have overlapping roles in the addition of the fourth and fifth alpha-1,3-linked mannose residues to form Man4 and Man5 oligosaccharides"] (abstract: *).
 
 ## MNT4-specific evidence (all of it)
 
-1. **Not required for O-glycan synthesis.** [PMID:10521541 abstract: *"whereas MNT4 (YNR059w) does not
-   appear to be required for O-glycan synthesis."*] This is the *only* functional experimental datum
+1. **Not required for O-glycan synthesis.** [source: PMID:10521541 "whereas MNT4 (YNR059w) does not appear to be required for O-glycan synthesis."] (abstract: *) This is the *only* functional experimental datum
    for MNT4, and it is a **negative** result for the O-glycosylation role.
 2. **No enzyme assay / no acceptor substrate reported.** UniProt lists the name as *"Probable
    alpha-1,3-mannosyltransferase MNT4"* and EC **2.4.1.-** (incomplete), PE **3 (inferred from
@@ -206,3 +201,20 @@ established, and the `GO:0006493 protein O-linked glycosylation` IBA remains
 over-annotated because the transfer is sound for MNN1/MNT2/MNT3 but unsafe for
 MNT4. Searched current MNT4/Mnt4/YNR059W literature and found no newer direct
 yeast MNT4 paper that changes this boundary.
+
+## ND literature-search citations (2026-11-06)
+
+- `existing_annotations[10]` GO:0005575 cellular_component (ND) may be stale. These notes record that high-throughput fluorescent-tag localization screens (as summarized on SGD) placed MNT4 fusions in the ER and vacuole; a genome-wide localization study on this gene product in this species identifies a location even if it conflicts with the Golgi family inference. The specific screen papers were not identified here; the row action is unchanged pending curator review.
+
+### Resolution (2026-12-13)
+
+The screen behind the SGD sentence is Weill et al. 2018 [PMID:29988094]. Its Supplementary
+table 1 (Europe PMC supplementary files for PMC6076999), row for YNR059W: tagging type SWAT-SP
+(GFP behind an added Kar2 signal peptide), NOP1pr-GFP `ER`, TEF2pr-mCherry `cell periphery,vacuole`,
+NATIVEpr-GFP `below threshold`, known C' localization `below threshold`. Huh et al. 2003
+[PMID:14562095], yeastgfp dataset, row for YNR059W: `tagged / not visualized / not TAP visualized`.
+SGD has no CC annotation from either paper.
+Deciding sentence: MNT4 was not visualized in Huh 2003 and was below threshold from its native
+promoter in Weill 2018; the ER and vacuole calls come only from overexpressed fusions carrying an
+imposed Kar2 signal peptide, and the two fluorophores disagree. The CC ND stays ACCEPT (not stale),
+nd_case TRUE_GAP.

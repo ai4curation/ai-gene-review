@@ -10,48 +10,32 @@
 
 ## Core biology
 
-- Discovery: mik1 cloned as a wee1-related 66 kDa kinase [PMID:1706223 "We show here that a related 66 kd
-  kinase, called mik1, acts redundantly with wee1 in the negative regulation of cdc2 in S. pombe."].
-  Null is silent; double mutant is lethal [PMID:1706223 "A null allele of mik1 has no discernible phenotype,
-  but a mik1 wee1 double mutant is hypermitotically lethal"] and Cdc2 loses Tyr phosphate in the absence of
-  both kinases [PMID:1706223 "In the absence of mik1 and wee1 activity, cdc2 rapidly loses phosphate on
-  tyrosine"]. PomBase phenotype from the same paper: mik1 overexpression gives viable elongated cells
+- Discovery: mik1 cloned as a wee1-related 66 kDa kinase [source: PMID:1706223 "We show here that a related 66 kd kinase, called mik1, acts redundantly with wee1 in the negative regulation of cdc2 in S. pombe."].
+  Null is silent; double mutant is lethal [source: PMID:1706223 "A null allele of mik1 has no discernible phenotype, but a mik1 wee1 double mutant is hypermitotically lethal"] and Cdc2 loses Tyr phosphate in the absence of
+  both kinases [source: PMID:1706223 "In the absence of mik1 and wee1 activity, cdc2 rapidly loses phosphate on tyrosine"]. PomBase phenotype from the same paper: mik1 overexpression gives viable elongated cells
   (FYPO:0001492), i.e. Mik1 dosage delays mitotic entry.
 - Direct activity: Mik1 immunoprecipitates from insect cells and S. pombe phosphorylate Cdc2 Tyr15; the
   K320R kinase-dead mutant does not; activity co-elutes with monomeric ~68 kDa Mik1 after gel filtration
-  [PMID:7982971 "Immunoprecipitates of Mik1 from both sources catalyzed the phosphorylation of p34cdc2 on
-  tyrosine 15 whereas immunoprecipitates of a kinase-deficient mutant of Mik1 were negative in this assay."
-  "The tyrosine 15 kinase activity co-eluted with the 68 kDa form of Mik1."]. This is the only characterised
+  [source: PMID:7982971 "Immunoprecipitates of Mik1 from both sources catalyzed the phosphorylation of p34cdc2 on tyrosine 15 whereas immunoprecipitates of a kinase-deficient mutant of Mik1 were negative in this assay."] [source: PMID:7982971 "The tyrosine 15 kinase activity co-eluted with the 68 kDa form of Mik1."]. This is the only characterised
   substrate residue; no physiological Ser/Thr substrate is known (UniProt's "acts both on serines and on
   tyrosines" is a family-level statement).
 - Cell-cycle regulation: mik1 is an MBF target with an MCB in its promoter (PomBase: "promoter contains MCB",
-  PMID:14648198; transcription activated by Cdc10/MBF, PMID:18662996 [PMID:18662996 "mik1 , encoding a
-  mitosis-inhibiting kinase"]). Mik1 protein and mRNA peak around S phase and the protein is short-lived
-  and ubiquitinated [PMID:10637286 "Mik1 protein and mRNA oscillate during the unperturbed cell cycle, with
-  peak amounts detected around S phase." "Ubiquitinated Mik1 accumulates in a proteasome mutant, which
-  indicates that Mik1 normally has a short half-life."]. Mik1 phosphorylates Cdc2 Y15 as cells pass through
-  S phase [PMID:26131711 "In S.pombe, Y15 is also modified by Mik1 kinase when cells progress through S phase"].
+  PMID:14648198; transcription activated by Cdc10/MBF, PMID:18662996 [source: PMID:18662996 "mik1 , encoding a mitosis-inhibiting kinase"]). Mik1 protein and mRNA peak around S phase and the protein is short-lived
+  and ubiquitinated [source: PMID:10637286 "Mik1 protein and mRNA oscillate during the unperturbed cell cycle, with peak amounts detected around S phase."] [source: PMID:10637286 "Ubiquitinated Mik1 accumulates in a proteasome mutant, which indicates that Mik1 normally has a short half-life."]. Mik1 phosphorylates Cdc2 Y15 as cells pass through
+  S phase [source: PMID:26131711 "In S.pombe, Y15 is also modified by Mik1 kinase when cells progress through S phase"].
 - Replication checkpoint: PomBase records (PMID:9572736, Boddy et al. 1998) that Mik1 protein level is
   increased in HU and that this increase is lost in cds1 and rad3 disruptants (gene-expression annotations
   "affected by mutation in" cds1/rad3). The deep-research summary agrees: replication arrest increases mik1
   mRNA and stabilises the protein in a Cds1-dependent manner. mik1 deletion combined with loss of
-  Cdc25/14-3-3 binding almost completely bypasses the replication checkpoint [PMID:10523629 "Here we show
-  that a more complete disruption of Cdc25/14-3-3 interactions coupled with mik1 + deletion results in an
-  almost complete bypass of the DNA replication checkpoint."] — Mik1 and Cdc25 inhibition are parallel arms.
-- DNA damage checkpoint: G2 arrest depends on Cdc2 Tyr phosphorylation by Wee1 and Mik1 [PMID:9042863 "the G2
-  DNA damage checkpoint arrest in S. pombe depends on the inhibitory tyrosine phosphorylation of Cdc2 carried
-  out by the Wee1 and Mik1 kinases"]. Mik1 is positively regulated by the checkpoint [PMID:10637286 "Mik1 is
-  required for checkpoint response in strains that lack Cdc25." "Long-term DNA damage checkpoint arrest fails
-  in Deltamik1 cells." "DNA damage increases Mik1 abundance in a Chk1-dependent manner."]. PomBase phenotypes
+  Cdc25/14-3-3 binding almost completely bypasses the replication checkpoint [source: PMID:10523629 "Here we show that a more complete disruption of Cdc25/14-3-3 interactions coupled with mik1 + deletion results in an almost complete bypass of the DNA replication checkpoint."] — Mik1 and Cdc25 inhibition are parallel arms.
+- DNA damage checkpoint: G2 arrest depends on Cdc2 Tyr phosphorylation by Wee1 and Mik1 [source: PMID:9042863 "the G2 DNA damage checkpoint arrest in S. pombe depends on the inhibitory tyrosine phosphorylation of Cdc2 carried out by the Wee1 and Mik1 kinases"]. Mik1 is positively regulated by the checkpoint [source: PMID:10637286 "Mik1 is required for checkpoint response in strains that lack Cdc25."] [source: PMID:10637286 "Long-term DNA damage checkpoint arrest fails in Deltamik1 cells."] [source: PMID:10637286 "DNA damage increases Mik1 abundance in a Chk1-dependent manner."]. PomBase phenotypes
   from PMID:9042863: mik1Δ wee1-50 shows premature mitosis and a decreased duration of the IR-induced G2
   checkpoint.
 - Meiosis: the Cds1-dependent meiotic replication checkpoint maintains Cdc2 Tyr15 phosphorylation
-  [PMID:10521402 "When DNA replication is blocked, the checkpoint maintains Cdc2 tyrosine 15 phosphorylation
-  keeping Cdc2 protein kinase activity low and preventing onset of meiosis I."], assayed with a pat1 mik1Δ
+  [source: PMID:10521402 "When DNA replication is blocked, the checkpoint maintains Cdc2 tyrosine 15 phosphorylation keeping Cdc2 protein kinase activity low and preventing onset of meiosis I."], assayed with a pat1 mik1Δ
   wee1-ts strain lacking both Tyr15 kinases. Kakui et al. 2015 (full text cached): mik1Δ wee1-50 at 32 °C
   enters nuclear division shortly after horsetail movement stops, shortens horsetail duration to 15-25 min
-  even in HU, and overrides the checkpoint [PMID:25492408 "These results indicate that inactivation of
-  Mik1/Wee1 overcomes the DNA replication checkpoint."]; csn1Δ mik1Δ wee1-50 is inviable.
+  even in HU, and overrides the checkpoint [source: PMID:25492408 "These results indicate that inactivation of Mik1/Wee1 overcomes the DNA replication checkpoint."]; csn1Δ mik1Δ wee1-50 is inviable.
 - Stability: Mik1 associates via its kinase domain with the Hsp90/Wos2/Cyp40 complex and is degraded when
   Hsp90 is impaired (deep research, Goes & Martin 2001, PMID:11298745 per PomBase physical-interaction
   records with swo1 and wos2). Not cached locally; not used for annotation decisions.

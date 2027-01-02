@@ -24,15 +24,15 @@ full texts, independently of what the papers call the proteins:
   signal 1..21.
 
 Koblansky et al. cloned the receptor they call TLR12 as
-[PMID:23246311 "Analysis of the putative open reading frame of TLR12 (Gen-Bank accession number NP_991388.1)"]
+[source: PMID:23246311 "Analysis of the putative open reading frame of TLR12 (Gen-Bank accession number NP_991388.1)"]
 — i.e. the entry MGI calls **Tlr11** — and note its construct "included the
 signal sequence found in the first 30 amino acids", matching Q6R5P0's 1..30
 signal. Raetz et al. give both cloning primers:
-[PMID:24078692 "AAGTCGACGCCACCATGGGCCGCTACTGGCT"] for their "TLR11" (reading frame
+[source: PMID:24078692 "AAGTCGACGCCACCATGGGCCGCTACTGGCT"] for their "TLR11" (reading frame
 ATG GGC CGC TAC TGG CT = M-G-R-Y-W, the Q6QNU9 N-terminus) and
-[PMID:24078692 "AAGTCGACGCCACCATGCCCCGCATGGAGCG"] for their "TLR12"
+[source: PMID:24078692 "AAGTCGACGCCACCATGCCCCGCATGGAGCG"] for their "TLR12"
 (ATG CCC CGC ATG GAG CG = M-P-R-M-E, the Q6R5P0 N-terminus). Pifer et al. cloned
-their "Tlr11" with [PMID:21097503 "GCTAGCATGGGCCGCTACTGGCTGCTGCCCG"], again the
+their "Tlr11" with [source: PMID:21097503 "GCTAGCATGGGCCGCTACTGGCTGCTGCCCG"], again the
 Q6QNU9 N-terminus.
 
 **Conclusion:** literature "TLR12" (Koblansky 2013, Raetz 2013) = Q6R5P0 = MGI
@@ -44,22 +44,22 @@ PHENOTYPE, not under Q6R5P0.
 ## What is established for the protein encoded by Q6R5P0
 
 - It is an intracellular (endosomal/endolysosomal) TLR, not a surface receptor:
-  [PMID:23246311 "suggesting that TLR12 also is guided to the endolysosomal system by Unc-93B1"];
-  [PMID:23290966 "both TLR11 and TLR12 are endosomal TLRs and act as heterodimers in the recognition of Toxoplasma molecules"].
+  [source: PMID:23246311 "suggesting that TLR12 also is guided to the endolysosomal system by Unc-93B1"];
+  [source: PMID:23290966 "both TLR11 and TLR12 are endosomal TLRs and act as heterodimers in the recognition of Toxoplasma molecules"].
 - It binds the *Toxoplasma gondii* profilin PAMP directly and forms homodimers and
   heterodimers with its paralogue:
-  [PMID:24078692 "we observed strong interactions between TLR11 and TLR12, suggesting that these receptors can form a heterodimeric complex"].
+  [source: PMID:24078692 "we observed strong interactions between TLR11 and TLR12, suggesting that these receptors can form a heterodimeric complex"].
   Raetz reports that both receptors interacted with profilin in a pH-dependent
   manner, but that of the pair
-  [PMID:24078692 "only TLR11 is capable of recruiting MyD88 to the receptor complex"]
+  [source: PMID:24078692 "only TLR11 is capable of recruiting MyD88 to the receptor complex"]
   — i.e. the MyD88-recruiting partner is Q6QNU9, and Q6R5P0 contributes
   recognition/dimerisation rather than adaptor recruitment.
 - Loss of it impairs host resistance to *T. gondii*: that is the substance of
-  [PMID:23246311 "TLR11 and TLR12 act as obligate heterodimers to activate NF-κB and produce IL-12 in response to TgPRF"]
+  [source: PMID:23246311 "TLR11 and TLR12 act as obligate heterodimers to activate NF-κB and produce IL-12 in response to TgPRF"]
   whose title states recognition of profilin by "TLR12" is critical for host
   resistance to *Toxoplasma gondii*.
 - The receptor is rodent-restricted:
-  [PMID:23246311 "TLR12 sequences are present in the genomes of rodents, horses, and lemurs, but could not be detected in humans"].
+  [source: PMID:23246311 "TLR12 sequences are present in the genomes of rodents, horses, and lemurs, but could not be detected in humans"].
 
 ## Annotation decisions (summary)
 
@@ -111,16 +111,16 @@ Additions taken up, each verified in a primary paper:
 - **The pair is not rodent-restricted.** The report's phylogenetic section (citing a
   2024 equid comparative-genomics paper) contradicted the review's "rodent-restricted"
   wording. Verified directly in the cached primary sources:
-  [PMID:23246311 "TLR12 sequences are present in the genomes of rodents, horses, and lemurs, but could not be detected in humans."]
-  and [PMID:37874499 "equine TLR11 and TLR12 are transcribed genes and confirmed their expression in equine white blood cells"].
+  [source: PMID:23246311 "TLR12 sequences are present in the genomes of rodents, horses, and lemurs, but could not be detected in humans."]
+  and [source: PMID:37874499 "equine TLR11 and TLR12 are transcribed genes and confirmed their expression in equine white blood cells"].
   `description` corrected; the human absence, which is the point that matters for the
   annotations, is unchanged.
 - **The transcriptional route is not simply NF-kappa-B.** The report's Tlr12 counterpart
   flagged an IRF8-dependent, largely NF-kappa-B-independent IL-12 pathway. Verified in
   the cached full text:
-  [PMID:24078692 "our study uncovered a MyD88 and IRF8-dependent but NF-κB independent pathway in DCs for the induction of IL-12"]
-  and [PMID:24078692 "neither NF-κB1 nor NF-κB2 were required for DC IL-12 production"],
-  against [PMID:23246311 "TLR11 and TLR12 act as obligate heterodimers to activate NF-κB and produce IL-12 in response to TgPRF"].
+  [source: PMID:24078692 "our study uncovered a MyD88 and IRF8-dependent but NF-κB independent pathway in DCs for the induction of IL-12"]
+  and [source: PMID:24078692 "neither NF-κB1 nor NF-κB2 were required for DC IL-12 production"],
+  against [source: PMID:23246311 "TLR11 and TLR12 act as obligate heterodimers to activate NF-κB and produce IL-12 in response to TgPRF"].
   The `description`, the GO:0002224 summary and the core-function description no longer
   assert NF-kappa-B activation as the route; a suggested question records the cell-type
   dependence. No GO annotation changed, since no NF-kappa-B regulation term was
@@ -137,3 +137,13 @@ were confined to `description`, two narrative fields and one new suggested quest
 Falcon file is deliberately **not** cited as `supported_by` on any annotation, because its
 gene-name mapping is inverted and a reader following the citation would be misled; the
 validator warning about unused deep research is accepted for that reason.
+
+## 2026-10-12 Ortholog/family audit (no change)
+
+GOA refreshed via `just fetch-gene mouse Tlr11`: unmodified, all 8 GOA rows already covered; the 9th review row (GO:0042832 defense response to protozoan) is a proposed NEW annotation not in GOA, as expected. Status already COMPLETE.
+
+Ortholog consistency: human TLR11 is a pseudogene and TLR12/TLR13 are absent from the human genome, so there are no human ortholog reviews to reconcile; `grep -ril 'Toll-like receptor 1[123]' genes --include=*-ai-review.yaml` returns only the three mouse reviews. The receptor-pair biology is therefore reviewed on its own evidence.
+
+Family consistency (vs Tlr12, Tlr13 and human endosomal TLRs TLR3/TLR7/TLR8/TLR9): consistent. GO:0002224 IBA ACCEPT, GO:0038023 IBA -> MODIFY to GO:0038187 pattern recognition receptor activity, and GO:0038187 as the core molecular_function all match the family convention (human TLR8 performs the same GO:0038023->GO:0038187 MODIFY; every family core MF is GO:0038187). The plasma-membrane IBA is handled by MODIFY to GO:0005768 endosome here, where the human endosomal TLRs instead KEEP_AS_NON_CORE/MARK_AS_OVER_ANNOTATED because they carry separate experimental endosome-membrane rows; the mouse entry has no such separate row, so MODIFY is the correct route and this is a justified difference, not an inconsistency.
+
+Heterodimer: Tlr11-Tlr12 heterodimer treatment is consistent with Tlr12 [source: PMID:23246311 "TLR11 and TLR12 act as obligate heterodimers to activate NF-κB and produce IL-12 in response to TgPRF"]. Both reviews describe the obligate heterodimer in prose and core_functions, assert no complex cellular-component term, and record that the paralogue supplies MyD88 recruitment. The nomenclature inversion (literature TLR12 = this entry Q6R5P0) is handled identically in both files, with the flagellin/UPEC rows left UNDECIDED here and proposed NEW on Tlr12 per the sequence evidence [PMID:24078692, MGI allele note on MGI:3045751]. No defects; outcome no_change.

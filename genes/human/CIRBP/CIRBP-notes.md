@@ -19,7 +19,7 @@ RNA-binding protein. Chromosome 19.
    localizes to nucleoplasm, and overexpression impairs cell growth by prolonging G1 phase;
    antisense knockdown alleviates cold-induced growth impairment. "CIRP plays an essential
    role in cold-induced growth suppression of mouse fibroblasts."
-   [PMID:9151692 "CIRP plays an essential role in cold-induced growth suppression of mouse fibroblasts"]
+   [source: PMID:9151692 "CIRP plays an essential role in cold-induced growth suppression of mouse fibroblasts"]
    Human CIRP cloned/characterized in [PMID:9434172] and as UV-inducible A18 in [PMID:9334257].
 
 2. **mRNA 3'-UTR binding and stabilization of stress-responsive transcripts (RPA2, TXN).**
@@ -27,15 +27,15 @@ RNA-binding protein. Chromosome 19.
    3'-UTR of RPA2 and thioredoxin (TXN) transcripts; overexpression increases mRNA stability
    and enhances translation dose-dependently; knockdown sensitizes cells to UV. Protective role
    in genotoxic stress.
-   [PMID:11574538 "Overexpression of A18 hnRNP increases the mRNAs stability and consequently enhances translation in a dose-dependent manner"]
+   [source: PMID:11574538 "Overexpression of A18 hnRNP increases the mRNAs stability and consequently enhances translation in a dose-dependent manner"]
 
 3. **Post-transcriptional/translational regulation of thioredoxin (TXN); interaction with
    eIF4G1; ribosome association; GSK3B phosphorylation.** RRM and RGG bind TXN 3'-UTR
    independently, both required for maximal binding; CIRP co-localizes with TXN transcripts on
    ribosomal fractions; increases TXN translation; interacts with eIF4G; GSK3β phosphorylation
    increases RNA-binding activity in response to UV.
-   [PMID:16513844 "hnRNP A18 increases TRX translation and interacts with the eukaryotic Initiation Factor 4G (eIF4G)"]
-   [PMID:16513844 "hnRNP A18 phosphorylation by the hypoxia inducible GSK3beta increases hnRNP A18 RNA binding activity"]
+   [source: PMID:16513844 "hnRNP A18 increases TRX translation and interacts with the eukaryotic Initiation Factor 4G (eIF4G)"]
+   [source: PMID:16513844 "hnRNP A18 phosphorylation by the hypoxia inducible GSK3beta increases hnRNP A18 RNA binding activity"]
 
 4. **General mRNA-binding protein (RBP).** Identified in unbiased mRNA-interactome capture atlases
    (HeLa; HEK293) by UV-crosslinking + oligo(dT) capture.
@@ -47,7 +47,7 @@ RNA-binding protein. Chromosome 19.
    upon UV, osmotic, heat, and other cytoplasmic stresses. Nuclear import mediated by Transportin-1
    (TNPO1) recognizing the RG/RGG region and Transportin-3 (TNPO3) recognizing an RSY-rich region;
    importin binding also prevents aberrant phase separation / SG recruitment.
-   [PMID:32234784 "both TNPO1 and Transportin-3 (TNPO3) recognize two nonclassical NLSs within the cold-inducible RNA-binding protein (CIRBP)"]
+   [source: PMID:32234784 "both TNPO1 and Transportin-3 (TNPO3) recognize two nonclassical NLSs within the cold-inducible RNA-binding protein (CIRBP)"]
    RGG arginine methylation is a prerequisite for SG recruitment (By similarity, UniProt PTM).
 
 6. **Induction by hypoxia (HIF-1-independent).** [PMID:15075239]
@@ -113,3 +113,32 @@ for a specific MF.
   MODIFY at most.
 - Extracellular CIRP (eCIRP) as a DAMP/inflammatory mediator (sepsis, shock) is a major part of the
   CIRBP literature but is NOT in current GOA; consider for proposed new terms / suggested experiments.
+
+## Tree placement of the two splicing IBA rows (2026-11)
+
+From `CIRBP-phylo.yaml` (`just phylo human CIRBP`, PANTHER 19.0, family PTHR48034) and the
+release tree:
+
+- Both IBA rows (`GO:0000398`, `GO:0005681`) descend from PTN000391532, a speciation node at
+  Eukaryota one step below the family root, covering 373 of the family's 405 leaves.
+- The tree does **not** put CIRBP outside the evidence for that node. All seeds lie in the same
+  branch below it as CIRBP (PTN000391533, Unikonts), and CIRBP is inside the clade the seeds span
+  (common ancestor PTN002690243, Bilateria, 213 leaves, for `GO:0000398`; the duplication
+  PTN004472736, 166 leaves, for `GO:0005681`).
+- What separates CIRBP from each seed is duplication: rat Rbmx (RGD:1565256, Q4V898), rat Rbmxrtl
+  (RGD:1306751, P84586) and human RBMX (P38159) join CIRBP at the duplication PTN009224850; TRA2A
+  (Q13595) and TRA2B (P62995) at the earlier duplication PTN004472736; fly tra2 (FBgn0003742) at
+  the Bilateria speciation, with four duplications and a horizontal-transfer node between.
+- CIRBP and RBM3 join at the duplication PTN008729730 and share the clade PTN008483167
+  (Euteleostomi, 45 leaves), one of the two branches below PTN009224850. No seed lies in it.
+
+So the over-annotation verdict rests on functional divergence after duplication and on the
+absence of experimental splicing evidence for CIRBP, not on CIRBP lying outside the seed clade.
+
+*Corrections.* 2026-11-10: the review used to call PTN008729690 CIRBP's own subfamily node and the
+two RGD seeds rat Tra2; PTN008729690 is the family root, and the RGD seeds are rat Rbmx and
+Rbmxrtl. 2026-11-16: the reasons said the seeds "all sit in one branch below" the node and that
+"CIRBP's own branch holds none of them", using "branch" for two nodes 14 steps apart, and quoted
+the extract around its sentence "CIRBP is inside that clade". They now state both facts and quote
+that sentence. The seed fly tra2 was described as an ortholog across later duplications; a
+horizontal-transfer node also lies between it and CIRBP, and the extract now says so.

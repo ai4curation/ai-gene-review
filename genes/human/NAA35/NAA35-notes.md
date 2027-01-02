@@ -6,10 +6,10 @@
 
 ## Function
 - Auxiliary component of NatC; NatC acetylates N-terminal Met before bulky/hydrophobic residues.
-  [UniProt FUNCTION "Auxillary component of the N-terminal acetyltransferase C (NatC) complex which catalyzes acetylation of N-terminal methionine residues"]
+  [source: file:human/NAA35/NAA35-uniprot.txt "Auxillary component of the N-terminal acetyltransferase C (NatC) complex which catalyzes acetylation of N-terminal methionine residues"] (UniProt FUNCTION)
 - NatC N-terminal acetylation protects substrates from N-end-rule ubiquitination/degradation. [PMID:37891180]
 - Knockdown of NatC subunits -> p53-dependent apoptosis. [PMID:19398576]
-- EGAP (mouse ortholog) implicated in smooth-muscle-cell proliferation / embryonic vascular development. [PMID:16484612 title "Embryonic growth-associated protein is one subunit of a novel N-terminal acetyltransferase complex essential for embryonic vascular development"] -> origin of GO:0048659 (ISS/IEA from mouse).
+- EGAP (mouse ortholog) implicated in smooth-muscle-cell proliferation / embryonic vascular development. "Embryonic growth-associated protein is one subunit of a novel N-terminal acetyltransferase complex essential for embryonic vascular development" (PMID:16484612) (title) -> origin of GO:0048659 (ISS/IEA from mouse).
 
 ## Complex / structure
 - Component of NatC (NAA35 + NAA38 + NAA30). [UniProt SUBUNIT]

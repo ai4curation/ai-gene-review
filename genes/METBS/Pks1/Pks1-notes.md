@@ -3,8 +3,8 @@
 ## Key Findings from Literature
 
 ### Primary Function
-- Polyketide synthase producing anthraquinone-derived conidial pigments [PMID:29958281 "PKS1 is involved in synthesis of an anthraquinone derivative"]
-- Essential for UV protection and temperature stress resistance [PMID:29958281 "play[ing] an important role in fungal tolerance to UV radiation and extreme temperatures"]
+- Polyketide synthase producing anthraquinone-derived conidial pigments [source: PMID:29958281 "PKS1 is involved in synthesis of an anthraquinone derivative"]
+- Essential for UV protection and temperature stress resistance [source: PMID:29958281 "anthraquinone derivative, and contributes to conidial pigmentation, which plays an important role in fungal tolerance to UV radiation and extreme temperatures."]
 - Type I non-reducing PKS with modular domain architecture
 
 ### Biosynthetic Details
@@ -13,12 +13,12 @@
 - Contains SAT, KS, MAT, PT, dual ACP, and TE domains
 
 ### Regulation
-- Highly expressed during conidiation [PMID:29958281 "PKS1 is highly expressed during conidiation"]
+- Highly expressed during conidiation [source: PMID:29958281 "PKS1 is highly expressed during conidiation"]
 - Regulated by BrlA-AbaA-WetA conidiation pathway [UniProt annotation]
 - Controlled by Hog1 and Slt2 MAPK pathways [PMID:29958281]
 
 ### Evolutionary Significance  
-- Part of duplicated gene cluster that underwent functional diversification [PMID:29958281 "Duplication of a Pks gene cluster and subsequent functional diversification facilitate environmental adaptation"]
+- Part of duplicated gene cluster that underwent functional diversification "Duplication of a Pks gene cluster and subsequent functional diversification facilitate environmental adaptation" (PMID:29958281)
 - Enhanced adaptive flexibility of Metarhizium species [PMID:29958281]
 
 ## GO Annotation Assessment
@@ -42,6 +42,7 @@
 - Response to UV radiation
 - Response to temperature stress
 - Fungal-type cell wall organization (pigment deposition)
+
 ## Re-review 2026-10-01 (GOA refresh)
 
 - New GOA rows reviewed:
@@ -67,3 +68,23 @@
 - Removed non-verbatim supporting texts (a quote attributed to Pks1-bioinformatics/
   RESULTS.md and a paraphrased PMID:29958281 finding); core_functions consolidated from
   four entries to two.
+
+## Bioinformatics Report Audit 2026-10-10
+
+- Reviewed `Pks1-bioinformatics/RESULTS.md` and left it uncited. The embedded
+  `PKS1_SEQUENCE` is 2137 aa while the cached UniProt record is 2148 aa and
+  diverges by residue 40, so the current UniProt `ACT_SITE` and `MOD_RES`
+  coordinates were indexed into the wrong sequence. The failed coordinate
+  checks are artifacts and do not impeach the UniProt `MOD_RES` 1712/1830
+  evidence supporting the accepted GO:0031177 phosphopantetheine binding
+  annotation.
+- The scripts mix an automated motif scanner with manually encoded UniProt active
+  sites, manually assigned homolog identity values, hard-coded conservation
+  prose, and hard-coded evolutionary and selection claims, so the outputs do not
+  constitute an independent reproducible phylogenetic or active-site analysis.
+- The report's GO recommendations include `GO:0009411 response to UV` and the
+  broad `GO:0043473 pigmentation`; those were rejected or replaced in the
+  2026-10-01 re-review under the participation and comparator rules.
+- Prefer the cached UniProt record and PMID:29958281 quotes already in
+  `Pks1-ai-review.yaml` for Pks1 domain architecture, product identity, pigment
+  biosynthesis, and stress-phenotype support.

@@ -11,50 +11,50 @@ chromatin, and is required for kinetochore assembly and accurate chromosome segr
 ## Key evidence
 
 - Essential CENP-A function / kinetochore / segregation; localizes to nonrepetitive inner centromere; Mis6-dependent:
-  [PMID:10864871 "the fission yeast homolog SpCENP-A is essential for establishing centromere chromatin associated with equal chromosome segregation. SpCENP-A binding to the nonrepetitious inner centromeres depended on Mis6"]
+  [source: PMID:10864871 "the fission yeast homolog SpCENP-A is essential for establishing centromere chromatin associated with equal chromosome segregation. SpCENP-A binding to the nonrepetitious inner centromeres depended on Mis6"]
   UniProt FUNCTION (from PMID:10864871): "Required for recruitment and assembly of kinetochore proteins, mitotic progression and chromosome segregation. May serve as an epigenetic mark that propagates centromere identity"
 
 - Restricted to central core (cnt/imr), not flanking repeats; domain structure:
-  [PMID:11553715 "The centromere-associated proteins, Mis6p and Cnp1p (SpCENP-A), associate exclusively with central core DNA, whereas the Swi6 protein binds the surrounding repeats."]
-  [PMID:11553715 "Cnp1 ( S. pombe CENP-A) and Mis6 proteins both bind to the central core region but not the flanking regions."]
+  [source: PMID:11553715 "The centromere-associated proteins, Mis6p and Cnp1p (SpCENP-A), associate exclusively with central core DNA, whereas the Swi6 protein binds the surrounding repeats."]
+  [source: PMID:11553715 "Cnp1 ( S. pombe CENP-A) and Mis6 proteins both bind to the central core region but not the flanking regions."]
 
 - CENP-A nucleosome / replaces H3 / structural constituent; H3:H4 ratio plasticity:
-  [PMID:17677001 "Within the central domain most histone H3 is replaced by the centromere-specific H3 variant CENP-ACnp1 to form the unusual chromatin that occupies most of the 10–12 kb comprising imr and cnt"]
-  [PMID:17677001 "CENP-A is essential for the assembly of a functional kinetochore and as such must represent a key component in establishing and/or maintaining the site of kinetochore assembly at the centromere"]
-  [PMID:17677001 "excess H3 interferes with the localization of CENP-ACnp1 at centromeres resulting in defective kinetochore function during mitosis"]
+  [source: PMID:17677001 "Within the central domain most histone H3 is replaced by the centromere-specific H3 variant CENP-ACnp1 to form the unusual chromatin that occupies most of the 10–12 kb comprising imr and cnt"]
+  [source: PMID:17677001 "CENP-A is essential for the assembly of a functional kinetochore and as such must represent a key component in establishing and/or maintaining the site of kinetochore assembly at the centromere"]
+  [source: PMID:17677001 "excess H3 interferes with the localization of CENP-ACnp1 at centromeres resulting in defective kinetochore function during mitosis"]
 
 - CENP-A nucleosome composition (two H4 per particle, H3 absent from central domain):
-  [PMID:26275423 "H3 nucleosomes are nearly absent from the central domain, which is occupied by centromere-specific H3 (cenH3 or CENP-A) nucleosomes with two H4s per particle"]
-  [PMID:26275423 "Inner kinetochore proteins CENP-A, CENP-C, CENP-T, CENP-I, and Scm3 are highly enriched throughout the central domain"]
+  [source: PMID:26275423 "H3 nucleosomes are nearly absent from the central domain, which is occupied by centromere-specific H3 (cenH3 or CENP-A) nucleosomes with two H4s per particle"]
+  [source: PMID:26275423 "Inner kinetochore proteins CENP-A, CENP-C, CENP-T, CENP-I, and Scm3 are highly enriched throughout the central domain"]
 
 - Biphasic (S and G2) deposition, essential for kinetochore formation:
-  [PMID:18077559 "CENP-A is a centromere-specific histone H3 variant that is essential for kinetochore formation."]
-  [PMID:18077559 "CENP-A is normally localized to centromeres in S phase in an Ams2-dependent manner and that the G2 pathway may salvage CENP-A assembly to promote genome stability."]
+  [source: PMID:18077559 "CENP-A is a centromere-specific histone H3 variant that is essential for kinetochore formation."]
+  [source: PMID:18077559 "CENP-A is normally localized to centromeres in S phase in an Ams2-dependent manner and that the G2 pathway may salvage CENP-A assembly to promote genome stability."]
 
 - Scm3 is the CENP-A receptor/assembly factor (IPI with scm3/sim1 = SPAPB1A10.02):
-  [PMID:19217404 "Scm3(Sp) coaffinity purifies with CENP-A(Cnp1) and associates with CENP-A(Cnp1) in vitro"]
-  [PMID:19217404 "Scm3Sp acts to receive CENP-ACnp1 at centromeres and, in cooperation with Mis16 and Mis18, mediates its incorporation into nucleosomes in place of H3."]
+  [source: PMID:19217404 "Scm3(Sp) coaffinity purifies with CENP-A(Cnp1) and associates with CENP-A(Cnp1) in vitro"]
+  [source: PMID:19217404 "Scm3Sp acts to receive CENP-ACnp1 at centromeres and, in cooperation with Mis16 and Mis18, mediates its incorporation into nucleosomes in place of H3."]
 
 - Sim3 (NASP) escort binds CENP-A NTD (IPI with sim3 = SPBC577.15c):
-  [PMID:29194511 "identified the SpCENP-A-localizing chaperone Sim3 as a SpCENP-A NTD interacting protein"]
+  [source: PMID:29194511 "identified the SpCENP-A-localizing chaperone Sim3 as a SpCENP-A NTD interacting protein"]
 
 - Mis6 dependence (IPI WITH=SPAC1687.20c = mis6):
-  [PMID:10864871 "SpCENP-A binding to the nonrepetitious inner centromeres depended on Mis6, an essential centromere connector protein"]
+  [source: PMID:10864871 "SpCENP-A binding to the nonrepetitious inner centromeres depended on Mis6, an essential centromere connector protein"]
 
 - Meiotic kinetochore - Cnp1 (Mis6-like group) remains at centromere throughout meiosis (condensed chromosome centromeric region IDA):
-  [PMID:17035632 "Mis6-like group proteins remain at the centromere throughout meiosis ... Mis6-like group proteins constitute the structural basis of the centromere"]
+  [source: PMID:17035632 "Mis6-like group proteins remain at the centromere throughout meiosis ... Mis6-like group proteins constitute the structural basis of the centromere"]
 
 - Centromere clustering at nuclear envelope; Cnp1 used as centromere marker (IDA chromatin/condensed chromosome):
-  [PMID:23166349 "the centromeres of each chromosome are clustered together and attached to the nuclear envelope near the site of the spindle pole body during interphase"]
+  [source: PMID:23166349 "the centromeres of each chromosome are clustered together and attached to the nuclear envelope near the site of the spindle pole body during interphase"]
 
 - Teb1 controls histone levels and centromeric Cnp1 incorporation (Cnp1 IDA chromatin):
-  [PMID:23314747 "we examined localization of the centromeric histone H3 variant Cnp1 and found reduced centromeric binding along with reduced centromeric silencing"]
+  [source: PMID:23314747 "we examined localization of the centromeric histone H3 variant Cnp1 and found reduced centromeric binding along with reduced centromeric silencing"]
 
 - Pcs1/Mde4 localize to central core (IPI WITH=Q9Y738; merotely prevention):
-  [PMID:17627824 "Both Pcs1 and Mde4 localize to the central core of centromeres."]
+  [source: PMID:17627824 "Both Pcs1 and Mde4 localize to the central core of centromeres."]
 
 - Mis12/Ppe1 kinetochore (IPI WITH=Q9Y738; PMID:12773390): Mis12 is independent of CENP-A pathway, but both reside in central centromere; physical interaction recorded by IntAct.
-  [PMID:12773390 "In fission yeast, spCENP-A is located to central centromere regions in a Mis6-dependent manner"]
+  [source: PMID:12773390 "In fission yeast, spCENP-A is located to central centromere regions in a Mis6-dependent manner"]
 
 ## Annotation review notes
 - Core MF: structural constituent of chromatin (GO:0030527) — ACCEPT (IBA + IEA). This is the principal MF.

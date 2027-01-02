@@ -31,25 +31,19 @@ from what is NOT known, with inline provenance.
 - The Yippee/Mis18/CULT fold is a **zinc-stabilized β-fold with a cradle-shaped
   pocket implicated in protein/nucleic-acid binding** — a binding/scaffold module,
   **not a recognized catalytic fold**. No EC number; no catalytic motif detected.
-  [PMID:11240639 "Yippee contains a putative zinc-finger-like metal binding domain"]
+  [source: PMID:11240639 "Yippee contains a putative zinc-finger-like metal binding domain"]
 
 ## What the primary literature actually establishes
 
 ### Ashrafi, Farazi & Gordon 1998 (JBC) — the founding paper (KNOWN, but indirect)
 - MOH1/YBL049W was identified as a **putative N-myristoylprotein** whose deletion
   (in NMT1 cells) mimics the starvation-sensitive phenotype of an nmt1 mutant.
-  [PMID:9748261 "Removal of any one of the following nine substrates produced a
-  loss of CFU similar to that observed in nmt1-451Dfaa4Delta cells: Arf1p, Arf2p,
-  Sip2p, Van1p, Ptc2p, YBL049W (homology to Snf7p), YJR114W, YKR007W, and
-  YMR077C"]
+  [source: PMID:9748261 "Removal of any one of the following nine substrates produced a loss of CFU similar to that observed in nmt1-451Dfaa4Delta cells: Arf1p, Arf2p, Sip2p, Van1p, Ptc2p, YBL049W (homology to Snf7p), YJR114W, YKR007W, and YMR077C"]
 - The paper's parenthetical "(homology to Snf7p)" is an **early, superseded**
   homology guess; the protein was later recognized as a Yippee-family member.
 - This links MOH1 (phenotypically) to **maintenance of proliferative potential /
   survival during stationary phase**, not to a molecular activity.
-  [PMID:9748261 "specific N-myristoylproteins contribute to stationary-phase
-  survival" — paraphrase; verbatim: "These proteins provide opportunities to
-  further define the molecular mechanisms that regulate survival during stationary
-  phase"]
+  Specific N-myristoylproteins contribute to stationary-phase survival (our paraphrase) [source: PMID:9748261 "These proteins provide opportunities to further define the molecular mechanisms that regulate survival during stationary phase"].
 - NOTE: whether Moh1 is genuinely N-myristoylated in vivo was inferred from a
   genome-wide sequence search for Nmt substrates plus deletion phenotype, not
   demonstrated biochemically here. Treat "N-myristoylprotein" as predicted.
@@ -58,16 +52,11 @@ from what is NOT known, with inline provenance.
 - Basis for UniProt's "Pro-Apoptotic protein MOH1" RecName and the Apoptosis
   keyword. moh1Δ shows **enhanced viability** under apoptogenic stress (UV, MMS,
   camptothecin, 50°C heat shock, 1.2 M KCl), and Moh1 protein is **up-regulated**
-  under stress. [PMID:28173693 "The moh1Δ mutant exhibited enhanced cell viability
-  compared with the WT-MOH1 strain when treated with lethal UV irradiation, 1.8 mM
-  MMS, 100 µ CPT, heat shock at 50°C, or 1.2 M KCl"]
+  under stress. [source: PMID:28173693 "The moh1Δ mutant exhibited enhanced cell viability compared with the WT-MOH1 strain when treated with lethal UV irradiation, 1.8 mM MMS, 100 µ CPT, heat shock at 50°C, or 1.2 M KCl"]
 - Human **YPEL5** (and other YPELs) partially complement moh1Δ; YPEL5 conferred
-  UV sensitivity similar to WT-MOH1. [PMID:28173693 "the transformant bearing
-  pYES2-YPEL5 was more sensitive to lethal UV irradiation and its UV sensitivity
-  was similar to that of the WT-MOH1 strain"]
+  UV sensitivity similar to WT-MOH1. [source: PMID:28173693 "the transformant bearing pYES2-YPEL5 was more sensitive to lethal UV irradiation and its UV sensitivity was similar to that of the WT-MOH1 strain"]
 - Authors frame this as "mitochondria-dependent apoptosis induced by DNA damage."
-  [PMID:28173693 "their involvement in mitochondria-dependent apoptosis induced by
-  DNA damage"]
+  [source: PMID:28173693 "their involvement in mitochondria-dependent apoptosis induced by DNA damage"]
 - CAVEAT (my judgment): "yeast apoptosis" / metacaspase-dependent regulated cell
   death is a **contested framework**; the assay is a heterologous-complementation
   viability study, abstract-only in our cache. The robust, model-independent
@@ -81,19 +70,15 @@ from what is NOT known, with inline provenance.
 - Defines the Yippee family; Drosophila Yippee found as interactor of Hemolin;
   "putative zinc-finger-like metal binding domain"; family conserved slime-mould
   → human. Human clone 76% identical to Drosophila Yippee.
-  [PMID:11240639 "It is the first characterized member of a conserved gene family
-  of proteins present in diverse eukaryotic organisms"]
+  [source: PMID:11240639 "It is the first characterized member of a conserved gene family of proteins present in diverse eukaryotic organisms"]
 - Even the founding family paper leaves molecular function open:
-  [PMID:11240639 "the Hemolin-Yippee interaction remains to be further
-  elucidated"].
+  [source: PMID:11240639 "the Hemolin-Yippee interaction remains to be further elucidated"].
 
 ### Wang et al. 2018 (Metallomics) — the RCA zinc annotation source (KNOWN, computational)
 - GO:0008270 (zinc ion binding, RCA, PMID:30358795) derives from a proteome-wide
   bioinformatic + MS survey of the yeast zinc proteome; MOH1 is included among 582
   known/potential zinc-binding proteins by domain/motif prediction, not by direct
-  metal-binding assay of Moh1. [PMID:30358795 "The yeast zinc proteome of 582
-  known or potential zinc-binding proteins was identified using a bioinformatics
-  analysis that combined global domain searches with local motif searches"]
+  metal-binding assay of Moh1. [source: PMID:30358795 "The yeast zinc proteome of 582 known or potential zinc-binding proteins was identified using a bioinformatics analysis that combined global domain searches with local motif searches"]
 
 ### Olgun et al. 2026 (Microbial Cell, PMID:42404825) — most recent (KNOWN, peer-reviewed)
 - Title: "Yippee-like protein Moh1 links gene expression to metabolism and
@@ -179,8 +164,7 @@ human YPEL5 for partial cross-complementation.
   stationary-phase study that identified 32 genes essential for survival in stationary
   phase at 37C; MOH1 is among the stationary-phase-essential set and is NOT required
   for growth on nonfermentable carbon sources — i.e. a specific quiescence-survival
-  role, not a generic respiratory defect. [PMID:15456898 "32 genes essential for
-  survival in stationary-phase at"]. (MOH1-specific numbers are in the full text; the
+  role, not a generic respiratory defect. [source: PMID:15456898 "32 genes essential for survival in stationary-phase at"]. (MOH1-specific numbers are in the full text; the
   cached record is abstract-only.) The paper also (per full text, via falcon) still
   described Moh1p using the superseded "related to Snf7p" homology and as a
   "myristolated protein of unknown function."
@@ -236,3 +220,8 @@ report) were grep-verified as verbatim substrings before use.
   found that changes the current curation boundary: Moh1 has strong stress and
   cell-envelope phenotypes but still lacks a direct ligand, biochemical output,
   and reliable subcellular localization.
+
+## ND literature-search citations (2026-11-06)
+
+- `existing_annotations[3]` GO:0008150 biological_process (ND) may be stale. Martinez et al. 2004 [PMID:15456898] identify MOH1 as one of the genes essential for stationary-phase survival (moh1 deletion loses viability in stationary phase but grows on nonfermentable carbon), and Ashrafi et al. 1998 [PMID:9748261] link its deletion to stationary-phase survival; this is a specific mutant phenotype in this species tied to a process (stationary-phase survival / cellular quiescence). A curator should decide whether this supports a process annotation; the row action is unchanged.
+- 2026-12-13 resolution: STALE, REMOVE. SGD's BP ND dates from 2013-08-07 and SGD still has no BP annotation (checked via the SGD go_details API). The stationary-phase deletion hits (PMID:9748261, PMID:15456898) predate it and SGD did not annotate them, but Lee et al. 2017 [source: PMID:28173693 "the UV irradiation-induced apoptotic events, such as FITC-Annexin V stainability, mitochondrial membrane potential (ΔΨm) loss, and metacaspase activation, occurred to a much lesser extent in the moh1Δ mutant"] is a focused IMP study with complementation. Added NEW GO:0043065 positive regulation of apoptotic process (IMP, PMID:28173693); the contested apoptosis framing stays as a knowledge gap.

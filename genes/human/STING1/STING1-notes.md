@@ -12,20 +12,11 @@ dinucleotides; ligand binding drives high-order oligomerisation, COPII-dependent
 ERGIC/Golgi, TBK1 recruitment and phosphorylation of the STING C-terminal tail, IRF3 docking,
 and type I IFN plus NF-kB transcriptional output.
 
-- Direct CDN sensing: [PMID:21947006 "We demonstrate that STING binds directly to radiolabelled
-  cyclic diguanylate monophosphate (c-di-GMP), and we show that unlabelled cyclic dinucleotides,
-  but not other nucleotides or nucleic acids, compete with c-di-GMP for binding to STING."]
-- High-affinity endogenous ligand: [PMID:23747010 "This molecule, termed 2'3'-cGAMP, is unique in
-  that it binds to the adaptor protein STING with a much greater affinity than cGAMP molecules
-  containing other combinations of phosphodiester linkages."]
-- Adaptor mechanism: [PMID:25636800 "Phosphorylated MAVS and STING then bind to a positively
-  charged surface of interferon regulatory factor 3 (IRF3) and thereby recruit IRF3 for its
-  phosphorylation and activation by TBK1."]
-- Oligomerisation mechanism: [PMID:30842659 "This rotation is coupled to a conformational change
-  in a loop on the side of the ligand-binding-domain dimer, which leads to the formation of the
-  STING tetramer and higher-order oligomers through side-by-side packing."]
-- TBK1/IFN-independent autophagy: [PMID:30842662 "Here we report that STING also activates
-  autophagy through a mechanism that is independent of TBK1 activation and interferon induction."]
+- Direct CDN sensing: [source: PMID:21947006 "We demonstrate that STING binds directly to radiolabelled cyclic diguanylate monophosphate (c-di-GMP), and we show that unlabelled cyclic dinucleotides, but not other nucleotides or nucleic acids, compete with c-di-GMP for binding to STING."]
+- High-affinity endogenous ligand: [source: PMID:23747010 "This molecule, termed 2'3'-cGAMP, is unique in that it binds to the adaptor protein STING with a much greater affinity than cGAMP molecules containing other combinations of phosphodiester linkages."]
+- Adaptor mechanism: [source: PMID:25636800 "Phosphorylated MAVS and STING then bind to a positively charged surface of interferon regulatory factor 3 (IRF3) and thereby recruit IRF3 for its phosphorylation and activation by TBK1."]
+- Oligomerisation mechanism: [source: PMID:30842659 "This rotation is coupled to a conformational change in a loop on the side of the ligand-binding-domain dimer, which leads to the formation of the STING tetramer and higher-order oligomers through side-by-side packing."]
+- TBK1/IFN-independent autophagy: [source: PMID:30842662 "Here we report that STING also activates autophagy through a mechanism that is independent of TBK1 activation and interferon induction."]
 
 ## 2. The contested/new question: is there a genuine phosphoinositide-binding MF?
 
@@ -37,35 +28,21 @@ captured.
 
 Evidence, paper by paper:
 
-- Tan et al. 2026 Nature [PMID:41639454 "Proteomic analyses identified a constitutive interaction
-  between STING and PIKFYVE, an enzyme that produces PtdIns(3,5)P2 in mammalian cells. Deletion of
-  PIKFYVE blocked STING trafficking from the ER and TBK1 activation."] and
-  [PMID:41639454 "These results indicate that STING directly binds to PtdIns(3,5)P2."]
+- Tan et al. 2026 Nature [source: PMID:41639454 "Proteomic analyses identified a constitutive interaction between STING and PIKFYVE, an enzyme that produces PtdIns(3,5)P2 in mammalian cells. Deletion of PIKFYVE blocked STING trafficking from the ER and TBK1 activation."] and
+  [source: PMID:41639454 "These results indicate that STING directly binds to PtdIns(3,5)P2."]
   Direct binding is by FRET with BODIPY TMR-PtdIns(3,5)P2 against full-length STING-mEGFP; the
   isolated C-terminal fragment does not bind, i.e. the TMD is required
-  [PMID:41639454 "A purified C-terminal fragment (CT) of STING showed no phosphoinositide binding
-  in PIP strips assays (Extended Data Fig. 6a), suggesting potential requirement of its
-  transmembrane domain (TMD) in lipid binding."]
-- Li et al. 2026 Nature (companion) [PMID:41639452 "Here we demonstrate that cGAMP-induced
-  high-order oligomerization of STING is enhanced strongly by phosphatidylinositol
-  3,5-bisphosphate (PtdIns(3,5)P2 and PtdIns(4,5)P2, and by PtdIns4P to a lesser extent."] with
-  cryo-EM: [PMID:41639452 "Our cryo-electron microscopy structures reveal that PtdInsPs together
-  with cholesterol bind at the interface between STING dimers, directly promoting the high-order
-  oligomerization."]
-- PI(4,5)P2 specifically: [PMID:41639452 "Our lipid binding, native PAGE and cryo-EM studies
-  together indicate that both PI(3,5)P2 and PI(4,5)P2 are able to strongly bind STING and
-  effectively induce high-order STING oligomerization."]
-- Cholesterol at the same interface: [PMID:41639452 "Our results show that STING wild type (WT)
-  binds to most PIP lipids, cholesterol and its derivatives, but not several other types of lipids
-  such as non-phosphorylated phosphatidylinositol (PI), phosphatidylethanolamine (PE) and
-  phosphatidylserine (PS)."]
+  [source: PMID:41639454 "A purified C-terminal fragment (CT) of STING showed no phosphoinositide binding in PIP strips assays (Extended Data Fig. 6a), suggesting potential requirement of its transmembrane domain (TMD) in lipid binding."]
+- Li et al. 2026 Nature (companion) [source: PMID:41639452 "Here we demonstrate that cGAMP-induced high-order oligomerization of STING is enhanced strongly by phosphatidylinositol 3,5-bisphosphate (PtdIns(3,5)P2 and PtdIns(4,5)P2, and by PtdIns4P to a lesser extent."] with
+  cryo-EM: [source: PMID:41639452 "Our cryo-electron microscopy structures reveal that PtdInsPs together with cholesterol bind at the interface between STING dimers, directly promoting the high-order oligomerization."]
+- PI(4,5)P2 specifically: [source: PMID:41639452 "Our lipid binding, native PAGE and cryo-EM studies together indicate that both PI(3,5)P2 and PI(4,5)P2 are able to strongly bind STING and effectively induce high-order STING oligomerization."]
+- Cholesterol at the same interface: [source: PMID:41639452 "Our results show that STING wild type (WT) binds to most PIP lipids, cholesterol and its derivatives, but not several other types of lipids such as non-phosphorylated phosphatidylinositol (PI), phosphatidylethanolamine (PE) and phosphatidylserine (PS)."]
 
 ### How much weight should companion papers from one group carry?
 
 These are **co-submitted companion papers with overlapping authorship** (Tan JX, Chen ZJ and Bai XC
 appear on both; the cryo-EM structure quoted in the Tan paper *is* the Li paper). Tan et al. say so
-explicitly: [PMID:41639454 "To understand how PtdIns(3,5)P2 binds to STING, we solved the cryo-EM
-structure of full length human STING in complex with PtdIns(3,5)P2 (Li et al., co-submitted)."]
+explicitly: [source: PMID:41639454 "To understand how PtdIns(3,5)P2 binds to STING, we solved the cryo-EM structure of full length human STING in complex with PtdIns(3,5)P2 (Li et al., co-submitted)."]
 So the two papers are **corroboration within one research programme, not independent replication**.
 No second laboratory has yet reproduced the direct lipid binding.
 
@@ -77,36 +54,18 @@ Three considerations nevertheless argue for accepting the MF rather than holding
    liposome reconstitution, and cell-based phenotypes (trafficking and pS366/pTBK1/pIRF3 loss,
    PIKFYVE deletion phenocopy). A single artefact does not explain all of these.
 2. **It converges on pre-existing, independent human genetics.** R71 is part of the common HAQ
-   allele: [PMID:41639452 "It is worth mentioning that R71H is a part of the STING HAQ
-   (R71H-G230A-R293Q) variant, which is one of the prevalent human STING alleles with impaired
-   immune functions40,41. Our cryo-EM results show that R71 forms a salt bridge with the
-   5-phosphate group of PI(3,5)P2 or PI(4,5)P2, which provides a structural explanation for its
-   critical role in STING activation."] The hypofunction of HAQ was known long before and from
+   allele: [source: PMID:41639452 "It is worth mentioning that R71H is a part of the STING HAQ (R71H-G230A-R293Q) variant, which is one of the prevalent human STING alleles with impaired immune functions40,41. Our cryo-EM results show that R71 forms a salt bridge with the 5-phosphate group of PI(3,5)P2 or PI(4,5)P2, which provides a structural explanation for its critical role in STING activation."] The hypofunction of HAQ was known long before and from
    other groups; the lipid site explains it.
 3. **A lipid role in STING activation was already reported independently.** The authors frame their
-   work as mechanism for prior observations: [PMID:41639452 "Indeed, several lines of evidence
-   suggest that STING may directly interact with and be modulated by phosphatidylinositol
-   phosphates (PIPs) and cholesterol, which exhibit different distributions in the ER, Golgi and
-   endosomes12-16,28-30."] and [PMID:41639452 "Our cryo-EM structures suggest that PIPs and
-   cholesterol in an inter-dependent manner strengthen the dimer-dimer interaction in the STING
-   oligomer, supporting previous studies that cholesterol plays a role in STING activation and
-   regulation13-16."]
+   work as mechanism for prior observations: [source: PMID:41639452 "Indeed, several lines of evidence suggest that STING may directly interact with and be modulated by phosphatidylinositol phosphates (PIPs) and cholesterol, which exhibit different distributions in the ER, Golgi and endosomes12-16,28-30."] and [source: PMID:41639452 "Our cryo-EM structures suggest that PIPs and cholesterol in an inter-dependent manner strengthen the dimer-dimer interaction in the STING oligomer, supporting previous studies that cholesterol plays a role in STING activation and regulation13-16."]
 
 Two independent commentaries treat the finding as established rather than contested:
-[PMID:41997109 "Tan et al.1 and Li et al.2 identify PtdIns(3,5)P₂ and cholesterol as key lipids
-that stabilize STING oligomers and enable TBK1 activation, explaining why STING must traffic from
-the ER to the Golgi to initiate immune signaling."] and [PMID:41997116 "In two articles recently
-published in Nature, Li et al.1 and Tan et al.2 show that phosphoinositides and cholesterol
-cooperate to support canonical and non-canonical STING functions by potentiating agonist-dependent
-activation through oligomerization and trafficking."] Commentaries are not replication either, but
+[source: PMID:41997109 "Tan et al.1 and Li et al.2 identify PtdIns(3,5)P₂ and cholesterol as key lipids that stabilize STING oligomers and enable TBK1 activation, explaining why STING must traffic from the ER to the Golgi to initiate immune signaling."] and [source: PMID:41997116 "In two articles recently published in Nature, Li et al.1 and Tan et al.2 show that phosphoinositides and cholesterol cooperate to support canonical and non-canonical STING functions by potentiating agonist-dependent activation through oligomerization and trafficking."] Commentaries are not replication either, but
 they establish that the field has not raised a methodological objection.
 
 **Caveat I am recording rather than resolving:** PtdIns(4,5)P2 binds the same groove with similar
 potency in vitro, yet it is a plasma-membrane-enriched lipid and activated STING does not traffic
-to the plasma membrane. The authors themselves flag this: [PMID:41639452 "PI(4,5)P2 is enriched in
-the plasma membrane, but also present in the Golgi and endosomes at much lower levels35,37.
-PI(3,5)P2 is mostly localized to late endosomes and lysosomes35. Upon cGAMP binding, STING traffics
-to Golgi and Golgi-derived endosomes, but not plasma membrane."] So GO:0005546 is a well-supported
+to the plasma membrane. The authors themselves flag this: [source: PMID:41639452 "PI(4,5)P2 is enriched in the plasma membrane, but also present in the Golgi and endosomes at much lower levels35,37. PI(3,5)P2 is mostly localized to late endosomes and lysosomes35. Upon cGAMP binding, STING traffics to Golgi and Golgi-derived endosomes, but not plasma membrane."] So GO:0005546 is a well-supported
 *binding* capability whose physiological occupancy is not established; I annotate the binding and
 say so in the reason rather than inflating it into a process claim.
 
@@ -115,8 +74,7 @@ say so in the reason rather than inflating it into a process claim.
 binding`, because both specific species were tested individually and separately structurally
 resolved. GO:1902936 remains the right fallback if a curator prefers one annotation over two.
 PtdIns4P was explicitly the weak/likely-indirect case and I did NOT annotate it:
-[PMID:41639452 "It is possible that this effect of PI(4)P is indirect, as changes in the
-concentration of PI(4)P could affect other PIP species such as PI(4,5)P2 and PI(3,5)P2."]
+[source: PMID:41639452 "It is possible that this effect of PI(4)P is indirect, as changes in the concentration of PI(4)P could affect other PIP species such as PI(4,5)P2 and PI(3,5)P2."]
 
 ### Publisher Correction PMID:41721038 — what I could and could not establish
 
@@ -136,16 +94,11 @@ annotations do not lean on the correction either way.
 This is a genuinely non-obvious assignment for an ER adaptor, so I checked what it rests on. It is
 **not** a single-lab claim, unlike the lipid finding:
 
-- Origin, Hacohen lab (Broad/MIT): [PMID:37535724 "On the basis of structural analysis, we
-  hypothesized that human STING is a proton channel. Indeed, we found that STING activation induced
-  a pH increase in the Golgi and that STING reconstituted in liposomes enabled transmembrane proton
-  transport."] Reconstitution into liposomes is the key point: proton flux is a property of the
+- Origin, Hacohen lab (Broad/MIT): [source: PMID:37535724 "On the basis of structural analysis, we hypothesized that human STING is a proton channel. Indeed, we found that STING activation induced a pH increase in the Golgi and that STING reconstituted in liposomes enabled transmembrane proton transport."] Reconstitution into liposomes is the key point: proton flux is a property of the
   purified protein, not an indirect cellular readout. Specificity comes from C53, which binds the
   putative channel interface and blocks flux.
-- Tan lab (Pittsburgh), independent: [PMID:39423796 "STING-mediated TFEB activation is independent
-  of TBK1, but it requires STING trafficking and its conserved proton channel."]
-- Miner lab (Penn/WashU), independent: [PMID:39947179 "Recent discoveries revealed that STING also
-  functions as a proton channel that deacidifies the Golgi apparatus."] — and that paper's whole
+- Tan lab (Pittsburgh), independent: [source: PMID:39423796 "STING-mediated TFEB activation is independent of TBK1, but it requires STING trafficking and its conserved proton channel."]
+- Miner lab (Penn/WashU), independent: [source: PMID:39947179 "Recent discoveries revealed that STING also functions as a proton channel that deacidifies the Golgi apparatus."] — and that paper's whole
   design is the identification of ArfGAP2 as a regulator of the channel.
 - Nan Yan lab (UTSW), independent, in lysosomal storage disease models (PMID:40185098, Mol Cell
   2025): STING-TFEB lysosomal quality control "requires STING's proton channel function".
@@ -166,8 +119,7 @@ the MITA paper) is wrong for a four-pass ER membrane protein. GO defines a trans
 coactivator as a coregulator that acts on a DNA-bound transcription factor at the promoter; STING
 never enters the nucleus. The underlying observation is real and is an IDA I have no grounds to
 delete — MITA overexpression activates IFN-beta reporters and MITA binds IRF3
-[PMID:18818105 "MITA also interacted with IRF3 and recruited the kinase TBK1 to the VISA-associated
-complex."] — but that is adaptor/scaffold behaviour. Action: **MODIFY** to `GO:0035591 signaling
+[source: PMID:18818105 "MITA also interacted with IRF3 and recruited the kinase TBK1 to the VISA-associated complex."] — but that is adaptor/scaffold behaviour. Action: **MODIFY** to `GO:0035591 signaling
 adaptor activity`, which GOA already carries from six other papers. Same reasoning demotes
 `GO:0045944 positive regulation of transcription by RNA polymerase II` (same paper) to
 `GO:0032481 positive regulation of type I interferon production`.
@@ -217,9 +169,7 @@ reticulophagy), so the reason records that it is the weakest member of the autop
 ## 8. Review-based NAS annotations (PMID:40861013)
 
 Four terms come as NAS from one 2025 review, "Beyond interferons: Non-canonical roles of
-MITA/STING" [PMID:40861013 "These non-canonical roles of MITA are increasingly recognized for their
-involvement in critical processes such as antiviral activity, senescence, autophagy, metabolism,
-lysosomal biogenesis, and the development of neurological disorders."]. `GO:0006914 autophagy` is
+MITA/STING" [source: PMID:40861013 "These non-canonical roles of MITA are increasingly recognized for their involvement in critical processes such as antiviral activity, senescence, autophagy, metabolism, lysosomal biogenesis, and the development of neurological disorders."]. `GO:0006914 autophagy` is
 redundant with the better-supported `GO:0016239` and was modified to it; `GO:0090398 cellular
 senescence` is well grounded elsewhere in the literature and is kept as non-core;
 `GO:0045820 negative regulation of glycolysis` and `GO:0055088 lipid homeostasis` are downstream
@@ -243,3 +193,8 @@ output.
 
 **Non-core**: senescence, TORC1 regulation, lysosome organization, cytokine production in general,
 dsRNA responses, ubiquitin-ligase binding, IRF3 (TF) binding, self-oligomerization as a BP.
+
+## 2026-11-21 ORGANELLES peroxisome/lysosome batch 1
+
+- Peroxisome Ensembl IEA (donor: mouse Sting1 IDA PMID:22745163, MGI): MARK_AS_OVER_ANNOTATED -> UNDECIDED. Section 6 above calls this the one removed CC; the action in the review was already MARK_AS_OVER_ANNOTATED, and is now UNDECIDED.
+- The donor paper is abstract-only; PMC3406844 (DOI 10.1073/pnas.1203405109) returned no full text on 2026-11-21. The abstract states the location positively but as a clause [source: PMID:22745163 "viral infection causes translocation of LSm14A to peroxisomes, where RIG-I, VISA, and MITA are located."], without showing whether MITA's location was assayed. Rule 9 (CD247): a projection whose donor paper cannot be read is UNDECIDED. MARK_AS_OVER_ANNOTATED if the full text shows no Sting1 assay; KEEP_AS_NON_CORE if it shows marker co-localisation.

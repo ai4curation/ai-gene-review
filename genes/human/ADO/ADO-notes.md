@@ -14,8 +14,8 @@ activities acting on chemically distinct substrate classes**:
    small molecule cysteamine to hypotaurine (a sulfinic acid), the second route of
    hypotaurine/taurine biosynthesis complementing the CDO1/CSAD cysteinesulfinate
    route. This was the founding assigned activity.
-   [file:human/ADO/ADO-uniprot.txt "Catalyzes the oxidation of cysteamine (2-aminoethanethiol) to hypotaurine"]
-   [PMID:17581819 "When expressed as a recombinant protein, ADO exhibited significant cysteamine dioxygenase activity in vitro."]
+   [source: file:human/ADO/ADO-uniprot.txt "Catalyzes the oxidation of cysteamine (2-aminoethanethiol) to hypotaurine"]
+   [source: PMID:17581819 "When expressed as a recombinant protein, ADO exhibited significant cysteamine dioxygenase activity in vitro."]
 
 2. **N-terminal cysteine dioxygenase of the Cys/N-degron (oxygen-sensing) pathway**
    — oxidizes the thiol of N-terminal cysteine residues of substrate proteins to
@@ -23,37 +23,37 @@ activities acting on chemically distinct substrate classes**:
    ubiquitin-mediated degradation. This makes ADO an enzymatic **cellular O2 sensor**.
    Verified substrates: RGS4, RGS5, IL-32 (and, in reporter assays, the plant
    ERF-VII RAP2.12 N-terminus).
-   [PMID:31273118 "ADO catalyzes the conversion of amino-terminal cysteine to cysteine sulfinic acid"]
-   [PMID:31273118 "human ADO catalyzes the dioxygenation of N-Cys residues in RGS4 and RGS5 to cysteine sulfinic acid"]
+   [source: PMID:31273118 "ADO catalyzes the conversion of amino-terminal cysteine to cysteine sulfinic acid"]
+   [source: PMID:31273118 "human ADO catalyzes the dioxygenation of N-Cys residues in RGS4 and RGS5 to cysteine sulfinic acid"]
 
 Both activities use O2 as a co-substrate and incorporate both oxygen atoms
 (true dioxygenase). ADO has a high KmO2 (>500 uM for peptide substrates),
 significantly above the physiological range, which underpins its oxygen-sensing role.
-[PMID:31273118 "marked sensitivity to oxygen (KmO2app >500 μM)"]
-[PMID:31273118 "ADO resembles the HIF prolyl hydroxylase enzymes in manifesting a KmO2 that is significantly above the physiological range, a property that may underpin a role in oxygen homeostasis"]
+[source: PMID:31273118 "marked sensitivity to oxygen (KmO2app >500 μM)"]
+[source: PMID:31273118 "ADO resembles the HIF prolyl hydroxylase enzymes in manifesting a KmO2 that is significantly above the physiological range, a property that may underpin a role in oxygen homeostasis"]
 
 ## Cofactor / metal center
 
 - Non-heme mononuclear iron center, 3-His facial triad (His112, His114, His193).
-  [file:human/ADO/ADO-uniprot.txt "Name=Fe cation"] (COFACTOR block, ECO:0000269|PubMed:34508780)
-  [PMID:34508780 "The protein-derived ligands are His112 and His114 from Loop 3 and His193 from β6."]
+  [source: file:human/ADO/ADO-uniprot.txt "Name=Fe cation"] (COFACTOR block, ECO:0000269|PubMed:34508780)
+  [source: PMID:34508780 "The protein-derived ligands are His112 and His114 from Loop 3 and His193 from β6."]
 - First crystal structure (1.78 Å, Ni-substituted C18S/C239S mutant, PDB 7REI).
   Monomer. Cupin jelly-roll β-barrel with unusually extensive flexible loops that
   accommodate both small-molecule and protein substrates; active-site architecture
   resembles plant cysteine oxidases (PCOs) rather than CDO.
-  [PMID:34508780 "we report the first crystal structure of human ADO at a resolution of 1.78 Å with a nickel-bound metal center"]
-  [PMID:34508780 "Our findings also elucidate the structural basis for ADO functioning as an oxygen sensor by modifying N-degron substrates to transduce responses to hypoxia."]
+  [source: PMID:34508780 "we report the first crystal structure of human ADO at a resolution of 1.78 Å with a nickel-bound metal center"]
+  [source: PMID:34508780 "Our findings also elucidate the structural basis for ADO functioning as an oxygen sensor by modifying N-degron substrates to transduce responses to hypoxia."]
 - Autocatalytically forms a Cys220–Tyr222 thioether cross-linked cofactor that acts
   as a "catalytic amplifier" (boosts efficiency, not strictly required).
-  [PMID:29752763 "the discovery and elucidation of a Cys-Tyr cofactor in human ADO, crosslinked between Cys220 and Tyr222 through a thioether (C-S) bond"]
+  [source: PMID:29752763 "the discovery and elucidation of a Cys-Tyr cofactor in human ADO, crosslinked between Cys220 and Tyr222 through a thioether (C-S) bond"]
 - Substrates bind the ferrous iron through their free thiol in a monodentate mode
   (distinct from CDO's bidentate binding).
-  [PMID:32601061 "both the small molecule and the peptide substrates coordinate the iron center with their free thiols in a monodentate binding mode"]
+  [source: PMID:32601061 "both the small molecule and the peptide substrates coordinate the iron center with their free thiols in a monodentate binding mode"]
 
 ## Subcellular location
 
 - **Cytosol** is the authoritative location.
-  [file:human/ADO/ADO-uniprot.txt "GO:0005829; C:cytosol; TAS:Reactome."]
+  [file:human/ADO/ADO-uniprot.txt: GO:0005829; C:cytosol; TAS:Reactome.]
   Reactome R-HSA-6814153 places the cysteamine→hypotaurine reaction in the cytosol.
 - **Mitochondrion** appears in GOA via IBA (GO_REF:0000033), Ensembl-Compara IEA
   (GO_REF:0000107), and a large-scale HTP mito-proteome dataset (PMID:34800366).
@@ -84,7 +84,7 @@ significantly above the physiological range, which underpins its oxygen-sensing 
 - GO:0005515 protein binding (IPI, x3 rows) — high-throughput interactome hits
   (FAM76B, CAP2, DISC1); uninformative bare protein binding →
   MARK_AS_OVER_ANNOTATED. Interactors confirmed in the UniProt INTERACTION block.
-  [file:human/ADO/ADO-uniprot.txt "Q96SZ5; P40123: CAP2"]
+  [source: file:human/ADO/ADO-uniprot.txt "Q96SZ5; P40123: CAP2"]
 
 ## Missing GO term (proposed)
 
@@ -111,3 +111,32 @@ and GO:0031648 (protein destabilization) plus GO:0071456 (cellular response to h
 - Reactome R-HSA-6814153 — "ADO oxidises 2AET to HTAU" (cytosolic).
 - PMID:28514442, 32296183, 33961781 — large-scale interactome maps (bare protein-binding IPI).
 - PMID:34800366 — HTP mitochondrial proteome (ADO listed; localization not corroborated by UniProt).
+
+## 2026-10-24 ORGANELLES batch 2 (mitochondrion rows)
+
+Rows on GO:0005739: IBA GO_REF:0000033 (was MARK_AS_OVER_ANNOTATED), IEA
+GO_REF:0000107 Ensembl projection from mouse Q6PDY2 (was REMOVE), HTP PMID:34800366
+(was MARK_AS_OVER_ANNOTATED). The earlier review called all three co-purification
+and stated that UniProt places ADO in the cytosol. No sub-compartment rows.
+
+Checked:
+- UniProt Q96SZ5 has no SUBCELLULAR LOCATION comment at all, so no curated UniProt
+  location contradicts the mitochondrion; the cytosol call is Reactome TAS plus the
+  N-degron substrates.
+- PAINT (interpro/panther/PTHR22966/PTHR22966-paint.tsv): PTN000539917 GO:0005739
+  IBD seeded by MGI:MGI:2685083 (mouse Ado).
+- Mouse Q6PDY2 GO:0005739 (QuickGO): HDA PMID:18614015 (MitoCarta 2008, MGI) and IDA
+  PMID:37630723 (FlyBase). So the Ensembl projection is not circular.
+- PMID:37630723 (full text): nuclear/cytoplasmic/mitochondrial fractionation of
+  primary inguinal adipocytes and DE 2.3 brown adipocytes [source: PMID:37630723 "Intriguingly, subcellular fractionation experiments revealed that Ado is localized to both the mitochondrial and cytoplasmic compartments yet only the upper band of Ado localized in the cytoplasm while the lower band of Ado is present in both in the cytoplasmic and mitochondrial"].
+- PMID:34800366 (MitoCoP): built to exclude contaminants [source: PMID:34800366 "To overcome the limitations of individual approaches, we combined subtractive proteomics, spatial proteomics, mitochondria-specific importomics, and literature/database curation by stringent criteria."]. ADO itself is in the supplementary data only.
+- Sequence: N-terminus MPRDNMASLIQRIARQACLTFRGS is Arg-rich, but UniProt annotates
+  no transit peptide and no TM; MobiDB-lite disorder at 21-48.
+
+Outcome: root; all three rows changed to KEEP_AS_NON_CORE (dual cytosolic and
+mitochondrial distribution; cytosol stays core). The REMOVE on the IEA row was a
+consistency violation with the other rows and is no longer justified. No
+sub-compartment row: the processed-looking lower band is a single line, with no TM
+and no annotated presequence. Reference reviews for PMID:34800366, GO_REF:0000033
+and GO_REF:0000107 updated; PMID:37630723 added; suggested experiment extended with
+protease protection. This reverses an earlier call and should be double-checked.

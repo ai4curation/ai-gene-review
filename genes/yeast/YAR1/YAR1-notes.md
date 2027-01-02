@@ -48,26 +48,14 @@ placement itself for PAINT-curator reconsideration.
 ## Experimental biology
 
 Yar1 is a dedicated chaperone for Rps3. The initial study established the
-specific physical and genetic context: [PMID:15611164, "We provide genetic and
-biochemical evidence that Yar1, a small ankyrin-repeat protein, physically
-interacts with RpS3, a component of the 40S subunit, and with Ltv1, a protein
-recently identified as a substoichiometric component of a 43S preribosomal
-particle."] RPS3 dosage suppresses both major yar1 phenotypes: [PMID:15611164,
-"Overexpression of RPS3 suppresses both the stress sensitivity and the ribosome
-biogenesis defect of Deltayar1 mutants"].
+specific physical and genetic context: [source: PMID:15611164 "We provide genetic and biochemical evidence that Yar1, a small ankyrin-repeat protein, physically interacts with RpS3, a component of the 40S subunit, and with Ltv1, a protein recently identified as a substoichiometric component of a 43S preribosomal particle."] RPS3 dosage suppresses both major yar1 phenotypes: [source: PMID:15611164 "Overexpression of RPS3 suppresses both the stress sensitivity and the ribosome biogenesis defect of Deltayar1 mutants"].
 
 Focused work directly establishes the carrier/holdase-like mechanism:
-[PMID:22570489, "We further show that Yar1 protects Rps3 from aggregation in
-vitro and increases its solubility in vivo."] The same abstract supports the
-delivery route: [PMID:22570489, "Here, we report that the ankyrin repeat protein
-Yar1 directly interacts with the small ribosomal subunit protein Rps3 and
-accompanies newly synthesized Rps3 from the cytoplasm into the nucleus where
-Rps3 is assembled into pre-ribosomal subunits."]
+[source: PMID:22570489 "We further show that Yar1 protects Rps3 from aggregation in vitro and increases its solubility in vivo."] The same abstract supports the
+delivery route: [source: PMID:22570489 "Here, we report that the ankyrin repeat protein Yar1 directly interacts with the small ribosomal subunit protein Rps3 and accompanies newly synthesized Rps3 from the cytoplasm into the nucleus where Rps3 is assembled into pre-ribosomal subunits."]
 
 Full-text PMID:26112308 independently demonstrates co-translational specificity:
-[PMID:26112308, "Affinity purification of four chaperones (Rrb1, Syo1, Sqt1 and
-Yar1) selectively enriched the mRNAs encoding their specific ribosomal protein
-clients (Rpl3, Rpl5, Rpl10 and Rps3)."] The paper describes Yar1 as a holding
+[source: PMID:26112308 "Affinity purification of four chaperones (Rrb1, Syo1, Sqt1 and Yar1) selectively enriched the mRNAs encoding their specific ribosomal protein clients (Rpl3, Rpl5, Rpl10 and Rps3)."] The paper describes Yar1 as a holding
 chaperone protecting Rps3 from illicit interactions and aggregation rather than
 a general folding enzyme.
 

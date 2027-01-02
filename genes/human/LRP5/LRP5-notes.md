@@ -6,7 +6,7 @@ The reviewed human product O75197 is a 1,615-residue precursor and type-I
 single-pass membrane protein. UniProt places the signal peptide at residues
 1-31, the extracellular region at 32-1384, the transmembrane helix at
 1385-1407, and the cytoplasmic tail at 1408-1615
-[file:human/LRP5/LRP5-uniprot.txt, "FT   SIGNAL          1..31"; "FT   TOPO_DOM        32..1384"; "FT   TRANSMEM        1385..1407"; "FT   TOPO_DOM        1408..1615"].
+[source: file:human/LRP5/LRP5-uniprot.txt "SIGNAL 1..31"] [source: file:human/LRP5/LRP5-uniprot.txt "TOPO_DOM 32..1384"] [source: file:human/LRP5/LRP5-uniprot.txt "TRANSMEM 1385..1407"] [source: file:human/LRP5/LRP5-uniprot.txt "TOPO_DOM 1408..1615"].
 The original human cloning paper likewise reports that the osteoblast-library
 cDNA "encoded a 1,615 amino acids protein designated as LR3"
 [PMID:9790987]. No normal alternative products are curated in the current
@@ -118,3 +118,17 @@ PMID:15908424.
 
 These explicit boundaries are based on the cached titles/abstracts or full
 text, not on an inference from paper titles alone.
+
+## 2026-11-05 ORGANELLES ER batch 3 (endoplasmic reticulum rows)
+
+Rows: GO:0005783 IEA (GO_REF:0000120, ARBA00028672 + SL-0095) and EXP (PMID:25920554).
+
+- UniProt: "Endoplasmic reticulum {ECO:0000269|PubMed:25920554}. Note=Chaperoned to the
+  plasma membrane by MESD." [file:human/LRP5/LRP5-uniprot.txt]. PMID:25920554 is an ADPKD
+  variant study; PMC4717208 full text could not be downloaded (PMC efetch, Europe PMC, PMC HTML).
+- Mouse MESD "functions in the endoplasmic reticulum as a specific chaperone for LRP5 and
+  LRP6" [PMID:12581525], so a biosynthetic ER folding pool is expected.
+- Type I receptor (signal 1-31, one TM), no retention motif.
+- Outcome: both rows stay KEEP_AS_NON_CORE on curator deference (HADHB/IFIT2 precedent),
+  with dated reasons; MARK_AS_OVER_ANNOTATED if the full text shows only variant retention.
+  No ER membrane row. Added PMID:12581525 to references.

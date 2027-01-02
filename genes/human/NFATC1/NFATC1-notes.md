@@ -10,14 +10,14 @@ Framing kept pleiotropic: T cell cytokine genes, osteoclast differentiation, hea
 
 ## Key biology (with provenance)
 - Rel homology DNA-binding domain; NMR structure of human NFATC1 DBD on IL2 ARRE2
-  [PMID:9506523 "solution structure of the binary complex formed between the core DNA-binding domain of human NFATC1 and the ARRE2 DNA site from the interleukin-2 promoter"].
+  [source: PMID:9506523 "solution structure of the binary complex formed between the core DNA-binding domain of human NFATC1 and the ARRE2 DNA site from the interleukin-2 promoter"].
 - Cytoplasmic when phosphorylated; calcineurin dephosphorylation drives nuclear import
-  [PMID:16511445 "In resting cells, NFAT proteins are heavily phosphorylated and reside in the cytoplasm"].
-- Calcineurin docking via two sites (PxIxIT, LxVP) [PMID:10860980 "second Cn-binding element in NFATc"; PMID:24954618 LxVP peptide binds CnA].
-- IL2 [PMID:8202141 "indicating that NF-ATc is required for IL-2 gene expression"].
-- Osteoclasts (mouse) [PMID:12479813 "NFATc1 may represent a master switch for regulating terminal differentiation of osteoclasts, functioning downstream of RANKL"];
+  [source: PMID:16511445 "In resting cells, NFAT proteins are heavily phosphorylated and reside in the cytoplasm"].
+- Calcineurin docking via two sites (PxIxIT, LxVP) [source: PMID:10860980 "second Cn-binding element in NFATc"] (PMID:24954618 LxVP peptide binds CnA).
+- IL2 [source: PMID:8202141 "indicating that NF-ATc is required for IL-2 gene expression"].
+- Osteoclasts (mouse) [source: PMID:12479813 "NFATc1 may represent a master switch for regulating terminal differentiation of osteoclasts, functioning downstream of RANKL"];
   PU.1 partner at cathepsin K [PMID:15304486].
-- Valves (mouse KO) [PMID:12370307 "Disruption of the NFATc1 gene resulted in embryonic lethality due to aberrant heart valve formation"].
+- Valves (mouse KO) [source: PMID:12370307 "Disruption of the NFATc1 gene resulted in embryonic lethality due to aberrant heart valve formation"].
 - Chromatin-restricted complexes with JUN, CREB1, ATF1/2/3 [PMID:25609649].
 
 ## Decisions
@@ -45,10 +45,8 @@ Claim classification (~30 substantive claims):
   GSK3/CK1/DYRK rephosphorylation and export; p38 phosphorylation; IL2/IL4 targets; autoregulated P1 alphaA isoform;
   osteoclast master regulator downstream of RANKL; valve/endocardial requirement; VSMC/vascular gene regulation;
   CsA/FK506 act on calcineurin, not NFATC1 (consistent with REMOVE of FK506 binding).
-- Adds something new (~6): NFATc1/alphaA promotes survival of exhausted CD8+ T cells [PMID:42568576 "Chronic antigen
-  receptor stimulation induces the expression of NFATc1/αA, a short isoform of NFATc1 that promotes TEX cell survival."];
-  persistent MCMV memory inflation [PMID:38346075]; TH2 polarization and DC priming [PMID:39629220 "Nfatc1's absence in
-  CD4+ T cells directly hampered TH2 cell polarization and functionality"]; histone gene repression [PMID:38926604];
+- Adds something new (~6): NFATc1/alphaA promotes survival of exhausted CD8+ T cells [source: PMID:42568576 "Chronic antigen receptor stimulation induces the expression of NFATc1/αA, a short isoform of NFATc1 that promotes TEX cell survival."];
+  persistent MCMV memory inflation [PMID:38346075]; TH2 polarization and DC priming [source: PMID:39629220 "Nfatc1's absence in CD4+ T cells directly hampered TH2 cell polarization and functionality"]; histone gene repression [PMID:38926604];
   NFATc1-EZH2 complex in PDAC [PMID:34943970]; beta-cell targets (Simonett 2021, NFATC2-focused).
 - Conflicts with review: none substantive.
 - Not relevant / unsupported (~7): cancer roles (CRC EMT/SNAI1, prostate, HCC FasL tumour suppression, FLT3-ITD AML,

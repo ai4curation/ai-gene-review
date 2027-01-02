@@ -4,13 +4,12 @@
 
 The target is unambiguous. UniProt entry `CRTB_PANAN` / **P21683**, 309 aa,
 reviewed (Swiss-Prot), evidence level `PE 1: Evidence at protein level`
-[file:PANAN/crtB/crtB-uniprot.txt "Evidence at protein level"]. The recommended
-name is [file:PANAN/crtB/crtB-uniprot.txt "Full=15-cis-phytoene synthase"] with
-[file:PANAN/crtB/crtB-uniprot.txt "EC=2.5.1.32 {ECO:0000269|PubMed:9593819};"].
+[source: file:PANAN/crtB/crtB-uniprot.txt "Evidence at protein level"]. The recommended
+name is [source: file:PANAN/crtB/crtB-uniprot.txt "Full=15-cis-phytoene synthase"] with
+[source: file:PANAN/crtB/crtB-uniprot.txt "EC=2.5.1.32 {ECO:0000269|PubMed:9593819};"].
 
 **Nomenclature caution that matters for reading the evidence:** the organism is
-recorded by UniProt as [file:PANAN/crtB/crtB-uniprot.txt "Pantoea ananas (Erwinia
-uredovora)."], NCBI taxon 553. Both cached primary papers say *Erwinia uredovora*
+recorded by UniProt as [source: file:PANAN/crtB/crtB-uniprot.txt "Pantoea ananas (Erwinia uredovora)."], NCBI taxon 553. Both cached primary papers say *Erwinia uredovora*
 in their titles. That is the **same organism under its historical name**, not a
 different species — so neither paper is an off-target citation. The GOA rows
 likewise carry `TAXON NAME: Pantoea ananas`. I note this explicitly because the
@@ -28,46 +27,28 @@ states the result being annotated.
 Abstract-only, but unusually informative. It is a direct in-vitro biochemical
 characterisation of *this* protein:
 
-- Heterologous overexpression: [PMID:9593819 "The crtB gene encoding phytoene
-  synthase from the carotenogenic enterobacterium Erwinia uredovora was
-  overexpressed to about 20% of the total cellular protein in Escherichia coli."]
-- The catalysed conversion: [PMID:9593819 "A non-radioactive assay was developed
-  that enabled the conversion of GGPP to phytoene."]
-- Product identification: [PMID:9593819 "The reaction product was identified by
-  co-chromatography with authentic standards on HPLC systems and comparison of
-  spectral characteristics."] and [PMID:9593819 "The phytoene formed in vitro was
-  present in both a 15-cis and all-trans isomeric configuration."]
-- Cofactors: [PMID:9593819 "The essential cofactors required were ATP in
-  combinations with either Mn2+ or Mg2+."]
-- Kinetics: [PMID:9593819 "The Km value for GGPP was determined as 41 microM."]
-- Inhibition: [PMID:9593819 "Phytoene synthesis was inhibited by phosphate ions
-  and squalestatin."]
+- Heterologous overexpression: [source: PMID:9593819 "The crtB gene encoding phytoene synthase from the carotenogenic enterobacterium Erwinia uredovora was overexpressed to about 20% of the total cellular protein in Escherichia coli."]
+- The catalysed conversion: [source: PMID:9593819 "A non-radioactive assay was developed that enabled the conversion of GGPP to phytoene."]
+- Product identification: [source: PMID:9593819 "The reaction product was identified by co-chromatography with authentic standards on HPLC systems and comparison of spectral characteristics."] and [source: PMID:9593819 "The phytoene formed in vitro was present in both a 15-cis and all-trans isomeric configuration."]
+- Cofactors: [source: PMID:9593819 "The essential cofactors required were ATP in combinations with either Mn2+ or Mg2+."]
+- Kinetics: [source: PMID:9593819 "The Km value for GGPP was determined as 41 microM."]
+- Inhibition: [source: PMID:9593819 "Phytoene synthesis was inhibited by phosphate ions and squalestatin."]
 
 The 15-cis/all-trans mixture is not an ambiguity about the enzymatic product.
-UniProt resolves it: [file:PANAN/crtB/crtB-uniprot.txt "The enzyme produces
-15-cis-phytoene."], with the all-trans form arising non-enzymatically by
+UniProt resolves it: [source: file:PANAN/crtB/crtB-uniprot.txt "The enzyme produces 15-cis-phytoene."], with the all-trans form arising non-enzymatically by
 photoisomerisation. So GO:0046905 (15-cis-phytoene synthase activity) is the
 correct specific term, not a generic phytoene synthase term.
 
 **A detail from this abstract does a lot of curation work below.** Expressing
-CrtB alone *poisoned* the host: [PMID:9593819 "Presumably inhibition of growth
-arose from the depletion of the substrate geranylgeranyl pyrophosphate (GGPP)"],
-and the fix was to supply more GGPP from a different enzyme: [PMID:9593819 "GGPP
-levels were increased by co-expressing the isoprenoid biosynthetic genes crtE and
-idi, encoding the Erwinia GGPP synthase and Rhodobacter isopentenyl pyrophosphate
-isomerase, respectively."] CrtB therefore **consumes** GGPP, and the GGPP
+CrtB alone *poisoned* the host: [source: PMID:9593819 "Presumably inhibition of growth arose from the depletion of the substrate geranylgeranyl pyrophosphate (GGPP)"],
+and the fix was to supply more GGPP from a different enzyme: [source: PMID:9593819 "GGPP levels were increased by co-expressing the isoprenoid biosynthetic genes crtE and idi, encoding the Erwinia GGPP synthase and Rhodobacter isopentenyl pyrophosphate isomerase, respectively."] CrtB therefore **consumes** GGPP, and the GGPP
 *synthase* of this organism is a **different gene, crtE**. This is direct
 experimental refutation of the GO:0004311 IEA row (section 4.1).
 
 ### PMID:2254247 (Misawa et al. 1990) — pathway context
 
-Abstract-only. Cloned the six-gene cluster from this organism: [PMID:2254247 "Six
-open reading frames were found and designated the crtE, crtX, crtY, crtI, crtB,
-and crtZ genes in reference to the carotenoid biosynthesis genes of a
-photosynthetic bacterium, Rhodobacter capsulatus"], from [PMID:2254247 "a
-phytopathogenic bacterium, Erwinia uredovora 20D3 (ATCC 19321)"], and established
-the pathway by [PMID:2254247 "analyzing carotenoids accumulated in E. coli
-transformants in which some of these six genes were expressed"]. This is not a
+Abstract-only. Cloned the six-gene cluster from this organism: [source: PMID:2254247 "Six open reading frames were found and designated the crtE, crtX, crtY, crtI, crtB, and crtZ genes in reference to the carotenoid biosynthesis genes of a photosynthetic bacterium, Rhodobacter capsulatus"], from [source: PMID:2254247 "a phytopathogenic bacterium, Erwinia uredovora 20D3 (ATCC 19321)"], and established
+the pathway by [source: PMID:2254247 "analyzing carotenoids accumulated in E. coli transformants in which some of these six genes were expressed"]. This is not a
 GOA reference row for crtB; I use it only for pathway position and to establish
 that crtE and crtB are separate genes with separate activities. Fetched with
 `uv run ai-gene-review fetch-pmid 2254247`.
@@ -85,15 +66,12 @@ the overall `RHEA:34475` (2 GGPP = 15-cis-phytoene + 2 diphosphate), the first
 half `RHEA:22296` (2 GGPP = prephytoene diphosphate + diphosphate), and the second
 half `RHEA:34479` (prephytoene diphosphate = 15-cis-phytoene + diphosphate). The
 FUNCTION line describes the same two-stage mechanism. Pathway:
-[file:PANAN/crtB/crtB-uniprot.txt "Carotenoid biosynthesis; phytoene
-biosynthesis."]. Family: [file:PANAN/crtB/crtB-uniprot.txt "Belongs to the
-phytoene/squalene synthase family."].
+[source: file:PANAN/crtB/crtB-uniprot.txt "Carotenoid biosynthesis; phytoene biosynthesis."]. Family: [source: file:PANAN/crtB/crtB-uniprot.txt "Belongs to the phytoene/squalene synthase family."].
 
 `modules/carotene_backbone_biosynthesis.yaml` lists this exact protein
 (`UniProtKB:P21683`) as a representative member of the phytoene-synthesis step,
 with required function GO:0046905 and `RHEA:34475` as evidence, in PANTHER family
-PTHR31480. The UniProt record agrees: [file:PANAN/crtB/crtB-uniprot.txt "PANTHER;
-PTHR31480; BIFUNCTIONAL LYCOPENE CYCLASE/PHYTOENE SYNTHASE; 1."] (the family name
+PTHR31480. The UniProt record agrees: [source: file:PANAN/crtB/crtB-uniprot.txt "PANTHER; PTHR31480; BIFUNCTIONAL LYCOPENE CYCLASE/PHYTOENE SYNTHASE; 1."] (the family name
 reflects the fungal bifunctional members; bacterial CrtB is single-domain). The
 review below is consistent with the module and asserts nothing beyond it.
 
@@ -111,19 +89,13 @@ diphosphate." That is head-to-tail chain elongation **producing** GGPP.
 CrtB does the opposite: GGPP is its **substrate**. Three independent lines:
 
 1. Direct experiment. CrtB expression depleted host GGPP and had to be rescued by
-   co-expressing crtE, the actual GGPP synthase [PMID:9593819 "Presumably
-   inhibition of growth arose from the depletion of the substrate geranylgeranyl
-   pyrophosphate (GGPP)"]. An enzyme cannot both deplete GGPP and be its synthase.
+   co-expressing crtE, the actual GGPP synthase [source: PMID:9593819 "Presumably inhibition of growth arose from the depletion of the substrate geranylgeranyl pyrophosphate (GGPP)"]. An enzyme cannot both deplete GGPP and be its synthase.
 2. Gene-level separation in this very organism: crtE and crtB are distinct ORFs in
-   the same cluster [PMID:2254247 "Six open reading frames were found and
-   designated the crtE, crtX, crtY, crtI, crtB, and crtZ genes in reference to the
-   carotenoid biosynthesis genes of a photosynthetic bacterium, Rhodobacter
-   capsulatus"].
+   the same cluster [source: PMID:2254247 "Six open reading frames were found and designated the crtE, crtX, crtY, crtI, crtB, and crtZ genes in reference to the carotenoid biosynthesis genes of a photosynthetic bacterium, Rhodobacter capsulatus"].
 3. Chemistry: GGPP synthase is a 1'-4 head-to-tail prenyltransferase; CrtB is a
    1'-1 head-to-head condensing enzyme. Different bond, different product class.
 
-The source signature is IPR044843, [file:PANAN/crtB/crtB-uniprot.txt "InterPro;
-IPR044843; Trans_IPPS_bact-type."] — a **fold/superfamily-level** trans-isoprenyl
+The source signature is IPR044843, [source: file:PANAN/crtB/crtB-uniprot.txt "InterPro; IPR044843; Trans_IPPS_bact-type."] — a **fold/superfamily-level** trans-isoprenyl
 diphosphate synthase entry (cf. Gene3D 1.10.600.10 "Farnesyl Diphosphate Synthase"
 and SSF48576 "Terpenoid synthases" on the same record). Mapping a shared all-alpha
 terpenoid-synthase fold to one specific chain-elongation activity assigns the
@@ -147,18 +119,15 @@ opens the intermediate using NADPH, whereas phytoene synthase instead eliminates
 proton, installing the central double bond. That elimination is precisely why the
 product is *15-cis*-phytoene and why no nicotinamide cofactor is needed. The
 experimentally determined cofactor requirement for this protein contains no
-NAD(P)H at all: [PMID:9593819 "The essential cofactors required were ATP in
-combinations with either Mn2+ or Mg2+."] So the one feature that *names*
+NAD(P)H at all: [source: PMID:9593819 "The essential cofactors required were ATP in combinations with either Mn2+ or Mg2+."] So the one feature that *names*
 GO:0051996 is the step CrtB demonstrably does not perform.
 
-The source signature IPR033904, [file:PANAN/crtB/crtB-uniprot.txt "InterPro;
-IPR033904; Trans_IPPS_HH."], is the **shared head-to-head** trans-IPPS domain
+The source signature IPR033904, [source: file:PANAN/crtB/crtB-uniprot.txt "InterPro; IPR033904; Trans_IPPS_HH."], is the **shared head-to-head** trans-IPPS domain
 (same record carries `CDD; cd00683; Trans_IPPS_HH`), common to both families by
 construction, so it cannot discriminate between them. REMOVE.
 
 **Counter-argument I considered and rejected.** CrtB is inhibited by squalestatin
-[PMID:9593819 "Phytoene synthesis was inhibited by phosphate ions and
-squalestatin."], and squalestatin is a squalene synthase inhibitor. Does that
+[source: PMID:9593819 "Phytoene synthesis was inhibited by phosphate ions and squalestatin."], and squalestatin is a squalene synthase inhibitor. Does that
 support GO:0051996? No. Inhibitor cross-reactivity reports active-site similarity,
 which is already explained by the shared fold and is the reason the InterPro
 signature matches in the first place. Being inhibited by a drug aimed at a
@@ -172,8 +141,7 @@ GO:0046905 **is** a descendant of GO:0016765 (path: GO:0046905 -> GO:0004659
 prenyltransferase activity -> GO:0016765 -> GO:0016740 transferase activity), so
 the row is a true grandparent-level assertion. Its supporting signatures are
 ARBA:ARBA00026321 and IPR019845, the latter being
-[file:PANAN/crtB/crtB-uniprot.txt "InterPro; IPR019845;
-Squalene/phytoene_synthase_CS."] — a conserved-*site* pattern shared across the
+[source: file:PANAN/crtB/crtB-uniprot.txt "InterPro; IPR019845; Squalene/phytoene_synthase_CS."] — a conserved-*site* pattern shared across the
 whole phytoene/squalene synthase family. A family-wide site pattern can only
 license a family-wide statement, so the generic term is a reasonable *automatic*
 output. But this protein has a directly demonstrated, EC- and Rhea-matched
@@ -228,8 +196,7 @@ True`). GO has therefore already decided this half-step is not separately
 annotated, and the overall GO:0046905 covers the transformation. Nothing to add.
 
 **Metal ion binding (GO:0000287 / GO:0030145 / GO:0046872).** The cofactor
-requirement is experimentally established for this protein [PMID:9593819 "The
-essential cofactors required were ATP in combinations with either Mn2+ or Mg2+."]
+requirement is experimentally established for this protein [source: PMID:9593819 "The essential cofactors required were ATP in combinations with either Mn2+ or Mg2+."]
 and UniProt carries the `Metal-binding`, `Magnesium` and `Manganese` keywords. I
 still declined. A cofactor requirement in a bulk assay does not by itself localise
 the metal to the protein: divalent cations also chelate the diphosphate leaving
@@ -256,8 +223,7 @@ else. Declined.
 
 GOA has **no** cellular-component row for this protein, and I add none. There is no
 localization experiment for P21683: the deep research report states plainly that
-cytosolic or cytoplasmic-face placement [file:PANAN/crtB/crtB-deep-research-falcon.md
-"remains inferred rather than experimentally demonstrated for P21683"]. The
+cytosolic or cytoplasmic-face placement [source: file:PANAN/crtB/crtB-deep-research-falcon.md "remains inferred rather than experimentally demonstrated for P21683"]. The
 sequence offers no positive signal either way — no signal peptide, no transmembrane
 segment, the only feature besides the chain being a disordered C-terminal region.
 
@@ -267,8 +233,7 @@ grounds. Those two plausible answers point in different directions, which is its
 the reason not to pick one. I therefore left `locations` out of the core function
 rather than manufacturing a component assertion, and recorded it as a `CC_DARK`
 knowledge gap with a concrete resolution. Substrate-specificity breadth is recorded
-as a second gap on the same basis ([file:PANAN/crtB/crtB-deep-research-falcon.md
-"No rigorous alternative-substrate panel for P21683 was recovered."]).
+as a second gap on the same basis ([source: file:PANAN/crtB/crtB-deep-research-falcon.md "No rigorous alternative-substrate panel for P21683 was recovered."]).
 
 ## 7. Outcome
 

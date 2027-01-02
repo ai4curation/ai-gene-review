@@ -4,59 +4,59 @@ UniProt: Q8TDX5 (ACMSD_HUMAN), 336 aa, chromosome 2. HGNC:19288. EC 4.1.1.45.
 
 ## Identity / naming
 - RecName: **2-amino-3-carboxymuconate-6-semialdehyde decarboxylase**; EC 4.1.1.45; AltName **Picolinate carboxylase**
-  [file:human/ACMSD/ACMSD-uniprot.txt "RecName: Full=2-amino-3-carboxymuconate-6-semialdehyde decarboxylase"; "AltName: Full=Picolinate carboxylase"].
+  [source: file:human/ACMSD/ACMSD-uniprot.txt "RecName: Full=2-amino-3-carboxymuconate-6-semialdehyde decarboxylase"] [source: file:human/ACMSD/ACMSD-uniprot.txt "AltName: Full=Picolinate carboxylase"].
 - Classic biochemical name: alpha-amino-beta-carboxymuconate-epsilon-semialdehyde decarboxylase (ACMSD).
 
 ## Core catalytic function
 - Converts alpha-amino-beta-carboxymuconate-epsilon-semialdehyde (ACMS) to alpha-aminomuconate
   semialdehyde (AMS), a benign catabolite
-  [file:human/ACMSD/ACMSD-uniprot.txt "Converts alpha-amino-beta-carboxymuconate-epsilon- semialdehyde (ACMS) to alpha-aminomuconate semialdehyde (AMS)"].
+  [source: file:human/ACMSD/ACMSD-uniprot.txt "Converts alpha-amino-beta-carboxymuconate-epsilon- semialdehyde (ACMS) to alpha-aminomuconate semialdehyde (AMS)"].
 - Reaction (Rhea:16557 / EC 4.1.1.45): (2Z,4Z)-2-amino-3-carboxymuconate 6-semialdehyde + H+ =
   2-aminomuconate 6-semialdehyde + CO2
-  [file:human/ACMSD/ACMSD-uniprot.txt "Reaction=(2Z,4Z)-2-amino-3-carboxymuconate 6-semialdehyde + H(+) = 2-"].
+  [source: file:human/ACMSD/ACMSD-uniprot.txt "Reaction=(2Z,4Z)-2-amino-3-carboxymuconate 6-semialdehyde + H(+) = 2-"].
 - Original cDNA cloning + catalytic activity + function: Fukuoka et al. 2002 [PMID:12140278].
 - Recombinant human enzyme kinetics (Zn form): Km 5.8 uM, kcat ~7.5 s^-1
-  [PMID:25392945 "The Km (5.8 μM) and the kcat (7.5 s−1) values of hACMSD"].
+  [source: PMID:25392945 "The Km (5.8 μM) and the kcat (7.5 s−1) values of hACMSD"].
 
 ## Branch-point / pathway role
 - ACMS is unstable and non-enzymatically dehydrates to quinolinic acid (QUIN), the universal precursor
   for de novo NAD biosynthesis
-  [PMID:25392945 "ACMS is unstable and non-enzymatically dehydrates to quinolinic acid (QUIN)"; "QUIN is the universal precursor for the de novo biosynthesis of NAD, providing the pyridine ring"].
+  [source: PMID:25392945 "ACMS is unstable and non-enzymatically dehydrates to quinolinic acid (QUIN)"] [source: PMID:25392945 "QUIN is the universal precursor for the de novo biosynthesis of NAD, providing the pyridine ring"].
 - ACMSD is the only known enzyme that processes ACMS to a benign catabolite, preventing quinolinate
-  accumulation [PMID:12140278 "the only known enzyme that can process ACMS to a benign catabolite and thus prevent the accumulation of quinolinate from ACMS"].
+  accumulation [source: PMID:12140278 "the only known enzyme that can process ACMS to a benign catabolite and thus prevent the accumulation of quinolinate from ACMS"].
 - Sits at the branch point of the tryptophan-to-NAD pathway, determining the fate of the amino acid:
   transformation into PA (picolinic acid), complete oxidation through the citric acid cycle, or
   conversion into NAD through QA synthesis
-  [PMID:19843166 "the enzyme stands at a branch point of the tryptophan to NAD pathway, and determines the final fate of the amino acid, i.e. transformation into PA, complete oxidation through the citric acid cycle, or conversion into NAD through QA synthesis"].
+  [source: PMID:19843166 "the enzyme stands at a branch point of the tryptophan to NAD pathway, and determines the final fate of the amino acid, i.e. transformation into PA, complete oxidation through the citric acid cycle, or conversion into NAD through QA synthesis"].
 - ACMSD ultimately controls the metabolic fate of tryptophan catabolism along the kynurenine pathway
-  [file:human/ACMSD/ACMSD-uniprot.txt "ACMSD ultimately controls the metabolic fate of tryptophan catabolism along the kynurenine pathway"].
+  [source: file:human/ACMSD/ACMSD-uniprot.txt "ACMSD ultimately controls the metabolic fate of tryptophan catabolism along the kynurenine pathway"].
 - QUIN is a potent endogenous NMDA-receptor excitotoxin; its accumulation is implicated in
   neurodegenerative disease ("quinolinate hypothesis")
-  [PMID:12140278 "Quinolinate (quinolinic acid) is a potent endogenous excitotoxin of neuronal cells"].
+  [source: PMID:12140278 "Quinolinate (quinolinic acid) is a potent endogenous excitotoxin of neuronal cells"].
 
 ## Metal / structure
 - Zinc-dependent amidohydrolase-superfamily enzyme
-  [PMID:19843166 "a zinc-dependent amidohydrolase that participates in picolinic acid (PA), quinolinic acid (QA) and NAD homeostasis"].
+  [source: PMID:19843166 "a zinc-dependent amidohydrolase that participates in picolinic acid (PA), quinolinic acid (QA) and NAD homeostasis"].
 - Activity is proportional to zinc content; hACMSD is a zinc-dependent metalloenzyme
-  [PMID:25392945 "the activity of hACMSD is proportional to the zinc content of the enzyme. These results suggest that hACMSD is a zinc-dependent metalloenzyme"].
+  [source: PMID:25392945 "the activity of hACMSD is proportional to the zinc content of the enzyme. These results suggest that hACMSD is a zinc-dependent metalloenzyme"].
 - Zn-binding residues His6, His8, His174, Asp291 (UniProt BINDING features, ECO:0000269|PubMed:19843166).
 - Belongs to the metallo-dependent hydrolases superfamily, ACMSD family
-  [file:human/ACMSD/ACMSD-uniprot.txt "Belongs to the metallo-dependent hydrolases superfamily. ACMSD family."].
+  [source: file:human/ACMSD/ACMSD-uniprot.txt "Belongs to the metallo-dependent hydrolases superfamily. ACMSD family."].
 - Note: the amidohydrolase-superfamily fold explains the InterPro "hydrolase activity" IEA, but ACMSD
   is mechanistically a decarboxylase (lyase), not a hydrolase; the metal ion serves the decarboxylation
   chemistry. Substrate does NOT directly coordinate the metal; it is held by active-site arginines
-  (Arg47, Arg235*) [PMID:25392945 "the substrate analogue does not directly coordinate to the metal ion but is bound to the active site by two arginine residues"].
+  (Arg47, Arg235*) [source: PMID:25392945 "the substrate analogue does not directly coordinate to the metal ion but is bound to the active site by two arginine residues"].
 
 ## Oligomeric state
-- UniProt: Monomer [file:human/ACMSD/ACMSD-uniprot.txt "SUBUNIT: Monomer."].
+- UniProt: Monomer [source: file:human/ACMSD/ACMSD-uniprot.txt "SUBUNIT: Monomer."].
 - Crystallography (Huo 2015): trimer of dimers in the asymmetric unit; dilution to nM loses activity,
   implying the enzyme is unlikely to be active as a monomer
-  [PMID:25392945 "hACMSD is unlikely to be active in the monomeric state"]. So oligomeric state is
+  [source: PMID:25392945 "hACMSD is unlikely to be active in the monomeric state"]. So oligomeric state is
   somewhat contested between the two structural studies; not central to the review.
 
 ## Localization
 - Cytosol (IDA, UniProt, PMID:12140278). HPA: group enriched kidney/liver
-  [file:human/ACMSD/ACMSD-uniprot.txt "Group enriched (kidney, liver)"]. Consistent with the liver/kidney
+  [source: file:human/ACMSD/ACMSD-uniprot.txt "Group enriched (kidney, liver)"]. Consistent with the liver/kidney
   site of hepatic tryptophan-to-NAD and picolinate metabolism.
 
 ## Interaction annotation
@@ -67,7 +67,7 @@ UniProt: Q8TDX5 (ACMSD_HUMAN), 336 aa, chromosome 2. HGNC:19288. EC 4.1.1.45.
 
 ## Drug-target context
 - DHAP (glycolytic intermediate) is a potent ACMSD inhibitor, suggesting a regulatory link between NAD
-  synthesis and glycolysis [PMID:19843166 "DHAP, which we discovered to be a potent enzyme inhibitor"].
+  synthesis and glycolysis [source: PMID:19843166 "DHAP, which we discovered to be a potent enzyme inhibitor"].
 - ACMSD inhibition raises cellular NAD+; ACMSD is an actively pursued small-molecule drug target
   (Pharos Tchem; ChEMBL; DrugCentral). This is downstream pharmacology, not a distinct GO function.
 

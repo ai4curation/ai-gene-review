@@ -22,8 +22,8 @@ in *Cell*, and a UniProt name that says only "Anti-CRISPR protein".
 ## Discovery
 
 Pawluk et al. found the AcrIIC family by looking for Cas9 inhibitors in *Neisseria*
-[PMID:27984730 "Here, we report the discovery of three distinct families of anti-CRISPRs that specifically inhibit the CRISPR-Cas9 system of Neisseria meningitidis."],
-[PMID:27984730 "We show that these proteins bind directly to N. meningitidis Cas9 (NmeCas9) and can be used as potent inhibitors of genome editing by this system in human cells."].
+[source: PMID:27984730 "Here, we report the discovery of three distinct families of anti-CRISPRs that specifically inhibit the CRISPR-Cas9 system of Neisseria meningitidis."],
+[source: PMID:27984730 "We show that these proteins bind directly to N. meningitidis Cas9 (NmeCas9) and can be used as potent inhibitors of genome editing by this system in human cells."].
 This is the reference GOA (CACAO) cites for the IDA row.
 
 ## Mechanism: the module's HNH-blockade assignment holds exactly
@@ -36,27 +36,27 @@ because the HNH fold is conserved. **Every element of that is directly supported
 Harrington et al. establish, in order:
 
 1. Breadth
-   [PMID:28844692 "AcrIIC1 is a broad-spectrum Cas9 inhibitor that prevents DNA cutting by multiple"]
+   [source: PMID:28844692 "AcrIIC1 is a broad-spectrum Cas9 inhibitor that prevents DNA cutting by multiple"]
    (title-level statement, truncated in cache).
 2. DNA binding is *not* blocked — this is the diagnostic that separates AcrIIC1 from the
    DNA mimics
-   [PMID:28844692 "The ability of AcrIIC1 to inhibit multiple Cas9 orthologs without preventing DNA binding suggested that it targets a conserved region of Cas9 involved in DNA cleavage."].
+   [source: PMID:28844692 "The ability of AcrIIC1 to inhibit multiple Cas9 orthologs without preventing DNA binding suggested that it targets a conserved region of Cas9 involved in DNA cleavage."].
 3. The target is the HNH domain, shown by domain-swap chimeras between an AcrIIC1-binding
    and a non-binding Cas9 ortholog
-   [PMID:28844692 "These results indicated that the HNH domain is the primary site of interaction for AcrIIC1."].
+   [source: PMID:28844692 "These results indicated that the HNH domain is the primary site of interaction for AcrIIC1."].
 4. The contact is at the HNH active site itself
-   [PMID:28844692 "AcrIIC1 binds to the active site interface of the HNH domain through several ionic and hydrogen-bonding interactions."].
+   [source: PMID:28844692 "AcrIIC1 binds to the active site interface of the HNH domain through several ionic and hydrogen-bonding interactions."].
 5. The functional outcome is a trapped, DNA-bound, catalytically dead complex
-   [PMID:28844692 "These results suggested that AcrIIC1 traps Cas9 in its DNA-bound state, while inhibiting DNA cleavage."],
-   [PMID:28844692 "how AcrIIC1 traps Cas9 in a DNA-bound but catalytically inactive state"].
+   [source: PMID:28844692 "These results suggested that AcrIIC1 traps Cas9 in its DNA-bound state, while inhibiting DNA cleavage."],
+   [source: PMID:28844692 "how AcrIIC1 traps Cas9 in a DNA-bound but catalytically inactive state"].
 6. The explanation of breadth
-   [PMID:28844692 "The ability of AcrIIC1 to bind to the most conserved domain of Cas9 explains its ability to robustly inhibit related Cas9 orthologs"].
+   [source: PMID:28844692 "The ability of AcrIIC1 to bind to the most conserved domain of Cas9 explains its ability to robustly inhibit related Cas9 orthologs"].
 
 An additional layer not in the module: AcrIIC1 activity is redox-regulated through an
 intersubunit disulphide (Cys17–Cys80, recorded in the UniProt FT DISULFID lines from
 7X4B), with the dimer being the inactive form
-[PMID:36400778 "we report the discovery of a redox switch for NmeAcrIIC1, which regulates NmeAcrIIC1's monomer-dimer interconversion and inhibitory activity on Cas9."],
-[PMID:36400778 "a pair of conserved cysteines mediates the formation of inactive NmeAcrIIC1 dimer and directs the redox cycle"].
+[source: PMID:36400778 "we report the discovery of a redox switch for NmeAcrIIC1, which regulates NmeAcrIIC1's monomer-dimer interconversion and inhibitory activity on Cas9."],
+[source: PMID:36400778 "a pair of conserved cysteines mediates the formation of inactive NmeAcrIIC1 dimer and directs the redox cycle"].
 This is interesting but is **not** annotated: the physiological relevance of a redox
 switch was demonstrated in the context of eukaryotic cellular environments for
 gene-editing purposes, and whether the switch operates in the native *Neisseria*
@@ -107,3 +107,10 @@ AcrIIC1 does not act upstream of the suppression, its binding to the Cas9 HNH do
 the suppression, so `involved_in` is better supported; and the `positive_effect` component
 reads as though the protein up-regulated something. Flagged in `review.reason` for CACAO
 rather than rewritten, since a qualifier change is not a term change.
+
+
+## 2026-10-25 comparative anti-CRISPR audit
+
+PMID:28844692 establishes HNH active-site engagement and DNA-bound inactive Cas9; scope is the tested susceptible orthologues. PMID:36400778 supports a redox-sensitive monomer/dimer transition, but native Neisseria regulation is not established. PDB 5VGB maps the HNH-binding structure to this accession. The bacterial source taxon is retained despite mobile-element origin.
+
+Existing GOA assertions were preserved. Earlier reviewer-authored NEW proposals were reassessed independently. Primary references were obtained through the normal publication cache. A normal Falcon attempt with perplexity-lite fallback failed; logs are in `.cache/module-audit-logs/anti-crispr-deep-NEIME-acrIIC1.log`. These are manual research notes, not provider-generated research.

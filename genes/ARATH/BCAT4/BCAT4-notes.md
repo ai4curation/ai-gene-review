@@ -2,16 +2,16 @@
 
 ## Identity and activity
 - Cytosolic class-IV PLP aminotransferase, member of the six-gene Arabidopsis BCAT family but specialized for methionine.
-- Recombinant BCAT4 prefers Met and its derivatives: [PMID:17056707 "Recombinant BCAT4 showed high efficiency with Met and its derivatives and the corresponding 2-oxo acids"].
-- Kinetics: [PMID:17056707 "For Met, K m and V max values were calculated to be 0.93 ± 0.08 mM"]; Leu is a poorer substrate: [PMID:17056707 "Thus, the affinity of BCAT4 to Leu is about five times lower than to Met."]
-- Fails to complement yeast BCAA auxotrophy: [PMID:12068099 "No complementation was achieved with AtBCAT-4 (data not shown)."]
+- Recombinant BCAT4 prefers Met and its derivatives: [source: PMID:17056707 "Recombinant BCAT4 showed high efficiency with Met and its derivatives and the corresponding 2-oxo acids"].
+- Kinetics: [source: PMID:17056707 "For Met, K m and V max values were calculated to be 0.93 ± 0.08 mM"]; Leu is a poorer substrate: [source: PMID:17056707 "Thus, the affinity of BCAT4 to Leu is about five times lower than to Met."]
+- Fails to complement yeast BCAA auxotrophy: [source: PMID:12068099 "No complementation was achieved with AtBCAT-4 (data not shown)."]
 
 ## In vivo role
-- Two knockout alleles reduce Met-derived glucosinolates by ~50% and accumulate Met/SMM: [PMID:17056707 "This sharp increase of free Met and its transport derivative SMM further support the conclusion that BCAT4 catalyzes the initial transamination of Met in glucosinolate formation generating MTOB."]
-- Residual glucosinolates are made with help from plastid BCAT3; bcat3 bcat4 double mutants have stronger loss [PMID:18162591 "This strongly suggests that BCAT3 can act as a backup of BCAT4 by transaminating Met to MTOB"].
+- Two knockout alleles reduce Met-derived glucosinolates by ~50% and accumulate Met/SMM: [source: PMID:17056707 "This sharp increase of free Met and its transport derivative SMM further support the conclusion that BCAT4 catalyzes the initial transamination of Met in glucosinolate formation generating MTOB."]
+- Residual glucosinolates are made with help from plastid BCAT3; bcat3 bcat4 double mutants have stronger loss [source: PMID:18162591 "This strongly suggests that BCAT3 can act as a backup of BCAT4 by transaminating Met to MTOB"].
 
 ## Localization / expression
-- Cytosol by GFP and fractionation [PMID:17056707 "The green fluorescence is seen exclusively in the cytosol ( Figure 5A )."]; this separates BCAT4 from the plastid MAM step.
+- Cytosol by GFP and fractionation [source: PMID:17056707 "The green fluorescence is seen exclusively in the cytosol ( Figure 5A )."]; this separates BCAT4 from the plastid MAM step.
 - Phloem-expressed, wound-inducible, light/diurnal (IEP annotations kept as non-core).
 
 ## Curation decisions
@@ -32,3 +32,10 @@ grouping term"). No gene product in any species carries GO:0033322. Read togethe
 convention to annotate the chain-elongation enzymes to glucosinolate biosynthetic process
 (GO:0019761), which this gene already carries, not a gap to fill. The question is kept as a
 suggested_question for GO.
+
+
+## 2026-10-25 independent chain-elongation audit
+
+Re-examined every existing annotation and core against the primary studies and exact GO reactions; preserved all machine-sourced fields and prior rows. Normal fetch-gene and fetch-gene-pmids completed. The default Falcon attempt for this panel (MAM1) failed authentication and perplexity-lite failed insufficient quota; no fabricated provider report was created. Existing provider reports were contextual only; primary sources govern decisions. Plant proteins do not require bacterial fitness fetches.
+
+Correct broad terms now refine to supported descendants. IIL1 and SSU3 catalytic claims refer to heterodimers, with contributes_to in cores; catalytic-site ownership alone does not establish autonomous subunit activity. MAM1 lacks measured IPMS activity, whereas MAM3 retains a weak non-core activity without established native leucine-pathway participation. IMDH1 biochemical comparisons distinguish its specialized methylthioalkylmalate substrate from 3-isopropylmalate; IPMDH2 structural data are not direct IMDH1 structures. BCAT3 terminal transamination is distinct from unelongated methionine transamination and does not establish exclusivity over all chain lengths.

@@ -14,8 +14,8 @@ and cached Reactome entries R-HSA-189406 / R-HSA-189451.
   - UniProt FUNCTION: "As part of the heme biosynthetic pathway, catalyzes the
     sequential polymerization of four molecules of porphobilinogen to form
     hydroxymethylbilane, also known as preuroporphyrinogen".
-  - [PMID:18936296 abstract, "porphobilinogen deaminase (PBGD), which catalyzes the sequential condensation of 4 molecules of porphobilinogen to yield preuroporphyrinogen"]
-  - [PMID:23815679 full text, "The enzyme catalyses the assembly of four PBG molecules into the linear precursor of uroporphyrinogen III, HMB (hydroxymethylbilane, also called preuroporphyrinogen)"]
+  - [source: PMID:18936296 "porphobilinogen deaminase (PBGD), which catalyzes the sequential condensation of 4 molecules of porphobilinogen to yield preuroporphyrinogen"] (abstract)
+  - [source: PMID:23815679 "The enzyme catalyses the assembly of four PBG molecules into the linear precursor of uroporphyrinogen III, HMB (hydroxymethylbilane, also called preuroporphyrinogen)"] (full text)
 - Uses a self-derived **dipyrromethane (DPM) cofactor**, covalently bound at Cys261,
   that acts as a **primer** onto which the four PBG units are sequentially added; the
   cofactor is not turned over and HMBS leaves as a holoenzyme.
@@ -23,7 +23,7 @@ and cached Reactome entries R-HSA-189406 / R-HSA-189451.
     apoenzyme ... The covalently linked cofactor acts as a primer, around which the
     tetrapyrrole product is assembled".
   - COFACTOR: "Name=dipyrromethane ... Binds 1 dipyrromethane group covalently."
-  - [PMID:18936296 abstract, "a dipyrromethane cofactor molecule covalently linked to C261"]
+  - [source: PMID:18936296 "a dipyrromethane cofactor molecule covalently linked to C261"] (abstract)
 - **Cytosol / cytoplasm** localization (SUBCELLULAR LOCATION: Cytoplasm, cytosol).
   Reactome R-HSA-189406: "Cytosolic porphobilinogen deaminase catalyzes the
   polymerization of four molecules of porphobilinogen (PBG) to generate
@@ -63,3 +63,14 @@ and cached Reactome entries R-HSA-189406 / R-HSA-189451.
   MARK_AS_OVER_ANNOTATED.** Bare "protein binding" is uninformative; both are high-throughput
   interactome screens (Y2H reference interactome; neurodegenerative-disease interactome).
   Per policy, do NOT REMOVE bare protein-binding IPIs — mark as over-annotated.
+
+## Completion pass (2026-11-10, Claude (AI-assisted))
+
+- All rows carry complete verbatim quotes; title-only quotes (PMID:32296183, 32814053, 2025226)
+  and the DE-line "EC=2.5.1.61" quote were replaced with abstract/CC text.
+- protein binding (HuRI; neurodegenerative-disease Y2H map) -> REMOVE (protein-binding policy).
+- cytoplasm IBA -> MODIFY to cytosol (propagation_review: granularity, PTN000168159).
+- porphyrin-containing compound biosynthetic (ARBA) and tetrapyrrole biosynthetic (InterPro2GO)
+  -> MODIFY to heme biosynthetic process.
+- heme B biosynthetic process IDA: MARK_AS_OVER_ANNOTATED -> ACCEPT, matching the convention
+  used for ALAD, CPOX, UROD, FECH (the process covers every step toward protoheme).

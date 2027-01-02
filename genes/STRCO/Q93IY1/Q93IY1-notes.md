@@ -11,7 +11,7 @@
 
 ## Key Publication
 
-[PMID:19154327 "Osmoregulation in Streptomyces coelicolor: modulation of SigB activity by OsaC"]
+"Osmoregulation in Streptomyces coelicolor: modulation of SigB activity by OsaC" (PMID:19154327)
 - This paper characterizes OsaC (SCO5747) and lists SCO5104 as one of four *S. coelicolor* genes with related domain composition
 - **SCO5104 mutants showed NO observable phenotype under hyperosmotic conditions** (from full text, results not shown)
 - The characterized OsaC (SCO5747) is required to return *osaB* and *sigB* expression back to constitutive levels after osmotic stress
@@ -46,26 +46,26 @@ Initial review incorrectly identified SCO5104 as OsaC. Deep research (Falcon) cl
 
 Based on PubMed articles about the IBA reference protein P9WLZ7 (Rv1364c):
 
-[PMID:19700407 "Interdomain communication in the Mycobacterium tuberculosis environmental phosphatase Rv1364c"]
+"Interdomain communication in the Mycobacterium tuberculosis environmental phosphatase Rv1364c" (PMID:19700407)
 - Rv1364c is a single-chain "environmental phosphatase" with fused phosphatase, kinase (anti-sigma), and anti-anti-sigma domains
 - The anti-sigma factor kinase domain activates the phosphatase domain
 - The kinase-phosphatase fusion protein autophosphorylates in E. coli
 - Phosphorylation is antagonized by the phosphatase activity
 - Demonstrates PP2C-type phosphatase activity (IDA evidence for GO:0016791)
 
-[PMID:19016841 "Loss of kinase activity in Mycobacterium tuberculosis multidomain protein Rv1364c"]
+"Loss of kinase activity in Mycobacterium tuberculosis multidomain protein Rv1364c" (PMID:19016841)
 - Rv1364c RsbU domain has conserved PP2C-type serine/threonine phosphatase activity
 - The RsbW (kinase/anti-sigma) domain has LOST kinase activity due to substitutions in ATP-binding regions
 - Still retains functional anti-sigma factor interactions with SigF
 - This is a key difference from B. subtilis orthologs
 
-[PMID:21220116 "Structural characterization of the multidomain regulatory protein Rv1364c from Mycobacterium tuberculosis"]
+"Structural characterization of the multidomain regulatory protein Rv1364c from Mycobacterium tuberculosis" (PMID:21220116)
 - Crystal structures of PAS domain and phosphatase/kinase dual domain
 - PAS domain binds palmitic acid but has 100x greater affinity for palmitoleic acid
 - Full-length protein can exist as monomer and dimer
 - Fatty acid binding may trigger monomer-dimer switch affecting phosphatase activity and sigma factor regulation
 
-[PMID:16263329 "Interactions of anti-sigma factor antagonists of Mycobacterium tuberculosis in the yeast two-hybrid system"]
+"Interactions of anti-sigma factor antagonists of Mycobacterium tuberculosis in the yeast two-hybrid system" (PMID:16263329)
 - Confirms Rv1364c interactions with anti-sigma factor RsbW and sigma factor SigF
 
 ## Functional Summary

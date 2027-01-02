@@ -1,0 +1,9 @@
+# GWT1 in Candida albicans SC5314
+
+Q873N2 is GWT1 (orf19.6884, CAALFM_C205730CA, CGD CAL0000196562). The original cloning paper used isolate E81022. Watanabe et al. report that the amino acid sequence they assayed is identical to the SC5314 reference. The native-cell surface readout in their Figures 2–4 was obtained in IFM49971. [Tsukahara et al.](https://doi.org/10.1046/j.1365-2958.2003.03481.x) · [Watanabe et al., strains and Figure 2](https://doi.org/10.1128/AAC.00731-11)
+
+On 2026-12-17 I searched for “Candida albicans GWT1 orf19.6884 subcellular localization”, “Gwt1-GFP endoplasmic reticulum Candida” and the primary papers citing Gwt1 in this species. I found no native C. albicans Gwt1 localization assay. Watanabe et al. studied CaGwt1 activity in S. cerevisiae membranes and measured surface Als1 in Candida. Tsukahara et al. tracked GPI-anchored clients. These readouts address the biochemical reaction and its products. The ER-membrane assignment for Gwt1 itself rests on the PIGW family, orthology and sequence topology. [Watanabe et al.](https://doi.org/10.1128/AAC.00731-11) · [Tsukahara et al.](https://doi.org/10.1046/j.1365-2958.2003.03481.x)
+
+PAINT node PTN000464299 maps ER location from RGD:727962. The activity and pathway nodes include the reviewed Candida gene itself among their seeds. The local release-19 PAINT table contains three positive IBD rows. The lineage-specific loss checker could not access a release-matched tree. [PTHR20661 PAINT evidence](../../../interpro/panther/PTHR20661/PTHR20661-paint.tsv)
+
+For the broad GPI metabolic process annotation, one condition set of ARBA00026294 specifies the PIGW/GWT1 signature IPR009447, PTHR20661:SF0 and Eukaryota. Q873N2 matches all three. This identifies the biosynthetic enzyme and supports refining that row. [ARBA00026294](https://rest.uniprot.org/arba/ARBA00026294.json)

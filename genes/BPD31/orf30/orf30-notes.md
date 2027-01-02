@@ -18,14 +18,14 @@ RCSB primary citations resolve 5UZ9 to PMID:28340349 and 6B47 to PMID:28985564.
 ## Discovery
 
 One of the original five anti-CRISPR genes
-[PMID:23242138 "Here we describe the first examples of genes that mediate the inhibition of a CRISPR/Cas system. Five distinct 'anti-CRISPR' genes were found in the genomes of bacteriophages infecting Pseudomonas aeruginosa."],
-[PMID:23242138 "Remarkably, expression of seven of these genes (Supplementary Fig. 7) led to dramatic increases in the plaquing efficiency of the CRISPR-sensitive phages"].
+[source: PMID:23242138 "Here we describe the first examples of genes that mediate the inhibition of a CRISPR/Cas system. Five distinct 'anti-CRISPR' genes were found in the genomes of bacteriophages infecting Pseudomonas aeruginosa."],
+[source: PMID:23242138 "Remarkably, expression of seven of these genes (Supplementary Fig. 7) led to dramatic increases in the plaquing efficiency of the CRISPR-sensitive phages"].
 Two negative results from that paper bound the function usefully. First, the inhibitors
 act after the surveillance complex has assembled, not on its biogenesis
-[PMID:23242138 "We conclude from these experiments that the anti-CRISPR genes exert their effects at a step occurring after formation of the crRNA-Cas complex, and that there is no effect on biogenesis of either the crRNA or Cas proteins."],
+[source: PMID:23242138 "We conclude from these experiments that the anti-CRISPR genes exert their effects at a step occurring after formation of the crRNA-Cas complex, and that there is no effect on biogenesis of either the crRNA or Cas proteins."],
 which rules out any transcriptional or RNA-processing mechanism. Second, the specificity
 is for type I-F and does not extend even to the closest relative, type I-E
-[PMID:23242138 "Finally, we found that the anti-CRISPR genes did not inhibit a Type I-E CRISPR/Cas system functioning in E. coli"].
+[source: PMID:23242138 "Finally, we found that the anti-CRISPR genes did not inhibit a Type I-E CRISPR/Cas system functioning in E. coli"].
 
 ## Mechanism: the module's AcrF2 assignment holds, and can be sharpened
 
@@ -36,27 +36,27 @@ necessary — the blocked surface is established, and it is the DNA-binding site
 
 Bondy-Denomy et al. showed by biochemistry that two of the three inhibitors they studied
 block the DNA-binding activity of the Csy complex by contacting different subunits
-[PMID:26416740 "Two block the DNA-binding activity of the CRISPR-Cas complex, yet do this by interacting with different protein subunits, and using steric or non-steric modes of inhibition."]
+[source: PMID:26416740 "Two block the DNA-binding activity of the CRISPR-Cas complex, yet do this by interacting with different protein subunits, and using steric or non-steric modes of inhibition."]
 (abstract-only in cache; which of the two is AcrF2 is not resolvable from the abstract
 alone, so this is used as supporting rather than defining evidence).
 
 The cryo-EM structure settles it. Chowdhury et al. have a results section titled
-[PMID:28340349 "AcrF2 is a DNA mimic"],
+[source: PMID:28340349 "AcrF2 is a DNA mimic"],
 locate the protein at the DNA-binding site
-[PMID:28340349 "AcrF2 is a small acidic protein wedged between positively charged residues in the N-terminal hook of Cas8 and the thumb of Cas7.6f"],
+[source: PMID:28340349 "AcrF2 is a small acidic protein wedged between positively charged residues in the N-terminal hook of Cas8 and the thumb of Cas7.6f"],
 describe the mimicry physically
-[PMID:28340349 "we did noticed a pseudo-helical display of acidic residues on the surface of AcrF2 mimics the negative charge distribution on the helical backbone of a DNA duplex"],
+[source: PMID:28340349 "we did noticed a pseudo-helical display of acidic residues on the surface of AcrF2 mimics the negative charge distribution on the helical backbone of a DNA duplex"],
 and conclude with a competition statement
-[PMID:28340349 "these results suggest that AcrF2 is a double-stranded DNA mimic that blocks target recognition by competing for a critical DNA binding site"].
+[source: PMID:28340349 "these results suggest that AcrF2 is a double-stranded DNA mimic that blocks target recognition by competing for a critical DNA binding site"].
 Their introduction gives the mechanism in one clause
-[PMID:28340349 "by inserting between the Cas8f and Cas7f subunits in the tail (AcrF2), which prevents interactions with the t"]
+[source: PMID:28340349 "by inserting between the Cas8f and Cas7f subunits in the tail (AcrF2), which prevents interactions with the target DNA duplex"]
 (truncated in cache). The complementary Guo et al. structures add the conformational
 consequence
-[PMID:28985564 "AcrF2 binding wrenches the hook outwards away from the closed state"].
+[source: PMID:28985564 "AcrF2 binding wrenches the hook outwards away from the closed state"].
 Yang & Patel's AcrIIA4 paper independently describes AcrF2 the same way
-[PMID:28602637 "AcrF2 contacts the PAM-interacting region of Csy cascade through its negatively charged surface"],
+[source: PMID:28602637 "AcrF2 contacts the PAM-interacting region of Csy cascade through its negatively charged surface"],
 and the AcrIIA4 NMR paper cites AcrF2 as the precedent for the acidic-patch mimicry
-[PMID:29497118 "which was also found in AcrF2 proteins inhibiting the subtype I-F effector complex"].
+[source: PMID:29497118 "which was also found in AcrF2 proteins inhibiting the subtype I-F effector complex"].
 
 **Consequence for the module.** The AcrF2 annoton should be moved from "mechanism not
 established" to the same mimicry mechanism as AcrIIA4 and AcrIIA2, with the caveat that
@@ -103,3 +103,10 @@ GO:0039504 assertion should be dropped from the module on the above grounds.
 The module's parts 4 (Aca autoregulation) is not asserted for this gene: no *aca* gene has
 been assigned to the D3112 locus in the evidence reviewed here, and the AcrF8-style
 promoter-burst-then-repression regime is documented for the ZF40 locus, not this one.
+
+
+## 2026-10-25 comparative anti-CRISPR audit
+
+PMID:36805026 and PDB 8DFS directly extend Q6TM72/AcrIF2 to Desulfovibrio vulgaris type I-C Cascade. Earlier type I-F versus I-E selectivity results do not justify universal I-F restriction. The proposed mimicry activity definition now describes the mechanism without unsupported universal reversibility or concentration requirements. The original GOA broad immune terms retain their prior evidence-backed refinement to GO:0098672.
+
+Existing GOA assertions were preserved. Earlier reviewer-authored NEW proposals were reassessed independently. Primary references were obtained through the normal publication cache. A normal Falcon attempt with perplexity-lite fallback failed; logs are in `.cache/module-audit-logs/anti-crispr-deep-BPD31-orf30.log`. These are manual research notes, not provider-generated research.
