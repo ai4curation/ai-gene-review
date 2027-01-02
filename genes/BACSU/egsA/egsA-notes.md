@@ -110,6 +110,39 @@ on two things that are demonstrated and one structural observation.
    are inventing. GpsA holding *both* terms is also what shows the ontology gap:
    the G1P enzymes can only hold the lipid term.
 
+**Correction (2027-01-02, from the Lipid Divide Part C work).** The section
+above records the 2026-11-06 pass and was accurate for it. It is superseded on
+its conclusion: a 2026-11-07 pass set `GO:0006650` to **`UNDECIDED`**, which is
+what the merged review carries, on the ground that native flux cannot be
+inferred from KM asymmetry or from precursor-fed mutants. That reverses the
+argument in point 2 above, not just the action. This note is appended rather
+than rewriting the section, so the intermediate state stays legible; see
+`history/genes/BACSU/egsA/2026-11-07T030311Z-codex-f14412.yaml`.
+
+Point 3's comparator is also weaker than stated there, established independently
+while reviewing GpsA itself (`genes/ECOLI/gpsA/`, PR #10494). GpsA does carry
+`GO:0046474` alongside `GO:0046167`, so the sentence is true as written. But all
+three of its experimental rows are `acts_upstream_of_or_within`, and the only
+`involved_in` row is an IBA whose PAINT node `PTN000198151` has gpsA as its sole
+seed, so that participation claim propagates those same three necessity rows
+rather than adding a fourth independent line. The papers themselves describe
+supply: PMID:4914567 says the enzyme functions "to provide" G3P for lipid
+synthesis, and PMID:4597451 makes no statement about phospholipid synthesis at
+all. So "treating a glycerophosphate dehydrogenase as `involved_in`
+glycerophospholipid biosynthesis is GO's own convention" overstates what those
+rows show. This is a claim about the *independence* of the evidence, not its
+strength: a single-seed node is not weak support and a self-seed is expected
+rather than circular, per CLAUDE.md. The comparator still licenses that such an
+enzyme may carry the lipid term at all, which is what a direction refinement
+needs; it does not license treating the row as participation. Both corrections
+point the same way as the 2026-11-07 reversal.
+
+The archaeal reviews took the other action on their own evidence: METTH and
+AERPE egsA both `MODIFY GO:0006650` to `GO:0046474`, because in an archaeon the
+product is the backbone of every membrane phospholipid and no other route to G1P
+is known, neither of which holds in *B. subtilis*. Neither makes the refined row
+a core process.
+
 Option (b), keeping `GO:0006650` until a G1P process term exists, was rejected:
 CLAUDE.md forbids `ACCEPT`/`KEEP_AS_NON_CORE` while arguing a term is too
 general, the term is not as precise as the evidence allows (direction is known),
