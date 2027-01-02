@@ -129,6 +129,8 @@ it binds ITSN1 and SGIP1 through proline-rich motifs
 and colocalises with them there
 [source: PMID:20946875 "Immunofluorescent data have demonstrated colocalization of ITSN1 with the newly identified protein partners in clathrin-coated pits."],
 and it binds the NPF motif of RAB11FIP2
+[source: PMID:12364336 "Rab11-FIP2 contains an NPF motif that allows it to bind Reps1"].
+The ITSN1 contact was shown in cells, not only in vitro
 [source: PMID:20946875 "the signaling adaptor Reps1 (RalBP associated Eps15-homology domain protein) interact with ITSN1 in vivo"].
 Residence in the pit is a location claim; it is not participation in internalisation. The
 nineteen Reactome `TAS` rows are all clathrin-mediated-endocytosis events that list REPS1 as a
