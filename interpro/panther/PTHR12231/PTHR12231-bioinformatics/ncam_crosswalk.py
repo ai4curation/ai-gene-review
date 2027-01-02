@@ -11,20 +11,37 @@ It asserts nothing that is not in its own output.
 1. ``ncam_members.tsv`` -- every UniProtKB entry for each locus, with its gene
    name synonyms (which is where the legacy names live), its ZFIN identifier and
    its PANTHER family/subfamily assignment. Per-locus PANTHER disagreement
-   between entries of the same gene is visible here.
-2. ``ncam_go_annotations.tsv`` -- every GOA row for every one of those entries,
-   with the PANTHER source node parsed out of WITH/FROM for IBA rows, so that
-   propagated rows can be traced back to a PAINT node.
-3. ``ncam_identity_matrix.tsv`` -- pairwise local percent identity between the
+   between entries of the same gene is visible here. The raw ``xref_panther``
+   string is kept verbatim alongside the parsed values, so an entry
+   cross-referenced to two families can be told apart from two entries in one
+   family each.
+2. ``ncam_name_sweep_counts.tsv`` -- for every gene name swept, how many
+   UniProtKB entries the name returned at all, how many were already reached by
+   the identifier-keyed query, and how many were not. A name that resolves to
+   nothing and a name whose every hit was already keyed both leave
+   ``ncam_unkeyed_entries.tsv`` empty; only this table tells them apart.
+3. ``ncam_go_annotations.tsv`` -- every GOA row for every one of those entries,
+   *including* the entries that carry a locus' gene name but no ZFIN
+   cross-reference, with the PANTHER source node parsed out of WITH/FROM for IBA
+   rows, so that propagated rows can be traced back to a PAINT node.
+4. ``ncam_paint_node_reconciliation.tsv`` -- every IBD row in this repository's
+   pinned ``PTHR12231-paint.tsv`` snapshot, joined against the IBA rows actually
+   retrieved from GOA. A node row with seeds but no retrieved IBA is either
+   propagation lag or a gene sitting outside the node; this table is what
+   separates "the transfer has not happened" from "GOA has not caught up".
+5. ``ncam_identity_matrix.tsv`` -- pairwise local percent identity between the
    longest entry of each locus and the spotted gar and human comparators. This
    is a similarity measurement, not a reconciled tree: it says which comparator
-   a sequence is closest to, not where a duplication node sits.
+   a sequence is closest to, not where a duplication node sits. Loci added only
+   to record a PANTHER classification (role ``classification_comparator``) are
+   left out of this matrix.
 
 Run:
     uv run python ncam_crosswalk.py
 
-Networked (UniProtKB REST, QuickGO). Output is sorted, so reruns are stable
-except where the underlying releases change.
+Networked (UniProtKB REST, QuickGO, PANTHER), plus one local read of the pinned
+PAINT snapshot. Output is sorted, so reruns are stable except where the
+underlying releases change. Paged requests fail loudly rather than truncating.
 """
 
 from __future__ import annotations
@@ -42,8 +59,14 @@ from Bio.Align import PairwiseAligner, substitution_matrices
 UNIPROT = "https://rest.uniprot.org/uniprotkb"
 QUICKGO = "https://www.ebi.ac.uk/QuickGO/services/annotation/downloadSearch"
 HERE = Path(__file__).parent
+PAINT = HERE.parent / "PTHR12231-paint.tsv"
 
 TAXON_DANRE = "7955"
+
+# Request ceilings. Both services silently truncate at their limit, so every
+# fetch checks the returned size against these and raises instead.
+UNIPROT_PAGE = 500
+QUICKGO_LIMIT = 500
 
 
 @dataclass(frozen=True)
@@ -62,7 +85,10 @@ class Locus:
 
 # The five zebrafish loci named in the issue, plus the comparators needed to
 # tell what the two "ncam3" genes actually are. ZFIN identifiers are the stable
-# handle; the spotted gar and human entries are addressed by accession.
+# handle; the spotted gar and human entries are addressed by accession. The
+# mouse and rat NCAM1 entries are here only so that the PANTHER calls the
+# cross-reference audit leans on are in the output rather than in the prose;
+# they take no part in the identity matrix.
 LOCI: tuple[Locus, ...] = (
     Locus(
         "danre_ncam1a",
@@ -109,7 +135,17 @@ LOCI: tuple[Locus, ...] = (
     Locus("lepoc_ncam3", "accession:W5M7D3", "Lepisosteus oculatus", "comparator", "7918"),
     Locus("human_NCAM1", "accession:P13591", "Homo sapiens", "comparator", "9606"),
     Locus("human_NCAM2", "accession:O15394", "Homo sapiens", "comparator", "9606"),
+    Locus(
+        "mouse_Ncam1", "accession:P13595", "Mus musculus", "classification_comparator", "10090"
+    ),
+    Locus(
+        "rat_Ncam1", "accession:P13596", "Rattus norvegicus", "classification_comparator", "10116"
+    ),
 )
+
+# Roles excluded from the sequence-identity matrix: present for their PANTHER
+# call and their GOA rows only.
+CLASSIFICATION_ONLY = "classification_comparator"
 
 MEMBER_FIELDS = (
     "accession",
@@ -118,6 +154,7 @@ MEMBER_FIELDS = (
     "gene_names",
     "protein_name",
     "length",
+    "fragment",
     "reviewed",
     "xref_zfin",
     "xref_panther",
@@ -139,27 +176,43 @@ def _get(url: str, **kwargs) -> requests.Response:
     raise RuntimeError(f"failed after 3 attempts: {url} ({last})")
 
 
-def fetch_members(locus: Locus) -> list[dict[str, str]]:
-    """Every UniProtKB entry for one locus."""
+def fetch_members(query: str) -> list[dict[str, str]]:
+    """Every UniProtKB entry matching one query.
+
+    Raises when the result set is larger than a single page: a silently
+    truncated sweep would make a count in the report wrong without any sign of
+    it in the output.
+    """
     response = _get(
         f"{UNIPROT}/search",
         params={
-            "query": locus.query,
+            "query": query,
             "fields": ",".join(MEMBER_FIELDS),
             "format": "tsv",
-            "size": "500",
+            "size": str(UNIPROT_PAGE),
         },
     )
     rows = list(csv.DictReader(io.StringIO(response.text), delimiter="\t"))
+    total = response.headers.get("x-total-results")
+    if total is not None and int(total) > UNIPROT_PAGE:
+        raise RuntimeError(
+            f"UniProt returned {total} entries for {query!r}, above the "
+            f"{UNIPROT_PAGE}-entry page; add paging before trusting any count"
+        )
     return rows
 
 
-def split_panther(value: str) -> tuple[str, str]:
-    """Split a UniProt PANTHER cross-reference into (family, subfamily)."""
+def split_panther(value: str) -> tuple[tuple[str, ...], tuple[str, ...]]:
+    """Split a UniProt PANTHER cross-reference into (families, subfamilies).
+
+    Every value is kept. An entry cross-referenced to two families is a
+    different thing from two entries in one family each, and finding 3(c) of
+    ``RESULTS.md`` turns on the difference.
+    """
     parts = [p for p in value.replace(" ", "").split(";") if p]
-    family = next((p for p in parts if ":" not in p), "")
-    subfamily = next((p for p in parts if ":" in p), "")
-    return family, subfamily
+    families = tuple(dict.fromkeys(p for p in parts if ":" not in p))
+    subfamilies = tuple(dict.fromkeys(p for p in parts if ":" in p))
+    return families, subfamilies
 
 
 def fetch_panther_assignment(accession: str, taxon: str) -> str:
@@ -193,13 +246,36 @@ def fetch_panther_assignment(accession: str, taxon: str) -> str:
 
 
 def fetch_go(accession: str) -> list[dict[str, str]]:
-    """Every GOA row for one accession, via QuickGO."""
+    """Every GOA row for one accession, via QuickGO.
+
+    QuickGO truncates at ``downloadLimit`` without saying so, so a result that
+    fills the limit exactly is treated as unsafe rather than complete.
+    """
     response = _get(
         QUICKGO,
-        params={"geneProductId": accession, "downloadLimit": "500"},
+        params={"geneProductId": accession, "downloadLimit": str(QUICKGO_LIMIT)},
         headers={"Accept": "text/tsv"},
     )
-    return list(csv.DictReader(io.StringIO(response.text), delimiter="\t"))
+    rows = list(csv.DictReader(io.StringIO(response.text), delimiter="\t"))
+    if len(rows) >= QUICKGO_LIMIT:
+        raise RuntimeError(
+            f"QuickGO returned {len(rows)} rows for {accession}, at the "
+            f"{QUICKGO_LIMIT}-row download limit; the set may be truncated"
+        )
+    return rows
+
+
+def read_paint_rows() -> list[dict[str, str]]:
+    """The pinned PAINT snapshot for this family, as committed in the repo.
+
+    This is the assertion set the repository pins, as against the propagated
+    IBA rows GOA currently serves; the two are reconciled below.
+    """
+    if not PAINT.exists():
+        print(f"WARNING: {PAINT} is not cached; node reconciliation skipped")
+        return []
+    with PAINT.open(newline="") as handle:
+        return list(csv.DictReader(handle, delimiter="\t"))
 
 
 def fetch_sequence(accession: str) -> str:
@@ -223,9 +299,10 @@ def main() -> int:
     members: list[dict[str, str]] = []
     longest: dict[str, tuple[str, int]] = {}
     orphans: list[dict[str, str]] = []
+    sweep_counts: list[dict[str, str]] = []
 
     for locus in LOCI:
-        rows = fetch_members(locus)
+        rows = fetch_members(locus.query)
         if not rows:
             print(f"WARNING: no UniProtKB entries for {locus.label} ({locus.query})")
             continue
@@ -233,14 +310,25 @@ def main() -> int:
 
         # Entries that carry one of the locus' gene names but were not returned
         # by the identifier-keyed query: usually a missing ZFIN cross-reference.
+        # The raw hit count is recorded whether or not anything is unkeyed, so
+        # that "the name matches nothing" is distinguishable in the output from
+        # "every match was already keyed".
         for name in locus.name_sweep:
-            swept = fetch_members(
-                Locus(locus.label, f"gene:{name} AND organism_id:{locus.taxon}", locus.species, locus.role)
+            query = f"gene:{name} AND organism_id:{locus.taxon}"
+            swept = fetch_members(query)
+            unkeyed = [row for row in swept if row["Entry"] not in keyed]
+            sweep_counts.append(
+                {
+                    "locus": locus.label,
+                    "matched_gene_name": name,
+                    "query": query,
+                    "entries_returned": str(len(swept)),
+                    "already_keyed_to_this_locus": str(len(swept) - len(unkeyed)),
+                    "not_keyed_to_this_locus": str(len(unkeyed)),
+                }
             )
-            for row in swept:
-                if row["Entry"] in keyed:
-                    continue
-                family, subfamily = split_panther(row.get("PANTHER", ""))
+            for row in unkeyed:
+                families, subfamilies = split_panther(row.get("PANTHER", ""))
                 orphans.append(
                     {
                         "locus": locus.label,
@@ -250,8 +338,10 @@ def main() -> int:
                         "gene_synonyms": row.get("Gene Names", ""),
                         "protein_name": row.get("Protein names", ""),
                         "length": row["Length"],
+                        "fragment": row.get("Fragment", ""),
                         "zfin": row.get("ZFIN", "").rstrip(";"),
-                        "panther_subfamily_uniprot_xref": subfamily or family,
+                        "panther_subfamily_uniprot_xref": ";".join(subfamilies or families),
+                        "panther_xref_raw": row.get("PANTHER", "").rstrip(";"),
                         "reason_missed": "no ZFIN cross-reference"
                         if not row.get("ZFIN")
                         else "ZFIN cross-reference points elsewhere",
@@ -259,7 +349,7 @@ def main() -> int:
                 )
 
         for row in rows:
-            family, subfamily = split_panther(row.get("PANTHER", ""))
+            families, subfamilies = split_panther(row.get("PANTHER", ""))
             accession = row["Entry"]
             length = int(row["Length"])
             members.append(
@@ -273,26 +363,44 @@ def main() -> int:
                     "gene_synonyms": row.get("Gene Names", ""),
                     "protein_name": row.get("Protein names", ""),
                     "length": str(length),
+                    "fragment": row.get("Fragment", ""),
                     "reviewed": row.get("Reviewed", ""),
                     "zfin": row.get("ZFIN", "").rstrip(";"),
                     "refseq": row.get("RefSeq", "").rstrip(";"),
-                    "panther_family_uniprot_xref": family,
-                    "panther_subfamily_uniprot_xref": subfamily,
+                    "panther_family_uniprot_xref": ";".join(families),
+                    "panther_subfamily_uniprot_xref": ";".join(subfamilies),
+                    "panther_xref_raw": row.get("PANTHER", "").rstrip(";"),
                     "panther_subfamily_panther_api": fetch_panther_assignment(
                         accession, locus.taxon
                     ),
                 }
             )
+            if locus.role == CLASSIFICATION_ONLY:
+                continue
             best = longest.get(locus.label)
             if best is None or length > best[1]:
                 longest[locus.label] = (accession, length)
+
+    if not members:
+        print("ERROR: no UniProtKB entries were returned for any locus")
+        return 1
 
     members.sort(key=lambda r: (r["locus"], -int(r["length"]), r["accession"]))
     with (HERE / "ncam_members.tsv").open("w", newline="") as handle:
         writer = csv.DictWriter(handle, fieldnames=list(members[0]), delimiter="\t")
         writer.writeheader()
         writer.writerows(members)
-    print(f"ncam_members.tsv: {len(members)} entries across {len(longest)} loci")
+    print(
+        f"ncam_members.tsv: {len(members)} entries across "
+        f"{len({m['locus'] for m in members})} loci"
+    )
+
+    sweep_counts.sort(key=lambda r: (r["locus"], r["matched_gene_name"]))
+    with (HERE / "ncam_name_sweep_counts.tsv").open("w", newline="") as handle:
+        writer = csv.DictWriter(handle, fieldnames=list(sweep_counts[0]), delimiter="\t")
+        writer.writeheader()
+        writer.writerows(sweep_counts)
+    print(f"ncam_name_sweep_counts.tsv: {len(sweep_counts)} gene-name sweeps")
 
     orphans.sort(key=lambda r: (r["locus"], r["accession"]))
     with (HERE / "ncam_unkeyed_entries.tsv").open("w", newline="") as handle:
@@ -304,8 +412,10 @@ def main() -> int:
             "gene_synonyms",
             "protein_name",
             "length",
+            "fragment",
             "zfin",
             "panther_subfamily_uniprot_xref",
+            "panther_xref_raw",
             "reason_missed",
         ]
         writer = csv.DictWriter(handle, fieldnames=fields, delimiter="\t")
@@ -313,16 +423,30 @@ def main() -> int:
         writer.writerows(orphans)
     print(f"ncam_unkeyed_entries.tsv: {len(orphans)} entries missed by the ZFIN-keyed query")
 
-    # GO annotations for every entry of every locus.
+    # GO annotations for every entry of every locus, plus the entries that carry
+    # a locus' gene name but no ZFIN cross-reference: those are invisible to the
+    # identifier-keyed query, so leaving them out would make any "this locus has
+    # no such row" statement hold only over the keyed subset.
+    go_targets: list[tuple[str, str, str]] = []
+    seen_accessions: set[str] = set()
+    for source, records in (("zfin_or_accession_keyed", members), ("gene_name_sweep", orphans)):
+        for record in records:
+            accession = record["accession"]
+            if accession in seen_accessions:
+                continue
+            seen_accessions.add(accession)
+            go_targets.append((record["locus"], accession, source))
+
     go_rows: list[dict[str, str]] = []
-    for member in members:
-        for row in fetch_go(member["accession"]):
+    for locus_label, accession, entry_source in go_targets:
+        for row in fetch_go(accession):
             with_from = row.get("WITH/FROM", "") or ""
             nodes = [p for p in with_from.split("|") if p.startswith("PANTHER:PTN")]
             go_rows.append(
                 {
-                    "locus": member["locus"],
-                    "accession": member["accession"],
+                    "locus": locus_label,
+                    "entry_source": entry_source,
+                    "accession": accession,
                     "symbol": row.get("SYMBOL", ""),
                     "qualifier": row.get("QUALIFIER", ""),
                     "go_id": row.get("GO TERM", ""),
@@ -336,6 +460,10 @@ def main() -> int:
                 }
             )
 
+    if not go_rows:
+        print("ERROR: QuickGO returned no rows for any entry")
+        return 1
+
     go_rows.sort(
         key=lambda r: (r["locus"], r["aspect"], r["go_id"], r["evidence"], r["accession"])
     )
@@ -344,6 +472,55 @@ def main() -> int:
         writer.writeheader()
         writer.writerows(go_rows)
     print(f"ncam_go_annotations.tsv: {len(go_rows)} GOA rows")
+
+    # Reconcile the pinned PAINT snapshot against what GOA actually serves. An
+    # IBD row with no matching IBA is not evidence that nothing was propagated:
+    # it is either a gene outside the node, or GOA lagging our snapshot. The
+    # dates are what tell the two apart, so both are in the table.
+    paint_rows = read_paint_rows()
+    reconciliation: list[dict[str, str]] = []
+    for row in paint_rows:
+        node = row.get("node", "")
+        go_id = row.get("go_id", "")
+        # GOA writes the node as ``PANTHER:PTN...`` in WITH/FROM; the PAINT
+        # snapshot writes the bare PTN.
+        matched = [
+            r
+            for r in go_rows
+            if r["go_id"] == go_id
+            and node in {p.split(":")[-1] for p in r["panther_source_node"].split(";") if p}
+        ]
+        seeds = [s for s in row.get("seeds", "").split("|") if s]
+        reconciliation.append(
+            {
+                "node": node,
+                "go_id": go_id,
+                "aspect": row.get("aspect", ""),
+                "paint_evidence": row.get("evidence", ""),
+                "paint_negated": row.get("negated", ""),
+                "paint_taxon": row.get("taxon", ""),
+                "paint_date": row.get("date", ""),
+                "seed_count": str(len(seeds)),
+                "seeds": row.get("seeds", ""),
+                "iba_rows_retrieved": str(len(matched)),
+                "iba_loci": ";".join(sorted({r["locus"] for r in matched})),
+                "iba_dates": ";".join(sorted({r["date"] for r in matched})),
+            }
+        )
+
+    reconciliation.sort(key=lambda r: (r["node"], r["go_id"]))
+    if reconciliation:
+        with (HERE / "ncam_paint_node_reconciliation.tsv").open("w", newline="") as handle:
+            writer = csv.DictWriter(
+                handle, fieldnames=list(reconciliation[0]), delimiter="\t"
+            )
+            writer.writeheader()
+            writer.writerows(reconciliation)
+        unpropagated = sum(1 for r in reconciliation if r["iba_rows_retrieved"] == "0")
+        print(
+            f"ncam_paint_node_reconciliation.tsv: {len(reconciliation)} pinned PAINT rows, "
+            f"{unpropagated} with no retrieved IBA"
+        )
 
     # Pairwise identity between the longest entry of each locus.
     aligner = PairwiseAligner()
@@ -373,6 +550,10 @@ def main() -> int:
                     "pct_identity": f"{identity:.1f}",
                 }
             )
+
+    if not matrix_rows:
+        print("ERROR: no sequence pairs to compare")
+        return 1
 
     matrix_rows.sort(key=lambda r: (r["query"], -float(r["pct_identity"])))
     with (HERE / "ncam_identity_matrix.tsv").open("w", newline="") as handle:
