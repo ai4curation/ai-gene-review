@@ -16,7 +16,10 @@ Depth is not error — an ancestral catalytic activity belongs at a deep node �
 only diagnostic once the aspect is taken into account. Restricted to cellular component, where a
 compartment claim cannot be inherited the way catalysis can, **68 single-seed IBDs reach 100 or
 more leaves**, and the oldest PAINT vintage is three times over-represented among them. That set
-is a reading list, not a verdict list.
+is a reading list, not a verdict list. A second script asks the sharper question — whether the
+seed's own annotation still stands — by reading back this corpus's own verdict on the same term
+on the seed itself; after excluding `TOO_GENERAL` seeds, that leaves **305 rows**, of which **30
+propagate a claim we removed at its source**.
 
 ## What reach measures
 
@@ -88,13 +91,66 @@ Note that reach alone would not have ranked this row first, or even in the top f
 ordinary-looking by the numbers and serious only once the seed is read. That is the honest summary
 of what this measure does: it shortens the list from 2,811 to 68, and a curator does the rest.
 
+## The sharper question: is the seed's own annotation still good?
+
+Reach asks how far a term travelled. It does not ask whether the evidence it travelled from
+still stands — and in the case above, that second question is what made the row serious. The
+seed is `UniProtKB:P04035`, human HMGCR, and this corpus has reviewed it: all three of its
+`GO:0005778` rows are `KEEP_AS_NON_CORE`, with reasons that say so in as many words
+[source: file:genes/human/HMGCR/HMGCR-ai-review.yaml "peroxisomal localization of these enzymes is disputed in the literature and is not the core site of HMGCR action, which is the ER membrane"].
+So the Eukaryota-wide claim rests on an observation we ourselves declined to affirm where it
+was measured.
+
+That is queryable. The PAINT slice names each IBD's seeds in its WITH/FROM column; where a seed
+is an accession we have reviewed, `seed_contested.py` reads back **our own verdict on the same
+term, on the seed itself**. Of 25,669 gain IBDs, 11,380 have a reviewed UniProtKB seed, and
+1,526 have no reviewed seed row for the term that is ACCEPT, MODIFY or NEW.
+
+**That raw total is misleading, and the tiers are the point:**
+
+| Tier | Rows | What it means |
+|---|---:|---|
+| `1_REFUTED_ON_SEED` | 30 | a seed row is `REMOVE` — wrong where it was measured |
+| `2_OVERSTATED_ON_SEED` | 199 | `MARK_AS_OVER_ANNOTATED`: real observation, overstated |
+| `3_UNVERIFIED_ON_SEED` | 62 | `UNDECIDED`: the supporting evidence could not be checked |
+| `4_DISPUTED_IN_REASON` | 14 | non-core, and the reviewer's prose calls it contested |
+| `5_NON_CORE_NO_DISPUTE_LANG` | 1,215 | non-core without such language — weak evidence of anything |
+| *excluded* | 290 | `TOO_GENERAL` only |
+
+**`TOO_GENERAL` is excluded rather than ranked low, and that exclusion is load-bearing.** That
+action "judges the term, not this row's evidence; never means the claim is false", so a
+`TOO_GENERAL` seed is not a contested seed; counting it would manufacture a finding out of a
+granularity note. Dropping it, and the non-core tier that carries no dispute language, turns
+1,526 into **305 rows worth reading** — and the 30 in tier 1 are the sharpest thing either
+script produces, since each is a clade inheriting a claim we removed at its source.
+
+The HMG-CoA reductase row lands in tier 4, found by the dispute-language detector rather than by
+reach. Tier 4 is the smallest tier and the one that depends on prose, so it is also the most
+fragile: it finds only disputes a reviewer happened to describe in those words. Read the other
+way round, the case study's lesson generalises — the row was ordinary by reach and serious by
+seed — and neither measure alone would have surfaced it.
+
+Both scripts share the same caveat, and here it cuts closer: our own verdict on a seed may be
+the thing that is wrong. A seed row marked non-core can still be the right basis for an
+ancestral assertion, and tier 1 in particular is a standing invitation to re-examine our own
+`REMOVE` as much as PAINT's placement.
+
 ## Running it
 
 ```bash
-python projects/IBA_REVIEW/ibd_reach.py                  # the tables on this page
+python projects/IBA_REVIEW/ibd_reach.py                  # the reach tables on this page
 python projects/IBA_REVIEW/ibd_reach.py --aspect C       # the flagged compartment list
 python projects/IBA_REVIEW/ibd_reach.py --candidates     # rewrite the YAML candidate list
 ```
+
+```bash
+python projects/IBA_REVIEW/seed_contested.py             # the tier table on this page
+python projects/IBA_REVIEW/seed_contested.py --tier 1     # the 30 refuted-on-seed rows
+python projects/IBA_REVIEW/seed_contested.py --candidates # rewrite seed-contested-candidates.yaml
+```
+
+`ibd_reach.py` is seconds; `seed_contested.py` is a few minutes, since it parses every review
+that appears as an IBD seed (~5,100 files).
 
 Coverage follows whatever `just phylo-family` has fetched, so the counts grow as families are
 added; they were computed over the 1,453 tree extracts present on 2027-01-02. Assertions whose

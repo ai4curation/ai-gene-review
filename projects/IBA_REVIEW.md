@@ -160,8 +160,9 @@ agree and where they do not
 > Tree and alignment evidence behind the verdicts, what it corrected in this page's own
 > examples, and the rows to re-review: [IBA_REVIEW/tree-evidence.md](IBA_REVIEW/tree-evidence.md).
 >
-> How far each IBD reaches past the evidence that placed it, and the 68 single-seed compartment
-> claims that reach 100+ leaves: [IBA_REVIEW/ibd-reach.md](IBA_REVIEW/ibd-reach.md).
+> How far each IBD reaches past the evidence that placed it (68 single-seed compartment claims
+> reaching 100+ leaves), and whether the seed's own annotation still stands (305 rows, 30 of them
+> propagating a claim we removed at its source): [IBA_REVIEW/ibd-reach.md](IBA_REVIEW/ibd-reach.md).
 >
 > External check: [RAR_MISANNOTATION](RAR_MISANNOTATION.md) re-examines Wei *et al.* 2020
 > (PMID:32470107), which reported IBA as the leading non-IEA source of taxon-inconsistent
