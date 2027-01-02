@@ -21,14 +21,14 @@
 - Transgenic Arabidopsis overexpressing DcCDT1 or OsCDT1 showed Cd-tolerant phenotype
 - Mechanism: prevents entry of Cd into cells, limiting cellular accumulation
 - Also confers Cu tolerance (CuCl2)
-- [PMID:19017626 "DcCDT1 and OsCDT1 function to prevent entry of Cd into yeast and plant cells and thereby enhance their Cd tolerance"]
+- [source: PMID:19017626 "DcCDT1 and OsCDT1 function to prevent entry of Cd into yeast and plant cells and thereby enhance their Cd tolerance"]
 
 ### PMID:19816106 - Matsuda et al. (2009) Plant Signal Behav
 - Commentary/review on the CDT family
 - Monocots have multiple CDT homologs (rice has 5), dicots have only 1
 - Confirmed plasma membrane and cell wall targeting via GFP fusions
 - Cd tolerance via lowered accumulation in transgenic Arabidopsis
-- [PMID:19816106 "Constitutive expression of DcCDT1 or OsCDT1 confers Cd-tolerance to transgenic A. thaliana plants by lowering the accumulation of Cd in the cells"]
+- [source: PMID:19816106 "Constitutive expression of DcCDT1 or OsCDT1 confers Cd-tolerance to transgenic A. thaliana plants by lowering the accumulation of Cd in the cells"]
 
 ## ISS Reference Proteins
 

@@ -10,7 +10,7 @@ as over-annotated. PP_0265 is a supported extra RmlC-family enzyme, but its
 specific physiological partition from cluster-encoded rfbC remains open. Final
 actions: 3 ACCEPT, 1 MODIFY, 1 MARK_AS_OVER_ANNOTATED; no PENDING row.
 
-Provenance: [UniProt Q88R69, "Catalyzes the epimerization of the C3' and C5'positions"] and `projects/P_PUTIDA/deep-research/PSEPK__dtdp_l_rhamnose_biosynthesis__ppu00523-deep-research-openscientist.md`.
+Provenance: [source: file:PSEPK/rmlC/rmlC-uniprot.txt "Catalyzes the epimerization of the C3' and C5'positions"] (UniProt Q88R69) and `projects/P_PUTIDA/deep-research/PSEPK__dtdp_l_rhamnose_biosynthesis__ppu00523-deep-research-openscientist.md`.
 
 ## Completion pass (2026-11-10, dTDP-L-rhamnose module)
 

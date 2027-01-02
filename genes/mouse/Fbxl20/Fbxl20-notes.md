@@ -28,22 +28,14 @@ consulted.
 
 ### Experimental evidence in mouse (PMID:17803915, Yao et al. 2007 Cell; full text)
 - Domain architecture: F-box, LRRs, C-terminal CAAX (CIIL) prenylation motif
-  [PMID:17803915 "SCRAPPER is a 438 amino acid protein that contains an F box,
-  leucine-rich repeats (LRR), and a CAAX domain."]. The cloned 438-aa SCRAPPER is
+  [source: PMID:17803915 "SCRAPPER is a 438 amino acid protein that contains an F box, leucine-rich repeats (LRR), and a CAAX domain."]. The cloned 438-aa SCRAPPER is
   UniProt isoform 3 (Q9CZV8-3); the CAAX C-terminus is shared by all isoforms.
-- SCF complex: [PMID:17803915 "SCRAPPER formed an SCF complex with Skp1 and Cullin1 in
-  mouse brain lysates"].
-- Direct substrate binding and ubiquitination of RIM1 (Rims1): [PMID:17803915
-  "Purified recombinant SCRAPPER and C2B domain of RIM1 directly interacted in an in
-  vitro pull-down assay"]; [PMID:17803915 "Thus, the SCRAPPER complex was sufficient to
-  mediate ubiquitination of RIM1 in vitro."].
+- SCF complex: [source: PMID:17803915 "SCRAPPER formed an SCF complex with Skp1 and Cullin1 in mouse brain lysates"].
+- Direct substrate binding and ubiquitination of RIM1 (Rims1): [source: PMID:17803915 "Purified recombinant SCRAPPER and C2B domain of RIM1 directly interacted in an in vitro pull-down assay"]; [source: PMID:17803915 "Thus, the SCRAPPER complex was sufficient to mediate ubiquitination of RIM1 in vitro."].
 - In vivo: KO increases RIM1 half-life (0.7 h WT -> 5.0 h KO) and abolishes the MG132
-  ubiquitin shift [PMID:17803915 "confirming that SCRAPPER enhances the rate of turnover
-  of RIM1"]. beta-catenin half-life unchanged (specificity control).
+  ubiquitin shift [source: PMID:17803915 "confirming that SCRAPPER enhances the rate of turnover of RIM1"]. beta-catenin half-life unchanged (specificity control).
 - Localization: synaptic membrane fractions, punctate colocalization with
-  synaptophysin; CAAX mutant C435A diffuse [PMID:17803915 "This indicates that the
-  carboxyl-terminal prenylation signal is important for the distinct localization of
-  SCRAPPER."]. Prenylation itself was inferred from the motif/mutant, not measured
+  synaptophysin; CAAX mutant C435A diffuse [source: PMID:17803915 "This indicates that the carboxyl-terminal prenylation signal is important for the distinct localization of SCRAPPER."]. Prenylation itself was inferred from the motif/mutant, not measured
   biochemically.
 - Function at presynapse: KO increases AMPA mEPSC frequency, rescued by SCRAPPER
   re-expression or RIM1 knockdown; mixed-culture experiment places the effect

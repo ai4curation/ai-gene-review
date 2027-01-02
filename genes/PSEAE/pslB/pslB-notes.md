@@ -10,11 +10,8 @@ GOA carries `GO:0050089` **mannose isomerase activity** by IMP from PMID:1965993
 defined in GO as "D-mannose = D-fructose" (EC 5.3.1.7) — the free sugar. The paper never claims
 that reaction. It calls PslB a **PMI/GMP** throughout:
 
-- [PMID:19659934 "Deletion of rmd may result in accumulation of GDP-d-Man that inhibits the
-  phosphomannose isomerase (PMI) activity of PslB, resulting in a reduction in Psl (Lee et al."]
-- [PMID:19659934 "The lack of a Psl phenotype in the wbpW mutant demonstrates that PslB does not
-  require WbpW for Psl synthesis and is capable of functioning as a PMI/GMP, in agreement with
-  recently published PslB enzymatic data (Lee et al."]
+- [source: PMID:19659934 "Deletion of rmd may result in accumulation of GDP-d-Man that inhibits the phosphomannose isomerase (PMI) activity of PslB, resulting in a reduction in Psl (Lee et al."]
+- [source: PMID:19659934 "The lack of a Psl phenotype in the wbpW mutant demonstrates that PslB does not require WbpW for Psl synthesis and is capable of functioning as a PMI/GMP, in agreement with recently published PslB enzymatic data (Lee et al."]
 
 Phosphomannose isomerase is **mannose-6-phosphate** isomerase, EC 5.3.1.8, `GO:0004476` — the
 phosphorylated substrate. The two differ by a phosphate, and the entry's own `CC CATALYTIC
@@ -30,19 +27,13 @@ in a different EC sub-subclass names a different reaction, not a broader one.
 `GO:0044010` single-species biofilm formation is annotated IDA from the same paper. The paper
 says the opposite about the single mutant:
 
-- [PMID:19659934 "Interestingly, deletion of pslB, pslM, pslN, or pslO did not result in an
-  observable attachment defect compared to PAO1."]
-- [PMID:19659934 "Lastly, the pslB mutant showed abundant attachment both at the air-liquid
-  interface and submerged regions of the coverslip (Fig."]
+- [source: PMID:19659934 "Interestingly, deletion of pslB, pslM, pslN, or pslO did not result in an observable attachment defect compared to PAO1."]
+- [source: PMID:19659934 "Lastly, the pslB mutant showed abundant attachment both at the air-liquid interface and submerged regions of the coverslip (Fig."]
 
 The attachment and Psl-production defects appear only in the **double** mutant with *wbpW*:
 
-- [PMID:19659934 "An ELISA quantifying Psl production by these same strains revealed a complete
-  loss of Psl in extracts from the pslB wbpW double mutant but no significant decrease for
-  extracts derived from the wbpW mutant (Fig."]
-- [PMID:19659934 "Together, the attachment, immunoblot, and ELISA data confirm that, in a pslB
-  mutant, WbpW is the PMI/GMP responsible for generating the GDP-d-Man essential in the
-  production of Psl."]
+- [source: PMID:19659934 "An ELISA quantifying Psl production by these same strains revealed a complete loss of Psl in extracts from the pslB wbpW double mutant but no significant decrease for extracts derived from the wbpW mutant (Fig."]
+- [source: PMID:19659934 "Together, the attachment, immunoblot, and ELISA data confirm that, in a pslB mutant, WbpW is the PMI/GMP responsible for generating the GDP-d-Man essential in the production of Psl."]
 
 So what the paper establishes is **redundancy**: either PslB or WbpW can supply the GDP-mannose
 that Psl and A-band LPS need, and losing one is invisible because the other covers it. That is a
@@ -52,8 +43,7 @@ questionable. Reported as a `CHECK` rather than asserted as a confirmed defect: 
 have drawn on the double-mutant figures deliberately.
 
 The same redundancy runs in the other direction for A-band LPS:
-[PMID:19659934 "9A), indicating that A-band LPS synthesis requires the redundant PMI/GMP activity
-of either PslB or WbpW to generate product."] — which is a useful reminder that PslB is not a
+[source: PMID:19659934 "9A), indicating that A-band LPS synthesis requires the redundant PMI/GMP activity of either PslB or WbpW to generate product."] — which is a useful reminder that PslB is not a
 Psl-specific enzyme, despite its name and operon.
 
 ## What the gene is

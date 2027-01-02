@@ -20,8 +20,7 @@ only its explicit statement that no direct PP_2482 experiment was found.
 
 A blinded OpenScientist hypothesis run (batch openscientist-controls-2026-10-14,
 local bioinformatics withheld) judged GO:0061798 supported
-[file:PSEPK/PP_2482/PP_2482-hypotheses/function-hypothesis-go-0061798/openscientist.md,
-"**Verdict: SUPPORTED.** The propagated GO:0061798 annotation is correct and at the appropriate granularity for PP_2482."].
+[source: file:PSEPK/PP_2482/PP_2482-hypotheses/function-hypothesis-go-0061798/openscientist.md "**Verdict: SUPPORTED.** The propagated GO:0061798 annotation is correct and at the appropriate granularity for PP_2482."].
 
 Checked against repository data:
 
@@ -32,7 +31,7 @@ Checked against repository data:
 - The site mapping in `genes/PSEPK/PP_1969/PP_1969-bioinformatics/` (covers both
   paralogs) finds all seven GTP, four SAM and six cluster positions of Q88E69
   identical in Q88K11, except V266, which is Leu as in E. coli MoaA
-  [file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md, "The divergence of PP_1969 and PP_2482 from canonical KT2440 MoaA does not touch the annotated GTP-, SAM- or cluster-binding residues."].
+  [source: file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md "The divergence of PP_1969 and PP_2482 from canonical KT2440 MoaA does not touch the annotated GTP-, SAM- or cluster-binding residues."].
 - Run errors not imported: it says UniProt annotates binding sites at 21/25/28,
   but the Q88K11 record has no FT BINDING lines; and it calls PP_2483 a MocA,
   whereas the local MobA-like comparison finds PP_2483 closer to E. coli MobA
@@ -58,24 +57,24 @@ outputs in `model_scores_out/` and `model_scores.out`; dated section in RESULTS.
 
 - TIGR02666 (TC 284.05, NC 270.95): Q88E69 375.6 bits; Q88LG4 269.2; Q88K11 268.1;
   reviewed E. coli, S. aureus, both P. aeruginosa MoaA and human MOCS1 370-403;
-  KT2440 PqqE 81.0 [file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md, "Both paralogs score just below the noise cutoff and about 15-16 bits below the trusted cutoff."].
+  KT2440 PqqE 81.0 [source: file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md "Both paralogs score just below the noise cutoff and about 15-16 bits below the trusted cutoff."].
 - HAMAP MF_01225_B (level 0 N_SCORE 35.254): Q88E69 39.9; Q88LG4 30.5; Q88K11 30.6;
   all reviewed MoaA pass; the rule's 14 Bacteria FT conditions and size range are
-  met by both paralogs [file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md, "So the HAMAP non-match is a profile-score failure only."].
+  met by both paralogs [source: file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md "So the HAMAP non-match is a profile-score failure only."].
 - Position mapping: all 17 Q88E69 ligand positions on confident match states and
   identical (except V266/Leu); the score loss is spread along the protein, largest
   in model 1-60 and 281-336, with eight positions conserved in all canonical MoaA
   and replaced in both paralogs (Q88E69 F29, R30, E52, V56, R78, P254, K287, H315)
-  [file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md, "None of the score loss is at an annotated ligand position."];
-  [file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md, "The TIGR02666 and MF_01225 non-matches are not explained by a missing non-catalytic segment."].
+  [source: file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md "None of the score loss is at an annotated ligand position."];
+  [source: file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md "The TIGR02666 and MF_01225 non-matches are not explained by a missing non-catalytic segment."].
 - InterPro API: TIGR02666, MF_01225_B, PS01305 and CDD cd21117 match Q88E69 and
   E. coli MoaA only.
 - Gene context (KEGG, +/- 6 loci): PP_2482 ends a same-strand run PP_2477-PP_2481
   (isoquinoline 1-oxidoreductase alpha/beta K07302/K07303, cytochrome c family
   protein, putative xanthine dehydrogenase accessory factor, unknown protein), with
-  PP_2483 (K07141) adjacent on the other strand [file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md, "This is a molybdoenzyme cluster."].
+  PP_2483 (K07141) adjacent on the other strand [source: file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md "This is a molybdoenzyme cluster."].
   This is the strongest point for a Moco-related role, but
-  [file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md, "A Moco-related context for PP_2482 is compatible with a dedicated GTP 3',8-cyclase but does not show which reaction it catalyses."]
+  [source: file:PSEPK/PP_1969/PP_1969-bioinformatics/RESULTS.md "A Moco-related context for PP_2482 is compatible with a dedicated GTP 3',8-cyclase but does not show which reaction it catalyses."]
 
 Decision: GO:0061798 ACCEPT -> UNDECIDED; GO:0006777 ACCEPT -> UNDECIDED (context
 noted in the reason); GO:0003824 TOO_GENERAL -> UNDECIDED. GO:0061799 stays REMOVE.

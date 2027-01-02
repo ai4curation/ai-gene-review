@@ -6,7 +6,7 @@
 - No deep-research API keys were available, so the literature synthesis is in
   `Scnn1g-deep-research-manual.md`. Most cached PMIDs are abstract-only.
 - PMID:18308722 (CK2 regulation of ENaC) was read in full. Gamma Thr599 is a CK2 site, and it is
-  needed together with beta Ser631 for full rat ENaC current [PMID:18308722 "Expression of a trimeric channel lacking both CK2 sites (alphabeta(S631A)gamma(T599A)) produced a largely attenuated amiloride-sensitive whole cell conductance and rendered the mutant channel insensitive to CK2."].
+  needed together with beta Ser631 for full rat ENaC current [source: PMID:18308722 "Expression of a trimeric channel lacking both CK2 sites (alphabeta(S631A)gamma(T599A)) produced a largely attenuated amiloride-sensitive whole cell conductance and rendered the mutant channel insensitive to CK2."].
   The paper supports regulation of the channel, not a new GO term for Scnn1g.
 
 ### Key decisions

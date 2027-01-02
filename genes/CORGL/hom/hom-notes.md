@@ -49,9 +49,7 @@ UniProt curator's reading of the full papers is deferred to. The NADPH-linked GO
 remains the core function and the suspected citation source defect on the NAD reaction is unchanged.
 
 PMID:4391829 is family context only. It surveyed coliform bacteria and pseudomonads, not
-actinobacteria [PMID:4391829 "In most of the bacteria examined, either nicotinamide adenine
-dinucleotide (NAD) or nicotinamide adenine dinucleotide phosphate can serve as a cofactor for this
-enzyme, though the relative activity with the two pyridine nucleotides varies widely."], and it also
+actinobacteria [source: PMID:4391829 "In most of the bacteria examined, either nicotinamide adenine dinucleotide (NAD) or nicotinamide adenine dinucleotide phosphate can serve as a cofactor for this enzyme, though the relative activity with the two pyridine nucleotides varies widely."], and it also
 reports an NAD-specific enzyme in acidovorans-group pseudomonads. It is not cited as support on these
 rows. A web search for direct ATCC 13032 NADH/NADPH kinetics found none (the abstract of a 2023 Food
 Science mutant study did not state the cofactor).

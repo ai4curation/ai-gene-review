@@ -10,22 +10,22 @@
 ## Summary of function
 
 - Cas-family docking protein: SH3 domain binds FAK
-  [PMID:8668148 "an interaction of the SH3 domain of HEF1 with two discrete proline-rich regions of focal adhesion kinase"].
-- Family: [PMID:9584194 "HEF1, p130(Cas), and Efs/Sin constitute a family of multidomain docking proteins that have been implicated in coordinating the regulation of cell adhesion"].
+  [source: PMID:8668148 "an interaction of the SH3 domain of HEF1 with two discrete proline-rich regions of focal adhesion kinase"].
+- Family: [source: PMID:9584194 "HEF1, p130(Cas), and Efs/Sin constitute a family of multidomain docking proteins that have been implicated in coordinating the regulation of cell adhesion"].
 - Integrin-induced tyrosine phosphorylation by FAK then Src-family kinases
-  [PMID:9360983 "We show here that p130(Cas) and Cas-L are FAK substrates"; "the phosphorylated YDYVHL sequence is a binding site for Src family protein-tyrosine kinases"].
-- Localization: [PMID:9584194 "While p105(HEF1) and p115(HEF1) are predominantly cytoplasmic and localize to focal adhesions, p55(HEF1) unexpectedly is shown to associate with the mitotic spindle"].
-- Migration: [PMID:24574519 "knockdown of NEDD9 in highly metastatic tumor cells drastically reduces their migratory capacity due to disruption of actin dynamics at the leading edge"];
-  NEDD9 scaffolds a NEDD9-AURKA-CTTN complex [PMID:24574519 "NEDD9 binds to and regulates acetylation of CTTN in an Aurora A kinase (AURKA)/HDAC6-dependent manner"].
+  [source: PMID:9360983 "We show here that p130(Cas) and Cas-L are FAK substrates"] [source: PMID:9360983 "the phosphorylated YDYVHL sequence is a binding site for Src family protein-tyrosine kinases"].
+- Localization: [source: PMID:9584194 "While p105(HEF1) and p115(HEF1) are predominantly cytoplasmic and localize to focal adhesions, p55(HEF1) unexpectedly is shown to associate with the mitotic spindle"].
+- Migration: [source: PMID:24574519 "knockdown of NEDD9 in highly metastatic tumor cells drastically reduces their migratory capacity due to disruption of actin dynamics at the leading edge"];
+  NEDD9 scaffolds a NEDD9-AURKA-CTTN complex [source: PMID:24574519 "NEDD9 binds to and regulates acetylation of CTTN in an Aurora A kinase (AURKA)/HDAC6-dependent manner"].
 - Lymphocytes: Abl-dependent HEF1 phosphorylation for chemokine-induced migration and Rap1 activation [PMID:22810897].
-- Mitosis: relocalizes to spindle, regulates RhoA via ECT2 [PMID:16394104 "HEF1 associates with the RhoA-GTP exchange factor ECT2"].
-- Aurora A activation: [PMID:16184168 "We show that HEF1 associates with and controls activation of AurA"];
-  in vitro: [PMID:16184168 "we titrated the GST-HEF1 1-363 minimal AurA-interacting domain versus GST into an in vitro kinase reaction containing recombinant AurA purified from bacteria"];
-  [PMID:16184168 "In cells depleted for HEF1, AurA does not become activated, suggesting the association with HEF1 is functionally important"].
+- Mitosis: relocalizes to spindle, regulates RhoA via ECT2 [source: PMID:16394104 "HEF1 associates with the RhoA-GTP exchange factor ECT2"].
+- Aurora A activation: [source: PMID:16184168 "We show that HEF1 associates with and controls activation of AurA"];
+  in vitro: [source: PMID:16184168 "we titrated the GST-HEF1 1-363 minimal AurA-interacting domain versus GST into an in vitro kinase reaction containing recombinant AurA purified from bacteria"];
+  [source: PMID:16184168 "In cells depleted for HEF1, AurA does not become activated, suggesting the association with HEF1 is functionally important"].
 
 ## Cilium disassembly (non-dominant function)
 
-- [PMID:17604723 "interactions between the prometastatic scaffolding protein HEF1/Cas-L/NEDD9 and the oncogenic Aurora A (AurA) kinase at the basal body of cilia causes phosphorylation and activation of HDAC6, a tubulin deacetylase, promoting ciliary disassembly"].
+- [source: PMID:17604723 "interactions between the prometastatic scaffolding protein HEF1/Cas-L/NEDD9 and the oncogenic Aurora A (AurA) kinase at the basal body of cilia causes phosphorylation and activation of HDAC6, a tubulin deacetylase, promoting ciliary disassembly"].
 - NEDD9's contribution is the activator step (kinase activator activity toward AURKA), which I proposed as a NEW
   MF annotation (GO:0043539 protein serine/threonine kinase activator activity, IDA PMID:16184168). No NEW process
   terms were proposed.
@@ -63,7 +63,7 @@
   with this review: NEDD9 is primarily a phosphorylation-regulated Cas-family adaptor/scaffold for integrin and
   receptor signalling at focal adhesions, with basal-body AURKA-HDAC6 cilium resorption, centrosomal AURKA
   regulation at mitotic entry, and T-cell signalling as experimentally supported additional, context-dependent
-  functions [file:human/NEDD9/NEDD9-deep-research-falcon.md "assign human NEDD9 primarily as a **phosphorylation-regulated CAS-family intracellular adaptor/scaffold for integrin- and receptor-initiated signaling at focal adhesions**"].
+  functions [source: file:human/NEDD9/NEDD9-deep-research-falcon.md "assign human NEDD9 primarily as a **phosphorylation-regulated CAS-family intracellular adaptor/scaffold for integrin- and receptor-initiated signaling at focal adhesions**"].
 
 ## 2026-11-18 ORGANELLES Golgi batch 3 (Golgi apparatus rows)
 

@@ -33,12 +33,10 @@ yeast + ribosome) and cached in `publications/`.
   cite PMID:22096102 with ECO:0000269.
 - Lines the nascent polypeptide exit tunnel: UV crosslinking shows Rpl39 contacts
   nascent signal-anchor and hydrophilic segments in the exit region of the tunnel
-  [PMID:24072706 "the SA was in contact with Rpl17 in the middle region and with Rpl39
-  in the exit region of the tunnel"].
+  [source: PMID:24072706 "the SA was in contact with Rpl17 in the middle region and with Rpl39 in the exit region of the tunnel"].
 - Non-essential. rpl39 deletion / spb2 mutants: 4-fold increased error frequency,
   increased A-site binding, paromomycin hypersensitivity, reduced 60S/40S ratio,
-  cold sensitivity [PMID:10852723 "Each of the two L39 mutants displayed a 4-fold
-  increase of their error frequencies over the wild type."]. Peptidyltransferase kcat
+  cold sensitivity [source: PMID:10852723 "Each of the two L39 mutants displayed a 4-fold increase of their error frequencies over the wild type."]. Peptidyltransferase kcat
   slightly increased without L39 [PMID:11434779].
 - spb2 (RPL46 = RPL39) deletion bypasses the requirement for Pab1 [PMID:2408148].
 - Combined deletion of RPL31A, RPL31B and RPL39 is lethal; RPL39 is a multicopy

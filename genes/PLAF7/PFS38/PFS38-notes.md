@@ -19,9 +19,9 @@ InterPro entries `IPR010884` and `IPR051444` and in PANTHER `PTHR38796:SF1`.
 The seeded experimental location row comes from Sanders et al. 2005
 (`PMID:16203726`), which is abstract-only in the cache. The abstract directly
 supports both the surface row and a new apical location:
-[PMID:16203726, "Pf12, Pf38, and Pf41, were validated as merozoite surface antigens"]
+[source: PMID:16203726 "Pf12, Pf38, and Pf41, were validated as merozoite surface antigens"]
 and
-[PMID:16203726, "In addition to the merozoite surface, Pf38 was particularly prominent in the secretory apical organelles"].
+[source: PMID:16203726 "In addition to the merozoite surface, Pf38 was particularly prominent in the secretory apical organelles"].
 The exact apical organelle was not resolved enough to assert rhoptry or
 microneme, so the review adds only `GO:0045177 apical part of cell`.
 
@@ -34,12 +34,12 @@ Paul et al. 2017 (`PMID:28202027`) identifies a larger PFS38 merozoite surface
 assembly. Native immunoprecipitation, co-localization and co-sedimentation
 support association of PFS38 with PFS12, PFS41, GLURP, MSP1 and SERA5 on the
 surface
-[PMID:28202027, "Pfs38 partially co-localized with GLURP, Pfs41, Pfs12, and MSP-1"].
+[source: PMID:28202027 "Pfs38 partially co-localized with GLURP, Pfs41, Pfs12, and MSP-1"].
 The same paper provides the direct molecular-function evidence missing from
 GOA: recombinant PFS38, unlike PFS12 or PFS41, bound intact human erythrocytes
 and purified glycophorin A
-[PMID:28202027, "Pfs38 efficiently bound to human erythrocytes and the binding was found to be neuraminidase resistant"]
-[PMID:28202027, "Recombinant Pfs38 showed a dose-dependent interaction with glycophorin A"].
+[source: PMID:28202027 "Pfs38 efficiently bound to human erythrocytes and the binding was found to be neuraminidase resistant"]
+[source: PMID:28202027 "Recombinant Pfs38 showed a dose-dependent interaction with glycophorin A"].
 This supports `GO:0046789 host cell surface receptor binding` and
 `GO:0044650 adhesion of symbiont to host cell`.
 

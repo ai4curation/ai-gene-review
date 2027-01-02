@@ -26,8 +26,8 @@ phosphorylated pathway of de novo L-serine biosynthesis**. It is a **pyridoxal 5
   PANTHER PTHR43247 PHOSPHOSERINE AMINOTRANSFERASE.
 
 ### Primary experimental support
-- [PMID:36851825 "Phosphoserine aminotransferase (PSAT) catalyzes the intermediate step, the pyridoxal 5'-phosphate-dependent transamination of 3-phosphohydroxypyruvate and L-glutamate to O-phosphoserine (OPS) and alpha-ketoglutarate"] — full functional + structural characterization of recombinant human PSAT (Protein Sci 2023). Solved apo and OPS-bound X-ray structures (PDB 8A5V/8A5W); kcat/Km ~5.9e6 M-1 s-1; homodimer with cofactor at monomer-monomer interface. UniProt cites this for EC, catalytic activity, cofactor, subunit, activity regulation.
-- [PMID:37627284 "phosphoserine aminotransferase (PSAT) and phosphoserine phosphatase"] — functional characterization of PSAT SDD variants (Biomolecules 2023); reconstructed the phosphorylated pathway in vitro; established pathway step and catalytic activity. UniProt cites for FUNCTION, PATHWAY, catalytic activity, subunit.
+- [source: PMID:36851825 "Phosphoserine aminotransferase (PSAT) catalyzes the intermediate step, the pyridoxal 5'-phosphate-dependent transamination of 3-phosphohydroxypyruvate and L-glutamate to O-phosphoserine (OPS) and alpha-ketoglutarate"] — full functional + structural characterization of recombinant human PSAT (Protein Sci 2023). Solved apo and OPS-bound X-ray structures (PDB 8A5V/8A5W); kcat/Km ~5.9e6 M-1 s-1; homodimer with cofactor at monomer-monomer interface. UniProt cites this for EC, catalytic activity, cofactor, subunit, activity regulation.
+- [source: PMID:37627284 "phosphoserine aminotransferase (PSAT) and phosphoserine phosphatase"] — functional characterization of PSAT SDD variants (Biomolecules 2023); reconstructed the phosphorylated pathway in vitro; established pathway step and catalytic activity. UniProt cites for FUNCTION, PATHWAY, catalytic activity, subunit.
 - [PMID:40281343] — Nat Chem Biol 2025; establishes canonical catalytic activity (mutagenesis K200A abolishes phosphoserine aminotransferase activity) AND a noncanonical, phosphorylation-dependent moonlighting role suppressing ferroptosis.
 - [PMID:10637769] — Basurko et al. 1999, IUBMB Life; characterized mammalian (bovine) phosphoserine aminotransferase kinetics; abstract-only cache. Basis of older NAS annotations for MF and L-serine biosynthesis.
 
@@ -42,9 +42,7 @@ phosphorylated pathway of de novo L-serine biosynthesis**. It is a **pyridoxal 5
 
 ## Noncanonical / moonlighting: ferroptosis suppression (PMID:40281343)
 
-[PMID:40281343 "interferon-gamma (IFNgamma)-activated calcium/calmodulin-dependent protein kinase II
-phosphorylates phosphoserine aminotransferase 1 (PSAT1) at serine 337 (S337), allowing it to interact with
-glutathione peroxidase 4 (GPX4) and stabilize the protein, counteracting ferroptosis"]. PSAT1 provides
+[source: PMID:40281343 "interferon-gamma (IFNgamma)-activated calcium/calmodulin-dependent protein kinase II phosphorylates phosphoserine aminotransferase 1 (PSAT1) at serine 337 (S337), allowing it to interact with glutathione peroxidase 4 (GPX4) and stabilize the protein, counteracting ferroptosis"]. PSAT1 provides
 alpha-ketoglutarate to PHD3/EGLN3, promoting GPX4 Pro-159 hydroxylation, blocking HSC70 binding and
 autophagic degradation of GPX4. This underlies GO:0110076 negative regulation of ferroptosis (IDA,
 acts_upstream_of). It is a genuine but context-dependent, non-core regulatory role — keep as non-core

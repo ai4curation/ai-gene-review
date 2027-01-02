@@ -8,4 +8,4 @@
 ## Newer-paper search
 
 - No direct AFUA_4G03970, Q4W9R7, AfpigN, or A. fumigatus mcd4 experimental paper was found in cached publications or targeted newer-paper searches.
-- The 2026 A. oryzae preprint reports that A. oryzae mcd4 disruption alters growth and wall morphology in another Aspergillus species, consistent with the conserved GPI-anchor role but not direct evidence for A. fumigatus mcd4 [PMID:42327324, "Disruption of the GPI ethanolamine phosphate transferase 1 (mcd4)"].
+- The 2026 A. oryzae preprint reports that A. oryzae mcd4 disruption alters growth and wall morphology in another Aspergillus species, consistent with the conserved GPI-anchor role but not direct evidence for A. fumigatus mcd4 [source: PMID:42327324 "Disruption of the GPI ethanolamine phosphate transferase 1 (mcd4)"].

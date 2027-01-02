@@ -92,8 +92,7 @@ what matters is that both references are family-rule pipelines, not organism-spe
 
 One caution the run got backwards and worth keeping: it asserts no experimental GO:0005576 exists
 on any enolase. *E. coli* enolase carries `GO:0005576 EXP PMID:15003462`, on
-2-phosphoglycerate-dependent automodification and export [PMID:15003462 "As reported for other
-bacteria, a significant fraction of E.coli enolase was found to be exported into the medium."].
+2-phosphoglycerate-dependent automodification and export [source: PMID:15003462 "As reported for other bacteria, a significant fraction of E.coli enolase was found to be exported into the medium."].
 That paper is now cached in `publications/` and declared in the review's `references`, so the
 claim is wired rather than left as a lead. Non-classical enolase export is a live question, so the
 argument here stays organism-specific and must not be generalised into "bacterial enolases are not

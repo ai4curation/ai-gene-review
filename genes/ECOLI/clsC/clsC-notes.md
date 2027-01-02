@@ -12,17 +12,14 @@ Tan et al. established that `ymdC`, renamed `clsC`, encodes the third E. coli
 cardiolipin synthase. The `clsABC` triple deletion lacked detectable
 cardiolipin, plasmid expression of `clsC` alone produced little cardiolipin,
 and coexpression of `ymdB-clsC` restored a high cardiolipin level
-[PMID:22988102, "fully complemented BKT22 with a high level of CL"].
+[source: PMID:22988102 "fully complemented BKT22 with a high level of CL"].
 
 ClsC is not the ordinary ClsA/ClsB phosphatidylglycerol-plus-phosphatidylglycerol
 synthase. The YmdB-ClsC membrane fraction formed cardiolipin with
 phosphatidylglycerol plus phosphatidylethanolamine and not with the other
-tested substrate combinations [PMID:22988102, "The absence of signal with other
-combinations of exogenous phospholipids indicates that CL synthesis was
-dependent on ClsC with PG and PE as cosubstrates."]. His130Ala or His369Ala
+tested substrate combinations [source: PMID:22988102 "The absence of signal with other combinations of exogenous phospholipids indicates that CL synthesis was dependent on ClsC with PG and PE as cosubstrates."]. His130Ala or His369Ala
 substitutions in the two PLD HKD motifs eliminated cardiolipin production
-[PMID:22988102, "Mutation of the putative catalytic motif of ClsC prevents CL
-formation."].
+[source: PMID:22988102 "Mutation of the putative catalytic motif of ClsC prevents CL formation."].
 
 The PTHR21248 PAINT node `PTN000478698` currently transfers both
 `GO:0032049 cardiolipin biosynthetic process` and `GO:0008808 cardiolipin

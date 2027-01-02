@@ -30,13 +30,9 @@ review, genes/HORSE/PIKFYVE).
 
 ### What is experimental where
 - Donkey: nothing. Every function below is inferred.
-- Mouse: PtdIns3P and PtdIns 5-kinase activity [PMID:10419465 "displays a strong in vitro activity for PtdIns 5-P and
-  PtdIns 3,5-P(2) generation"]; FYVE-dependent late endosome targeting [PMID:11706043 "PIKfyve localization to
-  membranes of the late endocytic pathway was found to be absolutely dependent on the presence of an intact FYVE
-  finger."]; ternary complex with VAC14 and FIG4 [PMID:17556371]; melanosome biogenesis (melanocyte knockout,
+- Mouse: PtdIns3P and PtdIns 5-kinase activity [source: PMID:10419465 "displays a strong in vitro activity for PtdIns 5-P and PtdIns 3,5-P(2) generation"]; FYVE-dependent late endosome targeting [source: PMID:11706043 "PIKfyve localization to membranes of the late endocytic pathway was found to be absolutely dependent on the presence of an intact FYVE finger."]; ternary complex with VAC14 and FIG4 [PMID:17556371]; melanosome biogenesis (melanocyte knockout,
   PMID:29584722).
-- Human: reconstituted PIKfyve-VAC14-FIG4 structure/biochemistry, autophosphorylation [PMID:33098764 "PIKfyve
-  autophosphorylation represses its lipid kinase activity and stimulates Fig4 lipid phosphatase activity."]; MHC-II
+- Human: reconstituted PIKfyve-VAC14-FIG4 structure/biochemistry, autophosphorylation [source: PMID:33098764 "PIKfyve autophosphorylation represses its lipid kinase activity and stimulates Fig4 lipid phosphatase activity."]; MHC-II
   (PMID:30612035), STING (PMID:41639454), EGFR nuclear transit (PMID:17909029), coronavirus entry (PMID:32221306), all
   inhibitor/knockdown necessity evidence.
 

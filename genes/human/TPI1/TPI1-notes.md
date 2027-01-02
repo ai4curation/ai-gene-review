@@ -5,26 +5,20 @@ UniProtKB:P60174, HGNC:12009, gene TPI1 (syn. TPI). Triosephosphate isomerase / 
 ## Core biology (grounded in UniProt + cached PMIDs)
 
 - Homodimer; 248-residue mature chain (Met1 removed), subunit ~26.7 kDa
-  [PMID:6434534 "The enzyme is a dimeric molecule consisting of two identical polypeptide
-  chains with 248 amino acid residues and a calculated subunit molecular mass of 26,750 daltons."].
+  [source: PMID:6434534 "The enzyme is a dimeric molecule consisting of two identical polypeptide chains with 248 amino acid residues and a calculated subunit molecular mass of 26,750 daltons."].
 - Catalyzes reversible interconversion of DHAP <-> D-glyceraldehyde-3-phosphate (G3P),
   EC 5.3.1.1, in glycolysis and gluconeogenesis
-  [file:human/TPI1/TPI1-uniprot.txt FUNCTION: "catalyzes the interconversion between
-  dihydroxyacetone phosphate (DHAP) and D-glyceraldehyde-3-phosphate (G3P) in glycolysis
-  and gluconeogenesis"]. Near-perfect, diffusion-limited catalyst (textbook).
+  [source: file:human/TPI1/TPI1-uniprot.txt "catalyzes the interconversion between dihydroxyacetone phosphate (DHAP) and D-glyceraldehyde-3-phosphate (G3P) in glycolysis and gluconeogenesis"] (FUNCTION). Near-perfect, diffusion-limited catalyst (textbook).
 - Minor/side activity: methylglyoxal synthase (EC 4.2.3.3), producing the cytotoxic
   side-product methylglyoxal from DHAP
-  [file:human/TPI1/TPI1-uniprot.txt "It is also responsible for the non-negligible
-  production of methylglyoxal a reactive cytotoxic side-product"]. NON-CORE.
+  [source: file:human/TPI1/TPI1-uniprot.txt "It is also responsible for the non-negligible production of methylglyoxal a reactive cytotoxic side-product"]. NON-CORE.
 - Cytoplasmic/cytosolic [UniProt SUBCELLULAR LOCATION: Cytoplasm].
 - Disease: Triosephosphate isomerase deficiency (TPID, MIM 615512): autosomal recessive
   multisystem disorder — congenital hemolytic anemia, progressive neuromuscular
   dysfunction, susceptibility to infection, cardiomyopathy; usually fatal in childhood.
   Most common allele = Glu104Asp (position 104), which impairs dimer formation /
   thermostability rather than catalysis
-  [PMID:18562316 "the purified, recombinant mutant enzyme E104D, while exhibiting normal
-  catalytic activity, shows impairments in the formation of active dimers and low
-  thermostability"; PMID:2876430 "results in a thermolabile enzyme"].
+  [source: PMID:18562316 "the purified, recombinant mutant enzyme E104D, while exhibiting normal catalytic activity, shows impairments in the formation of active dimers and low thermostability"] [source: PMID:2876430 "results in a thermolabile enzyme"].
 
 ## Annotation review reasoning
 

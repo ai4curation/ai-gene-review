@@ -137,7 +137,8 @@ def test_off_profile_removes_every_schedule():
 
 
 @pytest.mark.parametrize(
-    "workflow", ["main", "generate-pages", "upstream-notification-guard"]
+    "workflow",
+    ["main", "generate-pages", "upstream-notification-guard", "close-fork-prs"],
 )
 def test_ci_and_publication_workflows_are_not_managed(workflow):
     """Agent profiles must not disable validation, publication or guard schedules."""

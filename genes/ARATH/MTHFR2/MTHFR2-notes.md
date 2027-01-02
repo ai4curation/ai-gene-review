@@ -19,37 +19,30 @@ PMID:28887381 are cached with full text (protein lists are in supplements).
 ## Biochemistry
 
 - Roje et al. 1999 cloned two Arabidopsis MTHFR cDNAs and a maize cDNA; they complement
-  yeast met12 met13 [PMID:10593891 "These cDNAs encode functional MTHFRs,
-  as evidenced by their ability to complement a yeast met12 met13 mutant"].
+  yeast met12 met13 [source: PMID:10593891 "These cDNAs encode functional MTHFRs, as evidenced by their ability to complement a yeast met12 met13 mutant"].
 - Recombinant His-tagged Arabidopsis MTHFR is a dimer of ~66 kDa subunits
-  [PMID:10593891 "it exists as a dimer of approximately 66-kDa subunits"].
+  [source: PMID:10593891 "it exists as a dimer of approximately 66-kDa subunits"].
 - Key distinguishing property: NADH preference and lack of AdoMet inhibition
-  [PMID:10593891 "Unlike mammalian MTHFR, the plant enzymes strongly prefer NADH to
-  NADPH, and are not inhibited by S-adenosylmethionine"].
-- Polypeptides lack targeting sequences [PMID:10593891 "lack obvious targeting
-  sequences"], and the reaction may be reversible in the cytosol
-  [PMID:10593891 "An NADH-dependent MTHFR reaction could be reversible in plant
-  cytosol"].
+  [source: PMID:10593891 "Unlike mammalian MTHFR, the plant enzymes strongly prefer NADH to NADPH, and are not inhibited by S-adenosylmethionine"].
+- Polypeptides lack targeting sequences [source: PMID:10593891 "lack obvious targeting sequences"], and the reaction may be reversible in the cytosol
+  [source: PMID:10593891 "An NADH-dependent MTHFR reaction could be reversible in plant cytosol"].
 - UniProt attributes EC 1.5.1.54 / RHEA:19821 to MTHFR2 with ECO:0000269 from
   PMID:10593891. Which of the two Arabidopsis isozymes was His-tagged and purified
   is not stated in the abstract; Roje et al. 2002 used AtMTHFR-1 for yeast
-  engineering [PMID:11729203 "replaced by an Arabidopsis MTHFR cDNA (AtMTHFR-1)"].
+  engineering [source: PMID:11729203 "replaced by an Arabidopsis MTHFR cDNA (AtMTHFR-1)"].
   Plant MTHFR properties are stated for "the plant enzymes" generally.
 - Roje 2002: plant MTHFRs are NADH-dependent and AdoMet-insensitive; the C-terminal
   domain confers AdoMet inhibition in yeast/mammal enzymes
-  [PMID:11729203 "This contrasts with plant MTHFRs, which are NADH-dependent and
-  AdoMet-insensitive"].
+  [source: PMID:11729203 "This contrasts with plant MTHFRs, which are NADH-dependent and AdoMet-insensitive"].
 - FAD cofactor and binding residues in UniProt are by similarity (ECO:0000250).
 
 ## Physiology
 
 - MTHFR2 loss of function (forward-genetic mosA = mthfr2 pen2-3, and T-DNA lines)
-  reduces nonhost resistance to rice blast [PMID:39450434 "MTHFR2 is a positive
-  modulator of NHR against M. oryzae"]. This is an indirect, metabolic effect; no
+  reduces nonhost resistance to rice blast [source: PMID:39450434 "MTHFR2 is a positive modulator of NHR against M. oryzae"]. This is an indirect, metabolic effect; no
   immune signalling activity of MTHFR2 itself is shown.
 - Pati et al. 2026: mthfr2 mutants have altered methionine and homocysteine and
-  accumulate homocysteine thiolactone [PMID:41937012 "loss-of-function mutation in
-  MTHFR2 disturbs methionine and homocysteine concentrations"]. Supports a role in
+  accumulate homocysteine thiolactone [source: PMID:41937012 "loss-of-function mutation in MTHFR2 disturbs methionine and homocysteine concentrations"]. Supports a role in
   supplying methyl groups (5-methyl-THF) for methionine synthesis in planta.
 
 ## Localization

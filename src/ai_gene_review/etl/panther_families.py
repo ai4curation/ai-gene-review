@@ -65,6 +65,8 @@ from typing import (
 import requests
 import yaml
 
+from ai_gene_review import uniprot_http
+
 PANTHER_RELEASE = "19.0"
 
 
@@ -1344,10 +1346,12 @@ def _request_panther_xrefs(batch: List[str]) -> Dict[str, str]:
             "format": "json",
         }
     )
-    with urllib.request.urlopen(
+    # Retried with back-off on 429/5xx (#9517); a 400 or a final failure is
+    # raised unchanged for _panther_xrefs_tolerating_bad_ids to classify.
+    body, _ = uniprot_http.urlopen_read(
         f"{UNIPROT_ACCESSIONS_URL}?{query}", timeout=120
-    ) as handle:
-        payload = json.load(handle)
+    )
+    payload = json.loads(body)
     found: Dict[str, str] = {}
     for record in payload.get("results", []):
         accession = record.get("primaryAccession")

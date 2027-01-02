@@ -15,76 +15,47 @@ is thought to act as a membrane coat/cargo adaptor at cilia.
 ## KNOWN (with provenance)
 
 ### BBSome membership and architecture
-- BBS-4 is part of the BBSome: [UniProt SUBUNIT "Part of BBSome complex, that contains at
-  least bbs-1, bbs-2, bbs-4, bbs-5, osm-12, bbs-8/ttc-8 and bbs-9 (By similarity)"].
-- Assembly order places BBS4 peripherally, added last: [PMID:26150102 "during the assembly
-  of the BBSome, BBS2, 7, and 9 form the core, then BBS1, 5, 8, and finally BBS4 are added
-  in a stepwise manner"].
+- BBS-4 is part of the BBSome: [source: file:worm/bbs-4/bbs-4-uniprot.txt "Part of BBSome complex, that contains at least bbs-1, bbs-2, bbs-4, bbs-5, osm-12, bbs-8/ttc-8 and bbs-9 (By similarity)"] (UniProt SUBUNIT).
+- Assembly order places BBS4 peripherally, added last: [source: PMID:26150102 "during the assembly of the BBSome, BBS2, 7, and 9 form the core, then BBS1, 5, 8, and finally BBS4 are added in a stepwise manner"].
 - BBS-4 is a TPR protein; BBS5 is a PH-domain protein — the two share no domains yet are
-  functionally redundant: [PMID:26150102 "BBS4 is a multiple tetratricopeptide repeats (TPR)
-  containing protein, whereas BBS5 is a pleckstrin homology (PH) domain-containing protein
-  ... two BBSome components that share no similar protein domains ... can function redundantly
-  in the context of cilia"].
+  functionally redundant: [source: PMID:26150102 "BBS4 is a multiple tetratricopeptide repeats (TPR) containing protein, whereas BBS5 is a pleckstrin homology (PH) domain-containing protein ... two BBSome components that share no similar protein domains ... can function redundantly in the context of cilia"].
 
 ### BBSome function in IFT assembly / turnaround (the core ciliary role)
 - The BBSome assembles IFT particles at the ciliary base and rides the anterograde IFT
-  particle to the tip to regulate turnaround/recycling: [PMID:22922713 "the BBSome ...
-  assembles IFT complexes at the ciliary base, then binds to the anterograde IFT particle in
-  a DYF-2- ... and BBS-1-dependent manner, and lastly reaches the ciliary tip to regulate
-  proper IFT recycling"], [PMID:22922713 "the in vivo function for the BBSome is to regulate
-  the assembly of the IFT particles at the ciliary base"].
+  particle to the tip to regulate turnaround/recycling: [source: PMID:22922713 "the BBSome ... assembles IFT complexes at the ciliary base, then binds to the anterograde IFT particle in a DYF-2- ... and BBS-1-dependent manner, and lastly reaches the ciliary tip to regulate proper IFT recycling"], [source: PMID:22922713 "the in vivo function for the BBSome is to regulate the assembly of the IFT particles at the ciliary base"].
 - The BBSome binds IFT like a cargo, not as an integral structural part of the IFT particle:
-  [PMID:22922713 "After IFT particles are assembled at the ciliary base, the BBSome binds to
-  the IFT particle like a cargo but not a structural component"].
-- BBSome shares coat features and can recognize IFT cargo: [PMID:22922713 "The BBSome also
-  shares the common structural features with COPI, COPII, and clathrin coats, and can directly
-  recognize IFT cargos"].
+  [source: PMID:22922713 "After IFT particles are assembled at the ciliary base, the BBSome binds to the IFT particle like a cargo but not a structural component"].
+- BBSome shares coat features and can recognize IFT cargo: [source: PMID:22922713 "The BBSome also shares the common structural features with COPI, COPII, and clathrin coats, and can directly recognize IFT cargos"].
 
 ### BBS-4 ciliary localization (experimental, worm)
 - BBS-4 localizes to cilia / ciliary basal body (GOA IDA GO:0036064, MGI, PMID:22922713).
 - In dyf-2 or bbs-1 mutants that uncouple the BBSome from moving IFT, BBS-4 completely loses
-  ciliary localization and accumulates at the ciliary base: [PMID:22922713 "Some of them
-  (BBS-1, BBS-4) totally lost the ciliary localization; the others (BBS-2, -5, -7, -8, -9)
-  only showed very dim ciliary staining"].
+  ciliary localization and accumulates at the ciliary base: [source: PMID:22922713 "Some of them (BBS-1, BBS-4) totally lost the ciliary localization; the others (BBS-2, -5, -7, -8, -9) only showed very dim ciliary staining"].
 
 ### BBS-4–BBS-5 direct interaction and redundancy (PMID:26150102)
-- BBS-4 directly interacts with BBS-5, via its C-terminus: [PMID:26150102 "We further mapped
-  down the binding region in BBS-4 to the C-terminal 193 amino acids (a.a. 270–462)"] and
-  in vivo [PMID:26150102 "strong fluorescence complementation between BBS-4 and BBS-5 was
-  observed ... indicative of in vivo BBS-4-BBS-5 association"].
+- BBS-4 directly interacts with BBS-5, via its C-terminus: [source: PMID:26150102 "We further mapped down the binding region in BBS-4 to the C-terminal 193 amino acids (a.a. 270–462)"] and
+  in vivo [source: PMID:26150102 "strong fluorescence complementation between BBS-4 and BBS-5 was observed ... indicative of in vivo BBS-4-BBS-5 association"].
 - Single mutants have no ciliogenesis defect; double bbs-4; bbs-5 mutants do:
-  [PMID:26150102 "bbs-4 or bbs-5 single mutants are completely normal in dye-filling assay,
-  indicating that BBS-4 or BBS-5 alone is dispensable for ciliogenesis"], [PMID:26150102
-  "bbs-4; bbs-5 double mutants show typical cilia defect as observed in other bbs mutants"].
+  [source: PMID:26150102 "bbs-4 or bbs-5 single mutants are completely normal in dye-filling assay, indicating that BBS-4 or BBS-5 alone is dispensable for ciliogenesis"], [source: PMID:26150102 "bbs-4; bbs-5 double mutants show typical cilia defect as observed in other bbs mutants"].
 - Double mutants disrupt IFT integrity (IFT-A/IFT-B uncoupling, CHE-11 absent distally,
-  OSM-6 accumulates): [PMID:26150102 "bbs-4; bbs-5 and bbs-7 share similar mutant phenotypes
-  in that CHE-11 is absent, but OSM-6 abnormally accumulates, in the distal segments"].
+  OSM-6 accumulates): [source: PMID:26150102 "bbs-4; bbs-5 and bbs-7 share similar mutant phenotypes in that CHE-11 is absent, but OSM-6 abnormally accumulates, in the distal segments"].
 
 ### BBS-4/BBS-5 role in ciliary sensory-receptor removal / degradative sorting
 - Redundantly required for **removal** (not entry) of ciliary sensory receptors PKD-2,
-  OSM-9, ODR-10 — receptors abnormally accumulate in double mutants: [PMID:26150102 "both
-  OSM-9 and ODR-10 show strong accumulations, with ~6-fold increasing of protein levels in
-  their native expressing cilia in bbs-4; bbs-5 mutants"], and the defect is degradative:
-  [PMID:26150102 "BBS-4 and BBS-5 play redundant role in the BBSome to ubiquitously regulate
-  the lysosome-targeted degradation of ciliary sensory receptors"].
+  OSM-9, ODR-10 — receptors abnormally accumulate in double mutants: [source: PMID:26150102 "both OSM-9 and ODR-10 show strong accumulations, with ~6-fold increasing of protein levels in their native expressing cilia in bbs-4; bbs-5 mutants"], and the defect is degradative:
+  [source: PMID:26150102 "BBS-4 and BBS-5 play redundant role in the BBSome to ubiquitously regulate the lysosome-targeted degradation of ciliary sensory receptors"].
 - The BBSome acts upstream of the early endosome, at the ciliary base, not by retrograde IFT
-  for these non-IFT cargoes: [PMID:26150102 "the BBSome acts upstream of the early endosome,
-  probably in endocytic stage at cilia base, to regulate the lysosomal sorting of ciliary
-  receptors"].
+  for these non-IFT cargoes: [source: PMID:26150102 "the BBSome acts upstream of the early endosome, probably in endocytic stage at cilia base, to regulate the lysosomal sorting of ciliary receptors"].
 - Polycystin signaling (mating behavior) is defective in double but not single mutants:
-  [PMID:26150102 "bbs-4; bbs-5 double mutants, but not bbs-4 or bbs-5 single mutants, exhibit
-  defective polycystin signaling similar to that observed in bbs-7 mutants"].
+  [source: PMID:26150102 "bbs-4; bbs-5 double mutants, but not bbs-4 or bbs-5 single mutants, exhibit defective polycystin signaling similar to that observed in bbs-7 mutants"].
 
 ### Disease-relevant mutagenesis (worm mimics of human BBS4 alleles)
 - A388E (mimics human pathogenic BBS4 A364E): abolishes BBS-4–BBS-5 interaction and ciliary
-  targeting: [UniProt MUTAGEN 388 "A->E: Abolishes interaction with bbs-5. Unable to target
-  to cilia."], [PMID:26150102 "BBS-4A388E, but not BBS-4E107Q, lost ciliary targeting"].
+  targeting: [source: file:worm/bbs-4/bbs-4-uniprot.txt "A->E: Abolishes interaction with bbs-5. Unable to target to cilia."] (UniProt MUTAGEN 388), [source: PMID:26150102 "BBS-4A388E, but not BBS-4E107Q, lost ciliary targeting"].
 - E107Q (mimics weak human BBS4 E85Q, LCA-like): no obvious phenotype; still rescues:
-  [UniProt MUTAGEN 107 "E->Q: No obvious phenotype."], [PMID:26150102 "BBS-4E107Q, but not
-  BBS-4A388E, can rescue the ciliogenesis defect in bbs-4; bbs-5 mutants"].
+  [source: file:worm/bbs-4/bbs-4-uniprot.txt "E->Q: No obvious phenotype."] (UniProt MUTAGEN 107), [source: PMID:26150102 "BBS-4E107Q, but not BBS-4A388E, can rescue the ciliogenesis defect in bbs-4; bbs-5 mutants"].
 - Conservation to mammals: human BBS4 and BBS5 also interact directly and redundantly
-  downregulate ciliary polycystin-2 [PMID:26150102 "human BBS4 and BBS5 interact directly and
-  function redundantly in downregulating ciliary polycystin-2"].
+  downregulate ciliary polycystin-2 [source: PMID:26150102 "human BBS4 and BBS5 interact directly and function redundantly in downregulating ciliary polycystin-2"].
 
 ## NOT known / knowledge gaps
 
@@ -94,8 +65,7 @@ is thought to act as a membrane coat/cargo adaptor at cilia.
   the BBSome coat is undefined.
 - **Ontology gap:** there is no GO molecular-function term expressing "membrane-coat / cargo-
   adaptor subunit of the BBSome" analogous to a COPI/COPII/clathrin coat subunit. The BBSome
-  is explicitly described as coat-like [PMID:22922713 "shares the common structural features
-  with COPI, COPII, and clathrin coats"], but a subunit of it is annotatable only with the
+  is explicitly described as coat-like [source: PMID:22922713 "shares the common structural features with COPI, COPII, and clathrin coats"], but a subunit of it is annotatable only with the
   generic adaptor term or `protein binding`. This is the same structural-subunit pattern
   flagged as an ontology gap in projects/FUNCTION_KNOWLEDGE_GAPS.md.
 - **Centrosome / pericentriolar-material role is mammalian-derived, not shown in worm.** The

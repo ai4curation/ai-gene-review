@@ -43,11 +43,11 @@ this accession, against human Q4G0N4 with a reproducible PEP 723 script:
   region (human 1-62) is internal (donkey 97-158). True translational start uncertain.
 
 ### Literature (human ortholog; nothing experimental exists for donkey)
-- [PMID:23212377 "we detected the formation of NADP+ from NAD+ and of ADP from ATP (Fig. 2c), showing that C5orf33 protein has NADK activity using ATP and poly(P) as phosphoryl donors"]
+- [source: PMID:23212377 "we detected the formation of NADP+ from NAD+ and of ADP from ATP (Fig. 2c), showing that C5orf33 protein has NADK activity using ATP and poly(P) as phosphoryl donors"]
 - Kinetics: Km(NAD+) 0.022 mM; NADH kinase only 10% of NADK activity; inhibited by NADH,
-  NADPH and NADP+ [PMID:23212377 "the NADK activity of C5orf33 protein was inhibited by NADH, NADPH and in particular NADP+"].
-- Localisation: [PMID:23212377 "confirming that C5orf33 protein is a mitochondrial NADK, and that its N-terminal 62 residues contain a functional mitochondrial-targeting sequence"]. Submitochondrial (matrix) placement is inferred (soluble protein, NADP-dependent matrix clients), not directly assayed.
-- Requirement for mitochondrial NADP(H): [PMID:24847004 "NADK2 encodes the mitochondrial NAD kinase, which is crucial for NADP biosynthesis evidenced by decreased mitochondrial NADP(H) levels in patient fibroblasts"]. DECR and lysine degradation deficiency are downstream consequences (NADPH supply to other enzymes); not annotated as NADK2 process participation.
+  NADPH and NADP+ [source: PMID:23212377 "the NADK activity of C5orf33 protein was inhibited by NADH, NADPH and in particular NADP+"].
+- Localisation: [source: PMID:23212377 "confirming that C5orf33 protein is a mitochondrial NADK, and that its N-terminal 62 residues contain a functional mitochondrial-targeting sequence"]. Submitochondrial (matrix) placement is inferred (soluble protein, NADP-dependent matrix clients), not directly assayed.
+- Requirement for mitochondrial NADP(H): [source: PMID:24847004 "NADK2 encodes the mitochondrial NAD kinase, which is crucial for NADP biosynthesis evidenced by decreased mitochondrial NADP(H) levels in patient fibroblasts"]. DECR and lysine degradation deficiency are downstream consequences (NADPH supply to other enzymes); not annotated as NADK2 process participation.
 
 ### Decisions
 - GO:0003951 NAD+ kinase activity: ACCEPT (core; same subfamily as characterised human).

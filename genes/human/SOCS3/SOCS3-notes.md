@@ -1,7 +1,7 @@
 # SOCS3 (human, UniProt O14543) — review notes
 
 Journal of research for the SOCS3 gene review. Provenance recorded inline as
-[PMID:xxxx "verbatim quote"] or [UniProt O14543] where appropriate.
+`[source: PMID:xxxx "verbatim quote"]` or [UniProt O14543] where appropriate.
 
 ## Identity / domain architecture (UniProt O14543)
 
@@ -34,10 +34,8 @@ Journal of research for the SOCS3 gene review. Provenance recorded inline as
   Sasaki et al. 1999 "CIS3/SOCS3 inhibits Janus tyrosine kinase by binding through the
   N-terminal kinase inhibitory region as well as SH2 domain" [UniProt RN5 = PubMed:10421843].
 - In vivo IL-6 specificity: SOCS3 (not SOCS1) is the key brake on IL-6/gp130 signaling.
-  [PMID:12754505 "Members of the suppressor of cytokine signaling (SOCS) family are
-  potentially key physiological negative regulators of interleukin-6 (IL-6) signaling"]
-  and [PMID:12754505 "Socs3 deficiency results in prolonged activation of signal
-  transducer and activator of transcription 1 (STAT1) and STAT3 after IL-6 stimulation"].
+  [source: PMID:12754505 "Members of the suppressor of cytokine signaling (SOCS) family are potentially key physiological negative regulators of interleukin-6 (IL-6) signaling"]
+  and [source: PMID:12754505 "Socs3 deficiency results in prolonged activation of signal transducer and activator of transcription 1 (STAT1) and STAT3 after IL-6 stimulation"].
   This Nat Immunol 2003 paper (Croker et al.) underpins the ISS annotations transferred
   from mouse (UniProtKB:O35718, MGI:1201791) for cell-surface JAK-STAT signaling and
   IL-6-mediated signaling pathway.
@@ -56,16 +54,15 @@ Journal of research for the SOCS3 gene review. Provenance recorded inline as
 - SOCS3 is the substrate-recognition subunit of a Cullin5-RING E3 ligase. The SOCS box
   recruits Elongin BC, linking bound substrates to CUL5–RBX2 for ubiquitination and
   proteasomal degradation.
-- [PMID:15601820 "SOCS-box proteins recruit"] / "substrates to the ECS complex and are
-  linked to Cullin-Rbx via Elongin B/C" and [PMID:15601820 "SOCS-box proteins associate
-  with Cul5-Rbx2"]. Kamura et al. 2004 Genes Dev (UniProt RN9). UniProt: SOCS3 interacts
+- [source: PMID:15601820 "SOCS-box proteins recruit"] / "substrates to the ECS complex and are
+  linked to Cullin-Rbx via Elongin B/C" and [source: PMID:15601820 "SOCS-box proteins associate with Cul5-Rbx2"]. Kamura et al. 2004 Genes Dev (UniProt RN9). UniProt: SOCS3 interacts
   with CUL5, RNF7/RBX2, ELOB and ELOC [UniProt O14543].
 - UniProt PATHWAY: "Protein modification; protein ubiquitination." (UPA00143) — basis of
   GO:0016567 protein ubiquitination IEA, and GO:0016567/SOCS-box mechanism.
 
 ## Apoptosis / cell survival
 
-- [PMID:9266833 "suppressed the apoptotic effect"] of LIF: forced expression of SSI-2 and
+- [source: PMID:9266833 "suppressed the apoptotic effect"] of LIF: forced expression of SSI-2 and
   SSI-3 (SOCS3) in M1 myeloid leukemia cells "suppressed the apoptotic effect of LIF,
   like SSI-1". This is the TAS basis for GO:0043066 negative regulation of apoptotic
   process. Note this is an indirect/downstream consequence of blocking LIF-gp130-STAT3
@@ -89,9 +86,7 @@ from interaction screens. Per curation guidelines, bare "protein binding" is
 uninformative and should not be treated as core:
 
 - PMID:19027008 — MAP1S as a SOCS3-interacting protein (IntAct partner Q66K74/MAP1S);
-  partner is real, paper is genuinely about SOCS3 [PMID:19027008 "microtubule-associated
-  protein 1S (MAP1), a member of the MAP1 family, was identified as a novel SOCS3
-  interacting protein"]. Binding annotation only.
+  partner is real, paper is genuinely about SOCS3 [source: PMID:19027008 "microtubule-associated protein 1S (MAP1), a member of the MAP1 family, was identified as a novel SOCS3 interacting protein"]. Binding annotation only.
 - PMID:24728074 — large fluorescence-polarization SH2-domain interactome (c-Met/KIT/ErbB/AR);
   partners P10721 (KIT), Q13480 (c-Met/MET). High-throughput peptide-binding screen.
 - PMID:25203322 — SNAI1 (O95863) interaction; this paper is primarily about FBXO11/SNAIL

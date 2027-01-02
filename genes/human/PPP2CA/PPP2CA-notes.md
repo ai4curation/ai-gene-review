@@ -7,7 +7,7 @@
 - **Aliases:** PP2A-alpha, RP-C (Replication protein C)
 
 ## Core Function Summary
-PPP2CA encodes the catalytic subunit alpha of PP2A, a major serine/threonine phosphatase. The PP2A holoenzyme is a heterotrimer: catalytic C subunit (PPP2CA or PPP2CB) + scaffolding A subunit (PPP2R1A or PPP2R1B) + variable regulatory B subunit (from B55, B56, PR72, or striatin families). Over 80 distinct holoenzymes exist, together accounting for ~50-70% of cellular Ser/Thr phosphatase activity [deep-research-falcon; PMID:33243860 "INTAC complex dephosphorylates the carboxy-terminal repeat domain of RNA polymerase II at serine-2, -5, and -7"].
+PPP2CA encodes the catalytic subunit alpha of PP2A, a major serine/threonine phosphatase. The PP2A holoenzyme is a heterotrimer: catalytic C subunit (PPP2CA or PPP2CB) + scaffolding A subunit (PPP2R1A or PPP2R1B) + variable regulatory B subunit (from B55, B56, PR72, or striatin families). Over 80 distinct holoenzymes exist, together accounting for ~50-70% of cellular Ser/Thr phosphatase activity [source: PMID:33243860 "INTAC complex dephosphorylates the carboxy-terminal repeat domain of RNA polymerase II at serine-2, -5, and -7"] (deep-research-falcon).
 
 ## Key Complexes
 1. **Canonical PP2A holoenzyme** (AC dimer + B subunit) - substrate specificity determined by B subunit

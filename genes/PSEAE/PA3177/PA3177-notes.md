@@ -12,20 +12,11 @@ rule only.
 - Poudyal & Sauer 2018 (PMID:30082282; full text cached and read).
   - A PA3177 deletion has 5-fold less c-di-GMP in biofilm cells; multicopy
     PA3177 restores it, but the GGAAF active-site mutant does not
-    [PMID:30082282 "Inactivation of PA3177 reduced total cellular c-di-GMP levels
-    5-fold under biofilm growth conditions"] [PMID:30082282 "In contrast,
-    multicopy expression of the variant gene PA3177_GGAAF harboring a
-    substitution of the active-site motif, had no effect on the c-di-GMP level
-    of PA3177 mutant biofilms"].
+    [source: PMID:30082282 "Inactivation of PA3177 reduced total cellular c-di-GMP levels 5-fold under biofilm growth conditions"] [source: PMID:30082282 "In contrast, multicopy expression of the variant gene PA3177_GGAAF harboring a substitution of the active-site motif, had no effect on the c-di-GMP level of PA3177 mutant biofilms"].
   - No effect on planktonic c-di-GMP, and none on attachment or biofilm
-    formation [PMID:30082282 "While PA3177 contributed to biofilm drug
-    tolerance, inactivation of PA3177 had no effect on attachment and biofilm
-    formation."].
+    formation [source: PMID:30082282 "While PA3177 contributed to biofilm drug tolerance, inactivation of PA3177 had no effect on attachment and biofilm formation."].
   - Motility: the deletion swims and swarms like wild type; only overexpression
-    reduces motility, GGEEF-dependently [PMID:30082282 "In contrast,
-    overexpression of PA3177 resulted in reduced swarming, while multicopy
-    expression of variant gene PA3177_GGAAF harboring a substitution of the
-    active-site motif had no effect on swarming"].
+    reduces motility, GGEEF-dependently [source: PMID:30082282 "In contrast, overexpression of PA3177 resulted in reduced swarming, while multicopy expression of variant gene PA3177_GGAAF harboring a substitution of the active-site motif had no effect on swarming"].
   - PA3177-made c-di-GMP is needed for BrlR levels and DNA binding, and so for
     biofilm tolerance to tobramycin and H2O2.
 - Kulasakara et al. 2006 (PMID:16477007; full text read on PMC, see

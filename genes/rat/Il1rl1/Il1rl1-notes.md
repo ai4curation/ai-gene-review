@@ -5,8 +5,7 @@
 - No deep-research API; see `Il1rl1-deep-research-manual.md`.
 - Key decisions:
   - Core MF = interleukin-33 receptor activity (GO:0002114, ISO from human/mouse) plus IL-33
-    binding; soluble isoform B acts as IL-33 decoy [PMID:17492053 "sST2 functions in myocardium
-    as a soluble decoy receptor"].
+    binding; soluble isoform B acts as IL-33 decoy [source: PMID:17492053 "sST2 functions in myocardium as a soluble decoy receptor"].
   - GO:0004908 interleukin-1 receptor activity (InterPro2GO IPR004074) is a family-level mapping;
     ST2 does not bind IL-1. GO:0002114 is not a descendant of GO:0004908 (OLS ancestors checked),
     so MODIFY laterally to GO:0002114 and log a source defect.

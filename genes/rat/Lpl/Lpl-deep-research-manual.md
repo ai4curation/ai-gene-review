@@ -13,17 +13,17 @@ the cached publications (`publications/PMID_*.md`) and the UniProt record
 ## Molecular function
 
 - UniProt (by similarity to human P06858 / mouse P11151): "Catalyzes the hydrolysis of triglycerides from circulating chylomicrons and very low density lipoproteins (VLDL), and thereby plays an important role in lipid clearance from the blood stream, lipid utilization and storage" and "it is primarily a triglyceride lipase with low but detectable phospholipase activity".
-- Human catalytic triad: [PMID:1371284 "Lipoprotein lipase (LPL) plays a central role in normal lipid metabolism as the key enzyme involved in the hydrolysis of triglycerides present in chylomicrons and very low density lipoproteins."]
-- Activation by APOC2: [PMID:10727238 "activation occurs via direct helix-helix interactions between apoC-II39-62 and the loop covering the active site of LpL"]
-- Ca(2+) and folding: [PMID:16179346 "The second step was promoted by Ca2+ and converted LPL monomers from the molten globule state to dimerization-competent and more tightly folded monomers that rapidly formed active LPL dimers."]
-- Heparin/HSPG binding: [PMID:11342582 "Thus, heparin association is required for LpL stability and normal physiologic functions."]
+- Human catalytic triad: [source: PMID:1371284 "Lipoprotein lipase (LPL) plays a central role in normal lipid metabolism as the key enzyme involved in the hydrolysis of triglycerides present in chylomicrons and very low density lipoproteins."]
+- Activation by APOC2: [source: PMID:10727238 "activation occurs via direct helix-helix interactions between apoC-II39-62 and the loop covering the active site of LpL"]
+- Ca(2+) and folding: [source: PMID:16179346 "The second step was promoted by Ca2+ and converted LPL monomers from the molten globule state to dimerization-competent and more tightly folded monomers that rapidly formed active LPL dimers."]
+- Heparin/HSPG binding: [source: PMID:11342582 "Thus, heparin association is required for LpL stability and normal physiologic functions."]
 
 ## Location and trafficking
 
-- [PMID:20620994 "LPL is synthesized and secreted by myocytes and adipocytes, but then finds its way into the lumen of capillaries, where it hydrolyzes lipoprotein triglycerides."]
-- [PMID:24726386 "Both cell-culture and in vivo studies showed that TRL margination depends on LPL bound to GPIHBP1."]
-- Rat adipose tissue: [PMID:12551943 "Lipoprotein lipase (LPL) acts at the vascular endothelium."]; heparin "detaches the enzyme from the endothelial surface"; "the nutritional regulation of LPL in adipose tissue determines the activity state of extracellular LPL."
-- Rat heart: [PMID:18722549 "Interestingly, LPL is not synthesised in the endothelium but is derived from the cardiomyocyte itself [4] and must be translocated across the interstitial space to be re-expressed on the luminal surface of the capillary endothelium [5]."]
+- [source: PMID:20620994 "LPL is synthesized and secreted by myocytes and adipocytes, but then finds its way into the lumen of capillaries, where it hydrolyzes lipoprotein triglycerides."]
+- [source: PMID:24726386 "Both cell-culture and in vivo studies showed that TRL margination depends on LPL bound to GPIHBP1."]
+- Rat adipose tissue: [source: PMID:12551943 "Lipoprotein lipase (LPL) acts at the vascular endothelium."]; heparin "detaches the enzyme from the endothelial surface"; "the nutritional regulation of LPL in adipose tissue determines the activity state of extracellular LPL."
+- Rat heart: [source: PMID:18722549 "Interestingly, LPL is not synthesised in the endothelium but is derived from the cardiomyocyte itself [4] and must be translocated across the interstitial space to be re-expressed on the luminal surface of the capillary endothelium [5]."]
 
 ## Rat experimental studies (key)
 

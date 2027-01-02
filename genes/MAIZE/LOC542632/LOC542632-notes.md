@@ -8,9 +8,8 @@
   review.
 - Key naming caveat: LOC542632 = McGonigle "GST 27" (tau, GSTU6, AF244692), NOT the
   classic phi GST-27 subunit of GST II/IV (P46420, GeneID 542311)
-  [PMID:7858222 "GST IV a homodimer of 27 kDa subunits"]. Do not use P46420 biochemistry.
-- Pang et al. papers [PMID:22792398 "were designed from the ORF region of ZmGST27
-  (accession number AF244692)"] measure expression of this gene: induced by atrazine,
+  [source: PMID:7858222 "GST IV a homodimer of 27 kDa subunits"]. Do not use P46420 biochemistry.
+- Pang et al. papers [source: PMID:22792398 "were designed from the ORF region of ZmGST27 (accession number AF244692)"] measure expression of this gene: induced by atrazine,
   2,4-D, primisulfuron, metolachlor and dichlormid; authors call this "a general response
   of this gene to chemical stress". Expression only -> no NEW process term (CLAUDE.md
   NEW bar).

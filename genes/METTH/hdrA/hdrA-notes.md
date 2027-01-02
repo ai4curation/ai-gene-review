@@ -33,21 +33,13 @@ are 94.7% and 97.5% identical to their Marburg orthologs.
 ## Biology
 
 - In strain Marburg, H2 reduction of the heterodisulfide is catalysed by a stable complex
-  of F420-non-reducing hydrogenase and heterodisulfide reductase [PMID:8119281 "this
-  reaction is catalyzed by a stable H2-heterodisulfide oxidoreductase complex of
-  F420-non-reducing hydrogenase and heterodisulfide reductase"]. The 80-kDa subunit
+  of F420-non-reducing hydrogenase and heterodisulfide reductase [source: PMID:8119281 "this reaction is catalyzed by a stable H2-heterodisulfide oxidoreductase complex of F420-non-reducing hydrogenase and heterodisulfide reductase"]. The 80-kDa subunit
   (HdrA) is in the subcomplex with FAD and heterodisulfide reductase activity
-  [PMID:8119281 "The other subcomplex was composed of the 80-, 36- and 21-kDa subunits;
-  1 mol trimer contained 0.8 mol FAD"].
+  [source: PMID:8119281 "The other subcomplex was composed of the 80-, 36- and 21-kDa subunits; 1 mol trimer contained 0.8 mol FAD"].
 - The purified MvhADG/HdrABC complex reduces ferredoxin with H2 only with
-  CoM-S-S-CoB present, 1 Fd per heterodisulfide [PMID:21262829 "Per mole CoM-S-S-CoB
-  added, 1 mol of ferredoxin (Fd) was reduced, indicating an electron bifurcation
-  coupling mechanism"]. FAD is essential [PMID:21262829 "Purification was performed in
-  the presence of FAD, which was essential for activity recovery."]. HdrA is the
-  proposed bifurcation site [PMID:21262829 "the FAD harboring subunit HdrA is the site
-  of electron bifurcation in the MvhADG/HdrABC complex"].
-- The heterodisulfide is cleaved at HdrB, not HdrA [PMID:28818947 "the heterodisulfide
-  is clamped between the two noncubane [4Fe-4S] clusters and homolytically cleaved"].
+  CoM-S-S-CoB present, 1 Fd per heterodisulfide [source: PMID:21262829 "Per mole CoM-S-S-CoB added, 1 mol of ferredoxin (Fd) was reduced, indicating an electron bifurcation coupling mechanism"]. FAD is essential [source: PMID:21262829 "Purification was performed in the presence of FAD, which was essential for activity recovery."]. HdrA is the
+  proposed bifurcation site [source: PMID:21262829 "the FAD harboring subunit HdrA is the site of electron bifurcation in the MvhADG/HdrABC complex"].
+- The heterodisulfide is cleaved at HdrB, not HdrA [source: PMID:28818947 "the heterodisulfide is clamped between the two noncubane [4Fe-4S] clusters and homolytically cleaved"].
 
 ## Decisions
 

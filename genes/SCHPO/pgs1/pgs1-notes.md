@@ -4,10 +4,10 @@ Role: PGP synthase (EC 2.7.8.5), committed step of PG/CL branch; module `cdp_dag
 Fetch: `just fetch-gene SCHPO pgs1` retrieved the correct accession Q9HDW1.
 
 ## Evidence
-- Purified to homogeneity from S. pombe mitochondrial membranes [PMID:9468529 "In this work, we report the purification to homogeneity of PGPS from S. pombe."]
-- Inner-membrane location, committed step of CL synthesis [PMID:9468529 "is located in the mitochondrial inner membrane and catalyzes the committed step in the cardiolipin branch of phospholipid synthesis"]; membrane-associated [PMID:9468529 "The enzyme was solubilized from the mitochondrial membrane of S. pombe with Triton X-100."]
-- Activity in extracts regulated by growth phase and inositol [PMID:1324908 "Starvation for inositol resulted in a twofold derepression of PGP synthase and PS synthase expression"]
-- Reaction and family [UniProt:Q9HDW1 "Belongs to the CDP-alcohol phosphatidyltransferase class-II"]
+- Purified to homogeneity from S. pombe mitochondrial membranes [source: PMID:9468529 "In this work, we report the purification to homogeneity of PGPS from S. pombe."]
+- Inner-membrane location, committed step of CL synthesis [source: PMID:9468529 "is located in the mitochondrial inner membrane and catalyzes the committed step in the cardiolipin branch of phospholipid synthesis"]; membrane-associated [source: PMID:9468529 "The enzyme was solubilized from the mitochondrial membrane of S. pombe with Triton X-100."]
+- Activity in extracts regulated by growth phase and inositol [source: PMID:1324908 "Starvation for inositol resulted in a twofold derepression of PGP synthase and PS synthase expression"]
+- Reaction and family [source: file:SCHPO/pgs1/pgs1-uniprot.txt "Belongs to the CDP-alcohol phosphatidyltransferase class-II"]
 
 ## Decisions
 - REMOVE `GO:0016024 CDP-diacylglycerol biosynthetic process` (EXP, PMID:1324908): pgs1 consumes CDP-DAG; the paper assayed CDP-DG synthase as a separate enzyme.

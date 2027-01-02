@@ -16,8 +16,7 @@ literature and record review.
   filed under `/organism="Pichia kudriavzevii" /db_xref="taxon:4909"` (NCBI efetch,
   2026-10-28). The deposited CDS ABW38024.1 translation is exactly the A8W1U0
   sequence, and the paper's reported 388 residues match the entry's length
-  [PMID:18452539 "Sequence analysis revealed a 1167-bp open reading frame encoding a
-  putative peptide of 388 deduced amino acids"]. So PMID:18452539 characterises this
+  [source: PMID:18452539 "Sequence analysis revealed a 1167-bp open reading frame encoding a putative peptide of 388 deduced amino acids"]. So PMID:18452539 characterises this
   very protein, and the UniProt taxonomy assignment is sound.
 - Family: PANTHER PTHR11728 / PTHR11728:SF8, NCBIfam TIGR03376 (`glycerol3P_DH`),
   PIRSF000114, PROSITE PS00957. Two-domain architecture: Pfam PF01210
@@ -45,37 +44,27 @@ does not assert that either model is defective.
 ## Function
 
 - Direct evidence for this protein: heterologous complementation.
-  [PMID:18452539 "Functional analysis revealed that Saccharomyces cerevisiae gpd1Delta
-  and gpd1Delta/gpd2Delta osmosensitive mutants transformed with CgGPD were restored
-  to the wild-type phenotype when cultured in high osmolarity media, suggesting that
-  it is a functional GPD protein."] and
-  [PMID:18452539 "Transformants also accumulated glycerol intracellularly and
-  GPD-specific activity increased significantly when stressed with NaCl"]. This is a
+  [source: PMID:18452539 "Functional analysis revealed that Saccharomyces cerevisiae gpd1Delta and gpd1Delta/gpd2Delta osmosensitive mutants transformed with CgGPD were restored to the wild-type phenotype when cultured in high osmolarity media, suggesting that it is a functional GPD protein."] and
+  [source: PMID:18452539 "Transformants also accumulated glycerol intracellularly and GPD-specific activity increased significantly when stressed with NaCl"]. This is a
   phenotypic and enzyme-activity result in a heterologous host, not a purified-enzyme
   kinetic characterisation.
 - Direction of the physiological reaction. The EC 1.1.1.8 reaction is written
   G3P + NAD(+) = DHAP + NADH, but in yeast the NAD(+)-dependent enzyme runs the
   reductive direction, making glycerol 3-phosphate from DHAP; glycerol 3-phosphate
   phosphatase then releases glycerol. In *S. cerevisiae*,
-  [PMID:8196651 "We have cloned a gene encoding the key enzyme of glycerol synthesis,
-  the NADH-dependent cytosolic glycerol-3-phosphate dehydrogenase, and we named it
-  GPD1"] and
-  [PMID:9171333 "Mutants deleted for both GPD1 and GPD2 do not produce detectable
-  glycerol"]. In *P. kudriavzevii* itself, deleting GPD abolished glycerol
-  accumulation [PMID:41617712 "Since glycerol-3-phosphate dehydrogenase (GPD) plays a
-  key role in the glycerol biosynthesis pathway, we knocked out the GPD gene in strain
-  JL01, generating the strain JL02."; "without any detectable glycerol accumulation"].
+  [source: PMID:8196651 "We have cloned a gene encoding the key enzyme of glycerol synthesis, the NADH-dependent cytosolic glycerol-3-phosphate dehydrogenase, and we named it GPD1"] and
+  [source: PMID:9171333 "Mutants deleted for both GPD1 and GPD2 do not produce detectable glycerol"]. In *P. kudriavzevii* itself, deleting GPD abolished glycerol
+  accumulation [source: PMID:41617712 "Since glycerol-3-phosphate dehydrogenase (GPD) plays a key role in the glycerol biosynthesis pathway, we knocked out the GPD gene in strain JL01, generating the strain JL02."] [source: PMID:41617712 "without any detectable glycerol accumulation"].
   The UniRule-derived `GO:0046168 glycerol-3-phosphate catabolic process` therefore
   asserts the wrong direction for this family; it is MODIFYed to
   `GO:0046167 glycerol-3-phosphate biosynthetic process` and recorded as a
   `source_defect` against UniProt (rule UR000080073).
 - Localisation. The NAD(+)-dependent enzyme is cytosolic in *S. cerevisiae*
-  [PMID:8196651 "the NADH-dependent cytosolic glycerol-3-phosphate dehydrogenase"],
+  [source: PMID:8196651 "the NADH-dependent cytosolic glycerol-3-phosphate dehydrogenase"],
   and PAINT asserts cytosol for the family. The nucleus annotation traces to a
   fungi-scoped IBD node (PTHR11728 PTN000919785, taxon:4751) seeded by a single gene,
   *S. cerevisiae* GPD1, whose nuclear localisation is a stress-conditional
-  relocalisation [PMID:20026609 "Exposure of cells to osmotic stress induces changes
-  in the subcellular distribution of Gpd1p to the cytosol and nucleus."]. The target
+  relocalisation [source: PMID:20026609 "Exposure of cells to osmotic stress induces changes in the subcellular distribution of Gpd1p to the cytosol and nucleus."]. The target
   is inside the clade, so the transfer is not rejected, but the claim is conditional
   and secondary: kept as non-core.
 - Oligomeric state. `GO:0042803 protein homodimerization activity` comes from
@@ -115,12 +104,10 @@ carries the term as a core process. The obstacle is whose phenotype was measured
 only accumulation data for this protein come from expressing it in a heterologous
 *S. cerevisiae* host, where the osmotic response machinery, the glycerol channel Fps1
 and the transcriptional regulation are all *S. cerevisiae*'s, not
-*P. kudriavzevii*'s [PMID:18452539 "Transformants also accumulated glycerol
-intracellularly and GPD-specific activity increased significantly when stressed with
-NaCl"]. No osmotic phenotype, and no intracellular glycerol measurement, has been
+*P. kudriavzevii*'s [source: PMID:18452539 "Transformants also accumulated glycerol intracellularly and GPD-specific activity increased significantly when stressed with NaCl"]. No osmotic phenotype, and no intracellular glycerol measurement, has been
 reported for *P. kudriavzevii* itself: the only native-host data are the fermentation
 knockout, which measures glycerol in the broth, not retained inside the cell
-[PMID:41617712 "without any detectable glycerol accumulation"]. Accumulation is a
+[source: PMID:41617712 "without any detectable glycerol accumulation"]. Accumulation is a
 process of the cell that retains the solute, so transferring it on the strength of a
 heterologous host's regulation would be asserting more than was measured. If an osmotic
 or intracellular-glycerol phenotype is reported for *P. kudriavzevii*, the term should
@@ -159,11 +146,8 @@ read-only for this work):
 3. **The 14.72 g/L titer is quoted correctly but attached to the wrong one of two
    fermentations.** The paper reports two JL02 titers in the same paragraph, both in the
    main text: 14.7 g/L for the bioreactor comparison shown in Fig. 2c
-   [PMID:41617712 "Fermentation of strain JL02 yielded a comparable oxalic acid titer of 14.7 g·L-1
-   without any detectable glycerol accumulation (Fig. 2c)"], and 14.72 g/L for a separate
-   fed-batch run [PMID:41617712 "The fed-batch fermentation of strain JL02 in SC-URA medium with
-   glucose feeding produced 14.72 g·L-1 of oxalic acid with a yield of 0.09 g·g-1 glucose
-   equivalent and a productivity of 0.12 g·L-1·h-1."]. CMMMech's evidence explanation pairs
+   [source: PMID:41617712 "Fermentation of strain JL02 yielded a comparable oxalic acid titer of 14.7 g·L-1 without any detectable glycerol accumulation (Fig. 2c)"], and 14.72 g/L for a separate
+   fed-batch run [source: PMID:41617712 "The fed-batch fermentation of strain JL02 in SC-URA medium with glucose feeding produced 14.72 g·L-1 of oxalic acid with a yield of 0.09 g·g-1 glucose equivalent and a productivity of 0.12 g·L-1·h-1."]. CMMMech's evidence explanation pairs
    14.72 with "Fig. 2c", where the figure's number is 14.7. The titer itself is accurately
    quoted from the main text; only the fermentation it is attributed to would need adjusting,
    either by citing the SC-URA glucose-feeding run or by using 14.7 for Fig. 2c. Minor.

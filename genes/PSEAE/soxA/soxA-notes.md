@@ -15,11 +15,11 @@ transcription, indexed as `Comment`, with no abstract. The intended paper is
 It is worth noting that `soxA` is the **one** sox gene for which the correct paper reports
 subunit-resolved data, which makes the misdirection here the costliest of the four:
 
-`[PMID:17951379 "only sarcosine was detected at 9 h in extracts from soxA"]`
+[source: PMID:17951379 "only sarcosine was detected at 9 h in extracts from soxA"]
 
 The ¹³C NMR flux experiment was done on a `soxA::TnM` mutant, and the paper's conclusion is
 stated for `soxA` specifically:
-`[PMID:17951379 "is required for conversion of sarcosine to glycine in P. aeruginosa"]`.
+[source: PMID:17951379 "is required for conversion of sarcosine to glycine in P. aeruginosa"].
 
 ## What SoxA is
 
@@ -28,15 +28,15 @@ evidence (the FAD `COFACTOR` and the FAD/Flavoprotein keywords are all `ECO:0000
 unvetted predictions, so they are not cited), but the domain complement is informative and
 `DR` signature lines are valid support for membership:
 
-- `[file:PSEAE/soxA/soxA-uniprot.txt "DR   InterPro; IPR006277; Sarcosine_oxidase_asu."]` —
+- [source: file:PSEAE/soxA/soxA-uniprot.txt "InterPro; IPR006277; Sarcosine_oxidase_asu."] —
   a signature specific to the **sarcosine oxidase alpha subunit**.
-- `[file:PSEAE/soxA/soxA-uniprot.txt "DR   InterPro; IPR041117; SoxA_A3."]`
+- [source: file:PSEAE/soxA/soxA-uniprot.txt "InterPro; IPR041117; SoxA_A3."]
 - `GCVT_N`, `GcvT_C`, `GcvT/YgfZ_C` (`PF01571`, `PF08669`) — glycine-cleavage-T-protein
   folate-binding domains. In the characterised tetrameric enzymes this is the half that
   handles the one-carbon unit, which is why the alpha subunit has the strongest claim of the
   four to `GO:0046653`.
 - `FAD/NAD-binding_dom` (`IPR023753`, `PF07992 Pyr_redox_2`).
-- `[file:PSEAE/soxA/soxA-uniprot.txt "DR   InterPro; IPR001041; 2Fe-2S_ferredoxin-type."]`
+- [source: file:PSEAE/soxA/soxA-uniprot.txt "InterPro; IPR001041; 2Fe-2S_ferredoxin-type."]
   plus `IPR042204` and `IPR041854`, and `PF13510 Fer2_4` — a genuine iron-sulfur domain.
 - `DE   SubName` from EMBL (`ECO:0000313`), not cited.
 - `PE   3: Inferred from homology`. No `FT TRANSMEM`, no membrane keyword — only five
@@ -91,7 +91,7 @@ So:
   SoxA has no transmembrane segment and no membrane keyword on its record, and the sarcosine
   oxidase is a soluble cytoplasmic enzyme — `soxB` carries cytoplasm rows from a different
   node, and the pathway runs on cytoplasmic substrates
-  (`[PMID:17951379 "Once in the cytoplasm, choline binds to BetI"]`).
+  ([source: PMID:17951379 "Once in the cytoplasm, choline binds to BetI"]).
 
 Note on the donor count: the project rule is explicit that a short `WITH/FROM` list is **not**
 weak support, so the fact that the plasma-membrane node has one donor is not used as an
@@ -135,3 +135,9 @@ domain assignment on this protein, supported by three independent InterPro signa
 Pfam match, and domain classification is valid support for a binding claim. The 2Fe-2S cluster
 of the alpha subunit is the one part of soxA's cofactor complement that does not rest on ARBA
 text.
+
+## 2026-12-25: re-review of REMOVE actions
+
+- `GO:0005886 plasma membrane` (IBA, PTN000354478) and `GO:0047545 (S)-2-hydroxyglutarate dehydrogenase activity` (IBA, PTN002454638) stay REMOVE. Neither row cited the placement of the gene in the PANTHER tree; each row's summary in `soxA-phylo.yaml` is now quoted in full and answered in the reason.
+- The tree does not help either removal. It relates E. coli LhgD to soxA as a one-to-one ortholog, and for GO:0047545 the seeds sit in both branches below the node [source: file:PSEAE/soxA/soxA-phylo.yaml "By the tree the seeds are 1 one-to-one ortholog, 3 orthologs across later duplications and 1 ortholog across horizontal-transfer nodes of soxA."]. Those calls are read from the placement of SoxA in PTHR43104, which is what the review disputes, and the extract shows how narrow the basis of that placement is [source: file:PSEAE/soxA/soxA-phylo.yaml "18% identity over 381 aligned columns, which span 38% of soxA and 90% of the seed."]. Both removals rest on arguments about the whole protein, set out in the sections above.
+- The source-defect text on the plasma membrane row says that Q9HTE6 appears in neither `PTHR43104-entries.csv` nor `PTHR43104-paint.tsv`, so that there is no leaf node to prune to. The tree extract, built from the PANTHER 19.0 release, does have a leaf for the protein: PTN002454652 in PTHR43104:SF2. The defect text was not rewritten in this pass. Whether a PAINT action can now name that leaf is a question for the PTHR43104 family review.

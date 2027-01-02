@@ -17,18 +17,18 @@ publications, the UniProt record, QuickGO and a small sequence comparison.
 
 ### Experimentally established in mouse
 - Dense-core granule and synaptic vesicle membrane (fractionation, synaptosome biotinylation, synapsin colocalization)
-  [PMID:19361477 "IA-2beta, but not IA-2, co-purifies with fractions rich in synaptic vesicles (SV)"].
-- Presynaptic axon terminals of PV+ interneurons in mouse hippocampus [PMID:27630542 "immunoelectron microscopy revealed phogrin staining in axon terminals of symmetrical synapses"].
-- Single KO: reduced insulin content, GSIS, DCV number and half-life [PMID:21732083 "Islets from single and DKO mice all showed a significant decrease in insulin content, insulin secretion and the number and half-life of DCV"];
-  [PMID:15220191 "showed mild glucose intolerance and impaired glucose-stimulated insulin secretion"].
+  [source: PMID:19361477 "IA-2beta, but not IA-2, co-purifies with fractions rich in synaptic vesicles (SV)"].
+- Presynaptic axon terminals of PV+ interneurons in mouse hippocampus [source: PMID:27630542 "immunoelectron microscopy revealed phogrin staining in axon terminals of symmetrical synapses"].
+- Single KO: reduced insulin content, GSIS, DCV number and half-life [source: PMID:21732083 "Islets from single and DKO mice all showed a significant decrease in insulin content, insulin secretion and the number and half-life of DCV"];
+  [source: PMID:15220191 "showed mild glucose intolerance and impaired glucose-stimulated insulin secretion"].
 - Overexpression in MIN6 inhibits GSIS [PMID:16418280].
-- Homo/heterodimerization with Ptprn and RPTPs [PMID:12364328 "IA-2 and IA-2beta are capable of homo- and heterodimerization"].
-- Enzymatically inactive as a PTP [PMID:15220191 "is an enzymatically inactive member of the transmembrane protein tyrosine phosphatase family"].
+- Homo/heterodimerization with Ptprn and RPTPs [source: PMID:12364328 "IA-2 and IA-2beta are capable of homo- and heterodimerization"].
+- Enzymatically inactive as a PTP [source: PMID:15220191 "is an enzymatically inactive member of the transmembrane protein tyrosine phosphatase family"].
 - DKO-only phenotypes (neurotransmitter content/release, female infertility via LH [PMID:16269463], renin [PMID:19019914])
   are downstream/indirect; not annotated as process participation beyond the existing neurotransmitter secretion IMP (kept non-core).
 
 ### Inferred, not shown in mouse
-- Phosphatidylinositol phosphate phosphatase activity, from rat phogrin [PMID:20097759 "phogrin is able to dephosphorylate specific inositol phospholipids"]
+- Phosphatidylinositol phosphate phosphatase activity, from rat phogrin [source: PMID:20097759 "phogrin is able to dephosphorylate specific inositol phospholipids"]
   — added as NEW with ISS.
 
 ### Decisions

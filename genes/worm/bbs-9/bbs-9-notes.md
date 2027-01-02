@@ -18,11 +18,8 @@ cilium-dependent sensory behaviors.
 - Direct experimental support for worm BBS-9 in the complex: BiFC (bimolecular fluorescence
   complementation) demonstrates BBS-1–BBS-9 pair coexistence in the same complex, and this is
   consistent with the human BBSome architecture where BBS1, 7, and 9 are close.
-  [PMID:22922713 "In wild-type animals, fluorescence complementation can be observed in
-  BBS-1–BBS-7 and BBS-1–BBS-9 pair, indicative of the coexistence of these three BBS proteins
-  in the same complex"]
-  [PMID:22922713 "This finding is also consistent with the prediction that mammalian BBS1, 7,
-  and 9 locate closely to each other in the BBSome"]
+  [source: PMID:22922713 "In wild-type animals, fluorescence complementation can be observed in BBS-1–BBS-7 and BBS-1–BBS-9 pair, indicative of the coexistence of these three BBS proteins in the same complex"]
+  [source: PMID:22922713 "This finding is also consistent with the prediction that mammalian BBS1, 7, and 9 locate closely to each other in the BBSome"]
 - In humans, BBS2/7/9 form the "core" of the BBSome that assembles first. (background; see human
   BBSome assembly literature — not in worm cache, so cited only as background)
 
@@ -30,30 +27,20 @@ cilium-dependent sensory behaviors.
 - The Wei et al. 2012 study (worm forward genetics) established that the BBSome assembles IFT
   particles at the ciliary base, binds the anterograde IFT particle, and reaches the ciliary
   tip to regulate IFT turnaround/recycling.
-  [PMID:22922713 "we proposed that the in vivo function for the BBSome is to regulate the
-  assembly of the IFT particles at the ciliary base"]
-  [PMID:22922713 "After IFT particles are assembled at the ciliary base, the BBSome binds to
-  the IFT particle like a cargo but not a structural component"]
+  [source: PMID:22922713 "we proposed that the in vivo function for the BBSome is to regulate the assembly of the IFT particles at the ciliary base"]
+  [source: PMID:22922713 "After IFT particles are assembled at the ciliary base, the BBSome binds to the IFT particle like a cargo but not a structural component"]
 - bbs-9 loss-of-function allele: bbs-9(jhu555) carries a nonsense mutation at Q171; in this
   mutant IFT-A and IFT-B separate and move at different rates in anterograde IFT — the
   canonical bbs-null IFT phenotype (BBSome couples IFT-A and IFT-B).
-  [PMID:22922713 "jhu555, jhu590, and jhu598 were mapped to bbs-9, bbs-7, and bbs-1,
-  respectively"]
-  [PMID:22922713 "IFT-A and IFT-B separate and move at different rates in anterograde IFT in
-  bbs-7(jhu590) (encodes BBS-7 with a nonsense mutation at Q546 site) and bbs-9(jhu555)
-  (encodes BBS-9 with a nonsense mutation at Q171 site) mutants just like in other reported
-  bbs null mutants"]
+  [source: PMID:22922713 "jhu555, jhu590, and jhu598 were mapped to bbs-9, bbs-7, and bbs-1, respectively"]
+  [source: PMID:22922713 "IFT-A and IFT-B separate and move at different rates in anterograde IFT in bbs-7(jhu590) (encodes BBS-7 with a nonsense mutation at Q546 site) and bbs-9(jhu555) (encodes BBS-9 with a nonsense mutation at Q171 site) mutants just like in other reported bbs null mutants"]
 - BBS-9 protein itself undergoes IFT: when the BBSome is uncoupled from moving IFT
   (dyf-2(jhu616)), all BBS proteins including BBS-9 lose IFT movement and accumulate at the
   ciliary base; BBS-9 shows only "very dim ciliary staining".
-  [PMID:22922713 "Some of them (BBS-1, BBS-4) totally lost the ciliary localization; the
-  others (BBS-2, -5, -7, -8, -9) only showed very dim ciliary staining when compared to
-  wild-type animals"]
-  [PMID:22922713 "all BBS proteins completely lost IFT movement, indicating the complete
-  dissociation between the BBSome and the moving IFT particles"]
+  [source: PMID:22922713 "Some of them (BBS-1, BBS-4) totally lost the ciliary localization; the others (BBS-2, -5, -7, -8, -9) only showed very dim ciliary staining when compared to wild-type animals"]
+  [source: PMID:22922713 "all BBS proteins completely lost IFT movement, indicating the complete dissociation between the BBSome and the moving IFT particles"]
 - DYF-2 (IFT/WDR19) locates near BBS-9 in native IFT particles.
-  [PMID:22922713 "Results from BiFC analyses suggest that DYF-2 locates near BBS-1, BBS-7 and
-  BBS-9 in the native IFT particles"]
+  [source: PMID:22922713 "Results from BiFC analyses suggest that DYF-2 locates near BBS-1, BBS-7 and BBS-9 in the native IFT particles"]
 
 ### 3. UniProt FUNCTION line (bbs-9 specific)
 - "Required for proper BBSome complex assembly and its ciliary localization (PubMed:22922713).
@@ -69,8 +56,7 @@ cilium-dependent sensory behaviors.
 - bbs-9(gk471) null is a cilia-defective mutant that fails NO and P. aeruginosa (PA14)
   avoidance — used as a positive control for cilia dependence of NO sensing, not a bbs-9
   specific molecular function.
-  [PMID:30014846 "Two cilia defective mutants, osm-12(n1606) null mutants and bbs-9(gk471)
-  null mutants, were both defective in avoiding the lawn of PA14 and the NO donor"]
+  [source: PMID:30014846 "Two cilia defective mutants, osm-12(n1606) null mutants and bbs-9(gk471) null mutants, were both defective in avoiding the lawn of PA14 and the NO donor"]
 - Mok et al. 2011 (PMID:22022287): bbs mutants show small body size, developmental delay and
   exploration defects, suppressed by loss of guanylate cyclases GCY-35/GCY-36 (cGMP signalling
   modifiers). The paper studies bbs mutants collectively (e.g. bbs-7, bbs-8) and does NOT name
@@ -95,8 +81,7 @@ cilium-dependent sensory behaviors.
    is "membrane" (IBA, is_active_in), which is not an MF. The specific intra-BBSome contacts
    and the cargo(es) recognised by the BBS-9 β-propeller are undefined. The field states the
    BBSome's molecular activity remains unclear.
-   [PMID:26150102 "the definite molecular activity of the BBSome in regulating the homoeostasis
-   of ciliary membrane proteins remain unclear"] (from bbs-4 companion paper, BBSome-general)
+   [source: PMID:26150102 "the definite molecular activity of the BBSome in regulating the homoeostasis of ciliary membrane proteins remain unclear"] (from bbs-4 companion paper, BBSome-general)
 2. BIOLOGY (RESIDUAL_SUBGAP): whether BBS-9, as a "core" (BBS2/7/9) subunit, plays a distinct
    nucleating/assembly role vs the peripheral subunits (BBS-4/BBS-5), and what its individual
    contribution to IFT-particle assembly at the base vs turnaround at the tip is, are not

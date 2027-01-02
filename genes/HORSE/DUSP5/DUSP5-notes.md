@@ -8,14 +8,14 @@ Cohort: DONKEY40 horse partner (donkey target A0A8C4MED2 is reviewed separately 
 - `just deep-research-falcon HORSE DUSP5 --fallback perplexity-lite` failed: Edison/falcon returned 403 on login ("Failed to authenticate") and the perplexity-lite fallback returned 401 insufficient_quota. No deep-research file exists; the review uses cached literature on the human ortholog.
 
 ### Identity
-- F7ALT2 is 384 aa, the same length as human canonical DUSP5 Q16690 (384 aa), 94.5% identical with no gaps [file:HORSE/DUSP5/DUSP5-bioinformatics/RESULTS.md "identity 363/384 paired residues = 94.53%"]. Not a fragment, isoform or alternative gene model.
+- F7ALT2 is 384 aa, the same length as human canonical DUSP5 Q16690 (384 aa), 94.5% identical with no gaps [source: file:HORSE/DUSP5/DUSP5-bioinformatics/RESULTS.md "identity 363/384 paired residues = 94.53%"]. Not a fragment, isoform or alternative gene model.
 - Catalytic Cys263 and the HCEAGISRS P-loop are conserved; the 22-residue NLS mapped in human DUSP5 is identical.
 - PANTHER: UniProt places F7ALT2 in PTHR10159:SF40 (DUAL SPECIFICITY PROTEIN PHOSPHATASE 5), the same subfamily as human Q16690 and rat O54838 (interpro/panther/PTHR10159/PTHR10159-entries.csv). This is the evolutionary basis for transferring human DUSP5 function. No PTHR10159 family review exists in interpro/panther/ (only entries and metadata files), so there is no placement disagreement to report.
 
 ### Literature (human ortholog)
-- [PMID:15713638 "We conclude that DUSP5 is an inducible nuclear ERK-specific MAP kinase phosphatase that functions as both an inactivator of and a nuclear anchor for ERK2 in mammalian cells."]
-- Specificity: [PMID:15713638 "it inactivates ERK2 but not Jun N-terminal protein kinase or p38 MAP kinase"].
-- Nuclear: [PMID:15713638 "DUSP5 can thus be regarded as a nuclear equivalent of the cytoplasmic ERK-specific phosphatase MKP-3/DUSP6."]
+- [source: PMID:15713638 "We conclude that DUSP5 is an inducible nuclear ERK-specific MAP kinase phosphatase that functions as both an inactivator of and a nuclear anchor for ERK2 in mammalian cells."]
+- Specificity: [source: PMID:15713638 "it inactivates ERK2 but not Jun N-terminal protein kinase or p38 MAP kinase"].
+- Nuclear: [source: PMID:15713638 "DUSP5 can thus be regarded as a nuclear equivalent of the cytoplasmic ERK-specific phosphatase MKP-3/DUSP6."]
 - Original cloning (B23/hVH3), dual-specificity activity highest toward phospho-ERK1 [PMID:7961985, abstract only].
 
 ### IBA node analysis

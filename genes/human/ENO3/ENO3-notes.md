@@ -10,7 +10,7 @@ phosphoenolpyruvate (PEP) + H2O; the reverse hydration reaction operates in
 gluconeogenesis.
 
 - EC 4.2.1.11; Rhea:RHEA:10164 (2R)-2-phosphoglycerate = phosphoenolpyruvate + H2O
-  [file:human/ENO3/ENO3-uniprot.txt "Reaction=(2R)-2-phosphoglycerate = phosphoenolpyruvate + H2O"]
+  [source: file:human/ENO3/ENO3-uniprot.txt "Reaction=(2R)-2-phosphoglycerate = phosphoenolpyruvate + H2O"]
 - FUNCTION: "Enolase that catalyzes the conversion of 2-phosphoglycerate to
   phosphoenolpyruvate in glycolysis and the reverse reaction in gluconeogenesis.
   Appears to have a function in striated muscle development and regeneration."
@@ -24,7 +24,7 @@ gluconeogenesis.
 Mammalian enolase is a dimer built from three tissue subunits: alpha (ENO1, ubiquitous),
 beta (ENO3, muscle) and gamma (ENO2, neuronal). ENO3 forms alpha/beta heterodimers and
 beta/beta homodimers in striated muscle.
-[file:human/ENO3/ENO3-uniprot.txt "Mammalian enolase is composed of 3 isozyme subunits, alpha, beta and gamma"]
+[source: file:human/ENO3/ENO3-uniprot.txt "Mammalian enolase is composed of 3 isozyme subunits, alpha, beta and gamma"]
 IntAct records the ENO1(P06733)-ENO3 interaction (the alpha/beta heterodimer).
 
 ## Localization

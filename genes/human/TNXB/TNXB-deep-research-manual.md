@@ -9,5 +9,5 @@ Perplexity was not available in this checkout (`Provider 'perplexity' not availa
 - PMID:15102077 links TNXB deficiency to abnormal elastic fibers and reduced dermal collagen.
 - PMID:35443807 supports direct TGF-beta binding by the fibrinogen-like domain.
 - The PTHR46708 `GO:0030155` IBA is seeded on the TNC branch and should move there, but human TNXB still has a substrate-adhesion and cell-migration function.
-- The bovine O18977 heparin-binding ISS row traces to a tenascin-X FNIII10/11 mapping paper [PMID:11278641 "interaction with heparin was conformational and involved both domains 10 and 11"].
-- PMID:29150600 directly argues against assigning the TLR4-binding activity shared by TNC, TNN and TNR to TNXB [PMID:29150600 "but that FBG-X was unable to bind"].
+- The bovine O18977 heparin-binding ISS row traces to a tenascin-X FNIII10/11 mapping paper [source: PMID:11278641 "interaction with heparin was conformational and involved both domains 10 and 11"].
+- PMID:29150600 directly argues against assigning the TLR4-binding activity shared by TNC, TNN and TNR to TNXB [source: PMID:29150600 "but that FBG-X was unable to bind"].

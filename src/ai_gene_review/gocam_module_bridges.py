@@ -46,7 +46,7 @@ from dataclasses import dataclass, field, replace
 from pathlib import Path
 from typing import Any, Iterable, Iterator, Optional
 
-import yaml
+from ai_gene_review.yaml_utils import safe_load
 
 #: Connection types that do not carry the signal forward.
 NON_PROPAGATING_CONNECTIONS = frozenset({"NEGATIVELY_REGULATES"})
@@ -108,7 +108,7 @@ class ModuleGraph:
     @classmethod
     def from_file(cls, path: Path) -> "ModuleGraph":
         """Build the graph from a module YAML file."""
-        return cls.from_dict(path.stem, yaml.safe_load(path.read_text()))
+        return cls.from_dict(path.stem, safe_load(path.read_text()))
 
     def _pin(self, element: str, assocs: Optional[list[dict[str, Any]]]) -> None:
         for a in assocs or []:

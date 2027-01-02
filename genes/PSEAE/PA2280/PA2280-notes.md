@@ -9,16 +9,10 @@
 ## Literature
 
 - The PseudoCAP IDA cites PMID:22304305, which is about **Synechocystis sp. PCC 6803** ArsH, as its
-  cached abstract states explicitly: [PMID:22304305 "Here we have expressed and purified Synechocystis
-  ArsH and conducted an intensive biochemical study."] and [PMID:22304305 "We present kinetic evidence
-  supporting a quinone reductase activity for ArsH, with a preference for quinones with hydrophobic
-  substituents."] Nothing in the abstract or MeSH terms indicates that P. aeruginosa ArsH was assayed.
+  cached abstract states explicitly: [source: PMID:22304305 "Here we have expressed and purified Synechocystis ArsH and conducted an intensive biochemical study."] and [source: PMID:22304305 "We present kinetic evidence supporting a quinone reductase activity for ArsH, with a preference for quinones with hydrophobic substituents."] Nothing in the abstract or MeSH terms indicates that P. aeruginosa ArsH was assayed.
   QuickGO shows UniProt annotated the Synechocystis protein (P74312) with IDA/EXP from this paper, so the
   PseudoCAP row appears to be a transfer of a homolog's result recorded as IDA.
-- P. aeruginosa ArsH itself was characterised by Crescente et al. 2016 (PMID:26621870): [PMID:26621870
-  "we therefore characterized recombinant enzymes following expression of a group of putative
-  azoreductase genes from P. aeruginosa expressed in Escherichia coli."] and [PMID:26621870 "The ArsH,
-  MdaB and YieF family members all show azoreductase and NQO activities."] The abstract does not name
+- P. aeruginosa ArsH itself was characterised by Crescente et al. 2016 (PMID:26621870): [source: PMID:26621870 "we therefore characterized recombinant enzymes following expression of a group of putative azoreductase genes from P. aeruginosa expressed in Escherichia coli."] and [source: PMID:26621870 "The ArsH, MdaB and YieF family members all show azoreductase and NQO activities."] The abstract does not name
   the locus; the companion Crescente PhD thesis (Kingston University, eprints.kingston.ac.uk/33493 and
   related) states that pa2280 was cloned as paArsH, that PA2280 gave higher rates with FMN, and that
   NADPH was the preferred reductant; the thesis names pa2280 explicitly, so the mapping rests on it.

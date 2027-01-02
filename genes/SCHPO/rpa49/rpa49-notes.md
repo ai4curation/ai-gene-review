@@ -18,11 +18,11 @@ The completed Falcon search has retrieval gaps: its inability to locate target-l
 
 Scope: full re-review of all 10 GOA rows, the description and the core functions. ProtNLM2 files were not opened or used.
 
-Identity: O14086 is the canonical reviewed Swiss-Prot entry (425 aa, single chain PRO_0000073954, A49 family signatures IPR009668 / PF06870 / PTHR14440 across the protein). It is not a fragment, isoform or alternative gene model. The original paper reports 415 aa for RPA51 [PMID:12893961 "a protein of 415 amino acids exhibiting 30% and 19% identities to A49 and PAF53"]; the 10-residue difference is an annotated start-site difference, and the C-terminal two-thirds that carry function are intact.
+Identity: O14086 is the canonical reviewed Swiss-Prot entry (425 aa, single chain PRO_0000073954, A49 family signatures IPR009668 / PF06870 / PTHR14440 across the protein). It is not a fragment, isoform or alternative gene model. The original paper reports 415 aa for RPA51 [source: PMID:12893961 "a protein of 415 amino acids exhibiting 30% and 19% identities to A49 and PAF53"]; the 10-residue difference is an annotated start-site difference, and the C-terminal two-thirds that carry function are intact.
 
 Evolutionary grounding: PTHR14440 has a single subfamily. The S. pombe target, S. cerevisiae RPA49 (Q01080, SGD:S000005192), mouse Polr1e (MGI:1929022) and human POLR1E (Q9GZS1) all descend from PAINT node PTN000374345, which donates the IBA rows. Cross-species complementation of S. cerevisiae rpa49Delta by rpa51+ [PMID:12893961] independently places the target in the functional clade. So transferring the budding-yeast A49 mechanism (tWH DNA binding, TFIIF-like dimerization module with A34.5, Rrn3 recruitment and release) is justified as family-level inference.
 
-New evidence: S. pombe Pol I cryo-EM [PMID:33536435 "The presence of the A49/A34.5 subunit-complex in Pol I preparations was confirmed by Coomassie−stained SDS-PAGE (Supplementary Fig. 1a) and mass-spectrometry analysis."]. The heterodimer is not resolved in the density ("Both, EC and monomeric Pol I, lack cryo-EM density for the A49/A34.5 heterodimer"). Review comparing yeast and mammalian heterodimers: PMID:33921963.
+New evidence: S. pombe Pol I cryo-EM [source: PMID:33536435 "The presence of the A49/A34.5 subunit-complex in Pol I preparations was confirmed by Coomassie−stained SDS-PAGE (Supplementary Fig. 1a) and mass-spectrometry analysis."]. The heterodimer is not resolved in the density ("Both, EC and monomeric Pol I, lack cryo-EM density for the A49/A34.5 heterodimer"). Review comparing yeast and mammalian heterodimers: PMID:33921963.
 
 Changes:
 - nucleus (HDA): ACCEPT -> MODIFY to nucleolus (GO:0005730), which the same screen and the gene already carry.

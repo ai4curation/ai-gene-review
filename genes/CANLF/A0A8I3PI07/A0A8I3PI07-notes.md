@@ -22,10 +22,7 @@ ProtNLM2 files were not opened or used.
   under all three. The CNNM4-specific node makes ortholog transfer of the exchange
   activity sound.
 - No dog experimental literature. Evidence used: mouse/human CNNM4
-  [PMID:24339795 "In the absence of extracellular Na+, Mg2+ depletion did not induce Mg2+
-  extrusion (Phase 3), but restoration of Na+ instantaneously caused Mg2+ extrusion
-  (Phase 4)."]; human structure [PMID:42497866 "the outward-facing state, thereby
-  promoting Mg2+/Na+ exchange."].
+  [source: PMID:24339795 "In the absence of extracellular Na+, Mg2+ depletion did not induce Mg2+ extrusion (Phase 3), but restoration of Na+ instantaneously caused Mg2+ extrusion (Phase 4)."]; human structure [source: PMID:42497866 "the outward-facing state, thereby promoting Mg2+/Na+ exchange."].
 
 ### Changes vs. previous draft
 - Mg2+ and Na+ transporter MF rows (IBA+IEA): UNDECIDED/ACCEPT -> MODIFY to GO:0061768

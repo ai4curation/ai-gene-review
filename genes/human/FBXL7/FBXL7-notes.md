@@ -29,8 +29,7 @@ so both rows are ACCEPT. Nearest seed is mouse Fbxl7 (MGI:3052506) at 98% identi
   centrosome rows quoted that by-similarity text. PMID:22306998 (Coon et al., cached with
   full text) is the primary human study: ectopic FBXL7 polyubiquitinates and degrades
   Aurora A, arrests cells at G2/M, and YFP-FBXL7 colocalizes with Aurora A at the
-  centrosome [PMID:22306998 "Interestingly, FBXL7 colocalizes with Aurora A throughout the
-  cell cycle but only binds and ubiquitinates Aurora A during mitosis."]. Those rows now
+  centrosome [source: PMID:22306998 "Interestingly, FBXL7 colocalizes with Aurora A throughout the cell cycle but only binds and ubiquitinates Aurora A during mitosis."]. Those rows now
   cite it. Caveat recorded in the reference review: the experiments use overexpressed
   FBXL7, not the endogenous protein.
 - **Falcon leads resolved to PubMed.** The third core function previously rested on the

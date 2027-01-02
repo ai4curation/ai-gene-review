@@ -19,6 +19,6 @@ PAINT lineage check: `just paint-losses BRADU putA` reported no IRD or IKR loss.
 
 ## 2026-11-06 PR #6150 review follow-up
 
-The two IPR025703 transcription mappings now use REMOVE, matching the same solved-architecture criterion applied to GsPutA and CfPutA. Class 1A BjPutA lacks the specialized type C RHH module. This rejects an over-propagated electronic mechanism; it is not a direct negative DNA-binding assay and does not rule out all hypothetical regulation. [PMID:28990412 "Class 1C PutAs are unique in that they function as transcriptional repressors as well as bifunctional enzymes."]
+The two IPR025703 transcription mappings now use REMOVE, matching the same solved-architecture criterion applied to GsPutA and CfPutA. Class 1A BjPutA lacks the specialized type C RHH module. This rejects an over-propagated electronic mechanism; it is not a direct negative DNA-binding assay and does not rule out all hypothetical regulation. [source: PMID:28990412 "Class 1C PutAs are unique in that they function as transcriptional repressors as well as bifunctional enzymes."]
 
 The scoped action ledger and ontology checks are in `analysis/module_audits/bacterial_fused_puta_proline_catabolism/round1-action-reversal-ledger.yaml` and `round1-review-response.md`. Original annotation rows and source fields are retained in order.

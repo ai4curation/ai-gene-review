@@ -43,7 +43,7 @@ MRG15/MORF4L1 chromatin targeting.
 | PMID | Supports | How used |
 |---|---|---|
 | PMID:22193777 | Nucleosome binding (NEW `GO:0031491`) | Bleuyard et al. 2012 EMBO Rep (ChAM). Full text confirms ChAM is necessary and sufficient for intrinsic chromatin association and "robustly binds to nucleosomes" (distinct from the DNA-binding regions). Added a NEW, non-core `GO:0031491 nucleosome binding` annotation with two verbatim `supported_by` quotes; upgraded the reference with `reference_review` (HIGH/VERIFIED). Term verified as a molecular_function via QuickGO. |
-| PMID:22331464 | KEAP1-NRF2 secondary role (`GO:0005515` KEAP1 row) | Ma et al. 2012 MCB. Added as a reference (`reference_review` MEDIUM/VERIFIED) and as verbatim `supported_by` ("PALB2 shares with NRF2 a highly conserved ETGE-type KEAP1 binding motif and can effectively compete with NRF2 for KEAP1 binding") on the previously interactome-only KEAP1 over-annotation row, giving the demoted antioxidant role a primary citation. |
+| PMID:22331464 | KEAP1-NRF2 secondary role (`GO:0005515` KEAP1 row) | Ma et al. 2012 MCB. Added as a reference (`reference_review` MEDIUM/VERIFIED) and as verbatim `supported_by` ([source: PMID:22331464 "PALB2 shares with NRF2 a highly conserved ETGE-type KEAP1 binding motif and can effectively compete with NRF2 for KEAP1 binding"]) on the previously interactome-only KEAP1 over-annotation row, giving the demoted antioxidant role a primary citation. |
 
 Both PMIDs fetched/cached via `fetch-pmid`; every `supporting_text` is a verbatim substring of the
 cached full text (whitespace-normalized, confirmed against the reference validator). One NEW annotation

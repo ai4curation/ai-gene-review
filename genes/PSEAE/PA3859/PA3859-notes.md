@@ -4,10 +4,7 @@
 
 No deep-research provider was available. Source: cached abstract of PMID:15717224.
 
-- Native enzyme purified, gene assigned by N-terminal sequence [PMID:15717224 "The corresponding gene
-  PA3859 was identified in the P. aeruginosa PAO1 genome as the only gene encoding for a protein with this
-  N-terminus"]; short-chain preference [PMID:15717224 "The esterase preferentially hydrolyzed short-chain
-  fatty acids"].
+- Native enzyme purified, gene assigned by N-terminal sequence [source: PMID:15717224 "The corresponding gene PA3859 was identified in the P. aeruginosa PAO1 genome as the only gene encoding for a protein with this N-terminus"]; short-chain preference [source: PMID:15717224 "The esterase preferentially hydrolyzed short-chain fatty acids"].
 
 ## PseudoCAP IBA-seed assessment
 

@@ -9,11 +9,11 @@
 
 ## Functional synthesis
 
-NCSTN encodes nicastrin, an essential non-catalytic subunit of the gamma-secretase complex. The original nicastrin paper supports its presenilin association: [PMID:10993067 "Nicastrin, a transmembrane glycoprotein, forms high molecular weight complexes with presenilin 1 and presenilin 2"] and its role in intramembrane proteolysis: [PMID:10993067 "functional components of a multimeric complex necessary for the intramembranous proteolysis of proteins such as Notch/GLP-1 and betaAPP"].
+NCSTN encodes nicastrin, an essential non-catalytic subunit of the gamma-secretase complex. The original nicastrin paper supports its presenilin association: [source: PMID:10993067 "Nicastrin, a transmembrane glycoprotein, forms high molecular weight complexes with presenilin 1 and presenilin 2"] and its role in intramembrane proteolysis: [source: PMID:10993067 "functional components of a multimeric complex necessary for the intramembranous proteolysis of proteins such as Notch/GLP-1 and betaAPP"].
 
-Structural work supports the four-subunit complex model: [PMID:25043039 "The γ-secretase complex consists of four components: presenilin, Pen-2, Aph-1, and Nicastrin"] and the substrate-recruitment framing for nicastrin's extracellular domain: [PMID:25043039 "Nicastrin contains a large extracellular domain that is thought to be responsible for substrate recruitment"].
+Structural work supports the four-subunit complex model: [source: PMID:25043039 "The γ-secretase complex consists of four components: presenilin, Pen-2, Aph-1, and Nicastrin"] and the substrate-recruitment framing for nicastrin's extracellular domain: [source: PMID:25043039 "Nicastrin contains a large extracellular domain that is thought to be responsible for substrate recruitment"].
 
-NCSTN should therefore be curated as an adaptor/activator/substrate-recognition component that contributes to complex-level intramembrane aspartyl endopeptidase activity, not as an independently catalytic peptidase. APH1/PEN2/nicastrin perturbation studies support the broader complex function in APP and Notch processing: [PMID:12297508 "mAPH-1 is probably a functional component of the gamma-secretase complex required for the intramembrane proteolysis of APP and Notch"].
+NCSTN should therefore be curated as an adaptor/activator/substrate-recognition component that contributes to complex-level intramembrane aspartyl endopeptidase activity, not as an independently catalytic peptidase. APH1/PEN2/nicastrin perturbation studies support the broader complex function in APP and Notch processing: [source: PMID:12297508 "mAPH-1 is probably a functional component of the gamma-secretase complex required for the intramembrane proteolysis of APP and Notch"].
 
 ## Annotation decisions
 

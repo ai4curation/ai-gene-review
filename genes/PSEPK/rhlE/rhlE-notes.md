@@ -10,8 +10,7 @@ activity, and cytoplasm are retained as non-core. The inferred temperature
 response is `UNDECIDED` because no target-specific evidence was available.
 
 The P. syringae study identifies RhlE in an active RNase E-RNase R complex
-[PMID:15705581 "Additionally, the DEAD-box helicase RhlE was identified as part
-of this protein complex."]. This supports a reusable RhlE variant, not direct
+[source: PMID:15705581 "Additionally, the DEAD-box helicase RhlE was identified as part of this protein complex."]. This supports a reusable RhlE variant, not direct
 membership of Q88D48 in a KT2440 complex.
 
 ## 2026-11-10 module-completion pass

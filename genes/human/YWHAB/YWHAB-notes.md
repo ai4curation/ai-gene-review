@@ -8,16 +8,12 @@ into nucleus by binding phosphorylated YAP1 downstream of LATS2. This is
 consistent with the gene-level review: Zhao et al. showed that YAP2 interacts
 with 14-3-3 after LATS-dependent phosphorylation, and Reactome represents YWHAB
 as a 14-3-3 beta/alpha dimer that binds phosphorylated YAP1 and sequesters it in
-the cytosol [PMID:17974916, "YAP2 interacts with 14-3-3, and this interaction
-is completely abolished by phosphatase treatment."; Reactome:R-HSA-2028644,
-"YWHAB (14-3-3 beta/alpha) binds phosphorylated YAP1 proteins, sequestering them
-in the cytosol."]. No YWHAB-specific GO-CAM correction is needed.
+the cytosol [source: PMID:17974916 "YAP2 interacts with 14-3-3, and this interaction is completely abolished by phosphatase treatment."] [source: Reactome:R-HSA-2028644 "YWHAB (14-3-3 beta/alpha) binds phosphorylated YAP1 proteins, sequestering them in the cytosol."]. No YWHAB-specific GO-CAM correction is needed.
 
 The same biochemical principle explains most of the credible non-Hippo rows.
 Grozinger and Schreiber showed that 14-3-3 proteins bind phosphorylated HDAC4
 and HDAC5 and sequester them in the cytoplasm, thereby relieving class II HDAC
-repression [PMID:10869435, "The association of 14-3-3 with HDAC4 and HDAC5
-results in the sequestration of these proteins in the cytoplasm."]. Other rows
+repression [source: PMID:10869435 "The association of 14-3-3 with HDAC4 and HDAC5 results in the sequestration of these proteins in the cytoplasm."]. Other rows
 come from Reactome events in which 14-3-3 dimers bind phosphorylated BAD, RAF,
 KSR1, AKT1S1 and AUF1/BRF family proteins. These were retained as cytosolic,
 non-core pathway contexts rather than curated as separate core functions.

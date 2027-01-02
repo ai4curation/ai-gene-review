@@ -37,8 +37,7 @@ CH25H; the review relies on the human/mouse literature cached in `publications/`
 XP_001503057.1; Ensembl ENSECAP00000003097) is the full-length horse CH25H product, not a
 fragment or isoform. It aligns over 100% of its length to human O95992 (272 aa) at 83.3%
 identity; the only length difference is the C-terminus (horse ...LRSAHAK vs human
-...LRTASVPAR). The gene is intronless in mammals [PMID:9852097 "The cholesterol 25-hydroxylase
-gene lacks introns"], so splice isoforms are not expected. No reviewed horse CH25H entry exists.
+...LRTASVPAR). The gene is intronless in mammals [source: PMID:9852097 "The cholesterol 25-hydroxylase gene lacks introns"], so splice isoforms are not expected. No reviewed horse CH25H entry exists.
 
 **Evolutionary grounding.** PANTHER PTHR11863 (sterol desaturase), a functionally
 heterogeneous family. Human, mouse and rat CH25H are in subfamily SF213 (CHOLESTEROL

@@ -15,16 +15,9 @@ record and the cached abstracts of the GOA papers.
   D-galactose and methyl beta-D-galactoside. MglB is the periplasmic
   galactose-binding protein (also the galactose chemoreceptor), MglC the integral
   membrane permease subunit.
-- Operon and domain structure: [PMID:1719366 "The amino-terminal and
-  carboxyl-terminal halves of this protein are homologous to each other and each
-  half contains a putative nucleotide binding site."]
-- mglA is required for transport: [PMID:6807987 "Three genes (mglA, mglB, and mglC)
-  required for active transport of substrate by the methylgalactoside permease were
-  identified"]; [PMID:4359648 "they must be components of the galactose transport
-  machinery since mutants defective in mglA or mglC, or both, showed strongly
-  reduced transport"].
-- Membrane association and inferred energy-coupling role: [PMID:6294056 "a
-  peripheral membrane protein that may be involved in energy linkage"]; the mglA
+- Operon and domain structure: [source: PMID:1719366 "The amino-terminal and carboxyl-terminal halves of this protein are homologous to each other and each half contains a putative nucleotide binding site."]
+- mglA is required for transport: [source: PMID:6807987 "Three genes (mglA, mglB, and mglC) required for active transport of substrate by the methylgalactoside permease were identified"]; [source: PMID:4359648 "they must be components of the galactose transport machinery since mutants defective in mglA or mglC, or both, showed strongly reduced transport"].
+- Membrane association and inferred energy-coupling role: [source: PMID:6294056 "a peripheral membrane protein that may be involved in energy linkage"]; the mglA
   product is "tightly associated with the membrane" (same paper).
 - No purified-protein ATPase or reconstitution study of MglABC is cached; the ATP
   hydrolysis role rests on the ABC domain architecture (Walker A at 46-53, two ABC

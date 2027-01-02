@@ -3,10 +3,10 @@
 ## 2026-10-28 review session
 - fetch-gene resolved P0AAT6 (IOJAP_ECOLI, GeneID 945237); GOA has 19 rows (18 stub entries; duplicated IDA rows from PMID:22829778 assigned by both EcoCyc and UniProt collapse).
 - PMID:22829778 full text read. Core: binds uL14 on 50S, blocks 30S joining, inhibits translation in vitro and in stationary phase in vivo
-  [PMID:22829778 "We conclude that RsfA blocks association of the ribosomal subunits to functional 70S ribosomes."].
-- Deletion has no visible assembly defect [PMID:22829778 "Our results do not indicate any assembly defects as deletion strains of rsfA appear to have perfectly assembled ribosomes"],
+  [source: PMID:22829778 "We conclude that RsfA blocks association of the ribosomal subunits to functional 70S ribosomes."].
+- Deletion has no visible assembly defect [source: PMID:22829778 "Our results do not indicate any assembly defects as deletion strains of rsfA appear to have perfectly assembled ribosomes"],
   but RsfS sits on late pre-50S with ObgE/RluD/DarP [PMID:33639093, abstract only] and accumulates on pre-50S when 30S maturation is delayed
-  [PMID:41965359 "Upregulated RsfS levels safeguard the 50S subunits until 30S assembly is complete."].
+  [source: PMID:41965359 "Upregulated RsfS levels safeguard the 50S subunits until 30S assembly is complete."].
 - PMID:33639093 is abstract only in cache; relied on curated UniProt FUNCTION text (ECO:0000269) for ObgE GTPase stimulation.
 - PMID:18304323 (cytosol proteomics) does not name YbeB in the cached main text; the protein is presumably in supplementary tables. Accepted, since cytosol is consistent with all other evidence.
 

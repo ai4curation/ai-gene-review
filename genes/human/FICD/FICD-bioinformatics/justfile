@@ -1,0 +1,44 @@
+# Reproducible feature map / interface / conservation analysis.
+# Defaults reproduce the FICD results; override on the command line for another entry, e.g.
+#   just flatfile=../../HSPA5/HSPA5-uniprot.txt out=/tmp/hspa5 feature-map
+# Nothing is downloaded into this folder: the environment and mmCIF files live in `scratch`.
+
+flatfile := "../FICD-uniprot.txt"
+out := "results"
+gene := "FICD"
+scratch := env_var_or_default("FICD_BIO_SCRATCH", "/tmp/ficd-bio-scratch")
+py := scratch / "venv/bin/python"
+orthologs := "--ortholog Q8BIX9 --ortholog A0A061I403 --ortholog Q8SWV6 --ortholog Q23544"
+motifs := "--motif 'Fic catalytic motif HPFx[DE]GN[GK]R=HPF.[DE]GN[GK]R' --motif 'Fic motif extended to second Arg HPFx[DE]GN[GK]RxxR=HPF.[DE]GN[GK]R..R' --motif 'Fic inhibitory motif [ST]xxxE[GN]=[ST]...E[GN]'"
+
+export PYTHONDONTWRITEBYTECODE := "1"
+
+default: all
+
+# everything, in dependency order
+all: interfaces feature-map conservation
+
+# create the environment outside the repository (dependencies from pyproject.toml)
+env:
+    test -x {{py}} || (uv venv -q {{scratch}}/venv && uv pip install -q --python {{py}} -r pyproject.toml)
+
+# partner / ligand contacts from PDB assemblies (downloads mmCIF to scratch)
+interfaces: env
+    {{py}} interfaces.py {{flatfile}} {{out}}/dimer_and_bip_interface.yaml --scratch {{scratch}}/cif
+
+# feature map YAML + per-residue TSV + SVG (uses the interfaces YAML when present)
+feature-map: env
+    {{py}} feature_map.py {{flatfile}} {{out}} {{motifs}} --interfaces {{out}}/dimer_and_bip_interface.yaml
+
+# pairwise ortholog conservation of annotated positions
+conservation: env
+    {{py}} conservation.py {{flatfile}} {{out}}/{{gene}}-feature-map.yaml {{out}} {{orthologs}} --interfaces {{out}}/dimer_and_bip_interface.yaml --position 371 --position 374
+
+# test on a different entry (HSPA5), writing outside the repository
+test-other: env
+    {{py}} feature_map.py ../../HSPA5/HSPA5-uniprot.txt {{scratch}}/test-HSPA5 --motif 'Hsp70 signature-like IDLGTT=IDLGTT'
+    {{py}} interfaces.py ../../HSPA5/HSPA5-uniprot.txt {{scratch}}/test-HSPA5/interfaces.yaml --scratch {{scratch}}/cif --pdb 7B7Z --pdb 6ZMD
+
+# remove downloaded coordinates and the environment
+clean-scratch:
+    rm -rf {{scratch}}

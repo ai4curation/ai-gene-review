@@ -20,17 +20,13 @@ The reaction is ATP-dependent thioesterification:
 
     anthranilate + ATP + CoA -> anthraniloyl-CoA + AMP + diphosphate   (RHEA:10828)
 
-[file:PSEAE/pqsA/pqsA-uniprot.txt, "Catalyzes the formation of anthraniloyl-CoA, which is the
-priming step for entry into the Pseudomonas quinolone signal (PQS) biosynthetic pathway."]
+[source: file:PSEAE/pqsA/pqsA-uniprot.txt "Catalyzes the formation of anthraniloyl-CoA, which is the priming step for entry into the Pseudomonas quinolone signal (PQS) biosynthetic pathway."]
 
-Direct evidence is a purified-enzyme assay: [PMID:18083812 "The PqsA protein was purified as a
-recombinant His-tagged polypeptide, and this protein was shown to have anthranilate-CoA ligase
-activity."] and, in extracts, [PMID:18083812 "Extracts prepared from Escherichia coli expressing
-PqsA were shown to catalyze the formation of anthraniloyl-CoA from anthranilate, ATP, and CoA."]
+Direct evidence is a purified-enzyme assay: [source: PMID:18083812 "The PqsA protein was purified as a recombinant His-tagged polypeptide, and this protein was shown to have anthranilate-CoA ligase activity."] and, in extracts, [source: PMID:18083812 "Extracts prepared from Escherichia coli expressing PqsA were shown to catalyze the formation of anthraniloyl-CoA from anthranilate, ATP, and CoA."]
 
 Downstream, anthraniloyl-CoA is condensed with a malonyl thioester by PqsD (with PqsB/PqsC)
 to give the 4-quinolone ring. PqsH then hydroxylates HHQ at C3 to give PQS itself
-[PMID:18728009 "The first step is the formation of anthraniloyl-CoA by PqsA."]
+[source: PMID:18728009 "The first step is the formation of anthraniloyl-CoA by PqsA."]
 
 ## Why the pathway term is the one the operon carries, not a quorum-sensing term
 
@@ -51,11 +47,9 @@ proposed here.
 
 ## Specificity: the measured breadth is not the function
 
-The purified enzyme is promiscuous in vitro — [PMID:18083812 "The enzyme was active on a variety
-of aromatic substrates, including benzoate and chloro and fluoro derivatives of anthranilate."]
+The purified enzyme is promiscuous in vitro — [source: PMID:18083812 "The enzyme was active on a variety of aromatic substrates, including benzoate and chloro and fluoro derivatives of anthranilate."]
 — and the 2002 genetic paper identified the gene by homology to a benzoate-CoA ligase
-[PMID:12426334 "Gene pqsA encodes a product homologous to benzoate coenzyme A ligase, which may be
-involved in activating anthranilate for PQS synthesis"].
+[source: PMID:12426334 "Gene pqsA encodes a product homologous to benzoate coenzyme A ligase, which may be involved in activating anthranilate for PQS synthesis"].
 
 Three things place anthranilate as the physiological substrate:
 
@@ -63,23 +57,19 @@ Three things place anthranilate as the physiological substrate:
    (file:PSEAE/pqsA/pqsA-uniprot.txt), a low-micromolar Km consistent with a dedicated
    substrate rather than adventitious turnover.
 2. Loss of function abolishes the products, not merely reduces them:
-   [file:PSEAE/pqsA/pqsA-uniprot.txt "Mutants show no detectable levels of 2,4-dihydroxyquinoline
-   (DHQ) or other quinolines."]
+   [source: file:PSEAE/pqsA/pqsA-uniprot.txt "Mutants show no detectable levels of 2,4-dihydroxyquinoline (DHQ) or other quinolines."]
 3. No benzoate-CoA ligase activity is annotated on the gene, and no pathway in PAO1 requires
    one from this locus.
 
 So the benzoate activity is in vitro breadth of an AMP-binding enzyme, not a second function.
 It is not annotated, so there is nothing to action here; it matters because the same breadth is
 what makes anthranilate analogues useful inhibitors
-[PMID:18083812 "These results indicate that the PqsA protein is responsible for priming anthranilate
-for entry into the PQS biosynthetic pathway"].
+[source: PMID:18083812 "These results indicate that the PqsA protein is responsible for priming anthranilate for entry into the PQS biosynthetic pathway"].
 
 ## The IMP row, and what it does not say
 
 The PseudoCAP IMP for `GO:0044550` comes from a transposon screen scored on pyocyanin
-[PMID:12426334 "The largest set of pleiotropic mutations blocked the production of the extracellular
-Pseudomonas quinolone signal (PQS), a molecule required for the synthesis of secondary metabolites
-and extracellular enzymes."]
+[source: PMID:12426334 "The largest set of pleiotropic mutations blocked the production of the extracellular Pseudomonas quinolone signal (PQS), a molecule required for the synthesis of secondary metabolites and extracellular enzymes."]
 
 The row is sound, because PQS, HHQ and DHQ are themselves secondary metabolites made by this
 pathway. But the phenotype that identified the mutant — reduced pyocyanin — is a *regulatory*

@@ -7,9 +7,7 @@
   lane. BRUMA CPI-2 and worm CPI-2 both sit in PANTHER `PTHR46186:SF2`, but
   Murray et al. separated their inhibitory profiles: Brugia CPI-2 inhibits
   both papain-like cathepsins and AEP/legumain, while recombinant Ce-CPI-2
-  blocks cathepsins and lacks AEP inhibition [PMID:15664654, "C. elegans
-  proteins, Ce-CPI-1 (K08B4.6) and Ce-CPI-2 (R01B10.1), both of which block
-  cathepsins and neither of which possess the ability to block AEP"].
+  blocks cathepsins and lacks AEP inhibition [source: PMID:15664654 "C. elegans proteins, Ce-CPI-1 (K08B4.6) and Ce-CPI-2 (R01B10.1), both of which block cathepsins and neither of which possess the ability to block AEP"].
 - `just mod-description-deep-research worm cpi-2` reported `no_curated: 1`, so
   there was no hand-written WormBase description to add. `just deep-research
   worm cpi-2 --provider perplexity` failed because Perplexity is not configured

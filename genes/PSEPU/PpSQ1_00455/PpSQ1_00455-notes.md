@@ -11,10 +11,8 @@
 - UniProt (ECO:0000269 PubMed:26195800): "Catalyzes the retro-aldol cleavage of
   2-dehydro-3,6-dideoxy-6-sulfo-D-gluconate to (2S)-3-sulfolactaldehyde and pyruvate."
   RHEA:47924, EC 4.1.2.58. Induced on SQ.
-- [PMID:26195800 "The aldolase reaction yields pyruvate, which supports growth of P. putida, and
-  3-sulfolactaldehyde (SLA)"].
-- [PMID:41830472 "We report the biochemical and structural characterization of a metal-dependent
-  KDSG aldolase from Pseudomonas putida using chemo-enzymatically synthesized KDSG."]; homohexamer
+- [source: PMID:26195800 "The aldolase reaction yields pyruvate, which supports growth of P. putida, and 3-sulfolactaldehyde (SLA)"].
+- [source: PMID:41830472 "We report the biochemical and structural characterization of a metal-dependent KDSG aldolase from Pseudomonas putida using chemo-enzymatically synthesized KDSG."]; homohexamer
   (dimer of trimers), optimal with Co2+ or Mn2+, mM KM for KDSG, "modest cross-reactivity" with
   KDPG. The abstract does not give the strain or accession, so it is used as supporting context
   (the class II, metal-dependent HpcH/HpaI mechanism) and not as the basis of a new row.

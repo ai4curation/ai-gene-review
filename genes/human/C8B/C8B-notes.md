@@ -1,11 +1,11 @@
 # C8B notes
 
 C8 beta attaches the C8 heterotrimer to membrane-bound C5b-7
-[Reactome:R-HSA-173723 "Recruitment of the C8 trimeric complex is mediated by the C8 beta chain (Monahan & Sodetz 1981)."]
+[source: Reactome:R-HSA-173723 "Recruitment of the C8 trimeric complex is mediated by the C8 beta chain (Monahan & Sodetz 1981)."]
 and is required, with alpha, for lysis and for bacterial killing
-[PMID:12413696 "(2) bacterial killing requires C8 beta and either C8 alpha-gamma or C8 alpha;"].
+[source: PMID:12413696 "(2) bacterial killing requires C8 beta and either C8 alpha-gamma or C8 alpha;"].
 A nonsense mutation in exon 9 is a common cause of C8 deficiency
-[PMID:8098723 "Patients with C8 beta deficiency suffer from recurrent neisserial infections such as meningitis."].
+[source: PMID:8098723 "Patients with C8 beta deficiency suffer from recurrent neisserial infections such as meningitis."].
 
 ## Sources used
 

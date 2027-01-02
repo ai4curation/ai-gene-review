@@ -10,8 +10,8 @@ Fetched with `just fetch-gene PSEAE G3XDA3 --alias ctpH` (accession fetch); acce
 
 ### Literature
 
-- Seed paper [PMID:10852870 "Computer-assisted capillary assays showed that the ctpH single mutant failed to exhibit P(i) taxis when the concentration of P(i) in the capillary was higher than 5 mM."]; [PMID:10852870 "The ctpH ctpL double mutant was defective in P(i) taxis at any concentration ranging from 0.01 to 10 mM."] (abstract only; PMC body not returned).
-- Direct binding, full text read [PMID:27353565 "We demonstrate that the ligand binding domain (LBD) of CtpH but not CtpL binds Pi directly."]; [PMID:27353565 "Data analysis revealed that the binding of CtpH-LBD with Pi has a KD of 22 μM (Table 1)."].
+- Seed paper [source: PMID:10852870 "Computer-assisted capillary assays showed that the ctpH single mutant failed to exhibit P(i) taxis when the concentration of P(i) in the capillary was higher than 5 mM."]; [source: PMID:10852870 "The ctpH ctpL double mutant was defective in P(i) taxis at any concentration ranging from 0.01 to 10 mM."] (abstract only; PMC body not returned).
+- Direct binding, full text read [source: PMID:27353565 "We demonstrate that the ligand binding domain (LBD) of CtpH but not CtpL binds Pi directly."]; [source: PMID:27353565 "Data analysis revealed that the binding of CtpH-LBD with Pi has a KD of 22 μM (Table 1)."].
 
 ### Annotation decisions
 

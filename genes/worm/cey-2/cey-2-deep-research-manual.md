@@ -22,8 +22,7 @@ PMID:39423228. The others concern mammalian YB-1/SOX proteins or are reviews.
 - Unlike CEY-1 and CEY-4, CEY-2 lacks RG/RGG repeats: "Besides the CSD, CEY-1 and
   CEY-4 contain RG/RGG repeats, which are absent in CEY-2 and CEY-3." [PMID:25378320]
 - Hayden et al. 2024 conclude that CEY-1, not CEY-2, is the closest ortholog of
-  mammalian YBX1/YBX3 [PMID:39423228, "we determined that cey-1 is the closest
-  ortholog to the mammalian Y-Box (YBX) RBPs"].
+  mammalian YBX1/YBX3 [source: PMID:39423228 "we determined that cey-1 is the closest ortholog to the mammalian Y-Box (YBX) RBPs"].
 
 ## Complex membership (CAR-1 / CGH-1 mRNP)
 
@@ -52,8 +51,7 @@ PMID:39423228. The others concern mammalian YB-1/SOX proteins or are reviews.
 - Germline-specific: "cey-1 and cey-4 were present in both the soma and the
   germline, whereas cey-2 and cey-3 were only expressed in the germline"
   [PMID:25378320]. Upregulated on meiotic entry and lost during the
-  oocyte-to-embryo transition [PMID:25378320, "we observed the disappearance of
-  GFP-tagged versions of CEY-2 and CEY-3 during the oocyte-to-embryo transition"].
+  oocyte-to-embryo transition [source: PMID:25378320 "we observed the disappearance of GFP-tagged versions of CEY-2 and CEY-3 during the oocyte-to-embryo transition"].
 - Cytoplasmic, not nuclear: "immunostaining and GFP localization experiments showed
   that CEY proteins were only present in the cytoplasm in both soma and germline"
   and "Knockdown of xpo-1 ... did not cause an accumulation of CEY-1 or CEY-2 in the
@@ -72,8 +70,7 @@ PMID:39423228. The others concern mammalian YB-1/SOX proteins or are reviews.
 ## Phenotypes (necessity evidence, not mechanism)
 
 - cey-2,-3 RNAi: fewer proliferating germ cells, more germ-cell apoptosis and
-  premature oocyte maturation markers [PMID:25378320, "Thus, CEY-2 and -3 are
-  required for normal levels of germ cell proliferation and survival."].
+  premature oocyte maturation markers [source: PMID:25378320 "Thus, CEY-2 and -3 are required for normal levels of germ cell proliferation and survival."].
 - cey-2,-3 double mutants produce about half the wild-type progeny, and maternal
   mRNAs (e.g. rme-2) are reduced: "abundance of tested maternal mRNAs was more
   strongly affected in cey-2,-3 mutant animals, compared to cey-1,-4 double mutants,
@@ -82,8 +79,7 @@ PMID:39423228. The others concern mammalian YB-1/SOX proteins or are reviews.
   RNP granules: "Thus, CEYs are important for normal RNP appearance in the C. elegans
   germline" [PMID:25378320].
 - Polysome profiles of cey-2,-3 mutants were normal; the polysome role belongs to
-  CEY-1/CEY-4 [PMID:25378320, "Polysome profiles from wild-type and cey-2,-3 mutants
-  were indistinguishable."].
+  CEY-1/CEY-4 [source: PMID:25378320 "Polysome profiles from wild-type and cey-2,-3 mutants were indistinguishable."].
 - Adult-only neuronal RNAi screen: "cey-2 knockdown causes ITM deficits"
   (intermediate-term memory) [PMID:39423228]. A single RNAi phenotype in a
   neuronally sensitized strain, for a gene detected in very few neurons.

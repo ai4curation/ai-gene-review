@@ -12,9 +12,7 @@
 ## Core picture
 HIF-1alpha is the oxygen-regulated subunit of the HIF-1 alpha/ARNT bHLH-PAS
 heterodimer. It binds HREs (5'-RCGTG-3' core) with ARNT and activates RNA polymerase II
-transcription through NTAD/CTAD, recruiting CBP/p300 [PMID:15084519 "Co-immunoprecipitation
-experiments indicated that Ref-1/Ape present in nuclear extract interacted with HIF-1
-and p300 but not ATF/CREB."]. Stability and CTAD activity are controlled by PHD/FIH
+transcription through NTAD/CTAD, recruiting CBP/p300 [source: PMID:15084519 "Co-immunoprecipitation experiments indicated that Ref-1/Ape present in nuclear extract interacted with HIF-1 and p300 but not ATF/CREB."]. Stability and CTAD activity are controlled by PHD/FIH
 hydroxylation (PMID:21335549). Rat-specific validation: functional rat cDNA
 (PMID:11237857), TH promoter HRE (PMID:12675925), frataxin HRE ChIP (PMID:26071548),
 ARNT2 dimerisation (PMID:11029639).

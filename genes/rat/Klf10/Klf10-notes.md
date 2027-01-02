@@ -2,7 +2,7 @@
 
 - 2026-10-28: fetch-gene resolved O08876 (KLF10_RAT, RGD:621652, GeneID 81813) as expected; 25 GOA rows.
 - Read PMID:18406357 full text: Klf10 only appears in the ET-1 microarray/qPCR survey, a small (<2-fold)
-  delayed increase [PMID:18406357 "The increases in expression of Klf9 and Klf10 were relatively small"].
+  delayed increase [source: PMID:18406357 "The increases in expression of Klf9 and Klf10 were relatively small"].
   Supports the IEP response-to-endothelin row only; kept as non-core.
 - PMID:20070857 (abstract only): TIEG1 represses Bmal1 via GC boxes; knockdown shortens period. Supports
   core repressor activity, nucleus, regulation of circadian rhythm.

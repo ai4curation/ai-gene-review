@@ -13,45 +13,28 @@
   Lee et al. 2021: "Two isoforms of the SPAAR protein have been experimentally
   characterized: a short form present in human and mouse, and a long form present in
   human but not in mouse" [PMID:34946813]. The 5' elongated long form arose de novo in
-  primates [PMID:34946813 "In primates, we infer two independent evolutionary events
-  leading to the de novo origination of 5' elongated isoforms of SPAAR from a noncoding
-  sequence"]. GOA rows are on the canonical accession without isoform qualifiers.
+  primates [source: PMID:34946813 "In primates, we infer two independent evolutionary events leading to the de novo origination of 5' elongated isoforms of SPAAR from a noncoding sequence"]. GOA rows are on the canonical accession without isoform qualifiers.
 
 ### Primary evidence: Matsumoto et al. 2017 Nature (PMID:28024296; cached abstract only)
-- Localisation + v-ATPase interaction: [PMID:28024296 "is localized to the late
-  endosome/lysosome and interacts with the lysosomal v-ATPase to negatively regulate
-  mTORC1 activation"].
-- Specificity for amino-acid input: [PMID:28024296 "This regulation of mTORC1 is specific
-  to activation of mTORC1 by amino acid stimulation, rather than by growth factors"].
-- Peptide-specific KO mouse (lncRNA preserved): [PMID:28024296 "use CRISPR/Cas9
-  engineering to develop a SPAR-polypeptide-specific knockout mouse while maintaining
-  expression of the host lncRNA"]; muscle regeneration: [PMID:28024296 "SPAR
-  downregulation enables efficient activation of mTORC1 and promotes muscle
-  regeneration"].
+- Localisation + v-ATPase interaction: [source: PMID:28024296 "is localized to the late endosome/lysosome and interacts with the lysosomal v-ATPase to negatively regulate mTORC1 activation"].
+- Specificity for amino-acid input: [source: PMID:28024296 "This regulation of mTORC1 is specific to activation of mTORC1 by amino acid stimulation, rather than by growth factors"].
+- Peptide-specific KO mouse (lncRNA preserved): [source: PMID:28024296 "use CRISPR/Cas9 engineering to develop a SPAR-polypeptide-specific knockout mouse while maintaining expression of the host lncRNA"]; muscle regeneration: [source: PMID:28024296 "SPAR downregulation enables efficient activation of mTORC1 and promotes muscle regeneration"].
 - UniProt summary of the full-text mechanism: SPAAR interacts with ATP6V0A1 and ATP6V0A2
   and "acts by promoting the formation of a tightly bound supercomplex composed of the
   lysosomal V-ATPase, Ragulator and Rag GTPases, preventing recruitment of mTORC1"
   (UniProt CC FUNCTION, ECO:0000269|PubMed:28024296). I could not read the full text; this
   mechanistic detail is taken from UniProt's curated record.
-- Commentaries: Tajbakhsh 2017 [PMID:28388426 "LINC00961 generates SPAR polypeptide that
-  acts via the lysosome to suppress amino-acid-mediated mTORC1 activity"]; Matsumoto et
+- Commentaries: Tajbakhsh 2017 [source: PMID:28388426 "LINC00961 generates SPAR polypeptide that acts via the lysosome to suppress amino-acid-mediated mTORC1 activity"]; Matsumoto et
   al. 2017 Cell Cycle feature (PMID:28319435, title "SPAR, a lncRNA encoded mTORC1
   inhibitor").
 
 ### Endothelial / angiogenesis work (Baker lab)
 - Spencer et al. 2020 [PMID:31990292, full text cached]. LINC00961 locus is endothelial
-  enriched; the locus produces two molecules with opposing effects: [PMID:31990292 "The
-  gene produces two molecules with opposing effects on angiogenesis: SPAAR and
-  LINC00961."]. SPAAR ORF overexpression in HUVECs increased network formation
-  [PMID:31990292 "Overexpression of the LV-SPAAR construct significantly enhanced
-  endothelial network formation"]. Evidence for the peptide's angiogenic role is
+  enriched; the locus produces two molecules with opposing effects: [source: PMID:31990292 "The gene produces two molecules with opposing effects on angiogenesis: SPAAR and LINC00961."]. SPAAR ORF overexpression in HUVECs increased network formation
+  [source: PMID:31990292 "Overexpression of the LV-SPAAR construct significantly enhanced endothelial network formation"]. Evidence for the peptide's angiogenic role is
   overexpression only; knockdown/locus KO removes both RNA and peptide.
-- Endogenous SPAAR peptide not detected in basal HUVECs [PMID:31990292 "we are only able
-  to see the presence of SPAAR micropeptide in LV-SPAAR conditions"].
-- HA-SPAAR pull-down in HUVECs did **not** recover v-ATPase subunits: [PMID:31990292
-  "SPAAR has been previously shown to bind the v-ATPase complex in HEK293.23 However, these
-  proteins were not found in the SPAAR pull-down in HUVECs, suggesting a different function
-  for SPAAR in ECs."]. Top hit SYNE1 (nesprin-1). This is a single overexpression AP-MS
+- Endogenous SPAAR peptide not detected in basal HUVECs [source: PMID:31990292 "we are only able to see the presence of SPAAR micropeptide in LV-SPAAR conditions"].
+- HA-SPAAR pull-down in HUVECs did **not** recover v-ATPase subunits: [source: PMID:31990292 "SPAAR has been previously shown to bind the v-ATPase complex in HEK293.23 However, these proteins were not found in the SPAAR pull-down in HUVECs, suggesting a different function for SPAAR in ECs."]. Top hit SYNE1 (nesprin-1). This is a single overexpression AP-MS
   with no follow-up; not enough for an MF/BP annotation.
 - Spiroski et al. 2021 [PMID:33478078]: whole-locus KO mice — sex-specific growth delay,
   smaller LV volumes, larger infarct risk area. Locus KO cannot separate lncRNA vs peptide

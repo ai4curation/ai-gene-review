@@ -21,20 +21,16 @@ No deep-research file; searched PubMed directly.
 ## Key findings
 
 - SelO is a pseudokinase (protein-kinase fold with ATP flipped) that transfers AMP from ATP to
-  Ser/Thr/Tyr of substrates [PMID:30270044 "SelO transfers AMP from ATP to Ser, Thr, and Tyr
-  residues on protein substrates (AMPylation)"]. E. coli SelO AMPylates itself, SucA (Thr405) and
+  Ser/Thr/Tyr of substrates [source: PMID:30270044 "SelO transfers AMP from ATP to Ser, Thr, and Tyr residues on protein substrates (AMPylation)"]. E. coli SelO AMPylates itself, SucA (Thr405) and
   GrxA (Tyr13); it localizes to mitochondria in eukaryotes and is needed for the oxidative-stress
   response. The E. coli enzyme was directly assayed (IDA rows PMID:30270044).
 - YdiU/SelO also catalyses Mn2+-dependent UMPylation (UTP donor) of Tyr/His residues
-  [PMID:32966796 "YdiU as an enzyme that catalyzes the covalent attachment of
-  uridine-5'-monophosphate to a protein tyrosine/histidine residue, an unusual modification
-  defined as UMPylation"]; auto-AMPylation padlocks the chaperone-UMPylation activity. Mn2+ and UTP
+  [source: PMID:32966796 "YdiU as an enzyme that catalyzes the covalent attachment of uridine-5'-monophosphate to a protein tyrosine/histidine residue, an unusual modification defined as UMPylation"]; auto-AMPylation padlocks the chaperone-UMPylation activity. Mn2+ and UTP
   are essential; it prefers UTP over ATP with Mn2+. Substrates include GroEL, DnaK, HtpG, ClpB.
 - UMPylation of FlhC Ser31 abolishes FlhDC DNA binding and shuts off flagellar synthesis
   (Salmonella; E. coli FlhDC used in vitro) [PMID:35532215].
 - UMPylation of Fur His118 destroys Fur dimers and derepresses iron uptake; the in vitro work
-  used E. coli Fur and E. coli YdiU [PMID:35532216 "we used the E. coli homologous proteins (Fur
-  and YdiU) for in vitro validation ... YdiU could catalyze in vitro UMPylation of Fur"].
+  used E. coli Fur and E. coli YdiU [source: PMID:35532216 "we used the E. coli homologous proteins (Fur and YdiU) for in vitro validation ... YdiU could catalyze in vitro UMPylation of Fur"].
 
 ## RHEA backing (staged RHEA:64604 Ser-UMP, 83887 Tyr-UMP, 83891 His-UMP -> broadMatch GO:0070569)
 

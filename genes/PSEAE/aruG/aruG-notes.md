@@ -29,8 +29,8 @@ deep-research provider used. PMID:16593724, PMID:7523119 and PMID:9393691 are ab
 ### Literature
 
 - AruG is the beta subunit (AruAII) of the heterotetrameric arginine/ornithine
-  N2-succinyltransferase [PMID:9393691 "the aruF and aruG genes encode the subunits (AruAI and AruAII) of arginine and ornithine N2-succinyltransferases"];
-  purified enzyme [PMID:7523119 "After SDS/PAGE two subunits of 35 kDa and 37 kDa were evident, indicating that the enzyme is a heterotetramer."]
+  N2-succinyltransferase [source: PMID:9393691 "the aruF and aruG genes encode the subunits (AruAI and AruAII) of arginine and ornithine N2-succinyltransferases"];
+  purified enzyme [source: PMID:7523119 "After SDS/PAGE two subunits of 35 kDa and 37 kDa were evident, indicating that the enzyme is a heterotetramer."]
 - Family: Pfam AstA (PF04958) and AstA_C, GNAT-like acyl-CoA N-acyltransferase (IPR016181),
   NCBIfam TIGR03244. Same PANTHER placement as astA (PTHR30420:SF1); see astA notes for the
   family-lumping issue and the UniProt similarity-note concern.

@@ -11,15 +11,10 @@ appears among its own PAINT seeds, which is expected, not circular).
 No catalytic domain; every function is "sit in a membrane and bring two things together", which is why
 `GO:0060090` molecular adaptor activity is the molecular function of three of the four core functions.
 
-1. **Mitochondrial apoptosis.** [PMID:18330707, "ISG12a enhanced etoposide induced cytochrome c release, Bax
-   activation and loss of mitochondrial membrane potential"], blocked by BCL2 or pan-caspase inhibitor.
-2. **Pyroptosis (this batch's reason).** [PMID:36426955, "TRIM21 interacts with ISG12a in viral infection and
-   facilitates its translocation into the mitochondria by promoting its ubiquitination, thereby causing caspase 3
-   activation"] -> caspase-3 cleaves GSDME -> pore. UniProt adds the 'Lys-6' linkage.
-3. **Anti-HCV.** [PMID:27194766, "Viral NS5A protein is targeted specifically by ISG12a, which mediates NS5A
-   degradation via a ubiquitination-dependent proteasomal pathway"] via SKP2 recruitment; explicitly nonapoptotic.
-4. **Nuclear arm.** [PMID:22427340, "ISG12 ... inhibits the transcriptional activities of NR4A1 by mediating its
-   Crm1-dependent nuclear export"]; ISG12-deficient mice are protected from neointima formation, and that
+1. **Mitochondrial apoptosis.** [source: PMID:18330707 "ISG12a enhanced etoposide induced cytochrome c release, Bax activation and loss of mitochondrial membrane potential"], blocked by BCL2 or pan-caspase inhibitor.
+2. **Pyroptosis (this batch's reason).** [source: PMID:36426955 "TRIM21 interacts with ISG12a in viral infection and facilitates its translocation into the mitochondria by promoting its ubiquitination, thereby causing caspase 3 activation"] -> caspase-3 cleaves GSDME -> pore. UniProt adds the 'Lys-6' linkage.
+3. **Anti-HCV.** [source: PMID:27194766 "Viral NS5A protein is targeted specifically by ISG12a, which mediates NS5A degradation via a ubiquitination-dependent proteasomal pathway"] via SKP2 recruitment; explicitly nonapoptotic.
+4. **Nuclear arm.** [source: PMID:22427340 "ISG12 ... inhibits the transcriptional activities of NR4A1 by mediating its Crm1-dependent nuclear export"]; ISG12-deficient mice are protected from neointima formation, and that
    protection is NR4A1-dependent - the genetic interaction the IGI rows cite.
 
 ## Judgement calls

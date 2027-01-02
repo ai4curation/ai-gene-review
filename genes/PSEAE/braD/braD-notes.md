@@ -15,21 +15,21 @@
 
 - Cloning: BraD is 67% identical to E. coli LivH and is a very hydrophobic
   membrane protein
-  [PMID:2120183 "The braD gene product showed extensive homology (67% identical) to the livH gene product, a component required for the Escherichia coli high-affinity branched-chain amino acid transport systems."].
+  [source: PMID:2120183 "The braD gene product showed extensive homology (67% identical) to the livH gene product, a component required for the Escherichia coli high-affinity branched-chain amino acid transport systems."].
 - Complementation shows braD is required for LIV-I
-  [PMID:2120184 "confirming that the braD, braE, braF, and braG genes are required for the LIV-I transport system"].
+  [source: PMID:2120184 "confirming that the braD, braE, braF, and braG genes are required for the LIV-I transport system"].
 - Reconstitution: BraDEFG form a membrane complex. With BraC, the complex
   transports Leu, the branched-chain amino acids, Ala and Thr in an
   ATP-dependent way
-  [PMID:1400443 "In this reconstituted system, leucine transport was completely dependent on the presence of all five Bra components and on ATP loaded internally to the proteoliposomes."]
-  [PMID:1400443 "Alanine and threonine in addition to branched-chain amino acids were transported by the proteoliposomes, reflecting the substrate specificity of the BraC protein."].
+  [source: PMID:1400443 "In this reconstituted system, leucine transport was completely dependent on the presence of all five Bra components and on ATP loaded internally to the proteoliposomes."]
+  [source: PMID:1400443 "Alanine and threonine in addition to branched-chain amino acids were transported by the proteoliposomes, reflecting the substrate specificity of the BraC protein."].
 - LIV-I substrate range in cells
-  [PMID:113383 "The former system seemed to serve not only for the entry of leucine, isoleucine, and valine, but also for that of alanine and threonine, although less effectively."].
+  [source: PMID:113383 "The former system seemed to serve not only for the entry of leucine, isoleucine, and valine, but also for that of alanine and threonine, although less effectively."].
 - Johnson et al. 2008 Biolog screen (PMID:18833300, full text; PathoGenesis
   Mini-Tn5 mutant, strain PAK). PA1073 grows less well (+/-) on D-Ala (C) and
   L-Ile (C), and does not grow on L-Ala (C) (Table 2). No valine phenotype was
   recorded for PA1073
-  [PMID:18833300 "In this work, mutants for each of these genes were found to be defective in Alanine metabolism, while utilization of L-Valine and L-Isoleucine was also altered in some cases"].
+  [source: PMID:18833300 "In this work, mutants for each of these genes were found to be defective in Alanine metabolism, while utilization of L-Valine and L-Isoleucine was also altered in some cases"].
   The insertion in braD is in the middle of the operon and is likely polar on
   braE-braG. The phenotype is therefore an operon phenotype, which is harmless
   here because every bra gene is needed.

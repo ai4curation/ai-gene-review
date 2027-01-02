@@ -16,14 +16,14 @@
   - Mitochondrial proliferation in skeletal muscle
   - Motor performance deficits
   - NO neurological symptoms despite COX deficiency
-- Confirms COX assembly function [PMID:12566387, "profound and isolated defect of COX activity in skeletal muscle and liver"]
+- Confirms COX assembly function [source: PMID:12566387 "profound and isolated defect of COX activity in skeletal muscle and liver"]
 
 ### PMID:14651853 - Mitochondrial proteomics
-- Confirms mitochondrial localization via high-throughput proteomics [PMID:14651853, "proteomic survey of mitochondria from mouse brain, heart, kidney, and liver"]
+- Confirms mitochondrial localization via high-throughput proteomics [source: PMID:14651853 "proteomic survey of mitochondria from mouse brain, heart, kidney, and liver"]
 - Part of comprehensive mitochondrial protein inventory
 
 ### PMID:18614015 - MitoCarta compendium
-- Identified as mitochondrial protein in comprehensive MS study [PMID:18614015, "mitochondrial compendium of 1098 genes"]
+- Identified as mitochondrial protein in comprehensive MS study [source: PMID:18614015 "mitochondrial compendium of 1098 genes"]
 - Confirmed mitochondrial localization across multiple tissues
 
 ### PMID:23838831 - Paradoxical phenotype study  
@@ -34,7 +34,7 @@
   - BUT: enhanced memory, increased lifespan
   - Increased cerebral blood flow and glucose metabolism
   - Elevated HIF-1α and pCREB levels
-- Direct evidence for COX activity enabling function [PMID:23838831, "49% reduction in COX activity"]
+- Direct evidence for COX activity enabling function [source: PMID:23838831 "49% reduction in COX activity"]
 
 ## Mouse vs Human Differences
 - Mouse Surf1 KO: viable with metabolic adaptation, extended lifespan

@@ -16,7 +16,7 @@ ProtNLM2 output was not consulted. No `*-protnlm-*` file or prediction-evidence 
 - Catalytic residues: the sibling RESULTS.md (MAFFT G-INS-i/L-INS-i) maps human Glu527/Asp677 to PB Glu511/Asp724. PB keeps the full N-terminal GH116 domain. In human GBA2 only the full-length isoform is active (PMID:33261081).
 
 **Location.** UniProt gives "Cell membrane; Single-pass" (ECO:0000305), with a predicted helix at 737-753 and residues 1-736 extracellular. This contradicts:
-- mouse GBA2 data [PMID:23250757 "GBA2 is not an integral membrane protein but rather is membrane-associated at the ER and Golgi."];
+- mouse GBA2 data [source: PMID:23250757 "GBA2 is not an integral membrane protein but rather is membrane-associated at the ER and Golgi."];
 - fly in vivo phosphosites Ser214/Ser667/Ser669 (PMID:18327897 via UniProt ECO:0000269), which lie in the predicted "extracellular" region.
 
 FlyBase records the polypeptide in adult-head membrane-fraction proteomics (Aradska et al. 2015). Plasma membrane is MARK_AS_OVER_ANNOTATED. The general membrane term is accepted.

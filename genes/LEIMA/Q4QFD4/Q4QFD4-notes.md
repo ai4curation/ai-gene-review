@@ -26,17 +26,17 @@ activity` row:
 - Faria et al. 2011 (PMID:21098233) used L. major `isp2/isp3` null parasites and
   macrophage infection assays. The phenotype was rescued by recombinant ISP2 during the
   first 3 h of macrophage contact
-  [PMID:21098233 "The addition of APT or r-ISP2 during the initial 3 h of interaction rescued the mutant parasites from cell death"].
+  [source: PMID:21098233 "The addition of APT or r-ISP2 during the initial 3 h of interaction rescued the mutant parasites from cell death"].
   The paper tied the double-mutant phenotype to neutrophil elastase and TLR4 rather than
   to complement activation
-  [PMID:21098233 "We present evidence that ISP2 plays a role in oxidant resistance by controlling the activity of NE and preventing the activation of TLR4 mediated responses by L. major."].
+  [source: PMID:21098233 "We present evidence that ISP2 plays a role in oxidant resistance by controlling the activity of NE and preventing the activation of TLR4 mediated responses by L. major."].
 
 - Nagy et al. 2019 (PMID:31860690) purified L. major ISP2 and compared it with
   E. coli, Y. pestis and P. aeruginosa ecotins. The L. major protein inhibited the
   complement MASP proteases in vitro and the four ecotins all blocked lectin-pathway
   activation in normal human serum
-  [PMID:31860690 "Here we show, that ecotin orthologs from Escherichia coli, Yersinia pestis, Pseudomonas aeruginosa and Leishmania major are potent inhibitors of MASP-1 and MASP-2, the two key activator proteases of the complement lectin pathway."],
-  [PMID:31860690 "all four ecotin orthologs block LP-activation in normal human serum (NHS) with high and equal efficiency"].
+  [source: PMID:31860690 "Here we show, that ecotin orthologs from Escherichia coli, Yersinia pestis, Pseudomonas aeruginosa and Leishmania major are potent inhibitors of MASP-1 and MASP-2, the two key activator proteases of the complement lectin pathway."],
+  [source: PMID:31860690 "all four ecotin orthologs block LP-activation in normal human serum (NHS) with high and equal efficiency"].
 
 ## Existing rows
 

@@ -1,0 +1,96 @@
+# CFAP99 source records
+
+Retrieved 2026-12-27.
+
+## Flagellum mapping
+
+https://ftp.ebi.ac.uk/pub/databases/GO/goa/external2go/uniprotkb_sl2go
+
+```text
+!version date: 2026/08/03 14:18:06
+UniProtKB-SubCell:SL-0117 Flagellum > GO:motile cilium ; GO:0031514
+```
+
+## Human Protein Atlas
+
+https://www.proteinatlas.org/ENSG00000206113-CFAP99/subcellular
+
+```text
+<summary><![CDATA[Mainly localized to the microtubules, mid piece, principal piece and end piece. In addition localized to the cytokinetic bridge and mitotic spindle.]]></summary>
+<verification type="reliability">approved</verification>
+<antibody id="HPA071642" releaseVersion="21.0" releaseDate="2021-11-18" clonality="pAb">
+<image imageType="selected" description="Immunofluorescent staining of human cell line Sperm shows localization to mid piece, principal piece and end piece.">
+<cellLine organ="Male tissues" cellosaurusID="">Sperm</cellLine>
+<location GOId="GO:0097225">mid piece</location>
+<location GOId="GO:0097228">principal piece</location>
+<location GOId="GO:0097229">end piece</location>
+```
+
+## Chlamydomonas FAP99
+
+https://rest.uniprot.org/uniprotkb/A8IUG5.txt
+
+```text
+AC   A8IUG5;
+GN   Name=CFAP99 {ECO:0000305};
+DR   EnsemblPlants; PNW73238; PNW73238; CHLRE_14g624400v5.
+DR   PDB; 7N6G; EM; 3.60 A; 3F/3G=1-795.
+DR   PDB; 7SQC; EM; 3.80 A; B0/B1/B2=1-795.
+CC   -!- SUBCELLULAR LOCATION: Cell projection, cilium, flagellum
+CC       {ECO:0000269|PubMed:15998802}.
+```
+
+## Mouse CFAP99
+
+https://rest.uniprot.org/uniprotkb/A0A140LIX9.txt
+
+```text
+AC   A0A140LIX9;
+OS   Mus musculus (Mouse).
+DR   PDB; 9IJJ; EM; 7.70 A; 5A/J/K=1-648.
+DR   PANTHER; PTHR34649:SF1; CILIA- AND FLAGELLA-ASSOCIATED PROTEIN 99; 1.
+```
+
+## PANTHER release 19.0 reference tree
+
+Reference leaves for PTHR34649. The algal gene identifier on the release tip matches the EnsemblPlants cross-reference on A8IUG5.
+
+```text
+HUMAN|HGNC=51180|UniProtKB=D6REC4	PTHR34649:SF1
+PANTR|Ensembl=ENSPTRG00000039939.2|UniProtKB=H2RH90	PTHR34649:SF1
+GORGO|Ensembl=ENSGGOG00000041964.1|UniProtKB=A0A2I2Y505	PTHR34649:SF1
+MACMU|Ensembl=ENSMMUG00000040759.2|UniProtKB=A0A1D5RKR4	PTHR34649:SF1
+MOUSE|MGI=MGI=5434801|UniProtKB=A0A140LIX9	PTHR34649:SF1
+RAT|RGD=1564567|UniProtKB=A0A8I6A7Q4	PTHR34649:SF1
+BOVIN|Ensembl=ENSBTAG00000054376.1|UniProtKB=A0A3Q1M0E2	PTHR34649:SF1
+PIG|Ensembl=ENSSSCG00000034633.3|UniProtKB=A0A286ZTY5	PTHR34649:SF1
+HORSE|Ensembl=ENSECAG00000029686.3|UniProtKB=A0A3Q2H7Z8	PTHR34649:SF1
+FELCA|Ensembl=ENSFCAG00000037967.3|UniProtKB=A0A2I2UR85	PTHR34649:SF1
+CANLF|Ensembl=ENSCAFG00845012463.1|UniProtKB=A0A8I3NGX7	PTHR34649:SF1
+MONDO|Ensembl=ENSMODG00000050224.1|UniProtKB=A0A5F8GZG7	PTHR34649:SF1
+ORNAN|Ensembl=ENSOANG00000049568.1|UniProtKB=A0A6I8PCX4	PTHR34649:SF1
+CHICK|Ensembl=ENSGALG00010017561.1|UniProtKB=A0A8V0Z1K4	PTHR34649:SF1
+ANOCA|Ensembl=ENSACAG00000028544.2|UniProtKB=R4G9P7	PTHR34649:SF1
+XENLA|Gene=LOC108697749|UniProtKB=A0A1L8HT73	PTHR34649:SF1
+XENTR|Xenbase=XB-GENE-6046107|UniProtKB=A0A6I8SYD7	PTHR34649:SF1
+ORYLA|Ensembl=ENSORLG00000028951.1|UniProtKB=A0A3B3HXR7	PTHR34649:SF1
+DANRE|ZFIN=ZDB-GENE-161107-1|UniProtKB=X1WCN7	PTHR34649:SF1
+CIOIN|Ensembl=ENSCING00000005146.3|UniProtKB=F6VAF3	PTHR34649:SF1
+BRAFL|Gene=LOC118414264|UniProtKB=A0A9J7L106	PTHR34649:SF1
+STRPU|EnsemblGenome=LOC584073|UniProtKB=A0A7M7NVJ9	PTHR34649:SF1
+TRICA|EnsemblGenome=TC014643|UniProtKB=D6WNB9	PTHR34649:SF1
+MONBE|EnsemblGenome=MONBRDRAFT_33293|UniProtKB=A9V4L0	PTHR34649:SF1
+BATDJ|Gene_ORFName=BATDEDRAFT_23491|UniProtKB=F4NZ68	PTHR34649:SF1
+LEIMA|EnsemblGenome=LMJF_35_0060|UniProtKB=E9AEI3	PTHR34649:SF1
+TRYB2|Gene_ORFName=Tb10.70.2910|UniProtKB=Q4FKP4	PTHR34649:SF1
+GIAIC|EnsemblGenome=GL50803_16194|UniProtKB=A8BIW8	PTHR34649:SF1
+PARTE|EnsemblGenome=GSPATT00033060001|UniProtKB=A0BXE0	PTHR34649:SF1
+PARTE|EnsemblGenome=GSPATT00036123001|UniProtKB=A0C875	PTHR34649:SF1
+PARTE|EnsemblGenome=GSPATT00025993001|UniProtKB=A0EED0	PTHR34649:SF1
+PHYRM|Gene=H3GU39_PHYRM|UniProtKB=H3GU39	PTHR34649:SF1
+CHLRE|EnsemblGenome=CHLRE_14g624400v5|UniProtKB=A0A2K3CY72	PTHR34649:SF1
+SELML|EnsemblGenome=SELMODRAFT_425614|UniProtKB=D8STP2	PTHR34649:SF1
+SELML|EnsemblGenome=SELMODRAFT_432253|UniProtKB=D8TFF9	PTHR34649:SF1
+MARPO|EnsemblGenome=MARPO_0039s0056|UniProtKB=A0A2R6X372	PTHR34649:SF1
+KLENI|Gene_ORFName=KFL_001160030|UniProtKB=A0A1Y1HVA6	PTHR34649:SF1
+```

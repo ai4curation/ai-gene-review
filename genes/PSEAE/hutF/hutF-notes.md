@@ -14,20 +14,20 @@
 ## Biology (literature)
 
 - Functional assignment by enzymology:
-  [PMID:16475788 "The protein Pa5106 was shown to catalyze the deimination of N-formimino-L-glutamate to ammonia and N-formyl-L-glutamate, while Pa5091 catalyzed the hydrolysis of N-formyl-L-glutamate to formate and L-glutamate."].
+  [source: PMID:16475788 "The protein Pa5106 was shown to catalyze the deimination of N-formimino-L-glutamate to ammonia and N-formyl-L-glutamate, while Pa5091 catalyzed the hydrolysis of N-formyl-L-glutamate to formate and L-glutamate."].
   Two competing FIGLU routes coexist in P. aeruginosa
-  [PMID:16475788 "The reason for the coexistence of two alternative pathways for the degradation of N-formimino-L-glutamate in P. aeruginosa is unknown."].
+  [source: PMID:16475788 "The reason for the coexistence of two alternative pathways for the degradation of N-formimino-L-glutamate in P. aeruginosa is unknown."].
 - Mechanism: Zn-dependent; mutation of Glu235, His269 or Asp320 drops activity
   2-6 orders of magnitude
-  [PMID:17128965 "The mutation of Glu-235, His-269, or Asp-320 resulted in the diminution of catalytic activity by two to six orders of magnitude."].
+  [source: PMID:17128965 "The mutation of Glu-235, His-269, or Asp-320 resulted in the diminution of catalytic activity by two to six orders of magnitude."].
 - Structure with inhibitors; single zinc in the active site
-  [PMID:25559274 "The active site of Pa5106 contains a single zinc atom that is coordinated by His-56, His-58, His-232, and Asp-320."].
+  [source: PMID:25559274 "The active site of Pa5106 contains a single zinc atom that is coordinated by His-56, His-58, His-232, and Asp-320."].
 - Lessie and Neidhardt 1967 (the PseudoCAP IMP reference; abstract only here,
   PMC276695 is a scanned article and could not be read, rechecked 2026-10-29)
   reports measurements of histidase,
   urocanase and "the capacity to degrade formiminoglutamate" (step IV) in
   P. aeruginosa extracts, with urocanase-deficient, auxotrophic and repression
-  mutants [PMID:4290562 "Histidine ammonia lyase (histidase), urocanase, and the capacity to degrade formiminoglutamate, which are respectively involved in steps I, II, and IV in the catabolism of histidine"].
+  mutants [source: PMID:4290562 "Histidine ammonia lyase (histidase), urocanase, and the capacity to degrade formiminoglutamate, which are respectively involved in steps I, II, and IV in the catabolism of histidine"].
   Two enzymes degrade FIGLU in PAO1 (HutF and HutE), so the step IV activity of a
   1967 extract cannot be attributed to PA5106, and no hutF mutant appears in the
   abstract. Because that second point rests on the abstract's silence, the

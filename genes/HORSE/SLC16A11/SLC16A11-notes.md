@@ -15,7 +15,7 @@ No ProtNLM2 output was consulted.
   ENSECAT00000025548 of gene ENSECAG00000023791. The same gene gives four other TrEMBL products;
   A0A9L0RBE3 (520 aa) is the most complete.
 - PANTHER places it in PTHR11360:SF80 (MONOCARBOXYLATE TRANSPORTER 11), the same subfamily as human SLC16A11 Q8NCK7 and mouse Q5NC32
-  [file:HORSE/SLC16A11/SLC16A11-uniprot.txt "PANTHER; PTHR11360:SF80; MONOCARBOXYLATE TRANSPORTER 11; 1."].
+  [source: file:HORSE/SLC16A11/SLC16A11-uniprot.txt "PANTHER; PTHR11360:SF80; MONOCARBOXYLATE TRANSPORTER 11; 1."].
   This subfamily placement is the evolutionary basis for transferring function from human SLC16A11.
 - Sequence comparison (SLC16A11-bioinformatics/RESULTS.md):
   - 86.5% identity to human over human residues 1-447.
@@ -26,9 +26,9 @@ No ProtNLM2 output was consulted.
   family review. Its entries list human and mouse SLC16A11 in SF80, which agrees with the UniProt cross-reference for F6YMY3.
 
 ### Literature (human ortholog)
-- SIGMA 2014 [PMID:24390345 "V5-tagged SLC16A11 protein localizes to the endoplasmic reticulum."]. The protein is mostly in the ER,
+- SIGMA 2014 [source: PMID:24390345 "V5-tagged SLC16A11 protein localizes to the endoplasmic reticulum."]. The protein is mostly in the ER,
   and overexpression raises intracellular TAG.
-- Rusu et al. 2017 [PMID:28666119 "Consistent with our previous findings, the majority of SLC16A11REF-V5 is associated with intracellular membranes, with a portion (~5%) localized to the plasma membrane (Figure 3C)."].
+- Rusu et al. 2017 [source: PMID:28666119 "Consistent with our previous findings, the majority of SLC16A11REF-V5 is associated with intracellular membranes, with a portion (~5%) localized to the plasma membrane (Figure 3C)."].
   Human SLC16A11 transports pyruvate in an H+-coupled way. It interacts with BSG, and BSG promotes its cell-surface localization.
   T2D coding variants disrupt the BSG interaction.
 

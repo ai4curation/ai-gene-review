@@ -13,21 +13,21 @@
 ## Zebrafish literature
 
 - No functional study of slc7a10a. A catalogue of zebrafish SLC7 genes lists an adult EST profile for slc7a10a only
-  [PMID:34338990 "slc7a10a (Chr 7)Developmental stage|adultAdult|heart > kidney > brain > eye---slc7a10b (Chr 25)----"].
+  [PMID:34338990; not found word for word in our copy: slc7a10a (Chr 7)Developmental stage|adultAdult|heart kidney brain eye---slc7a10b (Chr 25)----].
 - The zebrafish obesity study used slc7a10b, chosen by sequence identity
-  [PMID:36172277 "Moreover, Slc7a10b was chosen over Slc7a10a due to its slightly higher sequence identity (76% over 74%) with the human SLC7A10 (found using the T-coffee multiple sequence alignment tool (Notredame et al., 2000))."].
+  [source: PMID:36172277 "Moreover, Slc7a10b was chosen over Slc7a10a due to its slightly higher sequence identity (76% over 74%) with the human SLC7A10 (found using the T-coffee multiple sequence alignment tool (Notredame et al., 2000))."].
 
 ## Mammalian SLC7A10 (Asc-1)
 
 - Na-independent small neutral amino acid exchanger that needs 4F2hc
-  [PMID:10734121 "Asc-1 required 4F2hc for its functional expression."];
-  [PMID:10734121 "Asc-1 preferred small neutral amino acids such as Gly, L-Ala, L-Ser, L-Thr, and L-Cys, and alpha-aminoisobutyric acid as substrates."];
-  also D-serine [PMID:10734121 "Asc-1 also transported D-isomers of the small neutral amino acids, in particular D-Ser, a putative endogenous modulator of N-methyl-D-aspartate-type glutamate receptors, with high affinity."].
-- Structure: disulfide to 4F2hc [PMID:38589439 "The HAT-specific disulfide bond is found between Cys154 of Asc-1 and Cys211 of 4F2hc"];
-  gate residues [PMID:38589439 "Notably, E257A and R339A mutants also display almost no transport activity, indicating that the interaction between Glu257 and Arg339 is crucial for the transport cycle."].
+  [source: PMID:10734121 "Asc-1 required 4F2hc for its functional expression."];
+  [source: PMID:10734121 "Asc-1 preferred small neutral amino acids such as Gly, L-Ala, L-Ser, L-Thr, and L-Cys, and alpha-aminoisobutyric acid as substrates."];
+  also D-serine [source: PMID:10734121 "Asc-1 also transported D-isomers of the small neutral amino acids, in particular D-Ser, a putative endogenous modulator of N-methyl-D-aspartate-type glutamate receptors, with high affinity."].
+- Structure: disulfide to 4F2hc [source: PMID:38589439 "The HAT-specific disulfide bond is found between Cys154 of Asc-1 and Cys211 of 4F2hc"];
+  gate residues [source: PMID:38589439 "Notably, E257A and R339A mutants also display almost no transport activity, indicating that the interaction between Glu257 and Arg339 is crucial for the transport cycle."].
 - In vivo: glycine supply for inhibitory transmission
-  [PMID:25755256 "Asc-1 works as a glycine and L-serine transporter, and its transport activity is required for the subsequent conversion of L-serine into glycine in vivo."];
-  astrocytic in caudal CNS [PMID:27759100 "We find that SLC7A10 is substantially enriched in a subset of astrocytes of the caudal brain and spinal cord in a distribution corresponding with high densities of glycinergic inhibitory synapses."].
+  [source: PMID:25755256 "Asc-1 works as a glycine and L-serine transporter, and its transport activity is required for the subsequent conversion of L-serine into glycine in vivo."];
+  astrocytic in caudal CNS [source: PMID:27759100 "We find that SLC7A10 is substantially enriched in a subset of astrocytes of the caudal brain and spinal cord in a distribution corresponding with high densities of glycinergic inhibitory synapses."].
 
 ## My analysis (slc7a10a-bioinformatics/RESULTS.md)
 

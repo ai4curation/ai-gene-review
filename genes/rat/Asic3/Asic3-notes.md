@@ -5,9 +5,7 @@
   PMID:18923424 and PMID:11528414 (abstracts). No deep-research provider available; see
   `Asic3-deep-research-manual.md`.
 - Core function: homo/heterotrimeric proton-gated Na+ channel (GO:0160125) at the neuronal plasma
-  membrane; acid sensor in nociceptors [PMID:11120882 "We propose that ASIC3 ... is the sensor of
-  myocardial acidity that triggers cardiac pain"], [PMID:18923424 "Peripheral ASIC3 channels are thus
-  essential sensors of acidic pain"].
+  membrane; acid sensor in nociceptors [source: PMID:11120882 "We propose that ASIC3 ... is the sensor of myocardial acidity that triggers cardiac pain"], [source: PMID:18923424 "Peripheral ASIC3 channels are thus essential sensors of acidic pain"].
 - General MF rows (cation channel, sodium channel, ligand-gated sodium channel, pH-gated monoatomic ion
   channel, ion-gated channel) MODIFY to GO:0160125. Ion-gated (GO:0022839) is lateral: GO places
   pH-gated channels under ligand-gated (checked with OAK).

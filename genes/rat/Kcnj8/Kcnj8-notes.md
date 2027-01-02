@@ -6,8 +6,7 @@
   them RGD ISO transfers of mouse Kcnj8 knockout phenotypes (acts_upstream_of_or_within).
 - Literature summary in `Kcnj8-deep-research-manual.md` (no deep-research provider available).
 - Core: Kir6.1 is the pore-forming subunit of the vascular (Kir6.1/SUR2B) KATP channel
-  [PMID:34711681 "Vascular tone is dependent on smooth muscle KATP channels comprising
-  pore-forming Kir6.1 and regulatory SUR2B subunits"]; KO abolishes pinacidil-induced
+  [source: PMID:34711681 "Vascular tone is dependent on smooth muscle KATP channels comprising pore-forming Kir6.1 and regulatory SUR2B subunits"]; KO abolishes pinacidil-induced
   VSMC K+ currents and vasodilation [PMID:11984590].
 - PMID:20123112 (sulfonylurea receptor binding, RGD IPI): full text read. Kir6.1 is named
   only in the introduction; the co-IP is anti-Kir6.2 probed with anti-SUR2. Function is

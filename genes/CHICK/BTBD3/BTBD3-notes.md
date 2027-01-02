@@ -23,9 +23,9 @@ returned 0 hits (2026-10-19). Everything known about function comes from mouse
 
 - Mouse Btbd3 orients primary dendrites of layer 4 neurons in the developing
   barrel cortex toward active thalamocortical axons:
-  [PMID:24179155 "In developing mouse somatosensory cortex, endogenous Btbd3 translocated to the cell nucleus in response to neuronal activity and oriented primary dendrites toward active axons in the barrel hollow."]
+  [source: PMID:24179155 "In developing mouse somatosensory cortex, endogenous Btbd3 translocated to the cell nucleus in response to neuronal activity and oriented primary dendrites toward active axons in the barrel hollow."]
 - The function is cross-species/cross-area within mammals:
-  [PMID:24179155 "Btbd3 also directed dendrites toward active axon terminals when ectopically expressed in mouse visual cortex or normally expressed in ferret visual cortex."]
+  [source: PMID:24179155 "Btbd3 also directed dendrites toward active axon terminals when ectopically expressed in mouse visual cortex or normally expressed in ferret visual cortex."]
   The cached record is abstract only.
 - Mouse UniProt P58545 (Swiss-Prot) curates, from PMID:24179155: "Acts as a key
   regulator of dendritic field orientation during development of sensory cortex"
@@ -35,12 +35,12 @@ returned 0 hits (2026-10-19). Everything known about function comes from mouse
   hippocampus (UniProt REST, fetched 2026-10-19; not cached in repo).
 - Btbd3 knockout mice: compulsive-like behaviour and reduced exploration, but only
   modest dendritic changes outside sensory cortex:
-  [PMID:31501410 "Surprisingly, Btbd3 knockout mice only showed modest increases in spine density in the anterior cingulate, while dendritic morphology was unaltered elsewhere."]
-  and [PMID:31501410 "BTBD3 was found to orient dendrites toward active axon terminals and regulate activity-dependent dendritic pruning in primary sensory cortex during neonatal development, thus facilitating neural circuit formation"].
-  The same paper calls it [PMID:31501410 "a putative transcription factor"]; no DNA-binding or
+  [source: PMID:31501410 "Surprisingly, Btbd3 knockout mice only showed modest increases in spine density in the anterior cingulate, while dendritic morphology was unaltered elsewhere."]
+  and [source: PMID:31501410 "BTBD3 was found to orient dendrites toward active axon terminals and regulate activity-dependent dendritic pruning in primary sensory cortex during neonatal development, thus facilitating neural circuit formation"].
+  The same paper calls it [source: PMID:31501410 "a putative transcription factor"]; no DNA-binding or
   transcriptional activity has been demonstrated.
 - A colorectal-cancer study calls BTBD3 an E3 ligase that ubiquitinates
-  beta-catenin [PMID:39227913 "BTBD3 bound and ubiquitinated β-catenin and led to β-catenin degradation"].
+  beta-catenin [source: PMID:39227913 "BTBD3 bound and ubiquitinated β-catenin and led to β-catenin degradation"].
   BTB proteins typically act as CUL3 substrate adaptors rather than ligases
   themselves; this single cancer-cell-line study is not treated as establishing a
   molecular function, and it is not relevant to the chicken neural annotations.
@@ -95,23 +95,23 @@ inherited self-association.
 ### Avian pallium vs mammalian cortex
 
 - Birds lack a layered neocortex:
-  [PMID:33574185 "Birds display advanced behaviors, including vocal learning and problem-solving, yet lack a layered neocortex"].
+  [source: PMID:33574185 "Birds display advanced behaviors, including vocal learning and problem-solving, yet lack a layered neocortex"].
 - Cell-type homology hypothesis: the layer 4 input and layer 5 output cell types
   are shared across amniotes but are arranged as nuclei in birds:
-  [PMID:23027930 "Our findings establish that the layer 4 input and the layer 5 output cell types are conserved across the amniotes, but are organized into very different architectures, forming nuclei in birds, cortical areas in reptiles, and cortical layers in mammals."]
-- The general framing: [PMID:26154980 "The neocortex is found only in mammals"],
+  [source: PMID:23027930 "Our findings establish that the layer 4 input and the layer 5 output cell types are conserved across the amniotes, but are organized into very different architectures, forming nuclei in birds, cortical areas in reptiles, and cortical layers in mammals."]
+- The general framing: [source: PMID:26154980 "The neocortex is found only in mammals"],
   and avian nuclear organisation "could hardly be more dissimilar in appearance"
   from six-layered neocortex.
 - The 2005 nomenclature revision recognises pallial homology and
-  [PMID:15685220 "the neocortex-like cognitive functions of the avian pallium"]
+  [source: PMID:15685220 "the neocortex-like cognitive functions of the avian pallium"]
   but renamed avian regions with pallial, not cortical, names.
 - Developmental counter-evidence (chick, gecko, mouse): sensory-circuit neurons
   are generated at different times and places and their transcriptomic
   trajectories diverge early, pointing to convergence:
-  [PMID:39946453 "suggesting the convergence of high-order sensory processing across amniote lineages"].
+  [source: PMID:39946453 "suggesting the convergence of high-order sensory processing across amniote lineages"].
 - Songbird vocal-circuit neurons resemble neocortical projection neurons
   transcriptionally but have distinct developmental origins
-  [PMID:33574185 "These data suggest that songbird vocal circuits and the mammalian neocortex have distinct developmental origins yet contain transcriptionally similar neurons."]
+  [source: PMID:33574185 "These data suggest that songbird vocal circuits and the mammalian neocortex have distinct developmental origins yet contain transcriptionally similar neurons."]
 
 ### Assessment
 

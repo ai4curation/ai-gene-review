@@ -10,11 +10,8 @@ triad His66/Asp114/Ser208 in precursor numbering) secreted mainly by adipocytes.
 but self-inhibited conformation and has one natural substrate, factor B in the C3bB (or C3(H2O)B)
 pro-convertase. Factor D binds the open form of C3bB through an exosite 25 Å from its catalytic centre;
 the substrate displaces the self-inhibitory loop and factor D cleaves the Arg234-Lys235 bond of factor B,
-giving C3bBb [PMID:21205667 "Factor D specifically binds the open conformation of factor B through a site
-distant from the catalytic center and is activated by the substrate, which displaces factor D's
-self-inhibitory loop."]. The pro-form is activated by removal of a five-residue activation peptide by the
-MASP-3 isoform of MASP1 [file:human/CFD/CFD-uniprot.txt "CFD is activated by the removal of 5 residues at
-the N-terminus, named activation peptide, by the MASP-3 isoform of MASP1."].
+giving C3bBb [source: PMID:21205667 "Factor D specifically binds the open conformation of factor B through a site distant from the catalytic center and is activated by the substrate, which displaces factor D's self-inhibitory loop."]. The pro-form is activated by removal of a five-residue activation peptide by the
+MASP-3 isoform of MASP1 [source: file:human/CFD/CFD-uniprot.txt "CFD is activated by the removal of 5 residues at the N-terminus, named activation peptide, by the MASP-3 isoform of MASP1."].
 
 ## Sources read
 
@@ -64,3 +61,9 @@ the N-terminus, named activation peptide, by the MASP-3 isoform of MASP1."].
 
 - No provider deep research; PANTHER data unreachable, so `just phylo` was not run and no IBA was overruled.
 - No NEW rows proposed.
+
+
+## Batch 92 Upgrade to COMPLETE (2026-12-31)
+- Generated `CFD-phylo.yaml` against PANTHER 19.0 (`PANTHER:PTHR24271:SF54`, leaf `PTN002537020`, 10 steps below root `PTN008611740`), confirming that human `CFD` (`P00746`) retains the intact `His66`-`Asp114`-`Ser208` catalytic triad and `Asp202` S1 specificity pocket and is itself an experimental seed for `GO:0004252`, `GO:0005576`, and `GO:0051604` alongside one-to-one rodent orthologs (`P03953`, `P32038`).
+- Cached and verified `Reactome:R-HSA-173736` (`Alternative complement activation`) directly [source: Reactome:R-HSA-173736 "Then Factor B binds to C3b. In the presence of Factor D, bound Factor B is cleaved to Ba and Bb. Bb contains the active site for a C3 convertase."].
+- Generated and audited `CFD-deep-research-affinage.md` (`uniprot_accession: P00746`, 20 discoveries): high-value synthesis of C3bB exosite-driven activation and MASP-3 pro-factor D maturation, with `reference_review` noting coarse GO Slim molecular-function grounding (`GO:0140096`, `GO:0016787` instead of `GO:0004252`) and downstream rodent `Cfd-/-` C3a/C3aR tissue-injury phenotypes.

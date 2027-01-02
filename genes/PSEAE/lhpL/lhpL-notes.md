@@ -26,9 +26,7 @@ cluster are not yet reviewed.
 ### Activity
 
 - Watanabe et al. 2016 assign the 3-hydroxy activity to this gene
-  [PMID:27929065 "We herein demonstrated that PaLhpL gene (PA1255; Fig. 1d) in
-  the L-hydroxyproline gene cluster encodes a bifunctional dehydratase and
-  2-epimerase toward trans-3-hydroxy-L-proline as the leading candidate"]. That
+  [source: PMID:27929065 "We herein demonstrated that PaLhpL gene (PA1255; Fig. 1d) in the L-hydroxyproline gene cluster encodes a bifunctional dehydratase and 2-epimerase toward trans-3-hydroxy-L-proline as the leading candidate"]. That
   paper's own subject is the aconitase-X-family dehydratase PaLhpI, which acts
   on *cis*-3-hydroxy-L-proline; PaLhpL is the companion enzyme for the *trans*
   isomer.
@@ -45,18 +43,12 @@ cluster are not yet reviewed.
   [file:PSEAE/lhpL/lhpL-uniprot.txt]. Goytia et al. assayed *P. aeruginosa*
   proline-racemase-family proteins directly and found that the ones with
   substituted catalytic couples gave neither activity
-  [PMID:17849014 "aeruginosa sequences that present ‘Cys-Thr’ or ‘Ser-Cys’
-  couple replacements respectively did not show neither PRAC nor HyPRE
-  enzymatic activities"], while the genuine hydroxyproline epimerase they
+  [source: PMID:17849014 "aeruginosa sequences that present ‘Cys-Thr’ or ‘Ser-Cys’ couple replacements respectively did not show neither PRAC nor HyPRE enzymatic activities"], while the genuine hydroxyproline epimerase they
   characterised (PaHyPRE) came from a different gene
-  [PMID:17849014 "B. pseudomallei and P. aeruginosa recombinant proteins
-  presented no measurable PRAC activity but demonstrated strong epimerization
-  of OH-L/D-Pro behaving as genuine OH-Pro epimerases"].
+  [source: PMID:17849014 "B. pseudomallei and P. aeruginosa recombinant proteins presented no measurable PRAC activity but demonstrated strong epimerization of OH-L/D-Pro behaving as genuine OH-Pro epimerases"].
 - Zhao et al. 2014 is the genome-neighbourhood study that predicted t3HypD
   activities in this family; Q9I489 is among the sequences it treats
-  [PMID:24980702 "The reactions catalyzed by proline racemase (ProR),
-  4R-hydroxyproline 2-epimerase (4HypE), and trans-3-hydroxy-L-proline
-  dehydratase (t3HypD) and the metabolic pathways in which they participate."],
+  [source: PMID:24980702 "The reactions catalyzed by proline racemase (ProR), 4R-hydroxyproline 2-epimerase (4HypE), and trans-3-hydroxy-L-proline dehydratase (t3HypD) and the metabolic pathways in which they participate."],
   and it is the source of the UniProt INDUCTION statement that lhpL is
   up-regulated on trans-4- or trans-3-hydroxy-L-proline as sole carbon source.
 
@@ -64,14 +56,10 @@ cluster are not yet reviewed.
 
 - Li & Lu characterised the AraC-family regulator LhpR and the two hydroxyproline
   loci. In their nomenclature the gene at PA1255 is *lhpK*
-  [PMID:27145750 "the second locus codes for a putative ABC transporter
-  (LhpPMNO), a protein of unknown function (LhpH), Hyp/Pro racemase (LhpK) and
-  two enzymes in l-Hyp catabolism (LhpC and LhpG)"]; `Hyp/Pro racemase` is a
+  [source: PMID:27145750 "the second locus codes for a putative ABC transporter (LhpPMNO), a protein of unknown function (LhpH), Hyp/Pro racemase (LhpK) and two enzymes in l-Hyp catabolism (LhpC and LhpG)"]; `Hyp/Pro racemase` is a
   sequence-based name, not an assay.
 - The genetic result that PseudoCAP used is an *induction* phenotype of a double
-  mutant [PMID:27145750 "Induction of the lhpA promoter by d-Hyp was completely
-  abolished in the lhpA lhpK double mutant devoid of two epimerases, while the
-  induction effect of l-Hyp remained unchanged"]. That shows the two genes
+  mutant [source: PMID:27145750 "Induction of the lhpA promoter by d-Hyp was completely abolished in the lhpA lhpK double mutant devoid of two epimerases, while the induction effect of l-Hyp remained unchanged"]. That shows the two genes
   together are needed for D-Hyp-dependent promoter induction; it does not show
   which reaction either protein catalyses, and it cannot distinguish the 4- from
   the 3-hydroxy isomer. (Only the abstract was read; no PMC copy was found on
@@ -79,9 +67,7 @@ cluster are not yet reviewed.
 - The term error itself does not depend on that paper: the full text of
   PMID:17849014 lists Q9I489 as the Ser-Cys (SC) variant in Table 1 and shows
   in Figure 1 that it has neither racemase nor hydroxyproline epimerase
-  activity [PMID:17849014 "P. aeruginosa (SC) and B. cenocepacia (CT)
-  recombinant proteins whose sequences lack one of the two Cys catalytic
-  residues do not display any PRAC or HyPRE activities."]. The two lhpL
+  activity [source: PMID:17849014 "P. aeruginosa (SC) and B. cenocepacia (CT) recombinant proteins whose sequences lack one of the two Cys catalytic residues do not display any PRAC or HyPRE activities."]. The two lhpL
   defects are therefore CONFIRMED (2026-10-29 audit).
 - So the seed annotation is a phenotype-to-molecular-function step onto a term
   (GO:0047580: trans-4-hydroxy-L-proline = cis-4-hydroxy-D-proline) whose

@@ -9,13 +9,13 @@ UniProt: Q8NC44. Gene: RETREG2 (synonym FAM134A). Human. Member of the FAM134/RE
 
 ## Core function (synthesized)
 RETREG2/FAM134A is an ER-anchored selective-autophagy (ER-phagy / reticulophagy) receptor. It exists in an inactive state under basal conditions and is activated upon cellular stress; when activated it induces ER fragmentation and delivers ER fragments into lysosomes by sequestration into autophagosomes via interaction with ATG8-family proteins (LC3/GABARAP) through its LIR motif. As an RHD-containing reticulon-family protein it also shapes ER membranes. It is required for collagen quality control (in a LIR-independent manner, by similarity).
-[file:human/RETREG2/RETREG2-uniprot.txt "Endoplasmic reticulum (ER)-anchored autophagy regulator which exists in an inactive state under basal conditions but is activated following cellular stress (PubMed:34338405). When activated, induces ER fragmentation and mediates ER delivery into lysosomes through sequestration into autophagosomes via interaction with ATG8 family proteins"]
-[PMID:34338405 "Role of FAM134 paralogues in endoplasmic reticulum remodeling, ER-phagy, and Collagen quality control"]
-[PMID:26040720 "Regulation of endoplasmic reticulum turnover by selective autophagy" — foundational ER-phagy / FAM134 family paper]
+[source: file:human/RETREG2/RETREG2-uniprot.txt "Endoplasmic reticulum (ER)-anchored autophagy regulator which exists in an inactive state under basal conditions but is activated following cellular stress (PubMed:34338405). When activated, induces ER fragmentation and mediates ER delivery into lysosomes through sequestration into autophagosomes via interaction with ATG8 family proteins"]
+"Role of FAM134 paralogues in endoplasmic reticulum remodeling, ER-phagy, and Collagen quality control" (PMID:34338405)
+"Regulation of endoplasmic reticulum turnover by selective autophagy" (PMID:26040720) (— foundational ER-phagy / FAM134 family paper)
 
 ## Interactions
 - ATG8 family modifiers (MAP1LC3A/B, GABARAP family) via LIR motif.
-[file:human/RETREG2/RETREG2-uniprot.txt "Interacts with ATG8 family modifier proteins MAP1LC3A..."]
+[source: file:human/RETREG2/RETREG2-uniprot.txt "Interacts with ATG8 family modifier proteins MAP1LC3A..."]
 - PMID:21900206 = directed protein interaction network (high-throughput); PMID:26040720 ER-phagy context.
 
 ## Localization

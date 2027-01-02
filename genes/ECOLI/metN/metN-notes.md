@@ -13,18 +13,12 @@
 ## Findings
 
 - metD locus = metNIQ, encoding a DL-methionine ABC importer with MetN the ATPase,
-  MetI the permease, MetQ the binding protein [PMID:12218041 "MetD is an ABC
-  transporter with Abc the ATPase, YaeE the permease, and YaeC the likely substrate
-  binding protein."].
-- Transports L- and D-methionine but not other natural amino acids [PMID:12819857
-  "transports both L- and D-methionine, but not other natural amino acids"].
+  MetI the permease, MetQ the binding protein [source: PMID:12218041 "MetD is an ABC transporter with Abc the ATPase, YaeE the permease, and YaeC the likely substrate binding protein."].
+- Transports L- and D-methionine but not other natural amino acids [source: PMID:12819857 "transports both L- and D-methionine, but not other natural amino acids"].
 - MetNI structure: two MetN (ATPase) + two MetI; MetN C2 regulatory domain binds
-  methionine and inhibits ATPase (transinhibition) [PMID:18621668 "Methionine binds
-  to the dimerized carboxyl-terminal domain and is shown to inhibit ATPase
-  activity."]. E166Q Walker B mutant has little ATPase activity.
+  methionine and inhibits ATPase (transinhibition) [source: PMID:18621668 "Methionine binds to the dimerized carboxyl-terminal domain and is shown to inhibit ATPase activity."]. E166Q Walker B mutant has little ATPase activity.
 - MetNI has high-affinity L-Met transport and broad specificity incl. D-Met
-  [PMID:30352853 "exhibits both high-affinity transport toward l-methionine and broad
-  specificity toward methionine derivatives, including d-methionine"].
+  [source: PMID:30352853 "exhibits both high-affinity transport toward l-methionine and broad specificity toward methionine derivatives, including d-methionine"].
 
 ## Complex-activity reasoning (staged RHEA:29779 -> GO:0015191 broadMatch)
 

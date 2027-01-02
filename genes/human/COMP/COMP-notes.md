@@ -17,7 +17,7 @@ COMP is a pentameric extracellular matrix (ECM) glycoprotein with dual functions
 - **Tissue specificity**: Highly expressed in cartilage, tendon, ligament, synovium - all load-bearing tissues [deep research]
 
 ### 2. Intracellular Function
-- **Novel discovery**: Facilitates collagen secretion from endoplasmic reticulum (ER) [deep research "COMP-assisted collagen secretion"]
+- **Novel discovery**: Facilitates collagen secretion from endoplasmic reticulum (ER) [source: file:human/COMP/COMP-deep-research-perplexity.md "COMP-assisted collagen secretion"] (deep research)
 - **Evidence**: COMP-deficient fibroblasts show dilated ER cisternae with accumulated collagen; introducing WT COMP rescues secretion [deep research]
 - **Mechanism**: Forms intracellular COMP-collagen complexes that facilitate trafficking through secretory pathway [deep research]
 
@@ -92,7 +92,7 @@ COMP is a pentameric extracellular matrix (ECM) glycoprotein with dual functions
 - **Regulation of gene expression**: Through mechanotransduction [GO:0010468]
 
 ### Mechanotransduction (Important Context)
-- COMP expression upregulated by mechanical loading [deep research "mechano-responsive promoter region"]
+- COMP expression upregulated by mechanical loading [deep research; not in our copy: mechano-responsive promoter region]
 - Essential for pericellular matrix organization that transduces biomechanical signals to chondrocytes [deep research]
 - β1-integrin-mediated mechanotransduction; lost when integrin blocked [deep research]
 
@@ -101,7 +101,7 @@ COMP is a pentameric extracellular matrix (ECM) glycoprotein with dual functions
 - **Protein processing**: Related to collagen secretion facilitation [GO:0016485]
 
 ### Other Annotated Processes (Need Review)
-- **Apoptotic process** (GO:0006915 IEA) - COMP protects cells against death [PMID:17993464 "elevating IAP family"]
+- **Apoptotic process** (GO:0006915 IEA) - COMP protects cells against death [PMID:17993464; quoted from the paper, not in our copy: elevating IAP family]
 - **Blood coagulation** (GO:0007596 IEA) - May relate to platelet aggregation
 - **Platelet aggregation** (GO:0070527 IEA) - Needs evidence review
 - **Response to unfolded protein** (GO:0006986 IEA) - Relates to ER retention in disease states

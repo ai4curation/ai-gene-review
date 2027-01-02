@@ -1,7 +1,7 @@
 # tax-4 (Q03611, CNG_CAEEL) research notes
 
 Research journal for the *C. elegans* gene **tax-4** (WormBase WBGene00006526; ZC84.2;
-UniProt Q03611). Provenance is recorded inline as `[PMID:xxxx "verbatim quote"]`.
+UniProt Q03611). Provenance is recorded inline as `[source: PMID:xxxx "verbatim quote"]`.
 
 ## Identity / one-line
 
@@ -18,29 +18,29 @@ to form the native heteromeric sensory channel.
 ### Molecular function: cGMP-gated cation channel (alpha subunit)
 - TAX-4 alone forms a functional, highly cGMP-sensitive channel when expressed in
   mammalian cells; TAX-2 alone does not.
-  [PMID:10064800 "TAX-4 has previously been shown to form a highly sensitive cGMP-gated channel when expressed in human HEK293 cells. Here we show that TAX-4 and TAX-2 form a heteromeric channel when expressed in HEK293 cells, but TAX-2 does not form a channel on its own."]
+  [source: PMID:10064800 "TAX-4 has previously been shown to form a highly sensitive cGMP-gated channel when expressed in human HEK293 cells. Here we show that TAX-4 and TAX-2 form a heteromeric channel when expressed in HEK293 cells, but TAX-2 does not form a channel on its own."]
 - TAX-4 = alpha subunit, TAX-2 = modifying beta subunit; the native channel is a
   hetero-oligomer.
-  [PMID:10064800 "with TAX-4 as the alpha subunit and TAX-2 acting as a modifying beta subunit."]
+  [source: PMID:10064800 "with TAX-4 as the alpha subunit and TAX-2 acting as a modifying beta subunit."]
 - The heteromeric channel is ~25-fold less cGMP-sensitive than the TAX-4 homomer but
   stays cGMP-selective; the two forms also differ in divalent-cation block and single-
   channel properties.
-  [PMID:10064800 "The heteromeric TAX-4/TAX-2 channel is 25-fold less sensitive to cGMP than the TAX-4 channel, but it remains highly selective for cGMP over cAMP. The heteromeric channel and the TAX-4 homomeric channel differ in their blockage by divalent cations and in their single channel properties."]
+  [source: PMID:10064800 "The heteromeric TAX-4/TAX-2 channel is 25-fold less sensitive to cGMP than the TAX-4 channel, but it remains highly selective for cGMP over cAMP. The heteromeric channel and the TAX-4 homomeric channel differ in their blockage by divalent cations and in their single channel properties."]
 - Original genetic/expression characterization: tax-4 mutants fail multiple sensory
   behaviors; TAX-4 is homologous to vertebrate CNG channels and functions as a CNG
   channel in cultured cells; cGMP is the intracellular messenger.
-  [PMID:8893027 "We show that the predicted tax-4 gene product is highly homologous to vertebrate cyclic nucleotide-gated channels. Tax-4 protein expressed in cultured cells functions as a cyclic nucleotide-gated channel."]
+  [source: PMID:8893027 "We show that the predicted tax-4 gene product is highly homologous to vertebrate cyclic nucleotide-gated channels. Tax-4 protein expressed in cultured cells functions as a cyclic nucleotide-gated channel."]
 
 ### Structure (all solved on the C. elegans TAX-4 protein)
 - cryo-EM of the C. elegans CNG channel in the cGMP-bound open state; homotetramer with
   an unusual voltage-sensor-like domain (deficient voltage dependence); C-linker gating
   ring couples cyclic-nucleotide binding to the gate; selectivity filter lined by a
   functionally important glutamate + backbone carbonyls.
-  [PMID:28099415 "Here we report a 3.5-Å-resolution single-particle electron cryo-microscopy structure of a cyclic-nucleotide-gated channel from Caenorhabditis elegans in the cyclic guanosine monophosphate (cGMP)-bound open state."]
-  [PMID:28099415 "The selectivity filter is lined by the carboxylate side chains of a functionally important glutamate and three rings of backbone carbonyls."]
+  [source: PMID:28099415 "Here we report a 3.5-Å-resolution single-particle electron cryo-microscopy structure of a cyclic-nucleotide-gated channel from Caenorhabditis elegans in the cyclic guanosine monophosphate (cGMP)-bound open state."]
+  [source: PMID:28099415 "The selectivity filter is lined by the carboxylate side chains of a functionally important glutamate and three rings of backbone carbonyls."]
 - Mechanism of ligand (cGMP) activation; open/closed states; central-gate residues
   (F403, V407) and CNBD contacts characterized by mutagenesis.
-  [PMID:32483338 "Mechanism of ligand activation of a eukaryotic cyclic nucleotide-gated channel."]
+  "Mechanism of ligand activation of a eukaryotic cyclic nucleotide-gated channel." (PMID:32483338)
 - UniProt SUBUNIT: `Homotetramer. {ECO:0000269|PubMed:28099415, ...:32483338, ...:35233102}`.
   Note the IPI `identical protein binding` GOA annotations (PMID:28099415, PMID:32483338)
   reflect this homotetramer self-association.
@@ -48,13 +48,13 @@ to form the native heteromeric sensory channel.
 ### Cellular localization
 - Expressed at the sensory endings of thermosensory, gustatory, and olfactory neurons;
   TAX-4::GFP partly localized to sensory endings.
-  [PMID:8893027 "The Tax-4::GFP fusion is partly localized at the sensory endings of these neurons."]
+  [source: PMID:8893027 "The Tax-4::GFP fusion is partly localized at the sensory endings of these neurons."]
 - Localizes to (non-motile) sensory cilia; ciliary trafficking/localization of the
   TAX-4 CNGA and TAX-2 CNGB subunits is cell- and subunit-specific.
-  [PMID:23886944 "identify sequences required for efficient ciliary targeting and localization of the TAX-2 CNGB and TAX-4 CNGA subunits."]
+  [source: PMID:23886944 "identify sequences required for efficient ciliary targeting and localization of the TAX-2 CNGB and TAX-4 CNGA subunits."]
 - In AFD, the cGMP-gated channel is anchored within the proximal ciliary region by
   NPHP-2/inversin — the ciliary "inversin compartment".
-  [PMID:25335890 "requires NPHP-2 (known as inversin in mammals) to anchor a cGMP-gated ion channel within the proximal ciliary region."]
+  [source: PMID:25335890 "requires NPHP-2 (known as inversin in mammals) to anchor a cGMP-gated ion channel within the proximal ciliary region."]
 - Cilia membrane composition/morphogenesis context (TUB-1/Tubby); CNG channel is a
   ciliary signaling cargo. [PMID:31259686] (localization/tissue-specificity reference in
   UniProt; SUBCELLULAR LOCATION Cell projection, cilium.)
@@ -62,31 +62,31 @@ to form the native heteromeric sensory channel.
 ### Biological processes (cGMP sensory transduction as effector channel)
 - **Thermosensation / thermotaxis:** tax-4 mutants fail temperature responses; TAX-4 is
   required for AFD thermosensitivity and isothermal tracking.
-  [PMID:8893027 "they fail to respond to temperature or to water-soluble or volatile chemical attractants."]
-  [PMID:21315599 "Mutations in the tax-4 cyclic nucleotide-gated (CNG) channel have been shown to abolish AFD thermosensitivity and IT"]
+  [source: PMID:8893027 "they fail to respond to temperature or to water-soluble or volatile chemical attractants."]
+  [source: PMID:21315599 "Mutations in the tax-4 cyclic nucleotide-gated (CNG) channel have been shown to abolish AFD thermosensitivity and IT"]
 - **AFD gene expression / neuron function:** CMK-1 and TAX-4 regulate AFD gene
   expression, morphology and function; TAX-4 needed in larval stages to maintain adult
   gene expression; acts cell-autonomously.
-  [PMID:14711416 "the CMK-1 Ca2+/calmodulin-dependent protein kinase I (CaMKI) and the TAX-4 cyclic nucleotide-gated channel regulate gene expression, morphology, and functions of the AFD thermosensory neurons."]
+  [source: PMID:14711416 "the CMK-1 Ca2+/calmodulin-dependent protein kinase I (CaMKI) and the TAX-4 cyclic nucleotide-gated channel regulate gene expression, morphology, and functions of the AFD thermosensory neurons."]
 - **O2 sensation / aerotaxis / hyperoxia avoidance:** high-O2 avoidance requires the
   tax-2/tax-4 CNG channel + sGC gcy-35.
-  [PMID:15220933 "Avoidance of high oxygen levels by C. elegans requires the sensory cGMP-gated channel tax-2/tax-4 and a specific soluble guanylate cyclase homologue, gcy-35."]
+  [source: PMID:15220933 "Avoidance of high oxygen levels by C. elegans requires the sensory cGMP-gated channel tax-2/tax-4 and a specific soluble guanylate cyclase homologue, gcy-35."]
 - **O2-evoked cGMP/Ca2+ dynamics:** cGMP rise → sustained Ca2+ response that depends on
   cGMP-gated ion channels (negative-feedback architecture).
-  [PMID:23940325 "Increased cGMP leads to a sustained Ca2+ response in the neuron that depends on cGMP-gated ion channels."]
+  [source: PMID:23940325 "Increased cGMP leads to a sustained Ca(2+) response in the neuron that depends on cGMP-gated ion channels."]
 - **CO2 sensation / avoidance:** CO2-evoked Ca2+ responses in AFD and BAG neurons
   require cGMP-gated ion channels; CO2 avoidance requires channels containing TAX-2/TAX-4.
-  [PMID:21435556 "CO2-evoked Ca2+ responses in AFD and BAG neurons require cGMP-gated ion channels."]
-  [PMID:21435556 "Avoidance requires cGMP-gated ion channels containing the TAX-2 and TAX-4 subunits"]
+  [source: PMID:21435556 "CO(2)-evoked Ca(2+) responses in AFD and BAG neurons require cGMP-gated ion channels."]
+  [source: PMID:21435556 "Avoidance requires cGMP-gated ion channels containing the TAX-2 and TAX-4 subunits"]
 - **Phototransduction (ASJ):** light → G-protein → cGMP → opening of cGMP-sensitive CNG
   channels in ASJ photoreceptor neuron.
-  [PMID:20436480 "opening of cGMP-sensitive CNG channels and stimulation of photoreceptor cells."]
+  [source: PMID:20436480 "opening of cGMP-sensitive CNG channels and stimulation of photoreceptor cells."]
 - **Chemosensation / neuroendocrine signaling:** chemosensory detection in ASJ of P.
   aeruginosa metabolites induces daf-7/TGF-β expression (UniProt: TAX-4 up-regulates daf-7
   transcription in ASI/ASJ). [PMID:25303524] (positive regulation of gene expression).
 - **Sensory axon maintenance:** tax-2/tax-4 required for maintenance of correct sensory
   axon structure (inappropriate late-larval axon outgrowth in mutants).
-  [PMID:9486798 "tax-2 and tax-4 are required for the maintenance of correct axon structure"]
+  [source: PMID:9486798 "tax-2 and tax-4 are required for the maintenance of correct axon structure"]
 
 ## NOT known / open questions (candidate knowledge_gaps)
 1. **In vivo subunit stoichiometry of the native TAX-4/TAX-2 channel.** In vitro/structural

@@ -15,7 +15,7 @@ ligand had ever been reported for ACBD3**. **That was false**, and the correctio
 **The source that refutes it was already cited here, in a sentence I quoted the second half of.**
 PMID:38134218's introduction reads:
 
-[PMID:38134218 "The ACBD domain oligomerizes upon binding to C18:1-CoA or C16:0-CoA"]
+[source: PMID:38134218 "The ACBD domain oligomerizes upon binding to C18:1-CoA or C16:0-CoA"]
 
 I quoted the *tail* of that same sentence — "the GOLD domain and its extended UR interact with
 multiple different golgins…" — for the domain map, and never read the head of it, which names the
@@ -23,39 +23,26 @@ ligands. Rule 1 (*quote to the end of the interpreting clause*) has a mirror ima
 start of the sentence too.** The primary source it points to is Soupene and Kuypers 2015
 (PMID:26290611), whose abstract makes the ACBD3 claim by contrast:
 
-[PMID:26290611 "In contrast to ACBD1 and ACBD3, ligand binding did not result in the dimerization
-of ACBD6."]
+[source: PMID:26290611 "In contrast to ACBD1 and ACBD3, ligand binding did not result in the dimerization of ACBD6."]
 
 That paper is *titled* for ACBD6, which is why it never surfaced in any ACBD3-keyed search — and
 why the campaign rule about not treating a silent record as evidence of absence exists.
 
 **And the ACB domain has a gene-specific function too.** PMID:23166793: ACBD3 binds SREBP1 directly
-and blocks its maturation [PMID:23166793 "ACBD3 blocked intracellular maturation of SREBP1 probably
-through directly binding with the lipid regulator rather than disrupted SREBP1-SCAP-Insig1
-interaction"]. The ACB-containing N-terminus plays an important part in that effect — but only a
+and blocks its maturation [source: PMID:23166793 "ACBD3 blocked intracellular maturation of SREBP1 probably through directly binding with the lipid regulator rather than disrupted SREBP1-SCAP-Insig1 interaction"]. The ACB-containing N-terminus plays an important part in that effect — but only a
 part, since deleting it attenuates FASN-promoter suppression from 76% to 40% rather than abolishing
-it, and the co-IP itself used full-length ACBD3 [PMID:23166793 "Taken together, these results
-suggest that ACB domain-containing N-terminal sequence of ACBD3 plays an important role in its
-regulatory effects on SREBP1."]. The lipogenic readout is real but weaker than the
-abstract implies — unchanged at 48 h, reduced only at 72 h [PMID:23166793 "if allowing
-overexpressed ACBD3 to be present in the cells for longer time (72 hours), we could see the
-reduction of palmitate synthesis"].
+it, and the co-IP itself used full-length ACBD3 [source: PMID:23166793 "Taken together, these results suggest that ACB domain-containing N-terminal sequence of ACBD3 plays an important role in its regulatory effects on SREBP1."]. The lipogenic readout is real but weaker than the
+abstract implies — unchanged at 48 h, reduced only at 72 h [source: PMID:23166793 "if allowing overexpressed ACBD3 to be present in the cells for longer time (72 hours), we could see the reduction of palmitate synthesis"].
 
 **Why non-core rather than accepted as core.** The binding is demonstrated, so the InterPro
 inference is corroborated. But no acyl-CoA-*dependent* step in ACBD3's Golgi activity is
 known. This is a statement about the **ligand**, not the domain — the ACB domain has its own
 functions (SREBP1 restraint, and the FAPP2 attribution; see the domain map). What is absent is
 any demonstrated consequence of acyl-CoA binding. Deleting the ACBD domain does not prevent Golgi
-localisation [PMID:38134218 "Our data suggest that the binding of ACBD3 to C18:1-CoA, C16:0-CoA or
-related fatty acyl chains and the subsequent oligomerization does not affect its recruitment to the
-Golgi as deletion of the ACBD domain does not prevent Golgi localization."], and the domain is
+localisation [source: PMID:38134218 "Our data suggest that the binding of ACBD3 to C18:1-CoA, C16:0-CoA or related fatty acyl chains and the subsequent oligomerization does not affect its recruitment to the Golgi as deletion of the ACBD domain does not prevent Golgi localization."], and the domain is
 dispensable for **3A-mediated** PI4KB recruitment — the enteroviral assay, not host recruitment on
 its own
-[PMID:30755512 "we show that acyl-coenzyme A
-binding (ACB) and charged-amino-acid region (CAR) domains are dispensable for 3A-mediated PI4KB
-recruitment and efficient enterovirus replication"], with Q+GOLD sufficient [PMID:30755512 "we
-dissected the different domains of ACBD3 and uncovered that the glutamine-rich region (Q) and Golgi
-dynamics domain (GOLD) together suffice to support enterovirus replication"]. A real molecular
+[source: PMID:30755512 "we show that acyl-coenzyme A binding (ACB) and charged-amino-acid region (CAR) domains are dispensable for 3A-mediated PI4KB recruitment and efficient enterovirus replication"], with Q+GOLD sufficient [source: PMID:30755512 "we dissected the different domains of ACBD3 and uncovered that the glutamine-rich region (Q) and Golgi dynamics domain (GOLD) together suffice to support enterovirus replication"]. A real molecular
 function; not the core one.
 
 ### How the error survived eight rounds
@@ -165,16 +152,12 @@ negative one, and it belongs to UniProt.
 | UniProt SUBUNIT line | **(By similarity)**, ECO:0000250 | binds RI-alpha; does **not** bind RI-beta or **RII-alpha** |
 | PMID:37044218 (2023, human) | experimental | GOLD domain binds **RIIα**; RIα not detected in the same pull-down, but explicitly *not* excluded |
 
-The 2023 pull-down detects RIIα and not RIα [PMID:37044218 "His-RIIα, but not His-RIα, was
-readily detected in the pulldown fraction"], but the authors do **not** read that as excluding RI.
+The 2023 pull-down detects RIIα and not RIα [source: PMID:37044218 "His-RIIα, but not His-RIα, was readily detected in the pulldown fraction"], but the authors do **not** read that as excluding RI.
 Two sentences in the same paragraph do the reconciling for us:
 
-- [PMID:37044218 "it is possible that ACBD3 binds RIα in such low affinity that this binding is
-  below the detection limit in our assay."] — a dual-specific AKAP binds RI 10–100 fold more
+- [source: PMID:37044218 "it is possible that ACBD3 binds RIα in such low affinity that this binding is below the detection limit in our assay."] — a dual-specific AKAP binds RI 10–100 fold more
   weakly than RII, so a negative pull-down is not a negative interaction.
-- [PMID:37044218 "The discrepancy between ACBD3’s preference for the R subunit at different
-  organelles may be explained by the fact that RI and RII are highly enriched at the mitochondria
-  and the Golgi apparatus, respectively"] — i.e. one protein, two compartments, two subunits.
+- [source: PMID:37044218 "The discrepancy between ACBD3’s preference for the R subunit at different organelles may be explained by the fact that RI and RII are highly enriched at the mitochondria and the Golgi apparatus, respectively"] — i.e. one protein, two compartments, two subunits.
 
 So "which subunit" is not a live dispute: the Golgi pool is RII-anchored, the mitochondrial pool
 RI-anchored, and both records can be right. Per the project rule about not overruling curators, the
@@ -189,8 +172,7 @@ record, and that specific point remains a UniProt correction to report.
 `GO:0034237` is unaffected either way: the term is agnostic about which R subunit binds.
 
 **Why this matters beyond the isoform.** The 2023 paper places the RII interaction in the **GOLD
-domain** [PMID:37044218 "the GOLD domain of ACBD3 directly interacts with the regulatory subunit II
-(RII) of PKA and effectively recruits PKA holoenzyme to the Golgi"]. Combined with the Q-domain
+domain** [source: PMID:37044218 "the GOLD domain of ACBD3 directly interacts with the regulatory subunit II (RII) of PKA and effectively recruits PKA holoenzyme to the Golgi"]. Combined with the Q-domain
 correction above, the UR/GOLD split collapses — leaving **three** functional regions, not four:
 
 - **ACB domain** — boundaries are source-dependent (UniProt `83–174`; PMID:23166793 writes
@@ -216,45 +198,33 @@ correction above, the UR/GOLD split collapses — leaving **three** functional r
 An earlier version of these notes called this map "clean and non-overlapping" and set UR
 (golgins) against GOLD (3A, PKA, SEC22B). **That was wrong**, and a reviewer caught it using the
 very paper I had just cited: PMID:38134218 places 3A recruitment at *"the UR of the GOLD
-domain"* [PMID:38134218 "Picornavirus 3A peptide recruits ACBD3 to viral replication sites
-through a protein–protein interaction via the UR of the GOLD domain of ACBD3"], its Figure 1D
-puts I380/K381 four residues downstream of T376 [PMID:38134218 "MWT (M374/W375/T376) residues
-highlighted in blue and protein 3A targeted residues"], and the study's premise is competition
-[PMID:38134218 "We reasoned that the 3A peptide must outcompete the endogenous Golgi-localized
-ACBD3 recruitment factor."]. Having adopted the convention that "the UR of the GOLD domain" is
+domain"* [source: PMID:38134218 "Picornavirus 3A peptide recruits ACBD3 to viral replication sites through a protein–protein interaction via the UR of the GOLD domain of ACBD3"], its Figure 1D
+puts I380/K381 four residues downstream of T376 [source: PMID:38134218 "MWT (M374/W375/T376) residues highlighted in blue and protein 3A targeted residues"], and the study's premise is competition
+[source: PMID:38134218 "We reasoned that the 3A peptide must outcompete the endogenous Golgi-localized ACBD3 recruitment factor."]. Having adopted the convention that "the UR of the GOLD domain" is
 one locus, I could not then use UR and GOLD as *contrasting* labels.
 
 Cross-referencing the two papers makes it sharper still — but the residue has to be read off the
 right experiment. An earlier version of this section said PMID:37044218 "maps RIIα docking to
-**K381**", citing [PMID:37044218 "K381P mutation greatly reduced the interaction between
-RIIα and the GOLD domain, while Q379P and I380P had almost no effect"]. **That over-reads a
-proline scan.** The mutants are prolines chosen as helix breakers [PMID:37044218 "we generated
-GST-tagged GOLD mutants (Q379P, I380P, or K381P) for pulldown assays since proline is known to be
-a potent helix breaker"], and the authors read the result structurally, not as a contact
-[PMID:37044218 "suggesting that K381P disrupts the helical structure and the RIIα-binding
-interface"]. Two sentences later they nominate a contact from the crystal structure:
-[PMID:37044218 "the side chain of Ile380 is mostly available for protein interactions, likely
-involved in binding the shallow hydrophobic groove on RII surface"], with Phe383 buried.
+**K381**", citing [source: PMID:37044218 "K381P mutation greatly reduced the interaction between RIIα and the GOLD domain, while Q379P and I380P had almost no effect"]. **That over-reads a
+proline scan.** The mutants are prolines chosen as helix breakers [source: PMID:37044218 "we generated GST-tagged GOLD mutants (Q379P, I380P, or K381P) for pulldown assays since proline is known to be a potent helix breaker"], and the authors read the result structurally, not as a contact
+[source: PMID:37044218 "suggesting that K381P disrupts the helical structure and the RIIα-binding interface"]. Two sentences later they nominate a contact from the crystal structure:
+[source: PMID:37044218 "the side chain of Ile380 is mostly available for protein interactions, likely involved in binding the shallow hydrophobic groove on RII surface"], with Phe383 buried.
 
 **Second correction, same sentence, opposite direction.** A later version of this paragraph
 then asserted that the RIIα contact residue *is* **I380**. That over-reads too, and the
 reviewer caught it in the half of the sentence I had again cut away: **`I380P` had almost no
 effect.** Quoting the sentence whole, as the rule below demands:
 
-[PMID:37044218 "K381P mutation greatly reduced the interaction between RIIα and the GOLD
-domain, while Q379P and I380P had almost no effect, suggesting that K381P disrupts the
-helical structure and the RIIα-binding interface."]
+[source: PMID:37044218 "K381P mutation greatly reduced the interaction between RIIα and the GOLD domain, while Q379P and I380P had almost no effect, suggesting that K381P disrupts the helical structure and the RIIα-binding interface."]
 
 And the Ile380 nomination is not a measurement. It comes from inspecting the **apo** GOLD
-structure — PDB 5LZ1, ACBD3 alone, no R subunit [PMID:37044218 "Structural illustration is
-generated by PyMOL using the crystal structure file 5LZ1."] — it is hedged ("*likely*
+structure — PDB 5LZ1, ACBD3 alone, no R subunit [source: PMID:37044218 "Structural illustration is generated by PyMOL using the crystal structure file 5LZ1."] — it is hedged ("*likely*
 involved in binding"), and it is offered to explain why the buried Phe383 does not make
 ACBD3 RI-selective. Its only direct test in that paper is the null I380P.
 
 **What the two papers jointly support is the helix, not a residue.** The GOLD domain has one
-α helix [PMID:37044218 "The crystal structure of the GOLD domain consists of one α helix and
-11 β strands"], K381P breaks it and abolishes RIIα binding, and both 3A contact residues
-[PMID:38134218 "in red (I380/K381; AlphaFold2)"] lie inside it. So residues **374–381 remain
+α helix [source: PMID:37044218 "The crystal structure of the GOLD domain consists of one α helix and 11 β strands"], K381P breaks it and abolishes RIIα binding, and both 3A contact residues
+[source: PMID:38134218 "in red (I380/K381; AlphaFold2)"] lie inside it. So residues **374–381 remain
 a shared hub** for the golgins, PKA RII and viral 3A — as *overlapping surfaces*, which is a
 weaker and correct claim. Whether PKA and 3A share a contact residue is exactly what
 `suggested_experiments[3]` is designed to test, so it must not be written as settled.
@@ -270,9 +240,7 @@ foregrounded over 3A-vs-PKA because the paper states the golgin premise itself.
 ACBD3 has **no retrograde-transport annotation at all**. The `GO:0006888` IMP cites
 PMID:37044218, but that paper's subject is Golgi-to-ER retrograde recycling: anterograde cargo
 arrival is the *trigger*, and what ACBD3 controls is whether retrograde transport runs
-constitutively [PMID:37044218 "depletion of ACBD3 reduces the Golgi fraction of RII, resulting in
-moderate, but constitutive activation of PKA and KDELR retrograde transport, independent of cargo
-influx from the ER"].
+constitutively [source: PMID:37044218 "depletion of ACBD3 reduces the Golgi fraction of RII, resulting in moderate, but constitutive activation of PKA and KDELR retrograde transport, independent of cargo influx from the ER"].
 
 So the record captured the trigger and missed the regulated process. `GO:2000156` *regulation of
 retrograde vesicle-mediated transport, Golgi to ER* is proposed as a `NEW` IMP — it has no
@@ -297,26 +265,19 @@ and it supports the claim:
 - The motif is **MWT374-376**, in the **unique region (UR) immediately upstream of the GOLD
   domain**. The paper's own section heading is "ACBD3 is recruited to the Golgi apparatus via a
   protein–protein interaction within a UR of the GOLD domain", and it repeatedly calls the locus
-  "the UR of the GOLD domain" [PMID:38134218 "We thus demonstrated that the residues MWT374-376 in
-  the UR of the GOLD domain of ACBD3 participate in a protein–protein interaction that recruits
-  ACBD3 to the Golgi apparatus."]. So **"MWT motif" and "GOLD domain region" are two resolutions of
+  "the UR of the GOLD domain" [source: PMID:38134218 "We thus demonstrated that the residues MWT374-376 in the UR of the GOLD domain of ACBD3 participate in a protein–protein interaction that recruits ACBD3 to the Golgi apparatus."]. So **"MWT motif" and "GOLD domain region" are two resolutions of
   one site**, not rival claims. The isolated GOLD domain without the UR is cytosolic; 328-528 and
   368-528 are Golgi-localised.
 - Alanine scanning of the 21-residue UR relocalises only one mutant, MWT374-376>AAA, to the
-  cytosol - and that mutant co-immunoprecipitates **neither** golgin [PMID:38134218 "the
-  MWT374-376>AAA mutation that prevents the localization of ACBD3 to the Golgi apparatus does not
-  interact with either of the golgins."].
+  cytosol - and that mutant co-immunoprecipitates **neither** golgin [source: PMID:38134218 "the MWT374-376>AAA mutation that prevents the localization of ACBD3 to the Golgi apparatus does not interact with either of the golgins."].
 - **Giantin and golgin-45 are redundant.** Single giantin knockout does not displace ACBD3
-  [PMID:38134218 "the loss of giantin did not affect the recruitment of ACBD3 to the Golgi"]; only
-  the double knockout does [PMID:38134218 "KO of both golgin-45 and giantin drastically affects the
-  localization of endogenous ACBD3 at the Golgi apparatus"]. That redundancy is precisely why the
+  [source: PMID:38134218 "the loss of giantin did not affect the recruitment of ACBD3 to the Golgi"]; only
+  the double knockout does [source: PMID:38134218 "KO of both golgin-45 and giantin drastically affects the localization of endogenous ACBD3 at the Golgi apparatus"]. That redundancy is precisely why the
   older single-golgin model looked wrong.
 - UniProt's giantin attribution traces to **Sohda 2001 (PMID:11590181), a yeast two-hybrid**
   result, and the 2024 paper says so while noting the knockdown result that unsettled it
-  [PMID:38134218 "Initially, based on a yeast two-hybrid interaction, the golgin giantin was
-  proposed to recruit ACBD3"]. The paper's own introduction also states the combined form -
-  [PMID:38134218 "the GOLD domain and its extended UR interact with multiple different golgins
-  including giantin, golgin-45, and golgin-160"] - which is UniProt's DOMAIN line and the MWT claim
+  [source: PMID:38134218 "Initially, based on a yeast two-hybrid interaction, the golgin giantin was proposed to recruit ACBD3"]. The paper's own introduction also states the combined form -
+  [source: PMID:38134218 "the GOLD domain and its extended UR interact with multiple different golgins including giantin, golgin-45, and golgin-160"] - which is UniProt's DOMAIN line and the MWT claim
   in one sentence.
 
 **So the two sources are reconciled, not in conflict**, and the review now says so with the primary
@@ -331,15 +292,12 @@ fetching the paper.
 Reading it added three things beyond the fix:
 
 1. **SCFD1 (SLY1) is an essential upstream recruitment factor.** Its CRISPR knockout strips ACBD3
-   from the Golgi [PMID:38134218 "Loss of SCFD1, however, resulted in the almost complete loss of
-   ACBD3 from the Golgi apparatus"], and takes PI4KIIIβ with it. **SEC22B is a different case**:
-   ACBD3 binds it, but its knockout [PMID:38134218 "Loss of TMED10 and SEC22B caused a drastic
-   loss of Golgi organization resulting in Golgi fragmentation."] wrecks the Golgi generally, so a
+   from the Golgi [source: PMID:38134218 "Loss of SCFD1, however, resulted in the almost complete loss of ACBD3 from the Golgi apparatus"], and takes PI4KIIIβ with it. **SEC22B is a different case**:
+   ACBD3 binds it, but its knockout [source: PMID:38134218 "Loss of TMED10 and SEC22B caused a drastic loss of Golgi organization resulting in Golgi fragmentation."] wrecks the Golgi generally, so a
    specific requirement for ACBD3 recruitment cannot be read off it. The review therefore
    attributes the upstream *requirement* to SCFD1 alone and annotates SEC22B only as a binding
    partner.
-2. **The UR plus GOLD domain binds the longin domain of SEC22B** [PMID:38134218 "We thus conclude
-   that the UR and GOLD domain of ACBD3 interacts with the longin domain of SEC22B"] — the mapped
+2. **The UR plus GOLD domain binds the longin domain of SEC22B** [source: PMID:38134218 "We thus conclude that the UR and GOLD domain of ACBD3 interacts with the longin domain of SEC22B"] — the mapped
    fragment is 328–528, so GOLD alone is not the right attribution. With the SNARE and
    transmembrane domains excluded by truncation. Annotated as a `NEW` `GO:0000149 SNARE binding`
    IPI. Deliberately *not* annotated as complex membership, which the paper does claim: the assays
@@ -373,9 +331,7 @@ PI4KB (via Q domain) / PKA RII (via the UR+GOLD α helix, ~379-383) / FAPP2 / PP
 ```
 
 Sequential, not parallel: ACBD3-giantin binding drops in SCFD1-KO cells, while ACBD3-SCFD1 binding
-is unchanged in the golgin double KO [PMID:38134218 "This suggests that the recruitment of ACBD3 via
-SCFD1 is upstream of the interaction with the golgins, and ACBD3 is recruited to the Golgi in a
-two-step process."].
+is unchanged in the golgin double KO [source: PMID:38134218 "This suggests that the recruitment of ACBD3 via SCFD1 is upstream of the interaction with the golgins, and ACBD3 is recruited to the Golgi in a two-step process."].
 
 ## Three rules, two of them learned on one sentence
 
@@ -442,12 +398,9 @@ treat an introduction's domain enumeration as a work list, not as a citation.
 Round 10 annotated `GO:2000639` and said the cached text carried *no quotable loss-of-function
 result*, so the call rested on overexpression alone. **It does carry one**, three occurrences of it:
 
-[PMID:23166793 "More strikingly, after knocking down endogenous ACBD3, nuclear SREBP1 expression was
-enhanced in both HEK293T and Hep G2 cells"] — with the authors' conclusion
-[PMID:23166793 "All these results strongly suggest that ACBD3 intrinsically plays a negative role in
-SREBP1 protein maturation."] and a specificity control
-[PMID:23166793 "knockdown of endogenous ACBD3 had no effect on the expression of these two
-SREBP-binding proteins, either (Figure S2)"].
+[source: PMID:23166793 "More strikingly, after knocking down endogenous ACBD3, nuclear SREBP1 expression was enhanced in both HEK293T and Hep G2 cells"] — with the authors' conclusion
+[source: PMID:23166793 "All these results strongly suggest that ACBD3 intrinsically plays a negative role in SREBP1 protein maturation."] and a specificity control
+[source: PMID:23166793 "knockdown of endogenous ACBD3 had no effect on the expression of these two SREBP-binding proteins, either (Figure S2)"].
 
 What I read was the **Figure 3 legend**, which describes the experiment and not its outcome. The
 result is the paragraph immediately above it. So the progression across rounds is:
@@ -485,11 +438,8 @@ Checked:
 - UniProt: "Mitochondrion {ECO:0000250}. Note=Also mitochondrial (via its interaction
   with PBR)" [file:human/ACBD3/ACBD3-uniprot.txt] - By similarity, no human
   localisation data.
-- The rodent source (fetched, abstract-only) [PMID:11731621 "Glutathione-S-transferase
-  -PAP7 interacted with both the mitochondrial PBR and cytosolic PKA-RIalpha in MA-10
-  Leydig cells."]; the mitochondrial targeting of PKA is proposed, not shown
-  [PMID:11731621 "PAP7 may function by targeting the PKA isoenzyme to organelles rich
-  in PBR, i.e. mitochondria"].
+- The rodent source (fetched, abstract-only) [source: PMID:11731621 "Glutathione-S-transferase -PAP7 interacted with both the mitochondrial PBR and cytosolic PKA-RIalpha in MA-10 Leydig cells."]; the mitochondrial targeting of PKA is proposed, not shown
+  [source: PMID:11731621 "PAP7 may function by targeting the PKA isoenzyme to organelles rich in PBR, i.e. mitochondria"].
 - No presequence, no TM; ACBD3 is a peripheral Golgi membrane scaffold. Any
   mitochondrial pool would be peripheral on the TSPO-bearing outer membrane, but that
   is one indirect (partner-location) line.

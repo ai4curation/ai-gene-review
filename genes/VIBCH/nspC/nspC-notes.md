@@ -11,13 +11,10 @@ abstract-only).
 
 Key evidence:
 
-- Genetics in V. cholerae: [PMID:19196710 "Deletion of VC1623 resulted in the
-  disappearance of norspermidine and the novel accumulation of
-  carboxynorspermidine"]; both sym-norspermidine and spermidine are lost.
+- Genetics in V. cholerae: [source: PMID:19196710 "Deletion of VC1623 resulted in the disappearance of norspermidine and the novel accumulation of carboxynorspermidine"]; both sym-norspermidine and spermidine are lost.
 - Substrate specificity of the orthologue (V. vulnificus CANSDC, assayed in the
   same paper): carboxynorspermidine preferred 20-fold over carboxyspermidine,
-  with [PMID:19196710 "no activity with l -arginine, l -lysine, and meso
-  -diaminopimelate"]. This contradicts the IBA diaminopimelate decarboxylase
+  with [source: PMID:19196710 "no activity with l -arginine, l -lysine, and meso -diaminopimelate"]. This contradicts the IBA diaminopimelate decarboxylase
   activity transferred from PTN000159906.
 - Orthologue genetics outside Vibrio: C. jejuni [PMID:22025614] and
   B. thetaiotaomicron [PMID:27118128] show the CASDC orthologue makes spermidine.
@@ -67,20 +64,14 @@ the decarboxylases).
 
 The comparative literature requires a substrate-specific reading. The B. fragilis
 and C. leptum enzymes have measured putrescine/DAP kinetics, but these are not
-measurements of this target [PMID:37437886, "These data suggest that both enzymes
-can use putrescine or DAP and thus produce carboxyspermidine or
-carboxynorspermidine."]. Agmatine was not tested in those comparisons. The 2025
+measurements of this target [source: PMID:37437886 "These data suggest that both enzymes can use putrescine or DAP and thus produce carboxyspermidine or carboxynorspermidine."]. Agmatine was not tested in those comparisons. The 2025
 reconstruction shows that related pairs can make tetramines or use agmatine;
-those functions are not transferred here [PMID:40074085, "The ASA-dependent
-pathway consisting of CASDH/CASDC homologs has diversified during evolution
-to produce norspermidine (29), N1-aminopropylagmatine (37), and as we have shown
-here, spermidine and Spm/Tspm."]. Physiological product identity, reconstructed
+those functions are not transferred here [source: PMID:40074085 "The ASA-dependent pathway consisting of CASDH/CASDC homologs has diversified during evolution to produce norspermidine (29), N1-aminopropylagmatine (37), and as we have shown here, spermidine and Spm/Tspm."]. Physiological product identity, reconstructed
 pathway activity and isolated-enzyme turnover are distinct evidence.
 
 The 2009 deletions/complementations used C6709, not the N16961 reference strain.
 These are same-species locus assignments, not claims of an N16961 experiment
-[PMID:19196710, "Wild-type V. cholerae strain C6709 cells grown in M9 minimal
-medium"]. Purified CANSDC specificity, including lack of meso-diaminopimelate
+[source: PMID:19196710 "Wild-type V. cholerae strain C6709 cells grown in M9 minimal medium"]. Purified CANSDC specificity, including lack of meso-diaminopimelate
 activity and 20-fold substrate preference, was measured in the V. vulnificus
 ortholog; it is not a direct Q9KRL4 assay. No blanket absence of experimental
 support is inferred from these strain distinctions.

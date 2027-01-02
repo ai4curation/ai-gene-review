@@ -5,7 +5,7 @@ Accession: Q9V9R2. Planned FlyBase gene-group module (not yet committed to modul
 ## Literature journal
 
 - VCB-Cul2 [PMID:11006129]; Roc1a binds Cul1-4 [PMID:18698375].
-- JAK/STAT with Socs36E: [PMID:26277564 "We demonstrated that loss of Cul2 in the follicle cells significantly increased nuclear STAT protein levels, which resulted in additional cells acquiring invasive properties."]
+- JAK/STAT with Socs36E: [source: PMID:26277564 "We demonstrated that loss of Cul2 in the follicle cells significantly increased nuclear STAT protein levels, which resulted in additional cells acquiring invasive properties."]
 - Ovarian niche Dpp [PMID:26206612]; testis germline enclosure [PMID:25459658]; NMJ and female germline [PMID:21869472]; CrPV-1A [PMID:30308158].
 
 ## Decisions

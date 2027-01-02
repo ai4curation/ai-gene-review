@@ -3,9 +3,9 @@
 Module: `dntp_de_novo_synthesis`, role = alternative large (R1/alpha) subunit of class Ia RNR.
 
 ## Evidence journal
-- Alternative, non-essential large subunit, ~80% identical to Rnr1; high-copy RNR3 suppresses rnr1 [PMID:2199320 "A high-copy-number clone of RNR3 is able to suppress the lethality of rnr1 mutations."]
-- Very low intrinsic activity, activated with Rnr1 [PMID:11893751 "The in vitro activity of Rnr3 was less than 1% of the Rnr1 activity."; "a strong synergism between Rnr3 and Rnr1 was observed"]
-- Cytoplasmic, detectable only after HU/MMS or in crt1 [PMID:12732713 "Interestingly, under each of these conditions, Rnr3 was predominantly present in the cytoplasm"]
+- Alternative, non-essential large subunit, ~80% identical to Rnr1; high-copy RNR3 suppresses rnr1 [source: PMID:2199320 "A high-copy-number clone of RNR3 is able to suppress the lethality of rnr1 mutations."]
+- Very low intrinsic activity, activated with Rnr1 [source: PMID:11893751 "The in vitro activity of Rnr3 was less than 1% of the Rnr1 activity."] [source: PMID:11893751 "a strong synergism between Rnr3 and Rnr1 was observed"]
+- Cytoplasmic, detectable only after HU/MMS or in crt1 [source: PMID:12732713 "Interestingly, under each of these conditions, Rnr3 was predominantly present in the cytoplasm"]
 - UniProt: allosteric specificity/activity sites on the large subunit (by similarity) [UniProt:P21672]
 
 ## Annotation decisions

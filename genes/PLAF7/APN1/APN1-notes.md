@@ -1,0 +1,16 @@
+# PfApn1 (Q8IE02, PF3D7_1332600)
+
+The 3D7 record is the reference for the P. falciparum enzyme cited in the P. berghei APN1 review. The primary abstract identifies PfApn1 but does not specify the strain used in the assays.
+
+- **Catalysis and cofactors.** PMID:31386260 — “Of the panel of enzymes identified for base excision repair (BER), we characterized the apurinic/apyrimidinic (AP) endonuclease PfApn1-an EndoIV whose homolog is not known in humans.” PMID:31386260 — “PfApn1 targeted to the mitochondrion and functioned as an AP endonuclease requiring both Zn2+ and Mn2+ ions for maximal activity.” PMID:31386260 — “Mutation of the critical third metal-binding site residue H542 resulted in the loss of Mn2+ (but not Zn2+ ) binding indicating that Mn2+ bound PfApn1 at this site; this was further supported by molecular dynamic simulation.”
+- **DNA end chemistry.** PMID:31386260 — “PfApn1 also functioned as a 3'-phosphatase that would enable removal of 3'-blocks for DNA polymerase activity during BER.” A terminal phosphate is a monoester. Cleaving it supports GO:0046403. AP-site incision accounts separately for hydrolysis of a backbone bond. The narrower catalytic repertoire is explicit. PMID:31386260 — “Interestingly, unlike Escherichia coli and yeast EndoIV homologs, PfApn1 lacked 3'-5' exonuclease activity and also did not cleave damaged bases by nucleotide incision repair (NIR).”
+- **Location.** PMID:31386260 — “Characterization of a critical mitochondrion-targeted AP endonuclease provides evidence for a functional BER pathway in the parasite organelle.” The direct evidence for exclusive localization belongs to the other species. PMID:33711786 — “Using reverse genetic approaches, we provide direct evidence that Apn1 is exclusively localized to the mitochondria of P. berghei.”
+- **Second AP endonuclease.** PMID:33743509 — “PfApe1 localized in the mitochondrion and exhibited AP-site cleavage, 3'-5' exonuclease, 3'-phosphatase, nucleotide incision repair (NIR) and RNA cleavage activities indicating a wider functional role than PfApn1.” The overlapping assays leave the division of mitochondrial repair work between the two enzymes open.
+
+## Phylogenetic evidence
+
+PANTHER 19.0 places the target at PTN001086974 in PTHR21445:SF0. APN1-phylo.yaml shows its path and the seed positions. APN1-paint.tsv contains the release header and the first eight IBD.gaf fields for all records whose second field matches one of the four nodes on that path (PAINT release dated 2026-08-28). All five are gains. The root has both the AP-site incision term and the phosphodiesterase term. Q8IE02 is a seed for each. Check the chemistry of the target seed before using the latter for 3′-end cleaning. The nuclear gain at PTN000485021 rests on two opisthokont donors, whereas the mitochondrial gain at the same node includes the parasite itself. A candidate PAINT request would ask whether to narrow the nuclear gain on the Plasmodium branch and reassess the phosphodiesterase seed at the root. No request has been filed.
+
+## Source availability
+
+The three cited papers have tracked abstract records. The Q8IE02 mutagenesis feature and function comment are cited as curated secondary sources where they add detail. The Perplexity deep-research recipe reported that the provider was unavailable.

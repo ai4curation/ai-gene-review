@@ -14,7 +14,7 @@ i.e. this is a **Mid2-like cell-wall-integrity (CWI) stress sensor**.
 machinery." That description is a **name collision**: in *S. pombe* the **Mtr4-like helicase**
 is a *different* gene, PomBase standard name **mtl1 = SPAC17H9.02** (an MTREC/NURS-complex
 DExH-box RNA helicase; UniProt O60058), reviewed e.g. in
-[PMID:24210919 "Mtr4-like protein coordinates nuclear RNA processing..."] and
+"Mtr4-like protein coordinates nuclear RNA processing..." (PMID:24210919) and
 [PMID:26089201 (MTREC targets CUTs), Nat Commun 6:7050]. The two share the abbreviation
 "Mtl" but stand for entirely different things (Mid-Two-Like vs Mtr4-Like). The UniProt
 record for O94317 is decisive: it is a **serine-rich GPI-anchored plasma-membrane/ER
@@ -50,7 +50,7 @@ canonical architecture of fungal plasma-membrane cell-wall stress sensors (Wsc/M
   [GOA GO:0009897 external side of plasma membrane, TAS PMID:12845604]; ER + cell membrane
   [UniProt, PubMed:16823372 ORFeome localization; PubMed:12845604 GPI prediction].
   PMID:12845604 is the genome-wide fungal-GPI-protein prediction study
-  ["only 33 GPI candidates were identified" in Sz. pombe] — supports GPI/cell-surface class,
+  [source: PMID:12845604 "only 33 GPI candidates were identified"] (in Sz. pombe) — supports GPI/cell-surface class,
   abstract-only (full_text_available: false).
 - **It is a member of the Mid2-like cell-wall sensor family** (PomBase name "Mid Two-Like";
   product "cell wall sensor Mtl1/Mtl3"). The *S. pombe* CWI sensor family (Wsc1, Mtl2, Mid2-like
@@ -126,6 +126,10 @@ finding; no fabricated function was introduced.
   sets the characterisation status to "biological role published". A genome-wide screen on this gene in
   S. pombe that PomBase treats as establishing a biological role means the ND may no longer hold; a curator
   should check whether PomBase now has a BP for mtl3. The action was not changed.
+- Resolution (2026-12-13): NOT STALE, ACCEPT kept (nd_case TRUE_GAP, matching the WHOLLY_DARK
+  BIOLOGY gap). PMID:37787768 is a genome-wide deletion-collection phenomics screen [source: PMID:37787768 "We performed colony-based phenotyping of the deletion mutants for the non-essential S. pombe genes in response to different nutrient, drug, and stress conditions."]; mtl3 is not named in the text and the hit
+  is not followed up, and PomBase's GOA still has no BP for mtl3 (only the ND). A PubMed search for
+  mtl3 / SPBC215.13 in S. pombe found no other paper.
 
 ## Correction (2026-12-07): there is no transmembrane segment, and mtl3 is not a Mid2-like sensor
 

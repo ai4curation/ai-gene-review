@@ -14,28 +14,20 @@ abstract-only.
 - Enoyl-CoA hydratase/isomerase (crotonase) family: Pfam PF00378 (ECH_1), PROSITE PS00166
   (ENOYL_COA_HYDRATASE), InterPro IPR001753, IPR018376; PANTHER PTHR42964:SF1.
 - Third gene of the liuRABCDE cluster (PA2011-PA2016); LiuB/LiuD (PA2014/PA2012) are the
-  methylcrotonyl-CoA carboxylase subunits [PMID:16272386 "The two subunits of MCase corresponded to
-  liuB/liuD (PA2014/PA2012)"], LiuE (PA2011) the HMG-CoA lyase [PMID:19459965 "the liuE gene of P.
-  aeruginosa encodes for the HMG-CoA lyase"].
+  methylcrotonyl-CoA carboxylase subunits [source: PMID:16272386 "The two subunits of MCase corresponded to liuB/liuD (PA2014/PA2012)"], LiuE (PA2011) the HMG-CoA lyase [source: PMID:19459965 "the liuE gene of P. aeruginosa encodes for the HMG-CoA lyase"].
 
 ## Pathway logic
 
 Leucine/isovalerate catabolism: isovaleryl-CoA (LiuA) -> 3-methylcrotonyl-CoA -> carboxylation (LiuB/LiuD)
 -> 3-methylglutaconyl-CoA -> hydration (LiuC, the step this gene is named for) -> HMG-CoA -> cleavage
 (LiuE) -> acetyl-CoA + acetoacetate. Acyclic monoterpenoids (citronellol, geraniol) are degraded by the Atu
-pathway, which joins the Liu pathway at methylcrotonyl-CoA [PMID:16272386 "The catabolic pathway of
-citronellol (Atu, acyclic terpene utilization) enters that of leucine/isovalerate (Liu, leucine and
-isovalerate utilization) at the level of methylcrotonyl-CoA."]. LiuC therefore acts in both pathways in
-P. aeruginosa, and the genetics agree: [PMID:18625020 "Mutants with insertion in any of the liu genes were
-unable to utilize acyclic terpenes or leucine/isovalerate"]; [PMID:16517656 "Our results suggest that the
-atu and liu clusters are bifunctional operons involved in both the AMTC and leucine catabolic pathways."].
+pathway, which joins the Liu pathway at methylcrotonyl-CoA [source: PMID:16272386 "The catabolic pathway of citronellol (Atu, acyclic terpene utilization) enters that of leucine/isovalerate (Liu, leucine and isovalerate utilization) at the level of methylcrotonyl-CoA."]. LiuC therefore acts in both pathways in
+P. aeruginosa, and the genetics agree: [source: PMID:18625020 "Mutants with insertion in any of the liu genes were unable to utilize acyclic terpenes or leucine/isovalerate"]; [source: PMID:16517656 "Our results suggest that the atu and liu clusters are bifunctional operons involved in both the AMTC and leucine catabolic pathways."].
 
 The terpene role is not a property of the hydratase: LiuC acts on 3-methylglutaconyl-CoA, which is a
 leucine catabolic intermediate. Terpenoid catabolism uses LiuC only where an Atu pathway feeds
 methylcrotonyl-CoA into the Liu pathway. Most organisms with a LiuC-type hydratase have leucine catabolism
-and no Atu pathway; P. putida KT2440 grows on leucine but not on acyclic terpenes [PMID:16820476 "P.
-fluorescens, but not P. putida, could grow on acyclic terpenes (citronellol and citronellate), while both
-species were able to utilize leucine and isovalerate"].
+and no Atu pathway; P. putida KT2440 grows on leucine but not on acyclic terpenes [source: PMID:16820476 "P. fluorescens, but not P. putida, could grow on acyclic terpenes (citronellol and citronellate), while both species were able to utilize leucine and isovalerate"].
 
 ## Term precision
 
@@ -49,8 +41,7 @@ No purified-enzyme assay of P. aeruginosa LiuC was found. The PseudoCAP MF row i
 abstract does not mention a liuC mutant or a hydratase assay. The MF is nevertheless well supported by
 pathway logic (it is the only hydratase in the liu cluster, whose carboxylase product is
 3-methylglutaconyl-CoA and whose lyase substrate is HMG-CoA), by the crotonase-family signature, and by the
-characterised Myxococcus LiuC homolog [PMID:27271456 "The first step into this pathway is mediated by LiuC,
-a member of the 3-methylglutaconyl CoA hydratases (MGCH)."] (a different paralog, which that paper notes is
+characterised Myxococcus LiuC homolog [source: PMID:27271456 "The first step into this pathway is mediated by LiuC, a member of the 3-methylglutaconyl CoA hydratases (MGCH)."] (a different paralog, which that paper notes is
 more similar to human MGCH than to bacterial forms).
 
 ## Annotation decisions

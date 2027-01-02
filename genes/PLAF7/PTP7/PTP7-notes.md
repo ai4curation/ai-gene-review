@@ -11,8 +11,7 @@ The paper tagged endogenous PTP7 with GFPsand and HA, placed PTP7 at
 host-cytoplasmic puncta by live fluorescence microscopy, at the periphery of
 REX1-labeled Maurer's clefts by super-resolution microscopy, at Maurer's clefts
 and vesicle-like structures by immunogold electron microscopy, and in partial
-co-occurrence with the electron-dense-vesicle marker PTP2 [PMID:35930605, "Gold
-particles are observed at the Maurer's clefts and at vesicle-like structures"].
+co-occurrence with the electron-dense-vesicle marker PTP2 [source: PMID:35930605 "Gold particles are observed at the Maurer's clefts and at vesicle-like structures"].
 
 PTP7-GFPsand GFP-Trap recovered Maurer's-cleft, J-dot, electron-dense-vesicle
 and RBC-skeleton proteins. The immunoblot confirmation covers PF3D7_0801000 and

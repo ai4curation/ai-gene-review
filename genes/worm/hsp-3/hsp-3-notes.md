@@ -27,8 +27,7 @@ canonical `hsp-4::GFP` ER-stress reporter.
 
 ### Localization
 - ER lumen. UniProt: `SUBCELLULAR LOCATION: Endoplasmic reticulum lumen`. Directly stated for
-  HSP-3 in the FIC-1 paper: [PMID:27138431 "HSP-1 is predominantly cytosolic, whereas HSP-3 is
-  retained within the ER lumen."]. The signal peptide + `DDKDEL` retention motif are consistent.
+  HSP-3 in the FIC-1 paper: [source: PMID:27138431 "HSP-1 is predominantly cytosolic, whereas HSP-3 is retained within the ER lumen."]. The signal peptide + `DDKDEL` retention motif are consistent.
 - The pan-HSP70 IBA also propagated `cytoplasm`, `nucleus`, and `membrane` to HSP-3. These are
   ancestral/aspecific localizations of the broad HSP70 family (which includes cytosolic and
   nuclear members); for a dedicated ER-lumenal BiP with a cleaved signal peptide and DDKDEL
@@ -38,8 +37,7 @@ canonical `hsp-4::GFP` ER-stress reporter.
 - UniProt FUNCTION (by similarity): `Probably plays a role in facilitating the assembly of
   multimeric protein complexes inside the ER.` [UniProt:P27420]
 - The two worm BiPs are treated as chaperones that cross-compensate:
-  [PMID:27138431 "elegans encodes two Grp78/BiP homologues, hsp-3 and hsp-4, assumed to
-  cross-compensate for each other in their roles as ER-residing protein chaperones"].
+  [source: PMID:27138431 "elegans encodes two Grp78/BiP homologues, hsp-3 and hsp-4, assumed to cross-compensate for each other in their roles as ER-residing protein chaperones"].
 - GOA: `protein folding chaperone` (GO:0044183, IBA), `protein refolding` (GO:0042026, IBA),
   `ATP hydrolysis activity` (GO:0016887), `heat shock protein binding` (GO:0031072, co-chaperone
   interactions), `endoplasmic reticulum chaperone complex` (GO:0034663), `ERAD pathway`
@@ -47,17 +45,12 @@ canonical `hsp-4::GFP` ER-stress reporter.
 
 ### Function — UPR / ER stress
 - HSP-3 (with HSP-4) is part of the BiP-type repressive brake on the three UPR sensors:
-  [PMID:27138431 "HSP-3—together with its close homolog, HSP-4—form a complex with IRE-1, ATF-6
-  and PEK-1, to preclude activation of UPR-related signaling events by preventing either
-  oligomerization of IRE-1 and PEK-1 or proteolytic processing of ATF-6 in the golgi [23]"].
+  [source: PMID:27138431 "HSP-3—together with its close homolog, HSP-4—form a complex with IRE-1, ATF-6 and PEK-1, to preclude activation of UPR-related signaling events by preventing either oligomerization of IRE-1 and PEK-1 or proteolytic processing of ATF-6 in the golgi [23]"].
 - hsp-3 is itself an ER-stress/UPR target. In the Urano et al. genome-wide microarray, the gene
   **C15H9.6 (= hsp-3)** appears in Table I (genes whose tunicamycin induction is attenuated in
   `xbp-1(zc12)` mutants): induction in N2 = 1.32 ± 0.06 (log2), reduced to 0.68 ± 0.05 in the
   xbp-1 mutant — i.e. hsp-3 IS ER-stress-inducible and xbp-1/ire-1-dependent, though more
-  modestly than hsp-4 (F43E2.8; 1.92 → 0.44) and the sHSPs. [PMID:12186849 — Table I lists
-  `C15H9.6 ... 1.32 ± 0.06 ... 0.68 ± 0.05`; general framing: "in C. elegans, the ire-1 and
-  xbp-1 pathway has retained its essential role in upregulating expression of many UPR target
-  genes that are similarly upregulated by the homologous pathway in yeast"].
+  modestly than hsp-4 (F43E2.8; 1.92 → 0.44) and the sHSPs. [source: PMID:12186849 "in C. elegans, the ire-1 and xbp-1 pathway has retained its essential role in upregulating expression of many UPR target genes that are similarly upregulated by the homologous pathway in yeast"] (Table I lists `C15H9.6 ... 1.32 ± 0.06 ... 0.68 ± 0.05`; general framing).
   NOTE (paralog caution): the extracted Urano Table I places the display label "HSP-4" next to
   cosmid C15H9.6, but C15H9.6 is unambiguously **hsp-3** per WormBase/UniProt ORFName; the GOA
   IEP/HEP annotation of hsp-3 to UPR is therefore based on the gene actually assayed, not a
@@ -69,14 +62,11 @@ canonical `hsp-4::GFP` ER-stress reporter.
 ### PTM
 - HSP-3 is a direct substrate of the FIC-1 AMPylase (covalent AMP addition). UniProt: `PTM:
   AMPylated by fic-1. {ECO:0000269|PubMed:27138431}`. Direct MS evidence:
-  [PMID:27138431 "two classes of proteins over-represented amongst the AMPylated fraction of
-  proteins: HSP 70 proteins (HSP-1, HSP-3) as well as translation elongation factors ..."].
+  [source: PMID:27138431 "two classes of proteins over-represented amongst the AMPylated fraction of proteins: HSP 70 proteins (HSP-1, HSP-3) as well as translation elongation factors ..."].
 
 ### Physiology (hsp-3-specific)
 - HSP-3 contributes to tolerance of chronic ER stress and innate immunity:
-  [PMID:27138431 "hsp-3 nematodes were very sensitive to P. aeruginosa exposure during early
-  development and only few reached adulthood, highlighting a role for HSP-3 in the tolerance of
-  chronic ER stress and innate immunity."].
+  [source: PMID:27138431 "hsp-3 nematodes were very sensitive to P. aeruginosa exposure during early development and only few reached adulthood, highlighting a role for HSP-3 in the tolerance of chronic ER stress and innate immunity."].
 - Recent paralog-resolved work (Urban et al. 2025, Nat Commun 10.1038/s41467-025-65998-0; bioRxiv
   2025.01.14.633073) shows the two BiPs are **functionally diversified**: HSP-3 carries the more
   canonical ER-folding role while HSP-4 is specialized for interorganellar signaling / ER-phagy
@@ -91,10 +81,8 @@ canonical `hsp-4::GFP` ER-stress reporter.
   HSP-3 (vs HSP-4) is not established.
 - The functional consequence of HSP-3 **AMPylation** by FIC-1 (does it inhibit/tune HSP-3
   chaperone/ATPase activity in vivo, and under what conditions?) is unknown:
-  [PMID:27138431 "Whether AMPylation of different—or even multiple—sites on Heat shock 70 family
-  proteins results in diverse changes of their activities remains to be studied."]; and
-  [PMID:27138431 "it remains to be tested which proteins may represent the primary in vivo
-  targets of FIC-1"].
+  [source: PMID:27138431 "Whether AMPylation of different—or even multiple—sites on Heat shock 70 family proteins results in diverse changes of their activities remains to be studied."]; and
+  [source: PMID:27138431 "it remains to be tested which proteins may represent the primary in vivo targets of FIC-1"].
 - Whether the classic BiP→UPR-sensor repression mechanism is exerted specifically by HSP-3 (vs
   HSP-4, or requiring both) in worms is inferred from mammalian precedent (ref [23] in the FIC-1
   paper) rather than shown directly for HSP-3.

@@ -62,7 +62,7 @@ The mechanism, in the authors' words:
   mutations reduced CycT1 binding and AFF4-dependent transcription."*
   [PMID:23471103]. Independently, a CycT1 point mutant that cannot bind Hexim1 or
   CDK9 still binds AFF4, so the AFF4 site on CycT1 is a distinct surface
-  [PMID:24985467 "A single point mutation in cyclin T1 eliminates binding to Hexim1, Cdk9 and"].
+  "A single point mutation in cyclin T1 eliminates binding to Hexim1, Cdk9 and" (PMID:24985467).
 - **ELL2 arm.** *"Here we report the 2.0-Å resolution crystal structure of the human
   ELL2 C-terminal domain bound to its 50-residue binding site on AFF4, the ELLBow."*
   [PMID:28134250]. Deletion mapping agrees: AFF4(Δ301-400) cannot bind ELL2
@@ -166,7 +166,7 @@ propagated term is visible.
 | `GO:0006354` elongation | human AFF1 `GO:0006354` **EXP** [PMID:22547686] |
 | `GO:0006355` reg. transcription | lilli IMP; mouse Aff3 IDA+IMP [PMID:25162227]; human AFF1 IMP at the descendants `GO:0032786`/`GO:0032968` [PMID:41062835] |
 | `GO:0032783` SEC | lilli `GO:0032783` **IPI** [PMID:22195968] |
-| `GO:0050877` nervous system | lilli `GO:0007611` IMP [PMID:18310460]; mouse Aff2 `GO:0007611` IMP [PMID:11923441 "Impaired conditioned fear and enhanced long-term potentiation in Fmr2 knock-out mice"] |
+| `GO:0050877` nervous system | lilli `GO:0007611` IMP [PMID:18310460]; mouse Aff2 `GO:0007611` IMP "Impaired conditioned fear and enhanced long-term potentiation in Fmr2 knock-out mice" (PMID:11923441) |
 | `GO:0000791` euchromatin (ISS **and** IEA) | mouse Aff4 `GO:0000791` **IDA** [PMID:22195968] |
 | `GO:0034976` ER stress | rat Aff4 `GO:0034976` **IEP** [PMID:31466050] — and nothing else |
 
@@ -219,8 +219,7 @@ refuted, and the pipeline behaved as documented.
 
 A related asymmetry, recorded as a question rather than a claim: Ensembl Compara
 (`GO_REF:0000107`) projected the rat IEP row to human AFF4, but did **not** project
-mouse Aff4's `GO:0007286 spermatid development` **IMP** [PMID:16024815 "Here, we show
-that AF5q31 is essential for spermatogenesis."]. The mouse row carries
+mouse Aff4's `GO:0007286 spermatid development` **IMP** [source: PMID:16024815 "Here, we show that AF5q31 is essential for spermatogenesis."]. The mouse row carries
 `acts_upstream_of_or_within` rather than `involved_in`, which is a plausible
 technical reason, so this is a question for the pipeline's maintainers and not a
 defect I am asserting.

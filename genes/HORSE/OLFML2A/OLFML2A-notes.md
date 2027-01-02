@@ -39,7 +39,7 @@ them abstract-only. The human Falcon report was used only to find sources.
   XP_023484611.2 (650 aa), begins `MAAAALPPRPRPLALLLLPLLLLRAGTVRADSKVFGD`. That hydrophobic leader is
   homologous to the human 1-27 signal peptide (max 11-residue KD hydropathy 3.13, against 2.93 for
   human), and the isoform pairs with human Q68BL7 over all but five positions
-  [file:HORSE/OLFML2A/OLFML2A-bioinformatics/RESULTS-rereview.md "The horse locus encodes a leader-bearing product."].
+  [source: file:HORSE/OLFML2A/OLFML2A-bioinformatics/RESULTS-rereview.md "The horse locus encodes a leader-bearing product."].
 - A0A9L0SKW1 is leaderless. Human 2-27 are unpaired, and the model begins MDSQ-VFGD, the same start
   as A0A3Q2LAT7 and RefSeq X2. It is also the only horse model that lacks the segment opposite human
   123-144. Compared with the canonical product it is 51 residues shorter, has no signal peptide, and

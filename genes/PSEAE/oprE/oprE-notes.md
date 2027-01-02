@@ -5,8 +5,8 @@ No deep-research provider was available. Literature: Europe PMC search "OccK8" a
 
 ## Function
 
-- OccK-subfamily Occ channel; native protein forms channels [PMID:33481046 "OccK8 (also known as OprE), was investigated using single-channel"].
-- Originally protein E1 [PMID:2120174 "decreased amounts of outer membrane proteins C, D2, E1, and E2 lowered the"].
+- OccK-subfamily Occ channel; native protein forms channels [source: PMID:33481046 "OccK8 (also known as OprE), was investigated using single-channel"].
+- Originally protein E1 [source: PMID:2120174 "decreased amounts of outer membrane proteins C, D2, E1, and E2 lowered the"].
 - Physiological substrates not established.
 
 ## PseudoCAP IBA-seed assessment

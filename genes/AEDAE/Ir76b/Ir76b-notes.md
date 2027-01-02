@@ -36,9 +36,7 @@
   showed that Drosophila `Ir76b` is expressed in one neuron in all four antennal
   IR clusters and is also expressed in the proboscis, so the orthologous biology
   is broader and the Aedes gustatory/amine/salt arm needs direct testing before
-  curation [PMID:19135896, "Transcripts of these genes were not detected elsewhere
-  in the adult head, body or appendages, except for IR25a and IR76b, which are
-  also expressed in the proboscis"].
+  curation [source: PMID:19135896 "Transcripts of these genes were not detected elsewhere in the adult head, body or appendages, except for IR25a and IR76b, which are also expressed in the proboscis"].
 
 ## Annotation decisions
 

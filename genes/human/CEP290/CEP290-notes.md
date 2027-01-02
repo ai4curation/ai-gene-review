@@ -4,13 +4,13 @@ Deep research: not run. In this environment falcon times out and perplexity-lite
 uses cached publications (`just fetch-gene-pmids human CEP290`) and the C. elegans TZ module literature.
 
 ## Key findings (with provenance)
-- Direct microtubule binding by region M: [PMID:24051377 "Region M was found to directly and robustly bind to microtubules in a concentration-dependent manner"]
-- Direct liposome binding by the N-terminal domain: [PMID:24051377 "CEP290 aa 1–580 associated with liposomes robustly"]
-- Required for ciliogenesis; CP110 antagonizes it: [PMID:18694559 "Ablation of CEP290 prevents ciliogenesis without affecting centrosome function or cell-cycle progression"]
-- Located at the TZ, centriolar satellites and connecting cilium: [PMID:23943788 "co-localizes with CEP290 to the transition zone (TZ) of primary cilia and centriolar satellites in ciliated cells"]
-- Proximal TZ position: [PMID:28401750 "CEP290’s signal had a width close to that of the axoneme"]
-- Worm CEP-290 is the MKS-module assembly factor downstream of MKS-5: [PMID:26982032 "central assembly factor that is specific for established MKS module components and depends on the coiled coil region of MKS-5"]
-- NPHP5 partner and BBSome integrity: [PMID:25552655 "Depletion of Cep290, another transition zone protein that directly binds to NPHP5, causes additional dissociation of BBS8"]
+- Direct microtubule binding by region M: [source: PMID:24051377 "Region M was found to directly and robustly bind to microtubules in a concentration-dependent manner"]
+- Direct liposome binding by the N-terminal domain: [source: PMID:24051377 "CEP290 aa 1–580 associated with liposomes robustly"]
+- Required for ciliogenesis; CP110 antagonizes it: [source: PMID:18694559 "Ablation of CEP290 prevents ciliogenesis without affecting centrosome function or cell-cycle progression"]
+- Located at the TZ, centriolar satellites and connecting cilium: [source: PMID:23943788 "co-localizes with CEP290 to the transition zone (TZ) of primary cilia and centriolar satellites in ciliated cells"]
+- Proximal TZ position: [source: PMID:28401750 "CEP290’s signal had a width close to that of the axoneme"]
+- Worm CEP-290 is the MKS-module assembly factor downstream of MKS-5: [source: PMID:26982032 "central assembly factor that is specific for established MKS module components and depends on the coiled coil region of MKS-5"]
+- NPHP5 partner and BBSome integrity: [source: PMID:25552655 "Depletion of Cep290, another transition zone protein that directly binds to NPHP5, causes additional dissociation of BBS8"]
 
 ## Curation decisions
 - All 30 GO:0005515 rows REMOVE (no informative MF). NEW: microtubule binding (GO:0008017) and lipid binding
@@ -32,7 +32,7 @@ Only the older authored NEW microtubule-binding annotation is withdrawn: officia
 
 The mouse donor for protein transport includes PMID:16632484; retinal localization defects and human Rab8a/BBSome assays support the more precise existing refinement to protein localization to cilium. Mouse Tctn1-LAP association/co-fractionation in PMID:21725307 supports contextual MKS-complex membership, while the same source’s nonreproducible tagged co-IP limits an obligate binary/stoichiometric interpretation. The detailed MKS-5/CEP-290 assembly hierarchy in PMID:26982032 is explicitly a C. elegans experiment.
 
-Recovered PMID:16682973 separates human construct reporter/fractionation experiments, bovine retinal co-IP, IMCD3/COS7 imaging and zebrafish developmental perturbation. The ATF4 reporter effect is retained as non-core, not a direct DNA-binding function. [PMID:16682973 "transcriptional control"] The developmental transfers retain their original fish/phylogenetic scope. Human centrosomal imaging independently supports the older proteomics locations. [PMID:24648492 "CEP290 cluster was defined by the presence of at least three punctae"]
+Recovered PMID:16682973 separates human construct reporter/fractionation experiments, bovine retinal co-IP, IMCD3/COS7 imaging and zebrafish developmental perturbation. The ATF4 reporter effect is retained as non-core, not a direct DNA-binding function. [source: PMID:16682973 "transcriptional control"] The developmental transfers retain their original fish/phylogenetic scope. Human centrosomal imaging independently supports the older proteomics locations. [source: PMID:24648492 "CEP290 cluster was defined by the presence of at least three punctae"]
 
 Both neutrophil locations are now UNDECIDED. Official Reactome6798749 directly includes human O15078 chain1–2479 in specific-granule-lumen and extracellular physical entities. The source PMID:23650620 measures pooled human neutrophil fractions by MS and discusses co-sedimenting contamination; its original target supplement was not recovered, and neither luminal topology nor CEP290 release was verified. An absent signal peptide does not invalidate that positive curated pedigree. The source extract records exact entity/set links and the remaining limitation.
 

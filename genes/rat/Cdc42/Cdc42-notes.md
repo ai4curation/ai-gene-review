@@ -17,25 +17,21 @@
 
 - Core MF: G protein activity (GO:0003925) plus GTPase activity and GTP binding; effector
   binding via GBD domain binding / GTP-dependent protein binding.
-  [UniProtKB:Q8CFN2 "Plasma membrane-associated small GTPase which cycles between an active
-  GTP-bound and an inactive GDP-bound state"]
+  [source: file:rat/Cdc42/Cdc42-uniprot.txt "Plasma membrane-associated small GTPase which cycles between an active GTP-bound and an inactive GDP-bound state"]
 - Core BPs: actin filament organization, positive regulation of filopodium assembly,
   establishment of cell polarity; Rho protein signal transduction as the refinement of the IBA
   signal transduction row.
 - PMID:20472934 (key paper requested): Cdc42 from rat embryo fibroblast lysate is pulled down by
   RhoGDIalpha and its binding is unaffected by the S34D phosphomimetic
-  [PMID:20472934 "When Ser-34 was mutated to Asp, there was significantly reduced RhoGDIα binding
-  to RhoA (by around 75%) but not Rac1 or Cdc42."]. Added as NEW GO:0051022 Rho
+  [source: PMID:20472934 "When Ser-34 was mutated to Asp, there was significantly reduced RhoGDIα binding to RhoA (by around 75%) but not Rac1 or Cdc42."]. Added as NEW GO:0051022 Rho
   GDP-dissociation inhibitor binding (IPI). Not a process term, so the NEW process bar does not
   apply; it records the inactive-state partner of the switch. Non-core.
 - Rat-specific counter-evidence: in NRK cells Cdc42 depletion did not impair cytokinesis or
-  chromosome congression [PMID:21763307 "Our results indicate that Cdc42 activity per se is
-  dispensable for cytokinesis in NRK cells"]. The ISO/ISS rows for positive regulation of
+  chromosome congression [source: PMID:21763307 "Our results indicate that Cdc42 activity per se is dispensable for cytokinesis in NRK cells"]. The ISO/ISS rows for positive regulation of
   cytokinesis and for regulation of kinetochore attachment (from HeLa work) were marked
   over-annotated for rat.
 - Stress fibre regulation rows (human donor) marked over-annotated: in rat microvascular
-  endothelial cells active Cdc42 lowered RhoA activity [PMID:18562481 "Activation of Cdc42 was
-  sufficient to decrease RhoA activity."].
+  endothelial cells active Cdc42 lowered RhoA activity [source: PMID:18562481 "Activation of Cdc42 was sufficient to decrease RhoA activity."].
 - Ubiquitin protein ligase activity (ISO from human AgBase IDA, PMID:21435037): REMOVE with
   source defect; the human review found the experiments show Cdc42-dependent SopB
   ubiquitination, not Cdc42 catalysis.

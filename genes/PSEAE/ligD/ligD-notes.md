@@ -53,21 +53,21 @@ Swiss-Prot entry, 840 aa, "Multifunctional non-homologous end joining protein
 LigD". Three autonomous domains: N-terminal 3'-phosphoesterase (PE, 7-162),
 central ATP-dependent ligase (219-521, active-site Lys238 N6-AMP), C-terminal
 polymerase/primase (Pol, 549-793). NCBIfam TIGR02776 NHEJ_ligase_prk, PANTHER
-PTHR42705:SF2. [file:PSEAE/ligD/ligD-uniprot.txt "N6-AMP-lysine intermediate"]
+PTHR42705:SF2. [source: file:PSEAE/ligD/ligD-uniprot.txt "N6-AMP-lysine intermediate"]
 
 ## Literature (Shuman laboratory; all abstracts only except where noted)
 
 - Zhu and Shuman 2005, PMID:15520014. Purified LigD; autonomous polymerase and
   ligase domains; templated primer extension and non-templated addition.
-  [PMID:15520014 "Here we purify LigD and show that it possesses an intrinsic polymerase function resident within an autonomous C-terminal polymerase domain, LigD-(533-840), that flanks an autonomous DNA ligase domain, LigD-(188-527)."]
-  [PMID:15520014 "(iii) templated extension of a 5'-tailed duplex DNA primer-template"]
+  [source: PMID:15520014 "Here we purify LigD and show that it possesses an intrinsic polymerase function resident within an autonomous C-terminal polymerase domain, LigD-(533-840), that flanks an autonomous DNA ligase domain, LigD-(188-527)."]
+  [source: PMID:15520014 "(iii) templated extension of a 5'-tailed duplex DNA primer-template"]
 - Zhu and Shuman 2005, PMID:15897197. PE domain has 3'-ribonuclease and
   3'-phosphatase activities, Mn2+-dependent.
-  [PMID:15897197 "(i) the 3'-terminal nucleoside is first removed to yield a primer strand with a ribonucleoside 3'-PO4 terminus, and (ii) the 3'-PO4 is hydrolyzed to a 3'-OH"]
+  [source: PMID:15897197 "(i) the 3'-terminal nucleoside is first removed to yield a primer strand with a ribonucleoside 3'-PO4 terminus, and (ii) the 3'-PO4 is hydrolyzed to a 3'-OH"]
 - Zhu and Shuman 2010, PMID:20018881. Gap filling; Ku stimulates LigD and
   promotes plasmid end joining by full-length LigD.
-  [PMID:20018881 "We find that Pseudomonas Ku stimulates POL-catalyzed ribonucleotide addition to a plasmid DSB end and promotes plasmid end joining by full-length Pseudomonas LigD."]
-  [PMID:20018881 "Many bacterial pathogens, including Pseudomonas aeruginosa, have a nonhomologous end joining (NHEJ) system of DNA double strand break (DSB) repair driven by Ku and DNA ligase D (LigD)."]
+  [source: PMID:20018881 "We find that Pseudomonas Ku stimulates POL-catalyzed ribonucleotide addition to a plasmid DSB end and promotes plasmid end joining by full-length Pseudomonas LigD."]
+  [source: PMID:20018881 "Many bacterial pathogens, including Pseudomonas aeruginosa, have a nonhomologous end joining (NHEJ) system of DNA double strand break (DSB) repair driven by Ku and DNA ligase D (LigD)."]
 
 The ligase activity itself is not described in the 15520014 abstract beyond
 "autonomous DNA ligase domain"; UniProt (curated, ECO:0000269 PubMed:15520014)

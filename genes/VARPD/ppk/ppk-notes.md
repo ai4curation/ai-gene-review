@@ -4,7 +4,7 @@
 - **UniProt Accession:** `A0A0H2M4T4` (`A0A0H2M4T4_VARPD`)
 - **Ordered Locus Name:** `VPARA_28600`
 - **Gene Symbol:** `ppk`
-- **Organism:** *Variovorax paradoxus* (`NCBITaxon:34073`, strain TBEA6; for species-level genomic context in the sequenced strain S110 genome announcement, see [PMID:21183664 "Genomic analysis has revealed multiple metabolic features for autotrophic and heterotrophic lifestyles. These metabolic diversities enable independent survival, as well as a symbiotic lifestyle."])
+- **Organism:** *Variovorax paradoxus* (`NCBITaxon:34073`, strain TBEA6; for species-level genomic context in the sequenced strain S110 genome announcement, see [source: PMID:21183664 "Genomic analysis has revealed multiple metabolic features for autotrophic and heterotrophic lifestyles. These metabolic diversities enable independent survival, as well as a symbiotic lifestyle."])
 - **Protein Function:** Polyphosphate kinase 1 (`PPK1`, 710 aa, EC 2.7.4.1) that catalyzes the reversible transfer of the terminal $\gamma$-phosphate of ATP to long-chain inorganic polyphosphate (`polyP`).
 
 ## Domain Architecture & Biochemical Mechanism (`UniProtKB:A0A0H2M4T4`)

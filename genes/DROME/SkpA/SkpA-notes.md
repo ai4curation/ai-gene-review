@@ -4,10 +4,10 @@ Accession: O77430. Planned FlyBase gene-group module (not yet committed to modul
 
 ## Literature journal
 
-- SCF assembly in flies: [PMID:11500045 "We show that putative Drosophila SCF core subunits dSkpA and dRbx1 both interact directly with dCu11 and the F-box protein Slmb."]; neuronal SCF(Slimb) [PMID:24068890 "The SCF E3 ligase consists of four core components Cullin1/Roc1a/SkpA/Slimb"].
-- F-box partners: Fsd [PMID:21170036 "Fsd is an F-box protein that directly interacts with both Skp1 and Bcd"]; Rca1 [PMID:17099689 "Rca1/Emi proteins contain a conserved F-box and interact with components of the Skp-Cullin-F-box (SCF) complex."]; Slmb in all three Y2H screens [PMID:16603075 "The map also shows that one interaction (SkpA-Slmb) was detected in all three two-hybrid screens."].
-- Null phenotypes: [PMID:12730292 "Lethal skpA null mutants exhibit dramatic centrosome overduplication and additional defects in chromatin condensation, cell cycle progression and endoreduplication."]
-- IMD repression [PMID:12401167]; apoptosis/DIAP1 [PMID:23979704 "we show that the loss of skpA function activates the intrinsic pathway of apoptosis and down-regulates the levels of expression of the anti-apoptotic DIAP1 protein"]; synaptic growth/JNK with Highwire [PMID:24948796 "Hence, SkpA is a novel negative regulator of the Wnd-Jnk pathway"]; synaptonemal complex [PMID:33382409].
+- SCF assembly in flies: [source: PMID:11500045 "We show that putative Drosophila SCF core subunits dSkpA and dRbx1 both interact directly with dCu11 and the F-box protein Slmb."]; neuronal SCF(Slimb) [source: PMID:24068890 "The SCF E3 ligase consists of four core components Cullin1/Roc1a/SkpA/Slimb"].
+- F-box partners: Fsd [source: PMID:21170036 "Fsd is an F-box protein that directly interacts with both Skp1 and Bcd"]; Rca1 [source: PMID:17099689 "Rca1/Emi proteins contain a conserved F-box and interact with components of the Skp-Cullin-F-box (SCF) complex."]; Slmb in all three Y2H screens [source: PMID:16603075 "The map also shows that one interaction (SkpA-Slmb) was detected in all three two-hybrid screens."].
+- Null phenotypes: [source: PMID:12730292 "Lethal skpA null mutants exhibit dramatic centrosome overduplication and additional defects in chromatin condensation, cell cycle progression and endoreduplication."]
+- IMD repression [PMID:12401167]; apoptosis/DIAP1 [source: PMID:23979704 "we show that the loss of skpA function activates the intrinsic pathway of apoptosis and down-regulates the levels of expression of the anti-apoptotic DIAP1 protein"]; synaptic growth/JNK with Highwire [source: PMID:24948796 "Hence, SkpA is a novel negative regulator of the Wnd-Jnk pathway"]; synaptonemal complex [PMID:33382409].
 
 ## Decisions
 

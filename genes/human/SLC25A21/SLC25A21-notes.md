@@ -7,14 +7,14 @@ Gene name SLC25A21; synonym ODC (mitochondrial 2-oxodicarboxylate carrier / 2-ox
 
 - RecName in UniProt: "Mitochondrial 2-oxodicarboxylate carrier"; AltName "Mitochondrial
   2-oxoadipate carrier"; AltName "Solute carrier family 25 member 21"
-  [file:human/SLC25A21/SLC25A21-uniprot.txt "RecName: Full=Mitochondrial 2-oxodicarboxylate carrier"].
+  [source: file:human/SLC25A21/SLC25A21-uniprot.txt "RecName: Full=Mitochondrial 2-oxodicarboxylate carrier"].
 - Member of the mitochondrial carrier (SLC25) family, TC 2.A.29
-  [file:human/SLC25A21/SLC25A21-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family."].
+  [source: file:human/SLC25A21/SLC25A21-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family."].
   TCDB DR is 2.A.29.2.4.
 - Structure: canonical tripartite Solcar fold — three Solcar repeats (11-100, 107-196, 205-294)
   and six transmembrane helices (TRANSMEM 17-37, 70-89, 113-133, 167-187, 205-225, 277-297);
   multi-pass inner-membrane protein
-  [file:human/SLC25A21/SLC25A21-uniprot.txt "Mitochondrion inner membrane; Multi-pass membrane"].
+  [source: file:human/SLC25A21/SLC25A21-uniprot.txt "Mitochondrion inner membrane; Multi-pass membrane"].
 - Two alternatively spliced isoforms (Q9BQT8-1 displayed; Q9BQT8-2 = VSP_046690, Missing at 299).
 
 ## Molecular function — transporter (NOT an enzyme)
@@ -25,18 +25,18 @@ counter-exchange, not chemical transformation.
 
 - FUNCTION (UniProt): "Transports dicarboxylates across the inner membranes of mitochondria by a
   counter-exchange mechanism (PubMed:11083877)."
-  [file:human/SLC25A21/SLC25A21-uniprot.txt "mitochondria by a counter-exchange mechanism (PubMed:11083877). Can"].
+  [source: file:human/SLC25A21/SLC25A21-uniprot.txt "mitochondria by a counter-exchange mechanism (PubMed:11083877). Can"].
 - Substrate range (Fiermonte 2001): transports 2-oxoadipate (2-oxohexanedioate), 2-oxoglutarate,
   adipate, glutarate, and to a lesser extent pimelate, 2-oxopimelate, 2-aminoadipate, oxaloacetate,
   and citrate. Notably 2-aminoadipate is transported by human ODC but not by yeast ODC, whereas
   malate is transported by yeast ODC but NOT the human ortholog — so human SLC25A21 is NOT an
   oxoglutarate/malate carrier (that is SLC25A11)
-  [PMID:11083877 "differences between the human and yeast ODCs are that 2-aminoadipate is"],
-  [PMID:11083877 "by the yeast ODCs but not by the human ortholog."].
+  [source: PMID:11083877 "differences between the human and yeast ODCs are that 2-aminoadipate is"],
+  [source: PMID:11083877 "by the yeast ODCs but not by the human ortholog."].
 - Direct experimental characterization: recombinant human ODC expressed in E. coli, purified,
   reconstituted into liposomes; catalyzed counter-exchange of 2-oxoadipate and 2-oxoglutarate
-  [PMID:11083877 "Both the human and yeast ODCs catalyzed the transport of the oxodicarboxylates"],
-  [PMID:11083877 "2-oxoadipate and 2-oxoglutarate by a counter-exchange mechanism. Adipate,"].
+  [source: PMID:11083877 "Both the human and yeast ODCs catalyzed the transport of the oxodicarboxylates"],
+  [source: PMID:11083877 "2-oxoadipate and 2-oxoglutarate by a counter-exchange mechanism. Adipate,"].
 
 ### GO MF term choice
 
@@ -56,8 +56,8 @@ parent and is not separately in the GOA TSV.
   degradation; SLC25A21 imports cytosolic 2-oxoadipate into the matrix (in exchange for
   2-oxoglutarate) where it is oxidatively decarboxylated (by the DHTKD1/OGDH-complex axis) and
   ultimately yields acetyl-CoA feeding the TCA cycle
-  [PMID:11083877 "common intermediate in the catabolism of lysine, tryptophan, and hydroxylysine."],
-  [file:human/SLC25A21/SLC25A21-uniprot.txt "a central role in catabolism of lysine, hydroxylysine, and tryptophan,"].
+  [source: PMID:11083877 "common intermediate in the catabolism of lysine, tryptophan, and hydroxylysine."],
+  [source: file:human/SLC25A21/SLC25A21-uniprot.txt "a central role in catabolism of lysine, hydroxylysine, and tryptophan,"].
 - GOA BP annotations: GO:1990550 mitochondrial alpha-ketoglutarate transmembrane transport (IC from
   MF; IMP PMID:29517768) — the specific transport process. GO:0019477 L-lysine catabolic process
   (TAS Reactome R-HSA-71064) — SLC25A21 supplies the mitochondrial transport step of lysine
@@ -71,24 +71,24 @@ parent and is not separately in the GOA TSV.
   (IEA SubCell SL-0168; ISS from yeast ODC UniProtKB:Q99297; TAS Reactome) and GO:0005739
   mitochondrion (HTP PMID:34800366, high-confidence mitochondrial proteome). All consistent with
   UniProt
-  [file:human/SLC25A21/SLC25A21-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane; Multi-pass membrane"].
+  [source: file:human/SLC25A21/SLC25A21-uniprot.txt "SUBCELLULAR LOCATION: Mitochondrion inner membrane; Multi-pass membrane"].
 
 ## Disease
 
 - Mitochondrial DNA depletion syndrome 18 (MTDPS18; MIM:618811), autosomal recessive; SMA-like
   distal weakness, clawed hands, scoliosis, mtDNA depletion with complex I/IV deficiency
-  [file:human/SLC25A21/SLC25A21-uniprot.txt "Mitochondrial DNA depletion syndrome 18 (MTDPS18)"].
+  [source: file:human/SLC25A21/SLC25A21-uniprot.txt "Mitochondrial DNA depletion syndrome 18 (MTDPS18)"].
 - Boczonadi et al. 2018 (PMID:29517768): homozygous c.695A>G p.(Lys232Arg); transport assays show
   the variant "cannot transport substrates"; Lys232 forms a matrix salt-bridge (with Glu130) needed
   for the alternating-access mechanism. Metabolomics of patient urine: raised 2-oxoadipate,
   quinolinic and pipecolic acid, matching MitoCore flux modelling. Neuronal (SH-SY5Y) exposure to
   2-oxoadipate + quinolinic acid reduced respiratory-chain complexes and caused apoptosis — proposed
   neurotoxic mechanism for the SMA-like phenotype
-  [PMID:29517768 "the p.(Lys232Arg) variant of SLC25A21 did not transport 2-oxoglutarate above background levels"],
-  [PMID:29517768 "increased 2-oxoadipate, quinolinic and pipecolic acid levels in urine"].
+  [source: PMID:29517768 "the p.(Lys232Arg) variant of SLC25A21 did not transport 2-oxoglutarate above background levels"],
+  [source: PMID:29517768 "increased 2-oxoadipate, quinolinic and pipecolic acid levels in urine"].
 - Note: DHTKD1 (2-oxoadipate dehydrogenase E1) is the upstream enzyme; DHTKD1 defects cause
   2-aminoadipic/2-oxoadipic aciduria and a similar dSMA phenotype — the paper compares SLC25A21 and
-  DHTKD1 patients [PMID:29517768 "DHTKD1 is upstream from SLC25A21 in the tryptophan and lysine amino acid degradation pathways"].
+  DHTKD1 patients [source: PMID:29517768 "DHTKD1 is upstream from SLC25A21 in the tryptophan and lysine amino acid degradation pathways"].
 
 ## Curation summary (actions)
 

@@ -23,12 +23,9 @@ it is annotated simply as "a ribonuclease". UniProt is explicit, in the FUNCTION
 > required for all activities. **This protein is not part of the Csm effector complex**
 > (Probable). {ECO:0000305}
 
-[PMID:28663439 "In addition, Csm6, a ribonuclease that is not part of the complex, is also
-required to provide full immunity."]
+[source: PMID:28663439 "In addition, Csm6, a ribonuclease that is not part of the complex, is also required to provide full immunity."]
 
-[PMID:28722012 "The CRISPR-associated protein Csm6 additionally contributes to interference
-by functioning as a standalone RNase that degrades invader RNA transcripts, but the
-mechanism linking invader sensing to Csm6 activity is not understood."]
+[source: PMID:28722012 "The CRISPR-associated protein Csm6 additionally contributes to interference by functioning as a standalone RNase that degrades invader RNA transcripts, but the mechanism linking invader sensing to Csm6 activity is not understood."]
 
 So Csm6 is physically uncoupled from the sensing machinery. It is a free homodimer in the
 cytoplasm that has to be told, by a diffusible chemical signal, that a target has been
@@ -38,29 +35,21 @@ detected somewhere else in the cell.
 
 PMID:26763118 is cached with full text and is the primary characterisation.
 
-[PMID:26763118 "Here we report the crystal structure of Csm6 from Thermus thermophilus and
-show that the protein is a ssRNA-specific endoribonuclease."]
+[source: PMID:26763118 "Here we report the crystal structure of Csm6 from Thermus thermophilus and show that the protein is a ssRNA-specific endoribonuclease."]
 
-[PMID:26763118 "HEPN domain dimerization leads to the formation of a composite ribonuclease
-active site."]
+[source: PMID:26763118 "HEPN domain dimerization leads to the formation of a composite ribonuclease active site."]
 
-[PMID:26763118 "In the TtCsm6 structure, the floor of the HEPN domain cleft is lined with
-side chains of the invariant residues Arg415, Asn416, and His422 from the R-X4-6-H motif."]
+[source: PMID:26763118 "In the TtCsm6 structure, the floor of the HEPN domain cleft is lined with side chains of the invariant residues Arg415, Asn416, and His422 from the R-X4-6-H motif."]
 
-[PMID:26763118 "Individual substitutions of the HEPN domain residues led to near-complete
-loss of ribonuclease activity, whereas mutations in the CARF domain had little effect"]
+[source: PMID:26763118 "Individual substitutions of the HEPN domain residues led to near-complete loss of ribonuclease activity, whereas mutations in the CARF domain had little effect"]
 
 Metal independence and cleavage chemistry:
 
-[PMID:26763118 "ssRNA cleavage by TtCsm6 was not perturbed by the addition of EDTA,
-indicating that the activity of TtCsm6 does not require divalent metals."]
+[source: PMID:26763118 "ssRNA cleavage by TtCsm6 was not perturbed by the addition of EDTA, indicating that the activity of TtCsm6 does not require divalent metals."]
 
-[PMID:26763118 "the 3′ products of Csm6-catalyzed phosphodiester bond hydrolysis carry a
-free 5′-hydroxyl group"]
+[source: PMID:26763118 "the 3′ products of Csm6-catalyzed phosphodiester bond hydrolysis carry a free 5′-hydroxyl group"]
 
-[PMID:26763118 "The observation that TtCsm6 is a metal-independent ribonuclease that
-generates products containing a free 5′-hydroxyl group suggests that RNA hydrolysis involves
-a nucleophilic attack by the 2′-hydroxyl group to yield a 2′,3′ cyclic phosphate"]
+[source: PMID:26763118 "The observation that TtCsm6 is a metal-independent ribonuclease that generates products containing a free 5′-hydroxyl group suggests that RNA hydrolysis involves a nucleophilic attack by the 2′-hydroxyl group to yield a 2′,3′ cyclic phosphate"]
 
 **Consequence for term choice.** Because the products carry a free 5'-OH, `GO:0016891` "RNA
 endonuclease activity producing 5'-phosphomonoesters, hydrolytic mechanism" is positively
@@ -83,18 +72,13 @@ dispensable for catalysis. UniProt's MUTAGEN features record it as
 against the HEPN-domain substitutions E332A, R415A, N416A and H422A, each "No ssRNase
 activity". The paper also flagged what the domain is probably for:
 
-[PMID:26763118 "The dimer interface of the CARF domains features a conserved electropositive
-pocket that may function as a ligand-binding site for allosteric control of ribonuclease
-activity."]
+[source: PMID:26763118 "The dimer interface of the CARF domains features a conserved electropositive pocket that may function as a ligand-binding site for allosteric control of ribonuclease activity."]
 
 That prediction was confirmed the following year, and this is the gene-defining fact:
 
-[PMID:28663439 "Acting as signaling molecules, cyclic oligoadenylates bind Csm6 to activate
-its nonspecific RNA degradation."]
+[source: PMID:28663439 "Acting as signaling molecules, cyclic oligoadenylates bind Csm6 to activate its nonspecific RNA degradation."]
 
-[PMID:28722012 "Upon target RNA binding by the interference complex, its Cas10 subunit
-converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by
-binding to its CRISPR-associated Rossmann fold (CARF) domain."]
+[source: PMID:28722012 "Upon target RNA binding by the interference complex, its Cas10 subunit converts ATP into a cyclic oligoadenylate product, which allosterically activates Csm6 by binding to its CRISPR-associated Rossmann fold (CARF) domain."]
 
 UniProt quantifies the effect for *this* protein, with experimental evidence, and records
 the specificity:

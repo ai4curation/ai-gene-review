@@ -8,7 +8,7 @@
 - No deep-research provider; literature notes in Pck2-deep-research-manual.md.
 - Key paper PMID:19635791 (Stark et al. 2009, full text) read: PEPCK-M is the only PEPCK in rat
   INS-1 832/13 cells and islets, mitochondrial (GDH-controlled fractionation), contributes 30-41% of
-  PEP, and its siRNA knockdown abolishes GSIS [PMID:19635791 "Silencing the PEPCK-M gene completely inhibited GSIS underscoring its central role in mitochondrial metabolism-mediated insulin secretion."].
+  PEP, and its siRNA knockdown abolishes GSIS [source: PMID:19635791 "Silencing the PEPCK-M gene completely inhibited GSIS underscoring its central role in mitochondrial metabolism-mediated insulin secretion."].
 - Added PMID:24497630 (rat ASO knockdown, gluconeogenesis), PMID:24177027 (review), PMID:38720107
   (human PCK2 kinase activity on ACSL4).
 
@@ -16,7 +16,7 @@
 
 - GO:0004611 rows -> MODIFY to GO:0004613 (GTP-specific child, already on the gene).
 - Whole-liver PEPCK IDA rows (PMID:11440903, PMID:4353083; abstract-only) probably measure mostly
-  PCK1 activity [PMID:6049928 "more than 90% of the activity is in the cytoplasm"]. Not overruled;
+  PCK1 activity [source: PMID:6049928 "more than 90% of the activity is in the cytoplasm"]. Not overruled;
   flagged as SUSPECTED WRONG_GENE_PRODUCT CHECK for RGD.
 - GO:0042866 pyruvate biosynthetic process (IMP, PMID:19635791): PCK2 makes PEP; pyruvate kinase
   makes the pyruvate. Over-annotation; source defect WRONG_TERM CHECK (no PEP biosynthesis term in GO).

@@ -14,11 +14,10 @@
 
 - Core: syntaxin-1 / SNARE binding; template (adaptor) for SNARE complex assembly; synaptic
   vesicle priming; SNARE-mediated fusion; neuroendocrine dense-core vesicle exocytosis
-  [PMID:20801887 "Exocytosis in silenced PC-12 cells was fully rescued (to levels observed in native
-  PC12 cells) by introducing a fluorescent fusion of wild type munc18"].
+  [source: PMID:20801887 "Exocytosis in silenced PC-12 cells was fully rescued (to levels observed in native PC12 cells) by introducing a fluorescent fusion of wild type munc18"].
 - "Regulation of" priming/exocytosis rows were modified to the process itself: Munc18-1 is part of
   the priming/fusion machinery (it templates SNARE assembly) rather than a modulator
-  [PMID:19255244 "Munc18-1 binding to SNARE complexes mediates synaptic vesicle priming"].
+  [source: PMID:19255244 "Munc18-1 binding to SNARE complexes mediates synaptic vesicle priming"].
 - PMID:22810233 (RGD IDA/IGI) rows: vesicle membrane tethering activity, vesicle tethering complex
   and calcium-activated phospholipid scrambling conflict with the paper's own abstract (Syt1 does
   the docking; Munc18-1 acts after docking; no lipid scrambling assay). Marked over-annotated, not

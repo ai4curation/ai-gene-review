@@ -22,9 +22,7 @@ Deep research: no provider deep-research file was generated for this gene in thi
 session; the review rests on the cached publications (abstract-only) and the UniProt
 record, whose function, kinetics and location lines cite experimental papers.
 
-- Core: PEP-protein phosphotransferase activity (EC 2.7.3.9) [PMID:12705838
-  "EI(C502A) is 10 000 times less active than wild-type EI [EI(wt)] with PEP as the
-  substrate"]; dimeric three-domain structure [PMID:17053069].
+- Core: PEP-protein phosphotransferase activity (EC 2.7.3.9) [source: PMID:12705838 "EI(C502A) is 10 000 times less active than wild-type EI [EI(wt)] with PEP as the substrate"]; dimeric three-domain structure [PMID:17053069].
 - All bare protein-binding IPI rows (HPr, BglG, TmaR) removed per policy.
 - GO:0015764 N-acetylglucosamine transport marked as over-annotation: true in principle
   for the general enzyme I, but the comparator HPr (P0AA04) carries only GO:0009401 and no

@@ -17,9 +17,7 @@ nickel delivery:
    [PMID:24115911].
 2. GTP binding rotates Cys66 and His68 toward each other into square-planar nickel
    coordination; the same conformational change is required for dimerization, GTPase activity
-   and activation [PMID:29203664 "Mutagenesis studies on HpUreG support the conformational
-   changes induced by GTP binding as essential to dimerization of UreG, GTPase activity, in
-   vitro urease activation"].
+   and activation [source: PMID:29203664 "Mutagenesis studies on HpUreG support the conformational changes induced by GTP binding as essential to dimerization of UreG, GTPase activity, in vitro urease activation"].
 3. Nickel reaches UreG from UreE through the 2E-2G complex, which also enhances GTP binding
    [PMID:25752610]; Kd(Ni) is ~0.36 uM with GTP/Mg present [PMID:25752610].
 4. Nickel + GTP release the charged UreG dimer from UreF-UreH (1.2 Ni per dimer; lost in C66A

@@ -4,15 +4,15 @@
 
 MbiA (P28697, b0012) is a small (161 aa, 17.6 kDa) uncharacterized protein in E. coli K12. It has had a confusing naming history:
 
-- **htgA**: Name assigned by James et al. 1993 [PMID:8400364, "One of the ORFs (htgA) is preceded by a -10 promoter sequence which is identical to that of the dnaK sigma 32 P1 promoter, and thus suggests that htgA could be a heat-shock gene"], based on sequence upstream of dnaK.
-- **htpY**: Name assigned by Missiakas et al. 1993 [PMID:8478327, "We have identified a new heat shock gene, designated htpY, located 700 bp upstream of the dnaK dnaJ operon"], who characterized it as a heat shock gene under sigma-32 control.
+- **htgA**: Name assigned by James et al. 1993 [source: PMID:8400364 "One of the ORFs (htgA) is preceded by a -10 promoter sequence which is identical to that of the dnaK sigma 32 P1 promoter, and thus suggests that htgA could be a heat-shock gene"], based on sequence upstream of dnaK.
+- **htpY**: Name assigned by Missiakas et al. 1993 [source: PMID:8478327 "We have identified a new heat shock gene, designated htpY, located 700 bp upstream of the dnaK dnaJ operon"], who characterized it as a heat shock gene under sigma-32 control.
 - **mbiA**: Current name, standing for "modifier of biofilm" based on the Salmonella orthologue Q8XA70 (UniProtKB annotation by similarity, ECO:0000250).
 
 **CRITICAL**: The heat shock role originally attributed to htgA/htpY was later contradicted. Nonaka et al. 2006 [PMID:16818608] showed that mbiA is NOT induced by sigma-32 (rpoH), despite the earlier claims.
 
 ## Overlapping gene architecture
 
-MbiA is encoded entirely within the yaaW gene on the opposite (antisense) strand [PMID:18226237]. Delaye et al. 2008 proposed that htgA arose by "overprinting" -- de novo gene birth from point mutations creating a novel ORF within the existing yaaW gene. They coined the term "janolog" for this relationship. [PMID:18226237, "The htgA gene coding for a positive regulator of the sigma 32 heat shock promoter arose by point mutation in a 123/213 phase within an open reading frame (yaaW) of unknown function"]
+MbiA is encoded entirely within the yaaW gene on the opposite (antisense) strand [PMID:18226237]. Delaye et al. 2008 proposed that htgA arose by "overprinting" -- de novo gene birth from point mutations creating a novel ORF within the existing yaaW gene. They coined the term "janolog" for this relationship. [source: PMID:18226237 "The htgA gene coding for a positive regulator of the sigma 32 heat shock promoter arose by point mutation in a 123/213 phase within an open reading frame (yaaW) of unknown function"]
 
 This means disruptions of one gene typically disrupt the other as well, complicating functional studies.
 

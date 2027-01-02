@@ -6,8 +6,7 @@
 - Margolles-Clark, Tenney, Bowman, and Bowman describe the Neurospora vacuolar
   ATPase as the ATP-driven proton pump of the vacuolar membrane and as a large
   multisubunit V-type ATPase whose subunit genes had been characterized
-  [PMID:10340846, "The ATP-driven proton pump in the vacuolar membrane is a
-  typical V-type ATPase"].
+  [source: PMID:10340846 "The ATP-driven proton pump in the vacuolar membrane is a typical V-type ATPase"].
 - The PTHR11671 PAINT export supports the key fungal assignments. Treat
   `PANTHER:PTN000912657` as the curated fungal node for
   `GO:0000329 fungal-type vacuole membrane` and

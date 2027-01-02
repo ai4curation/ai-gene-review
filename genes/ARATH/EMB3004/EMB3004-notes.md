@@ -28,13 +28,13 @@ PMID:29890023 are known only through the UniProt record.
 ## Activities (both core)
 
 - Bifunctional: catalyses steps 3 and 4 of the shikimate pathway
-  [PMID:16784230 "The bifunctional enzyme dehydroquinate dehydratase-shikimate dehydrogenase (DHQ-SDH) catalyzes the dehydration of dehydroquinate to dehydroshikimate and the reduction of dehydroshikimate to shikimate in the shikimate pathway."].
+  [source: PMID:16784230 "The bifunctional enzyme dehydroquinate dehydratase-shikimate dehydrogenase (DHQ-SDH) catalyzes the dehydration of dehydroquinate to dehydroshikimate and the reduction of dehydroshikimate to shikimate in the shikimate pathway."].
 - Crystal structure with shikimate in the SDH site and tartrate in the DHQ site; mutagenesis
   identifies the SDH catalytic residues
-  [PMID:16784230 "Site-directed mutagenesis and mechanistic analysis revealed that Asp 423 and Lys 385 are key catalytic groups and Ser 336 is a key binding group."].
+  [source: PMID:16784230 "Site-directed mutagenesis and mechanistic analysis revealed that Asp 423 and Lys 385 are key catalytic groups and Ser 336 is a key binding group."].
 - The two active sites face each other, which raises the effective concentration of the
   intermediate 3-dehydroshikimate
-  [PMID:16784230 "The arrangement of the two functional domains reveals that the control of metabolic flux through the shikimate pathway is achieved by increasing the effective concentration of dehydroshikimate through the proximity of the two sites."].
+  [source: PMID:16784230 "The arrangement of the two functional domains reveals that the control of metabolic flux through the shikimate pathway is achieved by increasing the effective concentration of dehydroshikimate through the proximity of the two sites."].
 - UniProt kinetics (ECO:0000269, PMID:16784230): Km 685 uM shikimate, 131 uM NADP; monomer.
   The physiological direction is DHQ -> DHS (dehydratase) and DHS -> shikimate (NADPH reductase).
 - NADP(H) complex structures (PDB 2O7S, Ref.8) define the NADP-binding residues.
@@ -43,9 +43,9 @@ PMID:29890023 are known only through the UniProt record.
 
 - Plastid enzyme: predicted transit peptide; found in several chloroplast proteomes.
   - Zybailov et al. 2008: 1325 proteins in ten chloroplast preparations
-    [PMID:18431481 "Here we present a large scale analysis by nanoLC-Q-TOF and nanoLC-LTQ-Orbitrap mass spectrometry (MS) of ten independent chloroplast preparations from Arabidopsis thaliana which unambiguously identified 1325 proteins."].
+    [source: PMID:18431481 "Here we present a large scale analysis by nanoLC-Q-TOF and nanoLC-LTQ-Orbitrap mass spectrometry (MS) of ten independent chloroplast preparations from Arabidopsis thaliana which unambiguously identified 1325 proteins."].
   - AT_CHLORO (Ferro et al. 2010) assigned subplastidial location (stroma, thylakoid, envelope)
-    by spectral counting [PMID:20061580 "We assessed the partitioning of each protein in the three chloroplast compartments by using a semiquantitative proteomics approach (spectral count)."].
+    by spectral counting [source: PMID:20061580 "We assessed the partitioning of each protein in the three chloroplast compartments by using a semiquantitative proteomics approach (spectral count)."].
   - Rutschow et al. 2008 (van Wijk lab) quantitative stromal proteomics of the cpSRP54 (ffc) mutant (PMID:18633119) gives the second
     stroma HDA row (abstract-only cache).
   - Aryal et al. 2014 (PMID:25293756) is a size-exclusion study of the crude cytosolic fraction of

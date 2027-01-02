@@ -9,19 +9,11 @@ abstract.
 
 ## Literature
 
-- Deletion abolishes CoQ10; human COQ6 complements [PMID:24911838 "Similar results were
-  obtained when HsCOQ4 and HsCOQ6 were expressed in the Δcoq4 and Δcoq6 strains,
-  respectively (Figures 6A and 6B)."]
-- Electron supply: by homology via ferredoxin reductase and ferredoxin [PMID:24911838
-  "cerevisiae, the two essential genes, ARH1 and YAH1, are involved in CoQ synthesis
-  through the regulation of Coq6 [26]."] In S. pombe this is still a proposal
-  [PMID:37156397 "Coq6 may require ferredoxin Yah1 (Etp1) and ferredoxin reductase Arh1
-  as in S."]
-- C1 hydroxylation conflict: human COQ6 hydroxylates C1 in vitro [PMID:38425362 "Indeed,
-  COQ6, in the presence of FDXR and FDX2, produced the 4b adduct corroborating its dual
-  functionality as both a C5 and C1 hydroxylase"], whereas COQ4 performs both C1 reactions
-  in vivo [PMID:38295803 "Here, we provide evidence that these two reactions occur in a
-  single oxidative decarboxylation step catalyzed by COQ4."]
+- Deletion abolishes CoQ10; human COQ6 complements [source: PMID:24911838 "Similar results were obtained when HsCOQ4 and HsCOQ6 were expressed in the Δcoq4 and Δcoq6 strains, respectively (Figures 6A and 6B)."]
+- Electron supply: by homology via ferredoxin reductase and ferredoxin [source: PMID:24911838 "cerevisiae, the two essential genes, ARH1 and YAH1, are involved in CoQ synthesis through the regulation of Coq6 [26]."] In S. pombe this is still a proposal
+  [source: PMID:37156397 "Coq6 may require ferredoxin Yah1 (Etp1) and ferredoxin reductase Arh1 as in S."]
+- C1 hydroxylation conflict: human COQ6 hydroxylates C1 in vitro [source: PMID:38425362 "Indeed, COQ6, in the presence of FDXR and FDX2, produced the 4b adduct corroborating its dual functionality as both a C5 and C1 hydroxylase"], whereas COQ4 performs both C1 reactions
+  in vivo [source: PMID:38295803 "Here, we provide evidence that these two reactions occur in a single oxidative decarboxylation step catalyzed by COQ4."]
 
 ## Audit decisions (2026-11)
 

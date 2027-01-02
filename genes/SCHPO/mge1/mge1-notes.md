@@ -21,9 +21,9 @@ factor activity` in `GO:0005759 mitochondrial matrix`, as part of
 `GO:0030150 protein import into mitochondrial matrix` and `GO:0001405 PAM
 complex, Tim23 associated import motor`. Those assertions agree with the gene
 review: budding-yeast Mge1 stimulates release of both ATP and ADP from Ssc1
-[PMID:9048947, "The release of both ATP and ADP from Ssc1 was stimulated in the presence of Mge1"],
+[source: PMID:9048947 "The release of both ATP and ADP from Ssc1 was stimulated in the presence of Mge1"],
 and Mge1 is one of the named essential PAM motor subunits
-[PMID:14638855, "the nucleotide exchange factor Mge1"].
+[source: PMID:14638855 "the nucleotide exchange factor Mge1"].
 
 I did not find a model disagreement for mge1. The GO-CAM evidence also agrees
 with the cached PTHR21237 PAINT rows for adenyl-nucleotide exchange, PAM
@@ -42,17 +42,16 @@ GRPEL1/2 evidence and the existing PTHR21237 family review.
 
 The core molecular function is nucleotide exchange on mitochondrial Hsp70.
 Budding-yeast Mge1 stimulates Ssc1 ATP and ADP release and binds stably to
-Ssc1 in vitro [PMID:9048947, "Mge1 bound stably to Ssc1 in vitro"]. Human
+Ssc1 in vitro [source: PMID:9048947 "Mge1 bound stably to Ssc1 in vitro"]. Human
 GrpEL1 and GrpEL2 independently preserve this function, associating with
-mtHsp70 and regulating import and Fe-S biogenesis [PMID:28848044,
-"both GrpEL1 and GrpEL2 associate with mtHsp70 as a hetero-oligomeric subcomplex"].
+mtHsp70 and regulating import and Fe-S biogenesis [source: PMID:28848044 "both GrpEL1 and GrpEL2 associate with mtHsp70 as a hetero-oligomeric subcomplex"].
 
 Protein import into the mitochondrial matrix is a direct biological-process
 context for the same exchange activity: the PAM motor uses mitochondrial Hsp70
 and its J-protein and nucleotide-exchange cofactors to drive matrix
-translocation [PMID:14638855, "Transport of preproteins into the mitochondrial matrix is mediated by the presequence translocase-associated motor (PAM)"].
+translocation [source: PMID:14638855 "Transport of preproteins into the mitochondrial matrix is mediated by the presequence translocase-associated motor (PAM)"].
 Protein folding and Fe/S cluster assembly are kept as real, broader
 mitochondrial Hsp70 contexts rather than as errors: Mge1 drives the Hsp70
 nucleotide cycle used after import for substrate folding, and S. cerevisiae
 Ssq1 shares Mge1 with Ssc1 during iron-sulfur center biogenesis
-[PMID:12756240, "shares a nucleotide exchange factor, Mge1, with a second mitochondrial Hsp70, Ssc1"].
+[source: PMID:12756240 "shares a nucleotide exchange factor, Mge1, with a second mitochondrial Hsp70, Ssc1"].

@@ -11,13 +11,13 @@ MECR is the mammalian orthologue of yeast Etr1/Mrf1' and catalyses the last of t
 four reactions of each mitochondrial FAS II elongation cycle. The purified
 recombinant enzyme reduces trans-2-enoyl thioesters of C6–C16 with NADPH, preferring
 medium chains
-[PMID:12654921 "Recombinant HsNrbf-1p reduces trans-2-enoyl-CoA to acyl-CoA with chain length from C6 to C16 in an NADPH-dependent manner with preference to medium chain length substrate."],
+[source: PMID:12654921 "Recombinant HsNrbf-1p reduces trans-2-enoyl-CoA to acyl-CoA with chain length from C6 to C16 in an NADPH-dependent manner with preference to medium chain length substrate."],
 and it restores respiratory growth to the yeast reductase mutant, which places the
 activity in the mitochondrial pathway rather than in any cytosolic process
-[PMID:12654921 "Furthermore, expression of HsNRBF-1 in the ybr026cDelta yeast strain restored mitochondrial respiratory function allowing growth on glycerol."].
+[source: PMID:12654921 "Furthermore, expression of HsNRBF-1 in the ybr026cDelta yeast strain restored mitochondrial respiratory function allowing growth on glycerol."].
 UniProt's curated FUNCTION records that the physiological carrier is ACP while CoA
 thioesters are accepted in vitro
-[file:human/MECR/MECR-uniprot.txt "Fatty acid chain elongation in mitochondria uses acyl carrier"],
+[source: file:human/MECR/MECR-uniprot.txt "Fatty acid chain elongation in mitochondria uses acyl carrier"],
 which is why the ACP-specific term `GO:0141148` is accepted as the core molecular
 function even though the assays used CoA esters. Core location is the mitochondrial
 matrix, matching the ETR1 and etr1 reviews.
@@ -50,9 +50,9 @@ matrix, matching the ETR1 and etr1 reviews.
   biosynthetic process (both IMP, `acts_upstream_of`, PMID:37653044): both
   `KEEP_AS_NON_CORE`. The genetics are strong — fly *mecr* mutants and MECR patient
   fibroblasts accumulate iron
-  [PMID:37653044 "Compared to the control cells, fibroblasts from both patients displayed an elevated level of iron"]
+  [source: PMID:37653044 "Compared to the control cells, fibroblasts from both patients displayed an elevated level of iron"]
   and ceramide, and mitochondrial aconitase activity drops by more than half
-  [PMID:37653044 "We find that the enzymatic activity of aconitase is significantly reduced in mecr mutants (>50%) (Fig. 8b) suggesting a defect in Fe-S cluster biogenesis."] —
+  [source: PMID:37653044 "We find that the enzymatic activity of aconitase is significantly reduced in mecr mutants (>50%) (Fig. 8b) suggesting a defect in Fe-S cluster biogenesis."] —
   but MECR performs no step of either process: the chain runs through the acyl-ACP
   products that Fe-S cluster assembly needs, and ceramide rises downstream of iron. The
   `acts_upstream_of` qualifier states that indirectness correctly, so these rows are
@@ -65,9 +65,9 @@ The `GO:0005634` nucleus and `GO:0005737` cytoplasm rows (IEA from UniProt's
 subcellular-location vocabulary) are not errors and are not generic parents of the
 mitochondrion rows: UniProt records them for **isoform 2 only** (Q9BV79-2, cMECR), a
 splice variant whose N-terminal region lacks the mitochondrial targeting peptide
-[PMID:25031892 "The protein generated from this splicing variant has an N-terminal region that does not contain the mitochondrial targeting signal peptide and thus is not localized in mitochondria."].
+[source: PMID:25031892 "The protein generated from this splicing variant has an N-terminal region that does not contain the mitochondrial targeting signal peptide and thus is not localized in mitochondria."].
 cMECR distributes through cytoplasm and nucleus and binds PPARα there
-[PMID:25031892 "cMECR directly bound PPARα in the nucleus and increased PPARα-dependent luciferase activity in HeLa cells."].
+[source: PMID:25031892 "cMECR directly bound PPARα in the nucleus and increased PPARα-dependent luciferase activity in HeLa cells."].
 That resolves the old puzzle behind the gene's alias "nuclear receptor binding
 factor 1": the yeast-two-hybrid interaction with a nuclear transcription factor cannot
 involve a matrix enzyme, but it can involve this variant. Both rows are therefore
@@ -81,7 +81,7 @@ and in HeLa cells, and no catalytic role in mtFAS is claimed for it.
 
 Recessive MECR mutations cause MEPAN syndrome, a childhood-onset dystonia with optic
 atrophy
-[PMID:27817865 "All affected individuals were found to harbor recessive mutations in MECR encoding the mitochondrial trans-2-enoyl-coenzyme A-reductase involved in human mtFAS."],
+[source: PMID:27817865 "All affected individuals were found to harbor recessive mutations in MECR encoding the mitochondrial trans-2-enoyl-coenzyme A-reductase involved in human mtFAS."],
 with reduced protein lipoylation and defective respiration in patient fibroblasts.
 Lipoylation and respiration are downstream consequences of the missing acyl-ACP
 products; lipoyl transfer is modelled in `modules/endogenous_protein_lipoylation.yaml`,

@@ -20,17 +20,17 @@ Farrell et al. 2012 (`PMID:22246776`) is abstract-only here. The abstract
 states that a P. falciparum conditional allele of the gene orthologous to
 Toxoplasma DOC2.1 was defective in microneme secretion and chiefly impaired
 invasion:
-[PMID:22246776, "A conditional allele of the orthologous gene engineered into Plasmodium falciparum was also defective in microneme secretion"]
-[PMID:22246776, "However, the major effect was on invasion, suggesting that microneme secretion is dispensable for Plasmodium egress"].
+[source: PMID:22246776 "A conditional allele of the orthologous gene engineered into Plasmodium falciparum was also defective in microneme secretion"]
+[source: PMID:22246776 "However, the major effect was on invasion, suggesting that microneme secretion is dispensable for Plasmodium egress"].
 That supports a `GO:0017156 calcium-ion regulated exocytosis` row and refining
 the existing broad `GO:0044409 symbiont entry into host` row to `GO:0085017
 entry into host cell by a symbiont-containing vacuole`.
 
 Jean et al. 2014 (`PMID:24992295`) is also abstract-only. Its abstract supports
 the existing calcium-dependent phospholipid binding row:
-[PMID:24992295, "In summary, we show that PfDOC2 is a calcium lipid-binding protein of the protein kinase C type of DOC2 proteins"].
+[source: PMID:24992295 "In summary, we show that PfDOC2 is a calcium lipid-binding protein of the protein kinase C type of DOC2 proteins"].
 The same abstract supports generic membrane association
-[PMID:24992295, "Here, we report that PfDOC2 is expressed throughout the erythrocytic cycle and demonstrate that it is associated with membrane fractions"]
+[source: PMID:24992295 "Here, we report that PfDOC2 is expressed throughout the erythrocytic cycle and demonstrate that it is associated with membrane fractions"]
 but does not expose enough detail to decide whether GeneDB's
 `GO:0020002 host cell plasma membrane` or `GO:0031410 cytoplasmic vesicle` rows
 are accurate. I left those two rows `UNDECIDED` pending the full paper rather

@@ -29,14 +29,13 @@ human cryo-EM structures include the full 106-residue chain.
   reflect rough-ER-bound cytosolic ribosomes.
 - MARK_AS_OVER_ANNOTATED both generic protein-binding annotations. The viral
   Npro pulldown recovered many ribosomal proteins and allows indirect complex
-  capture [PMID:24965446, "the other proteins are pulled down in the same
-  complex"].
+  capture [source: PMID:24965446 "the other proteins are pulled down in the same complex"].
 - MARK_AS_OVER_ANNOTATED generic RNA binding from the mRNA-bound proteome; the
   experiment does not distinguish direct autonomous binding from recovery of a
   translating ribosome.
 - MARK_AS_OVER_ANNOTATED striated muscle contraction and negative regulation of
   myoblast fusion. Their cited sources study RPL3L, not RPL36A
-  [PMID:26684695, "RPL3L expression significantly impaired myotube growth"].
+  [source: PMID:26684695 "RPL3L expression significantly impaired myotube growth"].
 - No NEW annotation is needed: the experimental and phylogenetic records already
   capture the core molecular role.
 

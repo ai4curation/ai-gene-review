@@ -52,9 +52,7 @@ The earlier review and journal are preserved as historical provenance. They cont
   bona fide G6P hydrolase activity; the catalytic function is now well established.
 
 ## Cellular component
-- ER membrane, multi-pass; active site in the ER lumen [UniProt SUBCELLULAR
-  LOCATION; PMID:14718531; PMID:25492228 "an enzyme embedded in the endoplasmic
-  reticulum membrane"]. HPA IDA supports ER localization.
+- ER membrane, multi-pass; active site in the ER lumen [source: PMID:25492228 "an enzyme embedded in the endoplasmic reticulum membrane"] (UniProt SUBCELLULAR LOCATION; PMID:14718531). HPA IDA supports ER localization.
 - Membrane (GO:0016020) HDA from an NK-cell membrane-proteome MS survey
   (PMID:19946888) — generic membrane, less informative than ER membrane.
 

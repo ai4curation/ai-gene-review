@@ -16,9 +16,9 @@ merged or redirected entry.
 AP-3 is one of five heterotetrameric adaptor protein (AP) complexes. UniProt
 states the subunit composition directly:
 
-> [file:human/AP3D1/AP3D1-uniprot.txt "Adaptor protein complex 3 (AP-3) is a heterotetramer composed of two"]
-> [file:human/AP3D1/AP3D1-uniprot.txt "large adaptins (delta-type subunit AP3D1 and beta-type subunit AP3B1 or"]
-> [file:human/AP3D1/AP3D1-uniprot.txt "AP3B2), a medium adaptin (mu-type subunit AP3M1 or AP3M2) and a small"]
+> [source: file:human/AP3D1/AP3D1-uniprot.txt "Adaptor protein complex 3 (AP-3) is a heterotetramer composed of two"]
+> [source: file:human/AP3D1/AP3D1-uniprot.txt "large adaptins (delta-type subunit AP3D1 and beta-type subunit AP3B1 or"]
+> [source: file:human/AP3D1/AP3D1-uniprot.txt "AP3B2), a medium adaptin (mu-type subunit AP3M1 or AP3M2) and a small"]
 
 Two points follow that matter for every row in this review.
 
@@ -26,9 +26,9 @@ Two points follow that matter for every row in this review.
 filled by AP3B1 (ubiquitous, "AP-3A") or AP3B2 (neuronal, "AP-3B"), the mu slot
 by AP3M1/AP3M2, the sigma slot by AP3S1/AP3S2 — but there is a single delta.
 Falcón-Pérez and Dell'Angelica put it plainly
-[PMID:17349999 "Two forms of AP-3 have been characterized: a ubiquitous form, containing the δ, β3A, μ3A and σ3(A/B) subunits, and a brain-specific form, containing β3B and μ3B in addition to the common δ and σ3(A/B) subunits"],
+[source: PMID:17349999 "Two forms of AP-3 have been characterized: a ubiquitous form, containing the δ, β3A, μ3A and σ3(A/B) subunits, and a brain-specific form, containing β3B and μ3B in addition to the common δ and σ3(A/B) subunits"],
 and the HPS10 paper draws the clinical consequence
-[PMID:26744459 "AP3D1 codes for the AP3δ subunit of the complex, which is essential for both forms. In contrast, the AP3β3A subunit, affected in HPS2 patients, is substituted by AP3β3B in the neuron-specific heterotetramer."].
+[source: PMID:26744459 "AP3D1 codes for the AP3δ subunit of the complex, which is essential for both forms. In contrast, the AP3β3A subunit, affected in HPS2 patients, is substituted by AP3β3B in the neuron-specific heterotetramer."].
 This is the reason AP3D1 loss is neurologically severe while AP3B1 loss (HPS2)
 is not, and it is the reason the **synaptic-vesicle GO terms legitimately belong
 on AP3D1 even though they are properties of the neuronal AP-3B complex** — delta
@@ -37,9 +37,9 @@ through.
 
 **Delta is required for complex stability.** Retroviral reconstitution of
 patient cells restores the complex
-[PMID:26744459 "AP3 complex formation and the degranulation defect in patient T cells were restored by retroviral reconstitution."],
+[source: PMID:26744459 "AP3 complex formation and the degranulation defect in patient T cells were restored by retroviral reconstitution."],
 and in mouse *mocha* fibroblasts
-[PMID:22521722 "The absence of δ-adaptin causes destabilization of the AP3 complex in mouse mocha fibroblasts and mislocalization of VAMP7."].
+[source: PMID:22521722 "The absence of δ-adaptin causes destabilization of the AP3 complex in mouse mocha fibroblasts and mislocalization of VAMP7."].
 So an AP3D1-null phenotype is an AP-3-null phenotype; nothing in the literature
 separates "delta lost" from "AP-3 lost", which is a real limit on how much of
 the AP-3 phenotype can be attributed to delta *as a subunit* rather than to the
@@ -57,7 +57,7 @@ no active site: this is a scaffold/adaptor, and no pseudo-enzyme argument
 applies.
 
 Disease: HPS10, OMIM 617050
-[file:human/AP3D1/AP3D1-uniprot.txt "recessive disorder characterized by oculocutaneous albinism, bleeding"].
+[source: file:human/AP3D1/AP3D1-uniprot.txt "recessive disorder characterized by oculocutaneous albinism, bleeding"].
 
 ---
 
@@ -70,28 +70,28 @@ cross-species inference is needed to state them — only to test conservation.
 ### 2a. ARF1 — delta is the primary site, not beta-3
 
 The 1998 in-vitro work established that ARF1 controls AP-3 membrane recruitment
-[PMID:9679139 "we demonstrate that membrane association of the recently described AP-3 adaptor is regulated by ARF1"],
+[source: PMID:9679139 "we demonstrate that membrane association of the recently described AP-3 adaptor is regulated by ARF1"],
 but it did not say which subunit. Two recent structural papers answer that, and
 the answer is delta.
 
 Begley, Aragon and Baker reconstituted human AP-3 and compared hemicomplexes
-[PMID:39705307 "it is apparent that the δ-σ3 complex binds nearly as well as the full complex, with binding of the β3-μ3 hemicomplex barely above background levels in the Arf1GTP state"],
+[source: PMID:39705307 "it is apparent that the δ-σ3 complex binds nearly as well as the full complex, with binding of the β3-μ3 hemicomplex barely above background levels in the Arf1GTP state"],
 concluding
-[PMID:39705307 "This suggests that the primary Arf1 binding site on AP-3 is on δ"]
+[source: PMID:39705307 "This suggests that the primary Arf1 binding site on AP-3 is on δ"]
 — explicitly contrasted with AP-1, where the equivalent primary site is on beta-1.
 Membrane engagement starts there
-[PMID:39705307 "this state represents the initial engagement of AP-3 with the membrane via the δ-Arf1 interface"],
+[source: PMID:39705307 "this state represents the initial engagement of AP-3 with the membrane via the δ-Arf1 interface"],
 and the interface is mutable
-[PMID:39705307 "Mutation of conserved interface residues in δ reduced binding to Arf1 in a pull-down assay"].
+[source: PMID:39705307 "Mutation of conserved interface residues in δ reduced binding to Arf1 in a pull-down assay"].
 Their PDB depositions 9C58/9C59/9C5B/9C5C map to O14617 residues 1–617 (UniProt
 `DR   PDB;` lines), confirming human numbering.
 
 Kaufman et al. then resolved the coat itself by cryo-ET and named the residues.
 Two ARF1 sites on delta:
-[PMID:42139345 "The positively charged residues in β3 (K125/R132/R167/K194) and δ (H157/K159/R187/R163) occupy similar positions on either subunit."],
+[source: PMID:42139345 "The positively charged residues in β3 (K125/R132/R167/K194) and δ (H157/K159/R187/R163) occupy similar positions on either subunit."],
 and a cellular test
-[PMID:42139345 "Mutations in AP3D1 that abolish interaction with ARF1 sites relocalize δ-WT-SG to the cytosol."],
-[PMID:42139345 "These data indicate that δ requires both ARF1 interfaces for correct membrane recruitment"].
+[source: PMID:42139345 "Mutations in AP3D1 that abolish interaction with ARF1 sites relocalize δ-WT-SG to the cytosol."],
+[source: PMID:42139345 "These data indicate that δ requires both ARF1 interfaces for correct membrane recruitment"].
 Site 1 is F77/M110/L111 and site 2 is H157/K159/R163/R187 (from the mutant
 constructs `δF77S, δM110S, δL111S` and `δH157D, δK159D, δR187D, δR163D`).
 
@@ -102,13 +102,13 @@ sequence in `AP3D1-uniprot.txt`; see §6).
 
 Kent et al. solved the complex of the delta hinge with the VAMP7 longin domain
 (PDB 4AFI; UniProt maps chain A/B to **O14617 residues 680–729**)
-[PMID:22521722 "We show that the linker of the δ-adaptin subunit of AP3 binds the VAMP7 longin domain and determines the structure of their complex."]
-[PMID:22521722 "Mutation to serine of residues Ile702 and Val704 (mut1) and of Leu709 and Leu713 (mut2) in the δ-adaptin, which play key roles in the VAMP7:δ-adaptin interface"].
+[source: PMID:22521722 "We show that the linker of the δ-adaptin subunit of AP3 binds the VAMP7 longin domain and determines the structure of their complex."]
+[source: PMID:22521722 "Mutation to serine of residues Ile702 and Val704 (mut1) and of Leu709 and Leu713 (mut2) in the δ-adaptin, which play key roles in the VAMP7:δ-adaptin interface"].
 The interaction requires VAMP7 to be in a cis-SNARE complex
-[PMID:22521722 "The binding of VAMP7 to δ-adaptin requires the VAMP7 SNARE motif to be engaged in SNARE complex formation and hence AP3 must transport VAMP7 when VAMP7 is part of a cis-SNARE complex."].
+[source: PMID:22521722 "The binding of VAMP7 to δ-adaptin requires the VAMP7 SNARE motif to be engaged in SNARE complex formation and hence AP3 must transport VAMP7 when VAMP7 is part of a cis-SNARE complex."].
 
 Bowman et al. showed the interface is required *in vivo* in melanocytes
-[PMID:33886957 "Sorting requires either recognition of VAMP7 by the AP-3δ subunit of AP-3 or of STX13 by the pallidin subunit of BLOC-1, but not both."].
+[source: PMID:33886957 "Sorting requires either recognition of VAMP7 by the AP-3δ subunit of AP-3 or of STX13 by the pallidin subunit of BLOC-1, but not both."].
 
 I702/V704/L709/L713 are all present in O14617 at those positions (§6).
 
@@ -123,7 +123,7 @@ precedent in the family: AP1G1 and AP3M1 both carry `GO:0031267` by IPI.
 
 Begley et al. report two amphipathic helices, one on delta and one on mu3, and
 propose AP-3 contributes to membrane deformation. Kaufman et al. hedge:
-[PMID:42139345 "Our AP3:ARF1 coat structure also suggests that there is an additional array of amphipathic helices is contributed by μ3 and possibly by δ."]
+[source: PMID:42139345 "Our AP3:ARF1 coat structure also suggests that there is an additional array of amphipathic helices is contributed by μ3 and possibly by δ."]
 "Possibly" is not evidence. `GO:0180020 membrane bending activity` is therefore
 **not** proposed; it goes in `knowledge_gaps` and `suggested_experiments`.
 
@@ -138,17 +138,17 @@ different reasons.
 
 **The clathrin contact was never delta's.** Dell'Angelica et al. localised it
 precisely
-[PMID:9545220 "In vitro binding assays showed that mammalian AP-3 did associate with clathrin by interaction of the appendage domain of its beta3 subunit with the amino-terminal domain of the clathrin heavy chain."].
+[source: PMID:9545220 "In vitro binding assays showed that mammalian AP-3 did associate with clathrin by interaction of the appendage domain of its beta3 subunit with the amino-terminal domain of the clathrin heavy chain."].
 That is AP3B1/AP3B2, a different protein in a different PANTHER family
 (PTHR11134). Nothing in that paper puts delta on clathrin.
 
 **And the clathrin contact is not functionally required.** The complex was
 introduced as *non*-clathrin-associated
-[PMID:9151686 "two proteins related to two of the adaptor subunits of clathrincoated vesicles, p47 (mu3) and beta-NAP (beta3B), are part of an adaptor-like complex not associated with clathrin"];
+[source: PMID:9151686 "two proteins related to two of the adaptor subunits of clathrincoated vesicles, p47 (mu3) and beta-NAP (beta3B), are part of an adaptor-like complex not associated with clathrin"];
 acute chemical-genetic clathrin inactivation spares AP-3 budding
-[PMID:23761069 "These findings indicate that AP-3-clathrin association is dispensable for endosomal AP-3 vesicle budding and suggest that endosomal AP-3-clathrin interactions differ from those by which AP-1 and AP-2 adaptors productively engage clathrin in vesicle biogenesis."];
+[source: PMID:23761069 "These findings indicate that AP-3-clathrin association is dispensable for endosomal AP-3 vesicle budding and suggest that endosomal AP-3-clathrin interactions differ from those by which AP-1 and AP-2 adaptors productively engage clathrin in vesicle biogenesis."];
 and the 2026 coat structure closes it
-[PMID:42139345 "By demonstrating that AP3:ARF1 can generate carriers without using a clathrin lattice, we explain the clathrin independence of AP3-mediated trafficking."].
+[source: PMID:42139345 "By demonstrating that AP3:ARF1 can generate carriers without using a clathrin lattice, we explain the clathrin independence of AP3-mediated trafficking."].
 The GO term `GO:0030123 AP-3 adaptor complex` definition itself already hedges
 ("AP-3 does not appear to associate with clathrin in all organisms").
 
@@ -164,9 +164,9 @@ MODIFY → `GO:0016182 synaptic vesicle budding from endosome`, which is what th
 source actually supports.
 
 Caveat kept honest: AP-3 *does* colocalise partially with clathrin
-[PMID:15051738 "AP-3 colocalizes with clathrin, but to a lesser extent than does AP-1."]
+[source: PMID:15051738 "AP-3 colocalizes with clathrin, but to a lesser extent than does AP-1."]
 and in melanocytes AP-3 sits on clathrin-coated buds
-[PMID:16162817 "AP-3 and AP-1 localize in melanocytes primarily to clathrin-coated buds on tubular early endosomes near melanosomes."].
+[source: PMID:16162817 "AP-3 and AP-1 localize in melanocytes primarily to clathrin-coated buds on tubular early endosomes near melanosomes."].
 The claim being rejected is the *functional* one (AP-3 loads cargo into a
 clathrin coat), not colocalisation.
 
@@ -268,14 +268,14 @@ No `SOURCE_STALE_OR_MISSING`; nothing traced to a propagated-only annotation.
 `GO:0006896 Golgi to vacuole transport` is placed at the Eukaryota node on the
 strength of the yeast ALP pathway alone (Cowles et al.): in *S. cerevisiae*
 AP-3 buds ALP and Vam3p **from the late Golgi** to the vacuole
-[PMID:9335339 "A screen for factors specifically involved in transport of alkaline phosphatase (ALP) from the Golgi to the vacuole/lysosome has identified Ap16p and Ap15p of the yeast AP-3 complex."].
+[source: PMID:9335339 "A screen for factors specifically involved in transport of alkaline phosphatase (ALP) from the Golgi to the vacuole/lysosome has identified Ap16p and Ap15p of the yeast AP-3 complex."].
 
 In mammals the demonstrated AP-3 exit site is not the Golgi. Peden et al.
-[PMID:15051738 "we show by immuno-electron microscopy that AP-3 is associated with budding profiles evolving from a tubular endosomal compartment that also exhibits budding profiles positive for AP-1"]
-[PMID:15051738 "Based on these data, we propose that AP-3 defines a novel pathway by which lysosomal membrane proteins are transported from tubular sorting endosomes to lysosomes."];
+[source: PMID:15051738 "we show by immuno-electron microscopy that AP-3 is associated with budding profiles evolving from a tubular endosomal compartment that also exhibits budding profiles positive for AP-1"]
+[source: PMID:15051738 "Based on these data, we propose that AP-3 defines a novel pathway by which lysosomal membrane proteins are transported from tubular sorting endosomes to lysosomes."];
 melanocytes agree (PMID:16162817, above); and the 2026 coat paper frames it the
 same way
-[PMID:42139345 "The AP3 complex mediates cargo sorting and carrier assembly for the trafficking of transmembrane proteins from endosomes to lysosomes."].
+[source: PMID:42139345 "The AP3 complex mediates cargo sorting and carrier assembly for the trafficking of transmembrane proteins from endosomes to lysosomes."].
 
 So the *process* is conserved (deliver cargo to the lytic compartment) but the
 donor compartment is not. This is a `TERM_SCOPING_PROBLEM` /
@@ -411,7 +411,7 @@ proves every GOA row maps to exactly one YAML entry with identical normalized
   in size from about 100 nm to 1000 nm."* The mouse donor annotation (IDA+IMP,
   PMID:16760431) uses "microvesicle" in the Faundez-lab sense of small
   **intracellular** AP-3/BLOC-1 vesicles carrying LAMP1, PI4KIIα and VAMP7-TI
-  [PMID:16760431 "we show that the BLOC-1 complex resides on microvesicles that also contain AP-3 subunits and membrane proteins that are known AP-3 cargoes"].
+  [source: PMID:16760431 "we show that the BLOC-1 complex resides on microvesicles that also contain AP-3 subunits and membrane proteins that are known AP-3 cargoes"].
   A vesicle carrying LAMP1 and PI4KIIα from a cell homogenate is not an
   extracellular vesicle. The defect is on the donor side
   (`source_status: SOURCE_BAD`); mouse Ap3d1 has no review in this repository,
@@ -432,9 +432,9 @@ proves every GOA row maps to exactly one YAML entry with identical normalized
 - **`GO:0140916 zinc ion import into lysosome` (IMP, PMID:17349999) — MODIFY →
   `GO:0061462 protein localization to lysosome`.** The experiment is
   AP3D1-specific and sound — the siRNA targeted delta
-  [PMID:17349999 "For AP-3 protein complex knockdown, the target was the δ subunit of the complex."]
+  [source: PMID:17349999 "For AP-3 protein complex knockdown, the target was the δ subunit of the complex."]
   and depleted the complex
-  [PMID:17349999 "targeting of the AP-3 δ subunit effectively depleted the endogenous AP-3 complex"].
+  [source: PMID:17349999 "targeting of the AP-3 δ subunit effectively depleted the endogenous AP-3 complex"].
   But AP-3 is not the zinc importer; ZnT2/ZnT3 are, and the paper's own result
   is that GFP-ZnT2 expression *rescues* the AP-3-depleted phenotype. AP-3
   delivers the transporter; the transporter moves the zinc. Role conflation.

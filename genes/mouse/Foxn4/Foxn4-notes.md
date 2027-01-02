@@ -44,13 +44,13 @@ in `publications/` (PubMed esearch for Foxn4[tiab] used to find the mouse primar
   enhancer CR1 through a cluster of four ACGC motifs; mutating them abolishes activation, and
   anti-Foxn4 ChIP precipitates the ACGC-containing CR1 region from E14.5–E17.5 mouse retina
   chromatin (and from human Y79 cells)
-  [PMID:22323600 "anti-Foxn4 antibody specifically precipitated CR1 fragments containing the ACGC cluster"].
+  [source: PMID:22323600 "anti-Foxn4 antibody specifically precipitated CR1 fragments containing the ACGC cluster"].
   Foxn4 binds ACGC-containing probes (F1, F2) from a Ptf1a enhancer in EMSA and activates the
   Ptf1a enhancer 5.1-fold alone and >=90-fold with RORβ1
-  [PMID:23652001 "probes containing the conserved ACGC sequences in F1 and F2 each bound Foxn4 protein in EMSA"].
+  [source: PMID:23652001 "probes containing the conserved ACGC sequences in F1 and F2 each bound Foxn4 protein in EMSA"].
 - **Activation domain.** A C-terminal region (aa 402–455) homologous to the FOXN1 activation
   domain is required for Foxn4 transcriptional activity in vitro and in retinal explants
-  [PMID:21701787 "the domain between amino acids 402 and 455 is necessary for Foxn4 transcriptional activity"].
+  [source: PMID:21701787 "the domain between amino acids 402 and 455 is necessary for Foxn4 transcriptional activity"].
 - **Nucleus.** UniProt curated nuclear location with ECO:0000269 to PMID:22323600.
 - **Retina.** Foxn4 is expressed in a subset of mitotic retinal progenitors; knockout largely
   eliminates amacrine cells and abolishes horizontal cells; overexpression promotes amacrine

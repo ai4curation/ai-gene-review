@@ -30,9 +30,7 @@ content (no PMC record); the publisher explicitly exposes subscription preview
 content. Its publicly accessible supplementary Table S1 lists BLAST query
 proteins, not the target assays, and is not used as target evidence. The abstract
 explicitly reports that deleting casdc depleted spermidine and decarboxylase
-activity and that complementation restored both [PMID:27118128, "The
-complemented Δcasdc strain restored the spermidine biosynthetic ability,
-decarboxylase activity, and growth."]. No unreported purified-enzyme rates,
+activity and that complementation restored both [source: PMID:27118128 "The complemented Δcasdc strain restored the spermidine biosynthetic ability, decarboxylase activity, and growth."]. No unreported purified-enzyme rates,
 substrate specificity exclusions, or microscopy localization are inferred.
 
 Actions: broad catalytic rows MODIFY to the supported shared carboxypolyamine

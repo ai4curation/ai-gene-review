@@ -37,6 +37,6 @@ now with PANTHER (TreeGrafter) source defects naming the PAINT nodes PTN00010204
 TOO_DEEP) and PTN000102608 (MoeZ-only seed, WRONG_NODE); GO:0008641 REMOVE kept with an INTERPRO
 source defect. ARBA-derived UniProt FUNCTION quotes and the self-citing GOA table were replaced by
 the PubMed-tied E. coli UniProt FUNCTION line and PMID:11463785
-["the formation of a thioester intermediate between MoeB and MoaD could not be observed"].
+[source: PMID:11463785 "the formation of a thioester intermediate between MoeB and MoaD could not be observed"].
 The OpenScientist report reference was re-rated LOW_QUALITY to match the 2026-07-20 note.
 Core MF GO:0061605.

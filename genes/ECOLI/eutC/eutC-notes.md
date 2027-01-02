@@ -9,15 +9,15 @@
 
 ## Biology
 - EutC is the small (beta) subunit of AdoCbl-dependent ethanolamine ammonia-lyase
-  [PMID:19762342 "The eutB and eutC genes in the eut operon encoded the large and small subunits of the enzyme, respectively. The enzyme existed as the heterododecamer alpha(6)beta(6)."]
+  [source: PMID:19762342 "The eutB and eutC genes in the eut operon encoded the large and small subunits of the enzyme, respectively. The enzyme existed as the heterododecamer alpha(6)beta(6)."]
 - It has no active site of its own; it covers the lower face of the interfacial cobalamin
-  [PMID:20519496 "The active site is in the (beta/alpha)(8) barrel of the alpha-subunit; the beta-subunit covers the lower part of the cobalamin that is bound in the interface of the alpha- and beta-subunits."]
+  [source: PMID:20519496 "The active site is in the (beta/alpha)(8) barrel of the alpha-subunit; the beta-subunit covers the lower part of the cobalamin that is bound in the interface of the alpha- and beta-subunits."]
 - UniProt FT BINDING: adenosylcobalamin contacts at EutC 207, 228, 258 (ECO:0000269 PMID:20519496/21142024 + PDB),
   so EutC binds cobalamin directly (as does EutB at 194, 246, 295, 401).
 - The N-terminal ~28-43 residues are dispensable for catalysis (UniProt DOMAIN; PMID:19762342 limited trypsinolysis);
   in Salmonella the EutC 1-19 peptide is a microcompartment targeting signal
-  [PMID:27450681 "the signal sequence EutC1-19 targets cargo to the interior of nanocompartments via a hydrophobic interaction with a helix on shell protein EutS"].
-- Counterview: [PMID:23585538 "The model predicts that EutBC (ethanolamine-ammonia lyase) lies outside the compartment"].
+  [source: PMID:27450681 "the signal sequence EutC1-19 targets cargo to the interior of nanocompartments via a hydrophobic interaction with a helix on shell protein EutS"].
+- Counterview: [source: PMID:23585538 "The model predicts that EutBC (ethanolamine-ammonia lyase) lies outside the compartment"].
 
 ## Decisions (orchestrator convention, applied across E. coli and KT2440 eutB/eutC)
 - GO:0008851 on EutC: the activity term is correct but EutC lacks the active site, so the relation is

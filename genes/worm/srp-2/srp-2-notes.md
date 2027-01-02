@@ -21,12 +21,12 @@ ProtNLM2 benchmark gene worm/C28G1.2. No ProtNLM2 output was opened or used.
   exists for the nematode intracellular serpins.
 - Silverman et al. 2015 used NJ phylogeny and similarity analysis: SRP-2 is not a neuroserpin
   ortholog. Its closest human relative by similarity is SERPINB7, and in their tree it forms its
-  own branch [PMID:25786854 "We concluded that SRP-2 is neither an ortholog nor a functional homolog of neuroserpin."].
+  own branch [source: PMID:25786854 "We concluded that SRP-2 is neither an ortholog nor a functional homolog of neuroserpin."].
 
 ### Experimentally established in C. elegans SRP-2 (species-specific, on this protein)
 - Cross-class inhibition of granzyme B (serine) and cathepsins K/L/S/V (cysteine), shown with
-  recombinant protein [PMID:14739286 "Biochemical analysis of recombinant SRP-2 protein revealed SRP-2 to be a dual cross-class inhibitor of the apoptosis-related serine proteinase, granzyme B, and the lysosomal cysteine proteinases, cathepsins K, L, S, and V."]. Only the abstract is cached (JBC returned 403).
-- Cytosolic, not ER, not secreted (GFP fusions; ER marker) [PMID:25786854 "Using confocal imaging and an ER colocalization marker, we confirmed that GFP-tagged wild-type SRP-2 localized to the cytosol and not the ER."].
+  recombinant protein [source: PMID:14739286 "Biochemical analysis of recombinant SRP-2 protein revealed SRP-2 to be a dual cross-class inhibitor of the apoptosis-related serine proteinase, granzyme B, and the lysosomal cysteine proteinases, cathepsins K, L, S, and V."]. Only the abstract is cached (JBC returned 403).
+- Cytosolic, not ER, not secreted (GFP fusions; ER marker) [source: PMID:25786854 "Using confocal imaging and an ER colocalization marker, we confirmed that GFP-tagged wild-type SRP-2 localized to the cytosol and not the ER."].
 - Expressed in embryo, intestine and hypodermis. Overexpression causes larval arrest. This is a
   gain-of-function phenotype only, so no process term was added [PMID:14739286].
 

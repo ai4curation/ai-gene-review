@@ -17,14 +17,13 @@ and congenital myasthenic syndrome type 14 (CMS14, MIM:616228).
 
 ## Key references
 
-- [PMID:12684507 Thiel et al. 2003 J Biol Chem, "hALG2 was shown to act as an alpha1,3-mannosyltransferase"]
+- [source: PMID:12684507 "hALG2 was shown to act as an alpha1,3-mannosyltransferase"] (Thiel et al. 2003 J Biol Chem)
   Identified hALG2 as the CDG-Ii gene; deficiency of "GDP-Man:Man1GlcNAc2-PP-dolichol mannosyltransferase (hALG2)";
   patient fibroblasts accumulate Man1GlcNAc2-PP-dolichol and Man2GlcNAc2-PP-dolichol; WT hALG2 rescues both patient
   fibroblasts and yeast alg2-1. Establishes CDG-Ii, MF (a1,3-MTase), pathway (LLO biosynthesis), and used the yeast
   ALG2 (P43636) ortholog for identification (IGI to P43636). Abstract-only in cache.
 
-- [PMID:35136180 Xiang et al. 2022 Commun Biol, "Alg2 catalyzes addition of both the second and third mannose to
-  M1Gn2-PDol to form a branched Man(alpha1,3)Man(alpha1,6)-M1Gn2-PDol (M3Gn2-PDol)"] Full text available.
+- [source: PMID:35136180 "Alg2 catalyzes addition of both the second and third mannose to M1Gn2-PDol to form a branched Man(alpha1,3)Man(alpha1,6)-M1Gn2-PDol (M3Gn2-PDol)"] (Xiang et al. 2022 Commun Biol) Full text available.
   Purified recombinant hAlg2 shown bifunctional (both a1,3 and a1,6 MTase); ER membrane localization confirmed by
   IF (co-localizes with Calnexin) and membrane fractionation; FPP/protease-protection + Suc2A glycosylation-reporter
   assays show both N- and C-termini are cytosolic, i.e. the catalytic domain / active site is on the cytoplasmic side

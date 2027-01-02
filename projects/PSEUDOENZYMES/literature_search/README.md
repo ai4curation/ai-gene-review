@@ -80,7 +80,7 @@ active proteins.
 | PHLPP2 | GO:0004722 | EXP, EXP, IBA, IEA | dispute with experimental rows |
 | PTPRU | GO:0004725 | IDA, IMP, IBA, IEA; NAS on child GO:0005001 | dispute with experimental rows |
 | LSF1 (Arabidopsis) | GO:0019203 | IMP, IEA | dispute with an experimental row |
-| PSKH2 | GO:0004674 | IBA, IEA; IEA on child GO:0106310 | correction of propagated rows |
+| PSKH2 | GO:0004674 | IBA, IEA; IEA on GO:0106310 (protein serine kinase; is_a protein kinase, not a child of GO:0004674) | correction of propagated rows |
 | PRSS23 | GO:0004252 | IEA | correction of an electronic row |
 | EEPD1 | GO:0003906 | none | prospective |
 | AAGAB | GO:0003924, GO:0005525 | none | prospective |

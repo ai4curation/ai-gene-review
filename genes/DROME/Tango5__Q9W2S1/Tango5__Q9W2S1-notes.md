@@ -41,10 +41,9 @@ claim below is checked against the cached primary papers.
 ### What is established in Drosophila (experimental)
 
 - ER localization. Endogenous GFP-Vmp1 co-localizes with Sec61beta and SERCA in larval
-  intestine [PMID:34019822 "GFP-Vmp1 co-localizes with the ER markers Sec61β and SERCA in intestine cells"].
+  intestine [source: PMID:34019822 "GFP-Vmp1 co-localizes with the ER markers Sec61β and SERCA in intestine cells"].
   The Bard et al. 2006 screen also reported ER localization (IDA; abstract only).
-- Essential gene. Lethality is rescued by a duplication [PMID:34019822 "an X chromosome
-  duplication containing the vmp1 open reading frame complemented the vmp1(Δ) lethal phenotype"].
+- Essential gene. Lethality is rescued by a duplication [source: PMID:34019822 "an X chromosome duplication containing the vmp1 open reading frame complemented the vmp1(Δ) lethal phenotype"].
 - Required for autophagy. With vmp1 loss, Atg8a puncta fail to accumulate and Ref2p
   accumulates [PMID:34019822].
 - Genetically upstream of Vps13D and Marf in mitochondrial clearance and in limiting

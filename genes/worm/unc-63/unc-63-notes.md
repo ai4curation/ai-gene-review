@@ -14,24 +14,20 @@
 - UNC-63 is one of the three alpha subunits in the
   levamisole-sensitive acetylcholine receptor. Native UNC-29 purifications
   recovered peptides from UNC-29, UNC-38, UNC-63, LEV-8, and LEV-1 in all
-  four purifications [PMID:15990870, "Multiple peptides of each of the
-  levamisole receptor subunits"], and functional Xenopus oocyte
+  four purifications [source: PMID:15990870 "Multiple peptides of each of the levamisole receptor subunits"], and functional Xenopus oocyte
   reconstitution needed all five pore subunits plus RIC-3, UNC-50, and
-  UNC-74 [PMID:19020092, "functional receptors were virtually eliminated
-  when 1 or more of the 5 receptor subunits were omitted"].
+  UNC-74 [source: PMID:19020092 "functional receptors were virtually eliminated when 1 or more of the 5 receptor subunits were omitted"].
 - UNC-63 also acts with UNC-38 and ACR-12 in the neuronal ACR-2 receptor.
   Loss-of-function mutations in `unc-63` suppress `acr-2(n2420gf)`
   convulsions, cholinergic-motor-neuron expression of `unc-63` restores the
   phenotype, and adding `acr-3` to ACR-2/ACR-12/UNC-38/UNC-63 plus the same
   three ancillary factors yields an acetylcholine-gated oocyte current
-  [PMID:20027209, "robust expression of an acetylcholine-gated ion channel
-  was observed"].
+  [source: PMID:20027209 "robust expression of an acetylcholine-gated ion channel was observed"].
 - The strongest target-specific localization comes from the 2011 UNC-63
   Cys-loop paper: non-permeabilized cultured muscle cells stained
   preferentially at the periphery, adult worms stained for UNC-63 in
   body-wall muscle and ventral-nerve-cord puncta, and no staining was seen in
-  the `unc-63(x37)` null [PMID:20966081, "UNC-63 is localized in the plasma
-  membrane"]. The 2007 caveolin paper is abstract-only locally but directly
+  the `unc-63(x37)` null [source: PMID:20966081 "UNC-63 is localized in the plasma membrane"]. The 2007 caveolin paper is abstract-only locally but directly
   describes UNC-63 as a postsynaptic marker that colocalizes with CAV-1.
 - `PMID:7498734`, `PMID:11290716`, `PMID:17629760`, `PMID:1945043`, and
   `PMID:23351035` stayed abstract-only after forced refresh. I deferred to

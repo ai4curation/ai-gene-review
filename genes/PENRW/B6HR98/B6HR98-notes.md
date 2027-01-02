@@ -17,12 +17,12 @@ PRU10119 alone. Two independent lines show that is a mis-assignment.
    Gombert et al. cloned the two candidate paralogs into a yeast that makes no
    oxalate: "Only the expression of Pc22g24830 led to production of" oxalic acid
    in *S. cerevisiae*, and deleting it in *P. chrysogenum* eliminated oxalate
-   formation entirely [PMID:21549851 "Only the expression of Pc22g24830 led to production of"].
+   formation entirely [source: PMID:21549851 "Only the expression of Pc22g24830 led to production of"].
    The paper frames the activity as the standard fungal route, "oxaloacetate
    hydrolase (OAH; EC3.7.1.1) is generally responsible for oxalate" production
-   [PMID:21549851 "oxaloacetate hydrolase (OAH; EC3.7.1.1) is generally responsible for oxalate"],
+   [source: PMID:21549851 "oxaloacetate hydrolase (OAH; EC3.7.1.1) is generally responsible for oxalate"],
    and notes that "The P. chrysogenum genome harbours four orthologs of the A. niger"
-   oahA gene [PMID:21549851 "The P. chrysogenum genome harbours four orthologs of the A. niger"],
+   oahA gene [source: PMID:21549851 "The P. chrysogenum genome harbours four orthologs of the A. niger"],
    of which this is the one oxalate formation depends on (only it and
    Pc18g05100 were tested in yeast; Pc18g05100 has Pro, not the marker Ser, at
    the Ser-308-equivalent position, consistent with its lack of activity; see
@@ -40,29 +40,29 @@ PRU10119 alone. Two independent lines show that is a mis-assignment.
 The marker serine comes from Joosten et al., who found that presence of the
 "serine in family members correlates with presence of OAH activity whereas its"
 absence correlates with its absence
-[PMID:17654546 "serine in family members correlates with presence of OAH activity whereas its"],
+[source: PMID:17654546 "serine in family members correlates with presence of OAH activity whereas its"],
 and from the *C. parasitica* OAH structure, where "OAH contains a serine residue,
 Ser-308, and DMML contains a proline residue instead, Pro-240"
-[PMID:20558740 "OAH contains a serine residue, Ser-308, and DMML contains a proline residue instead, Pro-240"]
+[source: PMID:20558740 "OAH contains a serine residue, Ser-308, and DMML contains a proline residue instead, Pro-240"]
 and the *B. cinerea* S260P swap "reduced its OAH activity 40-fold and increased
 the (2 R ,3 S )-dimethylmalate lyase activity 15-fold"
-[PMID:20558740 "reduced its OAH activity 40-fold and increased the (2 R ,3 S )-dimethylmalate lyase activity 15-fold"].
+[source: PMID:20558740 "reduced its OAH activity 40-fold and increased the (2 R ,3 S )-dimethylmalate lyase activity 15-fold"].
 
 The oxaloacetase reaction itself is the hydrolytic C-C cleavage of oxaloacetate
-to oxalate and acetate [PMID:20558740 "catalyzes the hydrolysis of oxalacetate to oxalic acid and acetate"],
+to oxalate and acetate [source: PMID:20558740 "catalyzes the hydrolysis of oxalacetate to oxalic acid and acetate"],
 and the enzyme family needs a divalent metal: "All PEPM/ICL superfamily members
 require Mg 2+ or Mn 2+ for activity"
-[PMID:20558740 "All PEPM/ICL superfamily members require Mg 2+ or Mn 2+ for activity"].
+[source: PMID:20558740 "All PEPM/ICL superfamily members require Mg 2+ or Mn 2+ for activity"].
 That the single OAH gene accounts for all secreted oxalate in two other fungi was
 shown by disruption of *B. cinerea* oahA: "the disruption of this gene results in
 the loss of" oxalate formation
-[PMID:17244616 "the disruption of this gene results in the loss of"], with
+[source: PMID:17244616 "the disruption of this gene results in the loss of"], with
 "oxalate production in A. niger and B. cinerea is solely dependent" on it
-[PMID:17244616 "oxalate production in A. niger and B. cinerea is solely dependent"].
+[source: PMID:17244616 "oxalate production in A. niger and B. cinerea is solely dependent"].
 The founding *A. niger* gene was cloned from purified enzyme: "The enzyme
 oxaloacetate hydrolase (EC 3.7.1.1), which is involved in oxalate" formation was
 purified from *A. niger*
-[PMID:10778746 "The enzyme oxaloacetate hydrolase (EC 3.7.1.1), which is involved in oxalate"].
+[source: PMID:10778746 "The enzyme oxaloacetate hydrolase (EC 3.7.1.1), which is involved in oxalate"].
 
 ## Curation decisions
 

@@ -28,12 +28,8 @@ Re-review, December 2026 (second look; the earlier review had no history record)
 Nothing about the WIN8 protein has been measured. UniProt's `PE 2` is transcript level,
 the FUNCTION and CATALYTIC ACTIVITY lines carry no experimental evidence tags, and the
 only functional test of any poplar WIN protein is WIN6 expressed in tomato, which
-retarded Colorado potato beetle development [PMID:16614898 "only 47% CPB neonates
-feeding on leaves containing >0.3% w/w WIN6 developed to 2nd instar while 93% of
-controls reached 2nd instar"]. The gene itself is defined by its wound induction
-[PMID:2813366 "These clones, designated win6 (wound-inducible) and win8, are members of
-multigene families encoding proteins with a high degree of similarity to chitinases from
-bean, tobacco, and barley."].
+retarded Colorado potato beetle development [source: PMID:16614898 "only 47% CPB neonates feeding on leaves containing >0.3% w/w WIN6 developed to 2nd instar while 93% of controls reached 2nd instar"]. The gene itself is defined by its wound induction
+[source: PMID:2813366 "These clones, designated win6 (wound-inducible) and win8, are members of multigene families encoding proteins with a high degree of similarity to chitinases from bean, tobacco, and barley."].
 
 ## Residues and architecture
 
@@ -46,22 +42,18 @@ barley 26 kDa endochitinase differs at the same position, so this is divergence,
 inactivation.
 
 Davis et al. note the architectural oddity that separates WIN8 from the WIN6 proteins
-[PMID:1912489 "The predicted Win8 protein, by contrast, completely lacks a hinge
-region."]. Since the Gly-rich hinge is what fungal polyglycine hydrolases cleave in the
+[source: PMID:1912489 "The predicted Win8 protein, by contrast, completely lacks a hinge region."]. Since the Gly-rich hinge is what fungal polyglycine hydrolases cleave in the
 maize class IV chitinases, WIN8 may be resistant to that counter-defence; untested.
 
 ## Localisation: unresolved, deliberately
 
 Two signals point different ways and no poplar WIN protein has been localised:
 
-- Davis et al. predict a net charge of -15 to -17 [PMID:1912489 "Both Win6 and Win8 are
-  expected to be highly acidic (with a calculated net charge of -15 to -17)"]. In tobacco
+- Davis et al. predict a net charge of -15 to -17 [source: PMID:1912489 "Both Win6 and Win8 are expected to be highly acidic (with a calculated net charge of -15 to -17)"]. In tobacco
   the acidic isoforms are the secreted ones.
 - WIN8 nevertheless ends `...GLLKMVGTM`, a C-terminal extension past the last cysteine of
   the catalytic domain, in the position of the seven-residue extension that is necessary
-  and sufficient to sort tobacco chitinase A to the vacuole [PMID:1946457 "the C-terminal
-  extension of tobacco chitinase A is necessary and sufficient for the vacuolar
-  localization of chitinases"]. Tobacco's secreted acidic endochitinase Q has no such
+  and sufficient to sort tobacco chitinase A to the vacuole [source: PMID:1946457 "the C-terminal extension of tobacco chitinase A is necessary and sufficient for the vacuolar localization of chitinases"]. Tobacco's secreted acidic endochitinase Q has no such
   extension. Maize CHIB and ChitA, which UniProt records as secreted, end at the final
   cysteine.
 

@@ -7,8 +7,7 @@
 - Cached and read full text of PMID:22022278, PMID:17603121, PMID:25205745, PMID:28369583.
 - Key points (see mus81-deep-research-manual.md for quotes):
   - Fly MUS81 forms MUS81-MMS4 heterodimer (Y2H, PMID:17603121).
-  - No meiotic crossover role detected [PMID:17603121 "Unlike the case in fungi, we did not
-    find any role for MUS81-MMS4 in meiotic crossing over."] -> IBA "resolution of meiotic
+  - No meiotic crossover role detected [source: PMID:17603121 "Unlike the case in fungi, we did not find any role for MUS81-MMS4 in meiotic crossing over."] -> IBA "resolution of meiotic
     recombination intermediates" marked over-annotated for the fly.
   - Mitotic role: essential in absence of Blm [PMID:22022278], generates spontaneous mitotic
     crossovers together with SLX1 in Fancm mutants [PMID:25205745], backup to GEN for

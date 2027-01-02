@@ -8,7 +8,7 @@ Complex I-20kD). 213 aa precursor; mitochondrial transit peptide 1-38, mature ch
 - **Core catalytic subunit of mitochondrial respiratory Complex I** (NADH:ubiquinone oxidoreductase,
   EC 7.1.1.2). One of the 14 conserved "core" subunits (7 mtDNA-encoded ND subunits + 7 nuclear-encoded)
   that carry out catalysis; the ~30 other subunits are supernumerary/accessory. NDUFS7 is nuclear-encoded.
-  [file:human/NDUFS7/NDUFS7-uniprot.txt "Core subunit of the mitochondrial membrane respiratory chain"]
+  [source: file:human/NDUFS7/NDUFS7-uniprot.txt "Core subunit of the mitochondrial membrane respiratory chain"]
 - **Part of the iron-sulfur (IP) fragment**, in the Q-module near the ubiquinone-reduction site.
   UniProt: "This is a component of the iron-sulfur (IP) fragment of the enzyme".
 - **Coordinates a [4Fe-4S] cluster** (UniProt COFACTOR: "Binds 1 [4Fe-4S] cluster"; BINDING residues

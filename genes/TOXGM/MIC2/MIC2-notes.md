@@ -18,78 +18,46 @@ by PubMed searches. No `*-deep-research-*.md` file exists for this gene.
   UniProt SubCell) derives from the ARBA "Secreted" call.
 
 ### Identity and microneme localization
-- [PMID:9084040 "These results demonstrate that c50 encodes for MIC2, a previously
-  characterised microneme protein of T. gondii."]
-- [PMID:9084040 "exclusively labeled the micronemes of T. gondii by cryo-immunoelectron
-  microscopy"]
-- TSR and integrin-A-like domains noted at cloning: [PMID:9084040 "five copies of the
-  conserved thrombospondin (TSP)-like motif present in a number of molecules with
-  adhesive properties"]
-- Domain architecture from crystal structures: [PMID:24639528 "With a von Willebrand
-  factor A (VWA) domain and six thrombospondin repeat domains (TSR1-6) in its
-  ectodomain, MIC2 connects to the parasite actomyosin system through its cytoplasmic
-  tail."]
+- [source: PMID:9084040 "These results demonstrate that c50 encodes for MIC2, a previously characterised microneme protein of T. gondii."]
+- [source: PMID:9084040 "exclusively labeled the micronemes of T. gondii by cryo-immunoelectron microscopy"]
+- TSR and integrin-A-like domains noted at cloning: [source: PMID:9084040 "five copies of the conserved thrombospondin (TSP)-like motif present in a number of molecules with adhesive properties"]
+- Domain architecture from crystal structures: [source: PMID:24639528 "With a von Willebrand factor A (VWA) domain and six thrombospondin repeat domains (TSR1-6) in its ectodomain, MIC2 connects to the parasite actomyosin system through its cytoplasmic tail."]
 
 ### Type I transmembrane adhesin; complex with M2AP
-- [PMID:14670959 "microneme protein 2 (MIC2), is a type one transmembrane protein that
-  binds to an accessory protein known as MIC2-associated protein (M2AP)."]
-- Stoichiometry disputed: hexamer (native gels) [PMID:14670959 "MIC2 and M2AP proteins
-  form stable hexamers consisting of three alphabeta dimers"] versus 1:1 ectodomain
-  monomer [PMID:24639528 "the MIC2-M2AP ectodomain complex is a highly elongated 1:1
-  monomer with M2AP bound to the TSR6 domain"].
-- M2AP is needed for MIC2 trafficking and secretion [PMID:12727875 "M2AP knockout
-  parasites were also unable to rapidly secrete MIC2, an event that normally accompanies
-  parasite attachment to a target cell."]; conversely MIC2 loss mistraffics M2AP
-  [PMID:16933991 "Reduced MIC2 expression resulted in mistrafficking of M2AP"].
+- [source: PMID:14670959 "microneme protein 2 (MIC2), is a type one transmembrane protein that binds to an accessory protein known as MIC2-associated protein (M2AP)."]
+- Stoichiometry disputed: hexamer (native gels) [source: PMID:14670959 "MIC2 and M2AP proteins form stable hexamers consisting of three alphabeta dimers"] versus 1:1 ectodomain
+  monomer [source: PMID:24639528 "the MIC2-M2AP ectodomain complex is a highly elongated 1:1 monomer with M2AP bound to the TSR6 domain"].
+- M2AP is needed for MIC2 trafficking and secretion [source: PMID:12727875 "M2AP knockout parasites were also unable to rapidly secrete MIC2, an event that normally accompanies parasite attachment to a target cell."]; conversely MIC2 loss mistraffics M2AP
+  [source: PMID:16933991 "Reduced MIC2 expression resulted in mistrafficking of M2AP"].
 
 ### Secretion, surface translocation, shedding (localization dynamics)
 - Apical secretion, rearward translocation and rhomboid cleavage:
-  [PMID:15753289 "Upon microneme secretion, as occurs during invasion, the MIC2 adhesin
-  was secreted to the apical end and translocated to the posterior, the site of
-  cleavage, where it colocalized only with TgROM5."]
-- Intramembrane shedding: [PMID:14982962 "MIC2 is shed by intramembrane cleavage within
-  its anchoring domain"]; MPP1/MPP2 processing [PMID:10799515 "the C-terminal domain of
-  MIC2 is removed by a protease, termed MPP1, when MIC2 is released into the culture
-  supernatant."]
+  [source: PMID:15753289 "Upon microneme secretion, as occurs during invasion, the MIC2 adhesin was secreted to the apical end and translocated to the posterior, the site of cleavage, where it colocalized only with TgROM5."]
+- Intramembrane shedding: [source: PMID:14982962 "MIC2 is shed by intramembrane cleavage within its anchoring domain"]; MPP1/MPP2 processing [source: PMID:10799515 "the C-terminal domain of MIC2 is removed by a protease, termed MPP1, when MIC2 is released into the culture supernatant."]
 - Hence the ectodomain does end up in the extracellular milieu (the "excreted-secreted
-  antigen" fraction; [PMID:16933991 "When levels of MIC2 in cell lysates or in the
-  excreted-secreted antigen fraction are examined by quantitative immunoblotting"]), but
+  antigen" fraction; [source: PMID:16933991 "When levels of MIC2 in cell lysates or in the excreted-secreted antigen fraction are examined by quantitative immunoblotting"]), but
   the functional locations are the microneme (storage) and the parasite cell surface
   (adhesion). "Extracellular region" is therefore true but peripheral.
 
 ### Molecular function: adhesin
-- A-domain binds heparin: [PMID:15003840 "the MIC2 A-domain binds specifically to
-  heparin, a ubiquitous sulfated proteoglycan found in the extracellular matrix (ECM)"];
+- A-domain binds heparin: [source: PMID:15003840 "the MIC2 A-domain binds specifically to heparin, a ubiquitous sulfated proteoglycan found in the extracellular matrix (ECM)"];
   binding is MIDAS-independent and multimeric.
-- Binds host ICAM-1: [PMID:15760456 "human ICAM-1 immunoprecipitated the mature form of
-  the parasite adhesin MIC2 present on the parasite surface"]
+- Binds host ICAM-1: [source: PMID:15760456 "human ICAM-1 immunoprecipitated the mature form of the parasite adhesin MIC2 present on the parasite surface"]
 - Cytoplasmic tail binds aldolase, linking adhesin to F-actin/motor:
-  [PMID:12718875 "a complex of parasite proteins, including the actin binding protein
-  aldolase, which specifically interacts with the C-terminal domains of several parasite
-  adhesins belonging to the thrombospondin-related anonymous protein (TRAP) family"];
-  acidic clusters needed [PMID:16923803 "two separate acidic residue clusters in the
-  cytoplasmic domain of MIC2 that are essential for parasite survival"].
+  [source: PMID:12718875 "a complex of parasite proteins, including the actin binding protein aldolase, which specifically interacts with the C-terminal domains of several parasite adhesins belonging to the thrombospondin-related anonymous protein (TRAP) family"];
+  acidic clusters needed [source: PMID:16923803 "two separate acidic residue clusters in the cytoplasmic domain of MIC2 that are essential for parasite survival"].
 - Best GO MF: GO:0098631 cell adhesion mediator activity (binding by a surface
   adhesion protein to a molecule on another cell or substrate to mediate adhesion).
   GO:0008201 heparin binding is directly shown for the recombinant A-domain (in vitro).
 
 ### Biological process: attachment, gliding, invasion
-- Conditional knockdown (Huynh & Carruthers 2006): [PMID:16933991 "markedly defective
-  host-cell attachment and invasion, the loss of helical gliding motility, and the
-  inability to support lethal infection in a murine model of acute toxoplasmosis"];
-  [PMID:16933991 "Therefore, the entry defect is principally due to an inability to
-  adhere properly to the target cell, although we cannot rule out an additional defect in
-  the penetration step that follows attachment."]
-- Clean conditional KO (Andenmatten 2013): MIC2 not essential [PMID:23263690 "we
-  achieved isolation of a clonal mic2 KO parasite line, demonstrating for the first time
-  that neither myoA nor mic2 are essential for parasite survival."]
+- Conditional knockdown (Huynh & Carruthers 2006): [source: PMID:16933991 "markedly defective host-cell attachment and invasion, the loss of helical gliding motility, and the inability to support lethal infection in a murine model of acute toxoplasmosis"];
+  [source: PMID:16933991 "Therefore, the entry defect is principally due to an inability to adhere properly to the target cell, although we cannot rule out an additional defect in the penetration step that follows attachment."]
+- Clean conditional KO (Andenmatten 2013): MIC2 not essential [source: PMID:23263690 "we achieved isolation of a clonal mic2 KO parasite line, demonstrating for the first time that neither myoA nor mic2 are essential for parasite survival."]
 - Null mutant analysis (Gras 2017) revises the model: role mainly in attachment, not in
   sustaining motility/penetration; mild virulence attenuation only.
-  [PMID:28630943 "In summary, we find here that MIC2 acts as important, but not
-  essential, attachment factor, and that reduced invasion and gliding rates are due to a
-  decreased ability to initiate rather than to sustain motility."]
-  [PMID:28630943 "mic2KO parasites show impaired attachment to host cells and collagen
-  IV."]
+  [source: PMID:28630943 "In summary, we find here that MIC2 acts as important, but not essential, attachment factor, and that reduced invasion and gliding rates are due to a decreased ability to initiate rather than to sustain motility."]
+  [source: PMID:28630943 "mic2KO parasites show impaired attachment to host cells and collagen IV."]
 - Interpretation: MIC2 itself performs the adhesion step (it is the adhesin, binding
   host ligands while gripping the motor via aldolase), so "adhesion of symbiont to host
   cell" (GO:0044650) is a participation annotation, not mere necessity. Gliding

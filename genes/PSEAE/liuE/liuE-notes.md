@@ -8,27 +8,16 @@ PA2011, in the liuRABCDE cluster.
 
 - A liuE mutant cannot grow on leucine/isovalerate or on acyclic terpenes, and
   accumulates intermediates of the acyclic terpene pathway
-  [PMID:19459965 "A mutant in the liuE gene (ORF PA2011) of P. aeruginosa was unable
-  to utilize both leucine/isovalerate and acyclic terpenes as the carbon source."].
+  [source: PMID:19459965 "A mutant in the liuE gene (ORF PA2011) of P. aeruginosa was unable to utilize both leucine/isovalerate and acyclic terpenes as the carbon source."].
 - Purified His-tagged LiuE has HMG-CoA lyase activity with measured kinetics
-  [PMID:19459965 "LiuE showed HMG-CoA lyase optimal activity at a pH of 7.0 and 37
-  degrees C, an apparent K(m) of 100 microM for HMG-CoA and a V(max) of 21 micromol
-  min(-1) mg(-1)."], and the conclusion is stated directly
-  [PMID:19459965 "These results demonstrate that the liuE gene of P. aeruginosa encodes
-  for the HMG-CoA lyase, an essential enzyme for growth in both leucine and acyclic
-  terpenes."].
+  [source: PMID:19459965 "LiuE showed HMG-CoA lyase optimal activity at a pH of 7.0 and 37 degrees C, an apparent K(m) of 100 microM for HMG-CoA and a V(max) of 21 micromol min(-1) mg(-1)."], and the conclusion is stated directly
+  [source: PMID:19459965 "These results demonstrate that the liuE gene of P. aeruginosa encodes for the HMG-CoA lyase, an essential enzyme for growth in both leucine and acyclic terpenes."].
 - The same purified protein also has HIHG-CoA lyase activity
   (3-hydroxy-3-isohexenylglutaryl-CoA lyase, EC 4.1.3.26), the corresponding
   step of the acyclic terpene (citronellol) pathway
-  [PMID:19597963 "The LiuE protein was purified as a His-tagged recombinant protein
-  and in addition to show HMG-CoA lyase activity (Chávez-Avilés et al. 2009, FEMS
-  Microbiol Lett 296:117-123), also displays HIHG-CoA lyase activity, indicating a
-  bifunctional role in both the leucine/isovalerate and acyclic terpenes catabolic
-  pathways."]. These are the two EXP rows in GOA, assigned by UniProt.
+  [source: PMID:19597963 "The LiuE protein was purified as a His-tagged recombinant protein and in addition to show HMG-CoA lyase activity (Chávez-Avilés et al. 2009, FEMS Microbiol Lett 296:117-123), also displays HIHG-CoA lyase activity, indicating a bifunctional role in both the leucine/isovalerate and acyclic terpenes catabolic pathways."]. These are the two EXP rows in GOA, assigned by UniProt.
 - The earlier cluster-level paper only inferred the activity
-  [PMID:16517656 "The liuE gene encodes a probable hydroxy-acyl-CoA lyase (probably
-  HMG-CoA lyase), an enzyme with bifunctional activity that is essential for both AMTC
-  and leucine degradation."]; it also notes that the atu cluster lacks an HMG-CoA
+  [source: PMID:16517656 "The liuE gene encodes a probable hydroxy-acyl-CoA lyase (probably HMG-CoA lyase), an enzyme with bifunctional activity that is essential for both AMTC and leucine degradation."]; it also notes that the atu cluster lacks an HMG-CoA
   lyase homologue, which is why liuE serves both pathways.
 
 LiuE therefore performs the terminal cleavage step of both pathways itself:
@@ -81,6 +70,6 @@ at PTN000031222, as described above.
   PMID:18469096, PMID:18625020, PMID:19459965, PMID:19597963, PMID:22158123), all abstract-only except
   PMID:22158123, and on the UniProt record.
 - Acyclic terpene terms: the Atu pathway joins the Liu pathway at methylcrotonyl-CoA
-  [PMID:16272386 "enters that of leucine/isovalerate (Liu, leucine and isovalerate utilization) at the level of methylcrotonyl-CoA"],
+  [source: PMID:16272386 "enters that of leucine/isovalerate (Liu, leucine and isovalerate utilization) at the level of methylcrotonyl-CoA"],
   so enzymes downstream of that point perform steps of acyclic monoterpenoid catabolism; PseudoCAP
   isoprenoid/terpene rows are refined to GO:0016100 monoterpenoid catabolic process, matching the liuC review.

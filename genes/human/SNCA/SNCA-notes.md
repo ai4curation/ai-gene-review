@@ -6,7 +6,7 @@
   GO:0005515 (145 from the PMID:32814053 interactome screen).
 - No deep-research API available; manual synthesis in `SNCA-deep-research-manual.md`.
 - PMID:22219196 was flagged as a key paper by the task but is a Drosophila GSTO1/parkin
-  study [PMID:22219196 "We further identified the ATP synthase β subunit as a novel in vivo target of DmGSTO1."]; it does not address SNCA function. Recorded with relevance NONE.
+  study [source: PMID:22219196 "We further identified the ATP synthase β subunit as a novel in vivo target of DmGSTO1."]; it does not address SNCA function. Recorded with relevance NONE.
 
 ### Synthesis used for actions
 - Core: membrane (anionic, curved phospholipid) binding via the N-terminal amphipathic

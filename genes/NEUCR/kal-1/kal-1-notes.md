@@ -40,9 +40,9 @@ bioinformatics comparison.
 - The 1:1 ortholog is Pyricularia oryzae TRF2 / MoC19TRF2 (G4N2B2, MGG_04853). It shares the HOGENOM
   cluster CLU_023524_1_0_1 and OrthoDB group 6159439at2759, is 67% identical over the full length and
   93% over the homeodomain, and has the same architecture. It is the only PF24818 protein in each proteome.
-  [PMID:27902426 "found individually to act as negative regulators repressing gene expression of" MoPKS19]
+  [source: PMID:27902426 "found individually to act as negative regulators repressing gene expression of MoPKS19"]
 - Yarrowia HOY1 (Q99160) has the same architecture but lies outside the HOGENOM cluster (55% homeodomain
-  identity). [PMID:9343389 "deletion prevents the yeast-hypha transition both in liquid and solid media"]
+  identity). [source: PMID:9343389 "deletion prevents the yeast-hypha transition both in liquid and solid media"]
 - The yeast and animal IBA donors share only the homeodomain (35-55%), so only the homeodomain activity
   transfers to KAL-1.
 

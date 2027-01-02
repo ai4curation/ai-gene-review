@@ -19,41 +19,24 @@ evolutionary reviews of the alpha family PTHR11117 and the beta family PTHR11815
 ## Identity
 
 - 315-residue precursor; the mature protein starts at residue 17. The cDNA paper reports the presequence
-  from direct protein sequencing [PMID:7771809 "Direct amino acid sequence data indicate that the first 16
-  amino acids encoded by the cDNA comprise a mitochondrial targeting sequence."]. UniProt gives TRANSIT 1..16
-  with experimental evidence from PMID:8448193 (peptide sequence 17-35) [file:DICDI/scsA/scsA-uniprot.txt
-  "PROTEIN SEQUENCE OF 17-35; 67-75 AND 81-93, AND PHOSPHORYLATION."].
-- The cDNA predicts 310 residues [PMID:7771809 "The coding region predicts a protein of 310 amino acids."];
+  from direct protein sequencing [source: PMID:7771809 "Direct amino acid sequence data indicate that the first 16 amino acids encoded by the cDNA comprise a mitochondrial targeting sequence."]. UniProt gives TRANSIT 1..16
+  with experimental evidence from PMID:8448193 (peptide sequence 17-35) [source: file:DICDI/scsA/scsA-uniprot.txt "PROTEIN SEQUENCE OF 17-35; 67-75 AND 81-93, AND PHOSPHORYLATION."].
+- The cDNA predicts 310 residues [source: PMID:7771809 "The coding region predicts a protein of 310 amino acids."];
   UniProt records a frameshift in that sequence (AAA85724.1), which accounts for the difference from 315.
-- Identified by peptide sequence of the purified p36 band [PMID:8448193 "Partial peptide sequencing of this
-  band revealed p36 to be homologous to the alpha-subunit of succinyl-CoA synthetase."].
-- Single-copy gene [PMID:7771809 "In D. discoideum, the alpha subunit is a single copy gene that is
-  developmentally regulated."].
-- 75% identical to the rat liver alpha subunit and 62% to E. coli SucD [PMID:7771809 "shows 75% identity to
-  that from rat liver, which represents a GTP-utilizing form of SCS, and 62% identity to the Escherichia coli
-  protein, which is an ATP-utilizing form"].
+- Identified by peptide sequence of the purified p36 band [source: PMID:8448193 "Partial peptide sequencing of this band revealed p36 to be homologous to the alpha-subunit of succinyl-CoA synthetase."].
+- Single-copy gene [source: PMID:7771809 "In D. discoideum, the alpha subunit is a single copy gene that is developmentally regulated."].
+- 75% identical to the rat liver alpha subunit and 62% to E. coli SucD [source: PMID:7771809 "shows 75% identity to that from rat liver, which represents a GTP-utilizing form of SCS, and 62% identity to the Escherichia coli protein, which is an ATP-utilizing form"].
 - Catalytic histidine (His268), CoA-binding residues and the shared substrate site are HAMAP-rule features in
   UniProt, not experimental for this protein.
 
 ## Nucleotide use
 
-- Crude preparations: both ATP and GTP phosphorylate p36 [PMID:8448193 "In crude sample preparations, p36
-  could be phosphorylated by both ATP or GTP and in either case, its phosphorylation was stimulated by low
-  concentrations of GDP."]. Same in plasma-membrane preparations, with more labelling from GTP [PMID:2275752
-  "p36 can be phosphorylated when membranes are supplied either ATP or GTP as the phosphate donor, but that
-  a greater level of p36 phosphorylation is achieved with GTP"], and in crude mitochondrial fractions from
-  an independent laboratory [PMID:8384004 "p38 can be phosphorylated in vitro using either ATP or GTP as
-  phosphoryl donors."].
-- Partially purified protein: GTP, little or no ATP [PMID:8448193 "Partially purified p36 retained its
-  ability to be phosphorylated with GTP while exhibiting little or no phosphorylation with ATP."].
-- Later summary by the same laboratory [PMID:7771809 "We have previously shown that the enzyme purified from
-  growing D. discoideum is a GTP-utilizing enzyme."].
-- Reverse half-reaction with GDP gives GTP [PMID:8240297 "Dephosphorylation of p36 is induced by relatively
-  high levels of GDP and is coincident with the formation of GTP. This indicates that, at high
-  concentrations, GDP serves as a substrate of SCS."].
-- The phosphorylation is the catalytic phosphoenzyme, formed from either side of the reaction [PMID:8060491
-  "this phenomenon represents an enhanced catalytic capacity of SCS to form the phosphoenzyme intermediate.
-  Low concentrations of GDP stimulate phosphoenzyme formation by either GTP, or succinyl-CoA and P(i)."].
+- Crude preparations: both ATP and GTP phosphorylate p36 [source: PMID:8448193 "In crude sample preparations, p36 could be phosphorylated by both ATP or GTP and in either case, its phosphorylation was stimulated by low concentrations of GDP."]. Same in plasma-membrane preparations, with more labelling from GTP [source: PMID:2275752 "p36 can be phosphorylated when membranes are supplied either ATP or GTP as the phosphate donor, but that a greater level of p36 phosphorylation is achieved with GTP"], and in crude mitochondrial fractions from
+  an independent laboratory [source: PMID:8384004 "p38 can be phosphorylated in vitro using either ATP or GTP as phosphoryl donors."].
+- Partially purified protein: GTP, little or no ATP [source: PMID:8448193 "Partially purified p36 retained its ability to be phosphorylated with GTP while exhibiting little or no phosphorylation with ATP."].
+- Later summary by the same laboratory [source: PMID:7771809 "We have previously shown that the enzyme purified from growing D. discoideum is a GTP-utilizing enzyme."].
+- Reverse half-reaction with GDP gives GTP [source: PMID:8240297 "Dephosphorylation of p36 is induced by relatively high levels of GDP and is coincident with the formation of GTP. This indicates that, at high concentrations, GDP serves as a substrate of SCS."].
+- The phosphorylation is the catalytic phosphoenzyme, formed from either side of the reaction [source: PMID:8060491 "this phenomenon represents an enhanced catalytic capacity of SCS to form the phosphoenzyme intermediate. Low concentrations of GDP stimulate phosphoenzyme formation by either GTP, or succinyl-CoA and P(i)."].
   So UniProt's PTM comment ("Phosphorylated; stimulation by low concentration of GDP") and the Phosphoprotein
   keyword describe the catalytic intermediate, not a regulatory modification, and no autophosphorylation
   process term is warranted.
@@ -64,21 +47,18 @@ evolutionary reviews of the alpha family PTHR11117 and the beta family PTHR11815
 - Why ATP works in crude preparations is not resolved by the abstracts. Candidates: a co-fractionating
   ADP-forming enzyme built on the same alpha subunit with the A-type beta subunit; or nucleotide
   interconversion (nucleoside-diphosphate kinase) making GTP from ATP and endogenous GDP. The earlier papers
-  spoke of a "p36 kinase" with a relatively non-specific donor site [PMID:2049873 "the phosphate donor site
-  of p36 kinase is relatively non-specific"], written before p36 was identified.
+  spoke of a "p36 kinase" with a relatively non-specific donor site [source: PMID:2049873 "the phosphate donor site of p36 kinase is relatively non-specific"], written before p36 was identified.
 
 ## Regulation by GDP
 
 - Low GDP stimulates phosphoenzyme formation without acting at the catalytic site; proposed allosteric site
-  [PMID:8240297 "We propose that GDP functions as an allosteric regulator of SCS"]; also seen with pig heart
-  SCS [PMID:8060491 "is also observed with purified pig heart SCS"]. The site has not been located.
-- The GDP stimulation is developmental: absent in membranes of vegetative cells [PMID:2275752 "the ability
-  of GDP to stimulate p36 phosphorylation is not observed in vegetative cell membranes"].
+  [source: PMID:8240297 "We propose that GDP functions as an allosteric regulator of SCS"]; also seen with pig heart
+  SCS [source: PMID:8060491 "is also observed with purified pig heart SCS"]. The site has not been located.
+- The GDP stimulation is developmental: absent in membranes of vegetative cells [source: PMID:2275752 "the ability of GDP to stimulate p36 phosphorylation is not observed in vegetative cell membranes"].
 
 ## Quaternary structure
 
-- Alpha-beta dimer on gel filtration [PMID:8240297 "Gel-filtration analyses indicate that SCS in our system
-  behaves as a non-interacting alpha beta dimer"]. The beta subunit in the preparation was not identified.
+- Alpha-beta dimer on gel filtration [source: PMID:8240297 "Gel-filtration analyses indicate that SCS in our system behaves as a non-interacting alpha beta dimer"]. The beta subunit in the preparation was not identified.
 - The genome has two beta genes: scsB (UniProtKB:Q869S7, Gln at the specificity position, SUCLG2 lineage)
   and scsC (UniProtKB:Q55AI5, Pro, SUCLA2 lineage); gene names checked in UniProt on 2026-11-18. Placement
   from `genes/yeast/LSC2/LSC2-bioinformatics/RESULTS.md`. Neither beta gene has an experimental
@@ -87,24 +67,18 @@ evolutionary reviews of the alpha family PTHR11117 and the beta family PTHR11815
 
 ## Location
 
-- First described in plasma-membrane and crude-membrane preparations, before it was identified [PMID:2542944
-  "p36, a 36-kDa protein of Dictyostelium discoideum plasma membranes"; PMID:8448193 "in crude membranes from
-  the amoeba Dictyostelium discoideum"]. This is the likely origin of dictyBase's `membrane` IDA
+- First described in plasma-membrane and crude-membrane preparations, before it was identified [source: PMID:2542944 "p36, a 36-kDa protein of Dictyostelium discoideum plasma membranes"] [source: PMID:8448193 "in crude membranes from the amoeba Dictyostelium discoideum"]. This is the likely origin of dictyBase's `membrane` IDA
   (PMID:8448193). The abstract reports no topology or extraction experiment. A crude membrane pellet contains
   mitochondria. Not overruled, because the full text was not read: UNDECIDED.
-- Mitochondrial: cleaved presequence (above); crude mitochondrial fraction [PMID:8384004 "The mitochondrial
-  localization and other data presented on the characterization of this protein led us to the conclusion
-  that p38 is the alpha subunit of succinic thiokinase."]; mass spectrometry of isolated mitochondria
-  [PMID:33923051 "succinate-CoA ligase (XP_636263.1)"; XP_636263.1 is the RefSeq entry of P36967 per the
-  UniProt record]. The 2021 preparation is a differential-centrifugation pellet with no reported ER marker
+- Mitochondrial: cleaved presequence (above); crude mitochondrial fraction [source: PMID:8384004 "The mitochondrial localization and other data presented on the characterization of this protein led us to the conclusion that p38 is the alpha subunit of succinic thiokinase."]; mass spectrometry of isolated mitochondria
+  [source: PMID:33923051 "succinate-CoA ligase (XP_636263.1)"] (XP_636263.1 is the RefSeq entry of P36967 per the UniProt record). The 2021 preparation is a differential-centrifugation pellet with no reported ER marker
   check, so it supports the organelle only together with the presequence.
 - Percoll-purified mitochondria (PMID:35602934, full text and supplementary tables S1 to S7 read on 2026-11-18;
-  the tables are not part of the cached text) [PMID:35602934 "From AX2 axenic cultures, we prepared mitochondria
-  isolates—both crude and highly purified—through Percoll gradient ultracentrifugation"]. Values for P36967
+  the tables are not part of the cached text) [source: PMID:35602934 "From AX2 axenic cultures, we prepared mitochondria isolates—both crude and highly purified—through Percoll gradient ultracentrifugation"]. Values for P36967
   (DDB_G0289325): Table S2 enrichment ratios 0.915 (crude/lysate), 1.021 (pure/lysate, the RER) and 1.115
   (pure/crude); Table S4 RER 1.021, probability 1 of the mitochondrial cluster; Table S7 in the compendium,
   discovery method "Proteomics", class "Energy metabolism"; Tables S1 and S5 TargetP-2.0 mTP. Cutoff
-  [PMID:35602934 "We chose an RER cutoff of 0.392"]. Caveat: Table S3 lists P36967 among the 47 reference
+  [source: PMID:35602934 "We chose an RER cutoff of 0.392"]. Caveat: Table S3 lists P36967 among the 47 reference
   proteins, chosen from existing annotation, so the classification is not independent of prior annotation;
   the enrichment is still a measurement on the protein.
 - That p38 of PMID:8384004 is the scsA product is an inference: the abstract gives no sequence, and the link
@@ -115,9 +89,7 @@ evolutionary reviews of the alpha family PTHR11117 and the beta family PTHR11815
 
 ## Expression
 
-- mRNA highest in growing cells and falls after aggregation; protein level constant [PMID:7771809 "Highest
-  levels of its mRNA are seen in growing cells"; "the level of the protein, as determined by Western blots,
-  remains unchanged throughout development"].
+- mRNA highest in growing cells and falls after aggregation; protein level constant [source: PMID:7771809 "Highest levels of its mRNA are seen in growing cells"] [source: PMID:7771809 "the level of the protein, as determined by Western blots, remains unchanged throughout development"].
 - Mitochondrial proteome: SCS abundance changes about 2-fold between early developmental stages
   (PMID:33923051, Table 1; not quoted).
 - p38 phosphorylation changes within seconds of cAMP stimulation (PMID:8384004); read by the authors as a
@@ -204,3 +176,12 @@ abstract does not name SCS).
   PMID:33923051).
 - UniProt cites HAMAP rule MF_03222 in evidence tags while the cross-reference line lists HAMAP MF_01988;
   the EC 6.2.1.4 evidence from PMID:8448193 is ECO:0000305 (curator inference), not ECO:0000269.
+
+## PANTHER 19.0 IBA propagation audit (2026-12-23)
+
+- Generated `scsA-phylo.yaml` (`PTHR11117`, `scsA` leaf `PTN000122071` in `PTHR11117:SF2`, 6 steps below LUCA node `PTN000122012` via horizontal-transfer node `PTN004231559` and 3 steps below Eukaryota node `PTN000122014` across 0 duplications).
+- `GO:0004775` (`succinate-CoA ligase (ADP-forming) activity`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): 6/6 seeds resolved under `PTN004231559` (`target_in_seed_clade: true`), 67–74% identical to `scsA`.
+- `GO:0004776` (`succinate-CoA ligase (GDP-forming) activity`, `ACCEPT`, `NO_FAILURE_CORE`): 6/6 seeds resolved under `PTN004231559` (`target_in_seed_clade: true`), including self-seed `dictyBase:DDB_G0289325` (`scsA`).
+- `GO:0005739` (`mitochondrion`, `ACCEPT`, `NO_FAILURE_CORE`): 7/7 eukaryotic seeds resolved across both branches of `PTN000122014` (`target_in_seed_clade: true`).
+- `GO:0006099` (`tricarboxylic acid cycle`, `ACCEPT`, `NO_FAILURE_CORE`): 6/6 eukaryotic seeds resolved under `PTN000122014` (`target_in_seed_clade: true`).
+- `GO:0009361` (`succinate-CoA ligase complex (ADP-forming)`, `KEEP_AS_NON_CORE`, `NO_FAILURE_NON_CORE`): single bacterial xenolog seed `UniProtKB:P0AGE9` (*E. coli* SucD, `PTN000874182`, `target_in_seed_clade: false`) joins `scsA` at `PTN004231559` with 67% identity over 286 aligned columns (`91%` of `scsA`); preserved all `summary:` strings quoted by `PTHR11117-review.yaml`.

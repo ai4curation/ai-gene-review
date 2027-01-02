@@ -27,46 +27,29 @@ of its GO annotations come from ortholog transfer out of the reproductive litera
 
 The only human primary paper is the cloning/CT-antigen paper.
 
-- Identity of the human gene: [PMID:11248070 "Sequence analysis indicates that OY-TES-1 is
-  the human homologue of porcine, guinea pig, and mouse proacrosin binding protein sp32
-  precursor"]
-- Function stated for the family, in the human paper: [PMID:11248070 "sp32 is located in the
-  sperm acrosome and appears to function as a binding protein to proacrosin for packaging and
-  condensation of the acrosin zymogen in the acrosomal matrix."]
-- Ortholog identity, which is what licenses the ISS transfers: [PMID:11248070 "The deduced
-  amino acid sequence of OY-TES-1 shows a high degree of homology with the corresponding
-  porcine (81.9%), guinea pig (77.2%), and mouse (75.2%) sp32 precursor product."]
-- Processing site, human: [PMID:11248070 "The mature sp32 is produced by posttranslational
-  cleavage between 273 arginine and 274 glutamic acid of the precursor molecule."] This
+- Identity of the human gene: [source: PMID:11248070 "Sequence analysis indicates that OY-TES-1 is the human homologue of porcine, guinea pig, and mouse proacrosin binding protein sp32 precursor"]
+- Function stated for the family, in the human paper: [source: PMID:11248070 "sp32 is located in the sperm acrosome and appears to function as a binding protein to proacrosin for packaging and condensation of the acrosin zymogen in the acrosomal matrix."]
+- Ortholog identity, which is what licenses the ISS transfers: [source: PMID:11248070 "The deduced amino acid sequence of OY-TES-1 shows a high degree of homology with the corresponding porcine (81.9%), guinea pig (77.2%), and mouse (75.2%) sp32 precursor product."]
+- Processing site, human: [source: PMID:11248070 "The mature sp32 is produced by posttranslational cleavage between 273 arginine and 274 glutamic acid of the precursor molecule."] This
   matches UniProt's `PROPEP 26..273` / `CHAIN 274..543`.
-- Secretory targeting: [PMID:11248070 "The amino terminal region is highly hydrophobic,
-  suggesting that it serves as a signal sequence."]
-- Expression: [PMID:11248070 "OY-TES-1 expression was restricted to testis in normal adult
-  tissues, whereas it was detected in a range of different human tumor types."]
+- Secretory targeting: [source: PMID:11248070 "The amino terminal region is highly hydrophobic, suggesting that it serves as a signal sequence."]
+- Expression: [source: PMID:11248070 "OY-TES-1 expression was restricted to testis in normal adult tissues, whereas it was detected in a range of different human tumor types."]
 
 There is **no human functional or biochemical assay** of ACRBP. `PE 1: Evidence at protein
 level` in UniProt reflects proteomic detection, not a functional experiment. Every functional
 GO annotation on Q8NEB7 is ISS or IEA.
 
-Caution recorded for future work: [PMID:11248070 "Southern blot analysis suggests the presence
-of two OY-TES-1-related genes in the human genome."] Only one reviewed human ACRBP entry
+Caution recorded for future work: [source: PMID:11248070 "Southern blot analysis suggests the presence of two OY-TES-1-related genes in the human genome."] Only one reviewed human ACRBP entry
 exists; the second signal is not resolved in the current literature and should not be assumed
 to be a functional paralog.
 
 ## The core molecular function, from the ortholog literature
 
-- Original characterisation, pig: [PMID:8144514 "Purified sp32 gave a single 32-kDa protein
-  band on SDS-polyacrylamide gel electrophoresis and was characterized as a binding protein
-  specific for 55-, 53-, and 49-kDa forms of (pro)acrosin."] and the negative half of the
-  specificity: [PMID:8144514 "This protein was not capable of binding a 43-kDa acrosin
-  intermediate and 35-kDa mature acrosin."]
-- Direction of the effect *in vitro*: [PMID:8144514 "sp32 significantly accelerated
-  autoactivation of proacrosin at a basic pH in vitro and affected the maturation pathway of
-  proacrosin."]
-- Proposed role: [PMID:8144514 "The binding of sp32 to proacrosin may be involved in packaging
-  the acrosin zymogen into the acrosomal matrix."]
-- Direction of the effect *in vivo*, mouse: [PMID:27303034 "The major function of ACRBP-W is
-  to retain the inactive status of proacrosin in the acrosome until acrosomal exocytosis."]
+- Original characterisation, pig: [source: PMID:8144514 "Purified sp32 gave a single 32-kDa protein band on SDS-polyacrylamide gel electrophoresis and was characterized as a binding protein specific for 55-, 53-, and 49-kDa forms of (pro)acrosin."] and the negative half of the
+  specificity: [source: PMID:8144514 "This protein was not capable of binding a 43-kDa acrosin intermediate and 35-kDa mature acrosin."]
+- Direction of the effect *in vitro*: [source: PMID:8144514 "sp32 significantly accelerated autoactivation of proacrosin at a basic pH in vitro and affected the maturation pathway of proacrosin."]
+- Proposed role: [source: PMID:8144514 "The binding of sp32 to proacrosin may be involved in packaging the acrosin zymogen into the acrosomal matrix."]
+- Direction of the effect *in vivo*, mouse: [source: PMID:27303034 "The major function of ACRBP-W is to retain the inactive status of proacrosin in the acrosome until acrosomal exocytosis."]
 
 So the sign of the regulation is context-dependent — it holds pro-ACR latent inside the
 acrosome and accelerates its autoactivation once conditions change. MGI captured only the
@@ -84,18 +67,11 @@ zymogen and does not bind mature acrosin at all. The fold name must not be read 
 Mouse produces two ACRBP forms by alternative splicing, and the 2016 knockout paper partitions
 the phenotype between them:
 
-- [PMID:23426433 "Unlike other mammalian ACRBPs, two forms of Acrbp mRNA-wild-type Acrbp-W and
-  variant Acrbp-V5 mRNAs-were generated by alternative splicing of Acrbp in the mouse."]
-- [PMID:23426433 "The intron 5-retaining splice variant mRNA produced a predominant form of
-  ACRBP, ACRBP-V5, that was present in pachytene spermatocytes and round spermatids, but was
-  absent in elongating spermatids."]
-- [PMID:23426433 "Glutathione S-transferase pull-down assays revealed that ACRBP-V5 and
-  ACRBP-C possess a different domain capable of binding each of two segments in the C-terminal
-  region of pro-ACR."]
-- [PMID:27303034 "The acrosome malformation was rescued by transgenic expression of ACRBP-V5
-  in ACRBP-null spermatids."]
-- [PMID:27303034 "Thus, ACRBP-V5 functions in the formation and configuration of the acrosomal
-  granule during early spermiogenesis."]
+- [source: PMID:23426433 "Unlike other mammalian ACRBPs, two forms of Acrbp mRNA-wild-type Acrbp-W and variant Acrbp-V5 mRNAs-were generated by alternative splicing of Acrbp in the mouse."]
+- [source: PMID:23426433 "The intron 5-retaining splice variant mRNA produced a predominant form of ACRBP, ACRBP-V5, that was present in pachytene spermatocytes and round spermatids, but was absent in elongating spermatids."]
+- [source: PMID:23426433 "Glutathione S-transferase pull-down assays revealed that ACRBP-V5 and ACRBP-C possess a different domain capable of binding each of two segments in the C-terminal region of pro-ACR."]
+- [source: PMID:27303034 "The acrosome malformation was rescued by transgenic expression of ACRBP-V5 in ACRBP-null spermatids."]
+- [source: PMID:27303034 "Thus, ACRBP-V5 functions in the formation and configuration of the acrosomal granule during early spermiogenesis."]
 
 Read together, these say the *acrosome-assembly* half of the mouse phenotype is attributable
 to ACRBP-V5, described as absent from other mammals. That is a serious prima facie objection
@@ -119,10 +95,7 @@ One conserved intron-5 read-through event at the sequence level, then, not a rod
 **But the sequence level is only half the objection, and the other half survives.** The 2019
 paper — same laboratory, three years after the knockout study, and a paper this review already
 cites for the acrosome-reaction mechanism — states the human negative outright in its
-introduction: [PMID:30606959 "Porcine, guinea pig, and human spermatogenic cells produce only a
-single form of Acrbp (termed Acrbp-W) mRNA, whereas two mRNA forms, wild-type Acrbp-W and intron
-5-retaining variant Acrbp-V5 mRNAs, are synthesized by pre-mRNA alternative splicing of the Acrbp
-gene in mouse"]. That is an RT-PCR claim about what is transcribed, and it outranks a genome
+introduction: [source: PMID:30606959 "Porcine, guinea pig, and human spermatogenic cells produce only a single form of Acrbp (termed Acrbp-W) mRNA, whereas two mRNA forms, wild-type Acrbp-W and intron 5-retaining variant Acrbp-V5 mRNAs, are synthesized by pre-mRNA alternative splicing of the Acrbp gene in mouse"]. That is an RT-PCR claim about what is transcribed, and it outranks a genome
 annotation on precisely that question.
 
 So the honest conclusion is a **discrepancy, not a refutation**: GENCODE annotates
@@ -155,34 +128,20 @@ ACRBP-C/zymogen-retention site.
 
 ## Downstream phenotype
 
-- Whole-gene mouse knockout: [PMID:27303034 "ACRBP-null male mice lacking both proteins showed
-  a severely reduced fertility, because of malformation of the acrosome."] Both isoforms are
+- Whole-gene mouse knockout: [source: PMID:27303034 "ACRBP-null male mice lacking both proteins showed a severely reduced fertility, because of malformation of the acrosome."] Both isoforms are
   ablated, so the mouse source annotations for acrosome assembly, spermatid development and
   fertilization (all IMP on PMID:27303034) are gene-level, not isoform-level.
-- Mechanism of the subfertility: [PMID:30606959 "These data suggest that male subfertility of
-  ACRBP-deficient mice may be attributed to incompleteness of the acrosome reaction rather than
-  impairment in sperm migration from the uterus to the oviduct."] with normal motility retained:
-  [PMID:30606959 "However, ACRBP-deficient sperm recovered from the oviduct possessed
-  morphologically normal head shape and retained normal motility."]
-- Boar surface-blocking: [PMID:34086710 "Anti-ACRBP antibodies reduced capacitation and
-  spontaneous AR (P<0.05)."] and [PMID:34086710 "The localisation of anti-ACRBP antibodies on
-  the sperm head, reduced the ability of the sperm to undergo the AR in response to solubilized
-  ZP or by inhibiting the sarco/endoplasmic reticulum Ca2+-ATPase."]
+- Mechanism of the subfertility: [source: PMID:30606959 "These data suggest that male subfertility of ACRBP-deficient mice may be attributed to incompleteness of the acrosome reaction rather than impairment in sperm migration from the uterus to the oviduct."] with normal motility retained:
+  [source: PMID:30606959 "However, ACRBP-deficient sperm recovered from the oviduct possessed morphologically normal head shape and retained normal motility."]
+- Boar surface-blocking: [source: PMID:34086710 "Anti-ACRBP antibodies reduced capacitation and spontaneous AR (P<0.05)."] and [source: PMID:34086710 "The localisation of anti-ACRBP antibodies on the sperm head, reduced the ability of the sperm to undergo the AR in response to solubilized ZP or by inhibiting the sarco/endoplasmic reticulum Ca2+-ATPase."]
 
 Together these support a role in **regulating the acrosome reaction** (`GO:0060046`), which no
 ACRBP entry in any species currently carries. Proposed as a new human annotation at ISS
 strength.
 
-- Capacitation-linked phosphorylation, pig: [PMID:15955892 "These results demonstrate that
-  sp32, a (pro)acrosin binding protein, is the p32, a tyrosine phosphorylated protein related
-  to capacitation."] Pig Q29016 carries `GO:0048240 sperm capacitation` (TAS) on this paper; not
+- Capacitation-linked phosphorylation, pig: [source: PMID:15955892 "These results demonstrate that sp32, a (pro)acrosin binding protein, is the p32, a tyrosine phosphorylated protein related to capacitation."] Pig Q29016 carries `GO:0048240 sperm capacitation` (TAS) on this paper; not
   proposed for human, where there is no evidence and the pig call is author-statement only.
-- Maturation dependency: [PMID:22357636 "we report that the sperm fertilization molecule
-  acrosin-binding protein (ACRBP)/sp32, which normally undergoes processing from a 58.5 kDa
-  precursor to a 27.5 kDa mature form, is not proteolytically processed in PCSK4 null mice and
-  thus may be a substrate for PCSK4."] Note the authors' own hedge: [PMID:22357636 "analysis of
-  the ACRBP sequence did not show a strong consensus site for convertase cleavage, suggesting
-  that ACRBP processing may require the activity of a yet unknown enzyme"]. ACRBP is the
+- Maturation dependency: [source: PMID:22357636 "we report that the sperm fertilization molecule acrosin-binding protein (ACRBP)/sp32, which normally undergoes processing from a 58.5 kDa precursor to a 27.5 kDa mature form, is not proteolytically processed in PCSK4 null mice and thus may be a substrate for PCSK4."] Note the authors' own hedge: [source: PMID:22357636 "analysis of the ACRBP sequence did not show a strong consensus site for convertase cleavage, suggesting that ACRBP processing may require the activity of a yet unknown enzyme"]. ACRBP is the
   substrate here, not the agent — no GO annotation for ACRBP follows.
 
 ## WITH/FROM resolution (every accession in the GOA TSV)
@@ -243,20 +202,16 @@ microscopy of the acrosome cannot separate the acrosomal matrix from the acrosom
 The protein has no basis for residing in a bilayer: all five reviewed orthologs have a cleaved
 signal peptide and no transmembrane, intramembrane or lipidation feature, and sp32 was
 originally purified as a soluble protein from acid extracts of ejaculated sperm
-[PMID:8144514 "An acrosomal protein, sp32, was completely purified from acid extracts of
-ejaculated porcine sperm."]. `GO:0043159 acrosomal matrix` is both more accurate and more
+[source: PMID:8144514 "An acrosomal protein, sp32, was completely purified from acid extracts of ejaculated porcine sperm."]. `GO:0043159 acrosomal matrix` is both more accurate and more
 informative, and is the term the primary literature actually uses
-[PMID:11248070 "packaging and condensation of the acrosin zymogen in the acrosomal matrix"].
+[source: PMID:11248070 "packaging and condensation of the acrosin zymogen in the acrosomal matrix"].
 → MODIFY to `GO:0043159`.
 
 **`GO:0005634 nucleus` (HDA, PMID:21630459)** — from a human sperm-nucleus proteome. The
-authors claim high purity, [PMID:21630459 "sperm nuclei were obtained through CTAB treatment
-and isolated to over 99.9% purity without any tail fragments, acrosome or mitochondria as
-assessed by optical microscopy and transmission electron microscopy."] but ACRBP is a
+authors claim high purity, [source: PMID:21630459 "sperm nuclei were obtained through CTAB treatment and isolated to over 99.9% purity without any tail fragments, acrosome or mitochondria as assessed by optical microscopy and transmission electron microscopy."] but ACRBP is a
 signal-peptide-bearing secretory-pathway protein and the acrosome physically caps the sperm
 nucleus; carry-over is the parsimonious reading. The dataset is also broad —
-[PMID:21630459 "More than half (52.6%) of the proteins had not been detected in the previous
-human whole sperm cell proteome reports."] and it reports "zinc fingers and transcription
+[source: PMID:21630459 "More than half (52.6%) of the proteins had not been detected in the previous human whole sperm cell proteome reports."] and it reports "zinc fingers and transcription
 factors, so far not known to be associated with the sperm chromatin". The same PMID has been
 handled as an over-annotation for other genes in this repository (AAAS, ACADS, ACADM).
 → MARK_AS_OVER_ANNOTATED, not REMOVE: the peptide detection itself is not in dispute.

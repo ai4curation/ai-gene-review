@@ -3,9 +3,7 @@
 A0A140FWM5 is an unreviewed but internally consistent D-alanine-D-alanine
 ligase assignment. UniProt records EC 6.3.2.4, the exact D-Ala-D-Ala-forming
 reaction, cytoplasmic localization, and peptidoglycan biosynthesis.
-[UniProtKB:A0A140FWM5, "Reaction=2 D-alanine + ATP = D-alanyl-D-alanine + ADP +
-phosphate +"; "SUBCELLULAR LOCATION: Cytoplasm"; "PATHWAY: Cell wall biogenesis;
-peptidoglycan biosynthesis."]
+[source: file:PSEPK/ddl/ddl-uniprot.txt "Reaction=2 D-alanine + ATP = D-alanyl-D-alanine + ADP + phosphate +"] [source: file:PSEPK/ddl/ddl-uniprot.txt "SUBCELLULAR LOCATION: Cytoplasm"] [source: file:PSEPK/ddl/ddl-uniprot.txt "PATHWAY: Cell wall biogenesis; peptidoglycan biosynthesis."]
 
 The exact GO:0008716 activity and GO:0009252 process are accepted from
 concordant HAMAP, UniRule, InterPro, Rhea, and pathway evidence. Broad

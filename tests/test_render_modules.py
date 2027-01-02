@@ -1,7 +1,14 @@
 """Tests for module HTML rendering."""
 
+import gc
 import re
 
+import pytest
+from linkml_runtime import SchemaView
+
+from ai_gene_review import render_modules as render_modules_module
+from ai_gene_review.module_process_conformance import OakGoProcessGraph
+from ai_gene_review.module_qc import collect_module_qc
 from ai_gene_review.render_modules import (
     collect_anchor_map,
     collect_module_stats,
@@ -174,9 +181,12 @@ def test_render_all_modules_with_index(tmp_path):
     output_paths, warnings = render_all_modules(
         modules_dir=modules_dir,
         output_dir=output_dir,
+        go=OakGoProcessGraph(None),
     )
 
-    assert warnings == []
+    # Without an ontology the index is still written, and says what is missing.
+    assert len(warnings) == 1
+    assert warnings[0].startswith("Module index: GO grouping omitted")
     assert output_dir / "generic" / "test.html" in output_paths
     assert output_dir / "index.html" in output_paths
     assert (output_dir / "index.html").exists()
@@ -194,6 +204,20 @@ def test_render_all_modules_with_index(tmp_path):
     assert "test taxon" in index_html
     # Derived counts for the single test module should be present in the row.
     assert "METABOLIC_PATHWAY".replace("_", " ").title() in index_html
+
+
+@pytest.mark.integration
+def test_render_all_modules_groups_by_go_category(tmp_path):
+    modules_dir = tmp_path / "modules"
+    modules_dir.mkdir()
+    (modules_dir / "test.yaml").write_text(MODULE_YAML)
+
+    _, warnings = render_all_modules(modules_dir, tmp_path / "pages")
+
+    assert warnings == []
+    html = (tmp_path / "pages" / "index.html").read_text()
+    assert 'data-go-categories="GO:0008150"' in html
+    assert "other biological process</span>" in html
 
 
 def test_render_modules_index_table_lists_all_modules(tmp_path):
@@ -270,3 +294,40 @@ def test_render_modules_index_collapses_long_descriptions(tmp_path):
     assert "module-desc-more" in html
     assert "[more...]" in html
     assert summary["description_preview"] in html
+
+
+def test_render_all_modules_builds_one_schema_view_and_one_qc_per_module(
+    tmp_path, monkeypatch
+):
+    """Memory must not grow with the module count (issue #10734).
+
+    ``SchemaView`` instances are never freed, so a new one per module exhausted
+    the runner that publishes the site.
+    """
+    modules_dir = tmp_path / "modules"
+    modules_dir.mkdir()
+    for number in range(4):
+        (modules_dir / f"m{number}.yaml").write_text(MODULE_YAML)
+
+    def live_schema_views() -> int:
+        gc.collect()
+        return sum(isinstance(obj, SchemaView) for obj in gc.get_objects())
+
+    qc_calls = []
+
+    def counted_qc(yaml_path, *args, **kwargs):
+        qc_calls.append(yaml_path.name)
+        return collect_module_qc(yaml_path, *args, **kwargs)
+
+    monkeypatch.setattr(render_modules_module, "collect_module_qc", counted_qc)
+    before = live_schema_views()
+
+    render_all_modules(
+        modules_dir=modules_dir,
+        output_dir=tmp_path / "pages" / "modules",
+        genes_dir=tmp_path / "genes",
+        go=OakGoProcessGraph(None),
+    )
+
+    assert live_schema_views() - before <= 1
+    assert qc_calls == ["m0.yaml", "m1.yaml", "m2.yaml", "m3.yaml"]

@@ -6,14 +6,14 @@ Review grounded in `PIGF-uniprot.txt`, the seeded `PIGF-goa.tsv`, and cached `pu
 ## Core biology (verified)
 - PIGF is a **non-catalytic accessory (stabilizing) subunit** of the GPI ethanolamine-phosphate
   transferases PIGO and PIGG. It is NOT an independent enzyme.
-  - [PMID:15632136 "hGPI7 was associated with and stabilized by PIG-F, which is known to bind to and stabilize PIG-O, a protein homologous to hGPI7"]
-  - [PMID:32156170 "Both PIGO and PIGG are stabilized by association with PIGF"]
-  - [PMID:32156170 "Two EtNPs are sequentially transferred to the 6-positions of Man3 and then Man2 by PIGO"] (PIGO adds EtNP to Man3, PIGG to Man2; PIGF is the shared stabilizer)
+  - [source: PMID:15632136 "hGPI7 was associated with and stabilized by PIG-F, which is known to bind to and stabilize PIG-O, a protein homologous to hGPI7"]
+  - [source: PMID:32156170 "Both PIGO and PIGG are stabilized by association with PIGF"]
+  - [source: PMID:32156170 "Two EtNPs are sequentially transferred to the 6-positions of Man3 and then Man2 by PIGO"] (PIGO adds EtNP to Man3, PIGG to Man2; PIGF is the shared stabilizer)
   - UniProt: "Stabilizing subunit of the ethanolamine phosphate transferase 3 and ethanolamine phosphate transferase 2 complexes"; "PIGF is required to stabilize PIGG and PIGO".
 - Core BP: **GPI anchor biosynthetic process (GO:0006506)**.
 - Location: **ER membrane (GO:0005789)**; multi-pass membrane protein (6 TM helices in UniProt features).
 - Disease: homozygous p.Pro172Arg causes an inherited GPI-deficiency disorder (OORS / DOORS-overlap).
-  - [PMID:33386993 "We demonstrate impaired glycosylphosphatidylinositol (GPI) biosynthesis through flow cytometry analysis"]
+  - [source: PMID:33386993 "We demonstrate impaired glycosylphosphatidylinositol (GPI) biosynthesis through flow cytometry analysis"]
 
 ## GOA molecular function
 - The seeded GOA TSV carries **NO catalytic MF term** for PIGF. The only MF line is

@@ -20,23 +20,10 @@ record and the two primary papers (both abstract-only in cache).
 
 ### Biology
 
-- [PMID:15623504 "We have identified and characterized a new member of the
-  ATP-grasp enzyme family that catalyzes the ATP- and formate-dependent
-  formylation of 5-aminoimidazole-4-carboxamide-1-beta-D-ribofuranosyl
-  5'-monophosphate (AICAR) to 5-formaminoimidazole-4-carboxamide-1-beta-D-ribofuranosyl
-  5'-monophosphate (FAICAR) in the absence of folates."]
-- Stoichiometry: [PMID:15623504 "the other products of the reaction, ADP and
-  P(i), were produced stoichiometrically with the amount of ATP, formate, and
-  AICAR used"]; [PMID:15623504 "Formyl phosphate was found to substitute for ATP
-  and formate in the reaction"].
-- Pathway: [PMID:15623504 "The enzyme, along with PurO, which catalyzes the
-  cyclization of FAICAR to inosine 5'-monophosphate, catalyzes the same overall
-  transformation in purine biosynthesis as is accomplished by PurH in bacteria
-  and eukaryotes."] Formate source: [PMID:15623504 "This formate arises by the
-  reduction of CO2 with hydrogen"].
-- Structure: [PMID:18069798 "The enzyme belongs to the ATP grasp superfamily and
-  is predicted to use a formyl phosphate intermediate formed by an ATP-dependent
-  phosphorylation."]
+- [source: PMID:15623504 "We have identified and characterized a new member of the ATP-grasp enzyme family that catalyzes the ATP- and formate-dependent formylation of 5-aminoimidazole-4-carboxamide-1-beta-D-ribofuranosyl 5'-monophosphate (AICAR) to 5-formaminoimidazole-4-carboxamide-1-beta-D-ribofuranosyl 5'-monophosphate (FAICAR) in the absence of folates."]
+- Stoichiometry: [source: PMID:15623504 "the other products of the reaction, ADP and P(i), were produced stoichiometrically with the amount of ATP, formate, and AICAR used"]; [source: PMID:15623504 "Formyl phosphate was found to substitute for ATP and formate in the reaction"].
+- Pathway: [source: PMID:15623504 "The enzyme, along with PurO, which catalyzes the cyclization of FAICAR to inosine 5'-monophosphate, catalyzes the same overall transformation in purine biosynthesis as is accomplished by PurH in bacteria and eukaryotes."] Formate source: [source: PMID:15623504 "This formate arises by the reduction of CO2 with hydrogen"].
+- Structure: [source: PMID:18069798 "The enzyme belongs to the ATP grasp superfamily and is predicted to use a formyl phosphate intermediate formed by an ATP-dependent phosphorylation."]
 - UniProt: Mg2+ or Mn2+ cofactor, ADP inhibition (ECO:0000269 PMID:15623504);
   homohexamer (ECO:0000269 PMID:18069798); no PhysiologicalDirection.
 

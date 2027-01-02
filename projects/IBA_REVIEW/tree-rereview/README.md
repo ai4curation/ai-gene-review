@@ -28,25 +28,25 @@ are read against the family's node listing (`<PTHR>-tree-nodes.yaml`) in the sam
 with two additions from the release tree: where each seed sits, and how many leaves of
 each subfamily the review names as affected lie below the node.
 
-## Status (2026-12-25)
+## Status (2027-01-02)
 
 | | Batches | Rows read | Applied | Left for adjudication |
 |---|---:|---:|---:|---:|
-| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 216, two of them by hand | 60, and 2 not read |
+| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 211, two of them by hand | 65, and 2 not read |
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
-| Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 325, 13 of them by hand | 17, and 17 not read |
-| Gene reviews, twenty more batches (`g031` to `g050`) | 20 of 73 | 444 | 418, 24 of them by hand | 26 |
-| Gene reviews, twelve more batches (`g051` to `g062`) | 12 of 73 | 271 | 258, 22 of them by hand | 13 |
-| Gene reviews, the last eleven batches (`g063` to `g073`) | 11 of 73 | 244 | 228, 19 of them by hand | 16 |
-| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 303, three of them by hand | 83 |
+| Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 300, 11 of them by hand | 42, and 17 not read |
+| Gene reviews, twenty more batches (`g031` to `g050`) | 20 of 73 | 444 | 418, 26 of them by hand | 26 |
+| Gene reviews, twelve more batches (`g051` to `g062`) | 12 of 73 | 271 | 246, 22 of them by hand | 25 |
+| Gene reviews, the last eleven batches (`g063` to `g073`) | 11 of 73 | 244 | 224, 19 of them by hand | 20 |
+| Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 295, three of them by hand | 91 |
 
 `tree_rereview.py status` prints the current counts. Results and what they show are in
 [tree-evidence.md](../tree-evidence.md#the-re-read). What is left for a curator is in
 [`needs-curator.yaml`](needs-curator.yaml).
 
-The re-read landed on main on 2026-12-01. Main has since changed 24 of the rows applied
-by then, which is why ten of them are no longer applied: nine family rows and one gene
-row (see "A row main changed after it was read", below). The other fourteen keep the
+The re-read landed on main on 2026-12-01. Main has since changed 55 of the rows applied
+by then, which is why 23 of them are no longer applied: 17 family rows and six gene
+rows (see "A row main changed after it was read", below). The other 32 keep the
 re-read's sentence. Three rows that were waiting for a curator are applied by hand since
 2026-12-25, after main had rewritten them: yeast SSZ1 `GO:0005886`, where main had
 changed the verdict on a statement about PAINT that the PAINT data contradict, and two
@@ -83,6 +83,34 @@ with the review's placement argument, and in 24 the review states something the 
 contradicts. Eighteen of the 24 are corrected, 17 of them by hand (below), and the
 verifier faulted the other six readings. Two more rows of these batches, of yeast YAR1,
 were corrected by hand on 2026-12-25 (below).
+
+On 2027-01-02 the rule for rows that main changed was applied to two merges of main
+(below). It gave up 56 applied rows: five of `g001` to `g012`, 25 of `g015` to `g030`,
+two of `g031` to `g050`, twelve of `g051` to `g062`, four of `g063` to `g073`, and eight
+family rows. Two of the 25 had been corrected by hand. On the same day the two rows of
+`g031` to `g050` whose verdict the reader had found unsupported were applied by hand,
+after the review of this work asked for it: human DNAJC28 `GO:0001659` and FBXO22
+`GO:0048742`. In each the only seed is a one-to-one ortholog of the gene, where the row
+spoke of distantly related family members and a broad family node (DNAJC28) or of an
+over-propagated inference (FBXO22). The reason the reader drafted and the verifier
+checked took the place of those statements, with the extract quoted. No verdict was
+changed: each reason says that the verdict is left as it was given and what is left to a
+curator, and the record's `correction` names the verdict the reader proposed. That is
+why the range still shows 418 applied rows, 26 of them by hand. One row of this kind is
+still with the curator, worm dyn-1 `GO:0005874` of `g010`: its drafted reason waits on
+the worm annotation behind the gene's own seed. The gene's annotation file has one
+experimental row under microtubule, on spindle microtubule (`GO:0005876`, IDA,
+PMID:12498685), and the review leaves that row undecided because the cached abstract
+gives the spindle result for mammalian cells. Four smaller corrections were made by hand
+on that day after the same review. Yeast SSZ1 `GO:0005886` now says in its reason that
+removing the row as stale is open again. The summary of the IEA row of human CYP27B1
+`GO:0042369` names its source, a projection from the mouse ortholog. The source note of
+the kept row human MC4R `GO:0007189` names the nine seeds as they are, seven
+melanocortin receptors and two other receptors. Yeast ARG82 `GO:0005737` lists the paper
+behind its one seed and quotes it for the kind of evidence it is, a localization screen
+of the fission yeast proteome; the abstract cannot show the result for arg82 itself. The
+five family reviews that quoted their node listing without listing it under `references`
+now have a `references` list (PTHR11022, PTHR11058, PTHR11432, PTHR22773, PTHR43507).
 
 Every gene batch of the plan has now been read. The 19 rows recorded as `not_read` are
 the only rows of the plan no reader has judged: one each in `g005` and `g009`, for which
@@ -287,15 +315,15 @@ is left for a curator, with the reason in the run record:
     text, it goes back under main's text word for word, with its quotes, through the
     script's editor. The row stays `applied`. Its record says what main changed
     (`changed_on_main`) and what the reading found (`main_text_read`); `vouch` writes
-    both and renews the row's digest (below). 32 rows today.
+    both and renews the row's digest (below). 82 rows today.
   - **Given up.** Where main's text now says the same itself, or the sentence no longer
     describes the row, the row stays main's. So does a row main has split into two
     assessments or given another verdict: the script's edit has to reach exactly one
     row, and a reading was of one verdict. The work list marks it `needs_new_reading`
-    (86 today): its `action`, `tree_reading` and `note` describe the review as it was
+    (147 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Sixteen of the 86 are of this
+    left (`outcome_detail`) and says what main changed. Twenty-one of the 147 are of this
     kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
@@ -395,7 +423,39 @@ is left for a curator, with the reason in the run record:
   and the row is `applied` again. Main's verdict, root cause and failure mode are
   untouched, and the record leaves the choice between the two verdicts to a curator. Of
   the other 52 rows that re-review lists as withdrawn upstream, 51 still carry `REMOVE`
-  and one no longer has an IBA row.
+  and one no longer has an IBA row. On 2026-12-27 another agent merged main into the pull
+  request's branch and took main's side of seven conflicted reviews, with no records, and
+  by 2027-01-02 the branch conflicted with main again. The rule was applied to both
+  merges together on 2027-01-02, from the base of the first: main had changed 111
+  recorded rows. Fifty are vouched for again. In 41 main left the reason alone and
+  changed a quote or another field beside it: in 28 it re-pointed UniProt quotes from the
+  accession to the cached record, and in seven it took out a quote of a record's own GO
+  cross-reference line or of the header of a deep-research file. In five it changed the
+  reason around the sentence (PTHR10695 `GO:0004140`, PTHR10858 `GO:0006309`, PTHR21089
+  `GO:0009423`, PTHR32303 `GO:0016020`, fly cos `GO:0003777`). In four it had rewritten a
+  summary or source note that the re-read had corrected by hand, and the corrected field
+  went back into main's row (zebrafish asah2 `GO:0042759` and naa50 `GO:0061733`, worm
+  daf-11 `GO:0001653`, human FBXO17 `GO:0036503`). Fifty-six are given up, 48 gene rows
+  and 8 family assessments. Nine have a new verdict: PTHR11931 `GO:0061621`
+  (`TERM_SUPERSEDED`, the class being obsolete), fly cos `GO:0030705`, crb `GO:0005112`
+  and dlg1 `GO:0098609`, fission yeast cdc42 `GO:0019901`, worm nud-2 `GO:0016477` and
+  unc-26 `GO:0052658` (all six `KEEP_AS_NON_CORE`), fission yeast dcr1 `GO:0003723`
+  (`TOO_GENERAL`, as the reader's note had suggested) and Dictyostelium stlB `GO:0006633`
+  (from `REMOVE` to `MARK_AS_OVER_ANNOTATED`). In the other 47 main rewrote the reason,
+  most often with its own reading of the extract: it states the tree facts the sentence
+  carried and, where one stands against the verdict, says so and answers it. Six of the
+  47 are the assessments of PTHR11706 at the family root, where main widened the pruning
+  from one subfamily to seven. Two had been corrected by hand: fly Rheb `GO:0005886`,
+  where main's text now states the correction itself, and fly NtR `GO:0007271`, where
+  main's source note gives the node its level while its reason calls it an nAChR node
+  again. The last five were waiting for a curator (PTHR43440 twice, PTHR45953, fly cos
+  `GO:0007018`, fly aub `GO:0005634`). All 111 texts read `agrees`. Where a text names
+  nodes its tree file does not describe, the release tree was read too, and a residue
+  statement was checked in the family alignment where that holds the residues (fission
+  yeast cts2, human AKTIP); main's own alignment of worm wago-4 with human AGO2 was not
+  checked, and the record says so. Seven slips that do not bear on a verdict are noted
+  in the records (zebrafish naa50, tbx5a and tbx5b, Dictyostelium gcA twice, fly NtR
+  twice).
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
@@ -409,9 +469,9 @@ is left for a curator, with the reason in the run record:
   anyone, that changes such a row makes `check` name the row until it has been read
   again and vouched for. The digest says that the row has not changed since it was
   vouched for; the comparison of texts says that what was vouched for is what was read.
-  Of the 1,789 applied rows, 1,768 hold their recorded text word for word and the other
-  21 are excused by a `correction`. 102 applied rows carry a correction in all;
-  81 of them hold their recorded text as well.
+  Of the 1,735 applied rows, 1,708 hold their recorded text word for word and the other
+  27 are excused by a `correction`. 102 applied rows carry a correction in all;
+  75 of them hold their recorded text as well.
 - **The test suite holds that only while the re-read is in flight.** The script names
   the branch on which the re-read is merged with main until it lands (`IN_FLIGHT_ON`).
   While that branch is checked out, or is the head of the pull request CI is testing,
@@ -491,8 +551,9 @@ horizontal-transfer node between it and the gene is never a one-to-one ortholog.
   and `kept_with_note` counts those rows. `tree_file_not_listed` names each review that
   quotes its tree file in an applied row and does not list the file under `references`,
   because it has no
-  `references` list the script could add to (five family reviews today). A curator adds
-  the list; the script does not create one.
+  `references` list the script could add to (none today: the five family reviews that
+  had no list were given one by hand on 2027-01-02). A curator adds the list; the script
+  does not create one.
 - `workflows/`: the instructions the reading and verifying agents work from, as workflow
   scripts. They define the readings.
 - `tree_rereview.py`: `plan`, `dossier`, `inputs`, `record`, `apply`, `finish`, `status`,

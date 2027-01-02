@@ -2,7 +2,7 @@
 
 import os
 import fnmatch
-import shlex
+import shutil
 from pathlib import Path
 import subprocess
 
@@ -10,10 +10,54 @@ import pytest
 
 import yaml
 
-from ai_gene_review.validation.ci_scope import GENE_QUOTE_BASELINES, QUOTE_BASELINES
+from tests.justfile_quoting import require_just
 
 
 ROOT = Path(__file__).resolve().parents[1]
+
+
+def test_scoped_steps_skip_their_tests_only_when_the_suite_runs_them():
+    """The two steps repeat the suite's condition; if they drift apart, tests go unrun."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    steps = {s.get("name"): s for s in workflow["jobs"]["test"]["steps"]}
+    suite = steps["Run test suite"]["if"]
+    for name in ("Validate history records (scoped)", "Validate shadow issues (scoped)"):
+        assert steps[name]["env"]["SUITE_RUNS"] == "${{ " + suite + " }}"
+        assert 'if [ "$SUITE_RUNS" != "true" ]; then' in steps[name]["run"]
+    # The suite step must collect the whole tests directory, those files included.
+    assert steps["Run test suite"]["run"] == "just test"
+    recipes = (ROOT / "justfile").read_text()
+    assert "\ntest: pytest " in recipes
+    pytest_recipe = recipes.split("\npytest:\n", 1)[1].split("\n", 1)[0].split()
+    assert "tests" in pytest_recipe
+    assert not {"-k", "-m", "--ignore", "--deselect"} & set(pytest_recipe)
+
+
+def test_every_run_lints_all_python():
+    """Content PRs skip the suite, so a lint error in their scripts reached main twice."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    steps = workflow["jobs"]["test"]["steps"]
+    lint = next(s for s in steps if "just format" in s.get("run", "").splitlines())
+    assert "if" not in lint and "continue-on-error" not in lint
+    assert "\nformat:\n\tuv run ruff check .\n" in (ROOT / "justfile").read_text()
+
+
+def test_panther_trees_are_restored_before_use_and_saved_when_they_change():
+    """A key that does not follow the contents freezes the cache at its first save."""
+    workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
+    steps = workflow["jobs"]["test"]["steps"]
+    names = [s.get("name") for s in steps]
+    restore, save = (
+        next(s for s in steps if s.get("name") == name)
+        for name in ("Cache PANTHER family trees", "Save PANTHER family trees")
+    )
+    for user in ("Validate modules (scoped)", "Validate family reviews (scoped)"):
+        assert names.index(restore["name"]) < names.index(user) < names.index(save["name"])
+    prefix = "panther-trees-${{ runner.os }}-"
+    contents = "hashFiles('.cache/panther_trees/**/*.json.gz')"
+    assert restore["with"]["restore-keys"].strip() == prefix
+    assert save["with"]["key"] == prefix + "${{ " + contents + " }}"
+    assert "cache-matched-key" in save["if"] and contents in save["if"]
 
 
 def test_queue_runs_required_check_without_cancelling_other_groups():
@@ -21,9 +65,7 @@ def test_queue_runs_required_check_without_cancelling_other_groups():
     assert "merge_group" in workflow.get("on", workflow.get(True))
     assert workflow["jobs"]["test"]["strategy"]["matrix"]["python-version"] == ["3.12"]
     concurrency = workflow["concurrency"]
-    assert concurrency["cancel-in-progress"] == (
-        "${{ github.event_name == 'pull_request' || github.event_name == 'push' }}"
-    )
+    assert concurrency["cancel-in-progress"] == "${{ github.event_name == 'pull_request' }}"
     assert "(github.event_name == 'push' && github.ref)" in concurrency["group"]
     assert "github.run_id" in concurrency["group"]
     steps = workflow["jobs"]["test"]["steps"]
@@ -123,13 +165,11 @@ def test_caches_are_saved_once_and_before_the_test_suite():
         assert steps.index(save) < tests_start
 
 
-def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False, selected=()):
+def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False):
     """Execute the real recipe; replace only its external validation commands."""
-    recipe = (ROOT / "project.justfile").read_text().split("validate-changed *files:\n", 1)[1]
-    recipe = recipe.split("\n# conf/local_quote_baseline.yaml", 1)[0]
-    script = "\n".join(line[4:] if line.startswith("    ") else line
-                       for line in recipe.splitlines())
-    script = script.replace("{{files}}", " ".join(shlex.quote(path) for path in paths))
+    require_just()
+    for name in ("justfile", "project.justfile"):
+        shutil.copyfile(ROOT / name, tmp_path / name)
     calls = tmp_path / "calls"
     stub = tmp_path / "bin"
     stub.mkdir(exist_ok=True)
@@ -137,14 +177,13 @@ def _run_changed_gene_recipe(tmp_path, paths, fail_validation=False, selected=()
     uv.write_text(
         '#!/bin/sh\nprintf "%s\\0" "$@" >> "$CALL_LOG"\nprintf "\\n" >> "$CALL_LOG"\n'
         'if [ "$2" = "ai-gene-review" ] && [ "$FAIL_VALIDATION" = "1" ]; then exit 1; fi\n'
-        'if [ "$5" = "baselined-reviews" ]; then printf "%s" "$SELECTED"; fi\n'
     )
     uv.chmod(0o755)
     result = subprocess.run(
-        ["bash", "-c", script], cwd=tmp_path,
+        ["just", "validate-changed", *paths], cwd=tmp_path,
         env={**os.environ, "PATH": str(stub) + os.pathsep + os.environ["PATH"],
              "CALL_LOG": str(calls), "BASE_SHA": "abc",
-             "SELECTED": "".join(f"{path}\n" for path in selected), "FAIL_VALIDATION": "1" if fail_validation else "0"},
+             "FAIL_VALIDATION": "1" if fail_validation else "0"},
         capture_output=True, text=True,
     )
     recorded = ([line.decode().rstrip("\0").split("\0")
@@ -196,41 +235,14 @@ def test_signed_excerpts_do_not_validate_every_gene():
     assert "just validate-incoming-quotes" in incoming["run"]
 
 
-def test_every_conf_file_is_infra_unless_it_is_a_quote_baseline():
-    """A new conf file must be classified: it reruns everything, or it is a scoped baseline."""
+def test_every_conf_file_is_infra():
+    """A change to any conf file reruns everything."""
     filters = yaml.safe_load((ROOT / ".github/ci-path-filters.yaml").read_text())
     tracked = subprocess.run(["git", "ls-files", "conf"], cwd=ROOT, capture_output=True,
                              text=True, check=True).stdout.splitlines()
     not_infra = {path for path in tracked
                  if not any(fnmatch.fnmatchcase(path, pattern) for pattern in filters["infra"])}
-    assert not_infra == set(QUOTE_BASELINES)
-    assert set(GENE_QUOTE_BASELINES) <= set(filters["genes"])
-
-
-@pytest.mark.parametrize("baseline", GENE_QUOTE_BASELINES)
-@pytest.mark.parametrize("selected", [
-    [],
-    ["genes/human/FN1/FN1-ai-review.yaml"],
-    ["genes/human/FN1/FN1-ai-review.yaml", "genes/yeast/A(1)/A(1)-ai-review.yaml"],
-])
-def test_changed_baseline_validates_the_reviews_ci_scope_selects(tmp_path, baseline, selected):
-    result, calls = _run_changed_gene_recipe(tmp_path, [baseline], selected=selected)
-    assert result.returncode == 0, result.stdout + result.stderr
-    assert calls[0] == ["run", "python", "-m", "ai_gene_review.validation.ci_scope",
-                        "baselined-reviews", baseline, "--base", "abc"]
-    validations = [call for call in calls if call[1] == "ai-gene-review"]
-    assert validations == (
-        [["run", "ai-gene-review", "validate", "--verbose", "--terms", *selected]] if selected else []
-    )
-
-
-def test_gene_validation_gets_the_integration_base():
-    """validate-changed compares a baseline with the commit this run integrates onto."""
-    steps = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())["jobs"]["test"]["steps"]
-    genes = next(s for s in steps if s.get("name") == "Validate gene reviews (scoped)")
-    base = next(s for s in steps if s.get("id") == "base")
-    assert steps.index(base) < steps.index(genes)
-    assert genes["env"]["BASE_SHA"] == "${{ steps.base.outputs.sha }}"
+    assert not_infra == set()
 
 
 def test_changed_sources_and_reviews_are_deduplicated(tmp_path):
@@ -245,6 +257,20 @@ def test_changed_sources_and_reviews_are_deduplicated(tmp_path):
     assert result.returncode == 0, result.stdout + result.stderr
     assert calls[0] == ["run", "ai-gene-review", "validate", "--verbose", "--terms", *reviews]
     assert len(calls) == 2  # The PMID check also runs once for the shared directory.
+
+
+@pytest.mark.parametrize("gene", ["e(y)2", "gene with spaces"])
+def test_changed_gene_paths_reach_both_validators_intact(tmp_path, gene):
+    folder = Path("genes", "ANOGA", gene)
+    (tmp_path / folder).mkdir(parents=True)
+    review = str(folder / f"{gene}-ai-review.yaml")
+    (tmp_path / review).touch()
+    result, calls = _run_changed_gene_recipe(tmp_path, [review, str(folder / f"{gene}-goa.tsv")])
+    assert result.returncode == 0, result.stdout + result.stderr
+    assert calls == [
+        ["run", "ai-gene-review", "validate", "--verbose", "--terms", review],
+        ["run", "python", "src/ai_gene_review/tools/validate_pmid_references.py", str(folder)],
+    ]
 
 
 def test_changed_source_validation_failure_is_not_hidden(tmp_path):

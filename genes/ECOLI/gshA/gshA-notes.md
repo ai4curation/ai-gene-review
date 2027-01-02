@@ -6,6 +6,4 @@
   and the PTHR38761 PAINT file.
 - GshA is the PAINT seed for PTN002215154 (PTHR38761), so its IBA rows carry its own
   experimental grounding.
-- Key evidence: purified enzyme activity and GSH feedback inhibition [PMID:2895925 "The purified
-  enzyme has a specific activity of 1860 units/mg"]; two active-site metals [PMID:11675389
-  "E. coli gamma-GCS binds two divalent metal ions"]; mutants lack GSH [PMID:1096956].
+- Key evidence: purified enzyme activity and GSH feedback inhibition [source: PMID:2895925 "The purified enzyme has a specific activity of 1860 units/mg"]; two active-site metals [source: PMID:11675389 "E. coli gamma-GCS binds two divalent metal ions"]; mutants lack GSH [PMID:1096956].

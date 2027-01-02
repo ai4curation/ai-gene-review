@@ -12,13 +12,13 @@
 - NOTCH1 is intentionally not an annoton in the cerebellum-development module. The
   original DNER study proposed a DNER–NOTCH1 mechanism, but a later full-text direct
   replication found no DNER binding or activation of NOTCH1
-  [PMID:27622512 "DNER is not a Notch ligand and its true function remains unknown."].
+  [source: PMID:27622512 "DNER is not a Notch ligand and its true function remains unknown."].
   This module-specific evidence correction does not alter NOTCH1's well-supported
   canonical receptor activities elsewhere in the gene review.
 
 ## Evidence re-review, 2026-09-20: context and family transfer
 
-The SLIT-seeded PTN002911625 trace does not establish a NOTCH1-specific axon-guidance mechanism, but it also does not refute one. The axon-guidance IBA is now UNDECIDED: direct Drosophila evidence identifies a noncanonical Notch/Disabled/Trio pathway for axon growth and guidance independent of canonical cell-fate signaling [PMID:18062953, “Molecular separation of two signaling pathways for the receptor, Notch.”]. A neutral focused OpenScientist report has been submitted by the coordinating reviewer to distinguish directional guidance, neurite growth and cell-fate effects in human NOTCH1; no duplicate was launched. Enzyme-inhibitor activity is retained as non-core because Notch ankyrin repeats compete with HIF for FIH hydroxylation [PMID:17573339, “Asparaginyl hydroxylation of the Notch ankyrin repeat domain by factor inhibiting hypoxia-inducible factor.”], with follow-up FIH sequestration/cross-talk evidence [PMID:18299578]. Broad transcription/coactivator and cell-periphery terms remain core where they directly capture canonical NOTCH1 function. DLL3 was removed from the list of canonical activating trans ligands. All 378 rows were screened, preserving pleiotropic developmental processes as non-core where appropriate.
+The SLIT-seeded PTN002911625 trace does not establish a NOTCH1-specific axon-guidance mechanism, but it also does not refute one. The axon-guidance IBA is now UNDECIDED: direct Drosophila evidence identifies a noncanonical Notch/Disabled/Trio pathway for axon growth and guidance independent of canonical cell-fate signaling "Molecular separation of two signaling pathways for the receptor, Notch." (PMID:18062953). A neutral focused OpenScientist report has been submitted by the coordinating reviewer to distinguish directional guidance, neurite growth and cell-fate effects in human NOTCH1; no duplicate was launched. Enzyme-inhibitor activity is retained as non-core because Notch ankyrin repeats compete with HIF for FIH hydroxylation "Asparaginyl hydroxylation of the Notch ankyrin repeat domain by factor inhibiting hypoxia-inducible factor." (PMID:17573339), with follow-up FIH sequestration/cross-talk evidence [PMID:18299578]. Broad transcription/coactivator and cell-periphery terms remain core where they directly capture canonical NOTCH1 function. DLL3 was removed from the list of canonical activating trans ligands. All 378 rows were screened, preserving pleiotropic developmental processes as non-core where appropriate.
 
 
 ## Focused axon-guidance report adjudication, 2026-09-20
@@ -44,45 +44,45 @@ in the cache. All four papers below have `full_text_available: true`.
 ### What the papers report
 
 - **Receptor as a whole: animal-specific in the 2009 survey.**
-  [PMID:19825158 "nine of the components are metazoan-specific, including the Notch receptor and the DSL ligands"];
-  [PMID:19825158 "the core genes needed for a functional pathway are only present in metazoans and it apparent that the two main players, Notch and Delta, emerged via both the shuffling of old domains (EGF, ANK, LNR), and the invention of new ones (MNLL, DSL)"].
+  [source: PMID:19825158 "nine of the components are metazoan-specific, including the Notch receptor and the DSL ligands"];
+  [source: PMID:19825158 "the core genes needed for a functional pathway are only present in metazoans and it apparent that the two main players, Notch and Delta, emerged via both the shuffling of old domains (EGF, ANK, LNR), and the invention of new ones (MNLL, DSL)"].
   The NOD/NODP region of the negative regulatory region is younger still:
-  [PMID:19825158 "The two enigmatic domains NOD and NODP, the roles of which are still unknown, seem to be an innovation of Eumetazoa."].
+  [source: PMID:19825158 "The two enigmatic domains NOD and NODP, the roles of which are still unknown, seem to be an innovation of Eumetazoa."].
 - **Choanoflagellates: domain cassettes, and later one full-architecture homolog.** The
   M. brevicollis genome has the domains on separate genes
-  [PMID:18273011 "Cassettes of protein domains found in metazoan Notch receptors (EGF, NL and ANK (ankyrin repeats)) are encoded on separate M."].
+  [source: PMID:18273011 "Cassettes of protein domains found in metazoan Notch receptors (EGF, NL and ANK (ankyrin repeats)) are encoded on separate M."].
   Gazave et al. found one M. brevicollis gene with a Notch-like arrangement
-  [PMID:19825158 "we also found another gene in this species that possesses the domain arrangement of a Notch gene (1 signal peptide, 1 EGF domain, 2 LNR domains, a transmembrane domain and 3 ANK domains, Additional file 4)"],
+  [source: PMID:19825158 "we also found another gene in this species that possesses the domain arrangement of a Notch gene (1 signal peptide, 1 EGF domain, 2 LNR domains, a transmembrane domain and 3 ANK domains, Additional file 4)"],
   but discounted it
-  [PMID:19825158 "although we found a gene that possesses a domain arrangement similar to that of the metazoan Notch genes, it has very weak sequence similarity to these genes"].
+  [source: PMID:19825158 "although we found a gene that possesses a domain arrangement similar to that of the metazoan Notch genes, it has very weak sequence similarity to these genes"].
   With more choanoflagellate transcriptomes, Richter et al. found a clearer case
-  [PMID:29848444 "we detected a clear Notch homolog in Mylnosiga fluctuans with the prototypical EGF (epidermal growth factor), Notch, transmembrane and Ank (ankyrin) domains in the canonical order, while five other choanoflagellates contain a subset of the typical protein domains of Notch proteins"]
+  [source: PMID:29848444 "we detected a clear Notch homolog in Mylnosiga fluctuans with the prototypical EGF (epidermal growth factor), Notch, transmembrane and Ank (ankyrin) domains in the canonical order, while five other choanoflagellates contain a subset of the typical protein domains of Notch proteins"]
   and a Delta-like protein in another species
-  [PMID:29848444 "dolichothecata expresses a protein containing both of the diagnostic domains of animal Delta (MNNL and DSL, both of which were previously thought to be animal-specific)"].
+  [source: PMID:29848444 "dolichothecata expresses a protein containing both of the diagnostic domains of animal Delta (MNNL and DSL, both of which were previously thought to be animal-specific)"].
   Their interpretation is hedged:
-  [PMID:29848444 "The distributions of Notch and Delta in choanoflagellates suggest that they were present in the Urchoanozoan and subsequently lost from most (but not all) choanoflagellates, although it is formally possible that they evolved convergently through shuffling of the same protein domains in animals and in choanoflagellates."]
+  [source: PMID:29848444 "The distributions of Notch and Delta in choanoflagellates suggest that they were present in the Urchoanozoan and subsequently lost from most (but not all) choanoflagellates, although it is formally possible that they evolved convergently through shuffling of the same protein domains in animals and in choanoflagellates."]
   Identification used domain architecture only
-  [PMID:29848444 "To identify Notch and Delta, we relied solely on conserved protein domain architecture rather than on BLAST-based or phylogenetic evidence."].
+  [source: PMID:29848444 "To identify Notch and Delta, we relied solely on conserved protein domain architecture rather than on BLAST-based or phylogenetic evidence."].
   The 2025 survey also failed to confirm a true receptor in M. brevicollis
-  [PMID:40517260 "our genomic analysis found no evidence of a true Notch receptor in this species"].
+  [source: PMID:40517260 "our genomic analysis found no evidence of a true Notch receptor in this species"].
 - **Capsaspora: the CSL partner, but no upstream receptor.**
-  [PMID:23942320 "some transcription factors that act downstream of some signalling pathways in metazoans, such as CSL (Notch–Delta pathway) and STAT (Jak–STAT pathway), are present in Capsaspora, whereas their upstream proteins are missing."];
-  [PMID:23942320 "Notch signalling also seems to be a metazoan innovation, although Capsaspora has several receptor proteins that resemble the metazoan Notch and Delta proteins in their domain architecture, which may represent the ancestral components of this system"].
+  [source: PMID:23942320 "some transcription factors that act downstream of some signalling pathways in metazoans, such as CSL (Notch–Delta pathway) and STAT (Jak–STAT pathway), are present in Capsaspora, whereas their upstream proteins are missing."];
+  [source: PMID:23942320 "Notch signalling also seems to be a metazoan innovation, although Capsaspora has several receptor proteins that resemble the metazoan Notch and Delta proteins in their domain architecture, which may represent the ancestral components of this system"].
   Gazave et al. place CSL/Su(H) at the opisthokont ancestor
-  [PMID:19825158 "All other genes originated more recently, in the last common ancestor of opisthokonts (Suppressor of Hairless (Su(H))[48]"].
+  [source: PMID:19825158 "All other genes originated more recently, in the last common ancestor of opisthokonts (Suppressor of Hairless (Su(H))[48]"].
   No functional data exist for any of the Capsaspora or choanoflagellate proteins.
 - **Mastermind (MAML) is the youngest core partner.**
-  [PMID:19825158 "The gene Mastermind is only found in eumetazoans"];
-  the 2025 survey reports MAML [PMID:40517260 "absent in myxozoans, hydrozoans, placozoans, ctenophores, and poriferans"].
+  [source: PMID:19825158 "The gene Mastermind is only found in eumetazoans"];
+  the 2025 survey reports MAML [source: PMID:40517260 "absent in myxozoans, hydrozoans, placozoans, ctenophores, and poriferans"].
 - **Sponges do not have the complete bilaterian set.** The lead's "sponges have a complete
   pathway" is too strong:
-  [PMID:19825158 "Several Notch components are absent from the demosponge Amphimedon (Furin, Mastermind, SMRT, Numb and Neuralized), yet the pathway may still be functional in this species [30]."]
+  [source: PMID:19825158 "Several Notch components are absent from the demosponge Amphimedon (Furin, Mastermind, SMRT, Numb and Neuralized), yet the pathway may still be functional in this species [30]."]
   Ctenophores look reduced or lack a canonical pathway
-  [PMID:40517260 "Despite extensive genomic searches, we found no evidence of Notch ligands in this ctenophore species, suggesting the absence of a canonical Notch signalling pathway."].
+  [source: PMID:40517260 "Despite extensive genomic searches, we found no evidence of Notch ligands in this ctenophore species, suggesting the absence of a canonical Notch signalling pathway."].
 - **Domains are old.** EGF, ANK and LNR modules predate animals
-  [PMID:19825158 "This is the case for: EGF repeats of Notch and DSL (only present in eukaryotes [59]), ANK repeats of Mindbomb and Notch (present in eukaryotes, Archaea and Bacteria); the LNR domain of Notch"].
+  [source: PMID:19825158 "This is the case for: EGF repeats of Notch and DSL (only present in eukaryotes [59]), ANK repeats of Mindbomb and Notch (present in eukaryotes, Archaea and Bacteria); the LNR domain of Notch"].
   Calcium binding by LNR modules is shared with the unrelated PAPP-A
-  [PMID:19825158 "The only common feature that we can note between the LNR domains of Notch and PAPP-A is a calcium binding capability [100]."].
+  [source: PMID:19825158 "The only common feature that we can note between the LNR domains of Notch and PAPP-A is a calcium binding capability [100]."].
 
 ### Core functions of the existing review: ancestral or animal-specific
 

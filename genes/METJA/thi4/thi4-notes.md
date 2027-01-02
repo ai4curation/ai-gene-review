@@ -12,23 +12,14 @@ full text cached (PMID:26928142, PMID:26919468).
 
 ### Biology
 
-- Sulfide-dependent, catalytic thiazole synthase: [PMID:26928142 "we
-  demonstrate that the Thi4 ortholog from Methanococcus jannaschii uses
-  exogenous sulfide and is catalytic"]; [PMID:26928142 "Unlike the ScThi4, MjThi4
-  can catalyze multiple turnovers because the sulfide is not enzyme derived."]
-- The yeast sulfur-donor cysteine is replaced: [PMID:26928142 "In the ortholog
-  from Methanococcus jannaschii (Mj0601, MjThi4), the active site cysteine of the
-  yeast enzyme, is replaced by a histidine residue."] UniProt MUTAGEN H164C:
+- Sulfide-dependent, catalytic thiazole synthase: [source: PMID:26928142 "we demonstrate that the Thi4 ortholog from Methanococcus jannaschii uses exogenous sulfide and is catalytic"]; [source: PMID:26928142 "Unlike the ScThi4, MjThi4 can catalyze multiple turnovers because the sulfide is not enzyme derived."]
+- The yeast sulfur-donor cysteine is replaced: [source: PMID:26928142 "In the ortholog from Methanococcus jannaschii (Mj0601, MjThi4), the active site cysteine of the yeast enzyme, is replaced by a histidine residue."] UniProt MUTAGEN H164C:
   still requires free sulfide.
-- Iron: [PMID:26928142 "ADT was not formed in the absence of iron"]; about one
+- Iron: [source: PMID:26928142 "ADT was not formed in the absence of iron"]; about one
   iron per monomer after reconstitution; Mn, Co, Zn, Ni, Mg, Ca also support
   activity.
-- Context: [PMID:26928142 "many Archaeal species contain an ortholog of the
-  eukaryotic thiazole synthase (THI4p) and lack the bacterial thiazole
-  biosynthesis genes"].
-- Not an RuBP synthase: [PMID:26919468 "we were unable to demonstrate RuBP
-  synthase activity using purified MjThi4, suggesting that in archaea the only
-  function for the Thi4 orthologs is biosynthesis of the thiamin thiazole"].
+- Context: [source: PMID:26928142 "many Archaeal species contain an ortholog of the eukaryotic thiazole synthase (THI4p) and lack the bacterial thiazole biosynthesis genes"].
+- Not an RuBP synthase: [source: PMID:26919468 "we were unable to demonstrate RuBP synthase activity using purified MjThi4, suggesting that in archaea the only function for the Thi4 orthologs is biosynthesis of the thiamin thiazole"].
 - UniProt CATALYTIC ACTIVITY RHEA:55704, EC 2.4.2.59, ECO:0000269 from both
   papers; no PhysiologicalDirection line; homo-octamer.
 

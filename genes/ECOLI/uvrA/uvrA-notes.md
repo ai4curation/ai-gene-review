@@ -6,28 +6,28 @@ cached publications in `publications/` and the UniProt record `uvrA-uniprot.txt`
 
 ## Function
 - UvrA is the initial damage-sensing ATPase of bacterial nucleotide excision repair (NER).
-  [PMID:19208636 "The UvrA protein is the initial damage-recognizing factor in bacterial nucleotide excision repair."]
+  [source: PMID:19208636 "The UvrA protein is the initial damage-recognizing factor in bacterial nucleotide excision repair."]
 - Damage-specific DNA binding by UvrA alone (no UvrB) was shown by AFM on a defined lesion.
-  [PMID:19208636 "AFM analysis of UvrA bound to a DNA substrate containing a defined lesion revealed that ATP is not required for damage detection."]
-  [PMID:19208636 "UvrA (in absence of UvrB) binds DNA with a preference for single-stranded or damaged DNA (13,14)."]
+  [source: PMID:19208636 "AFM analysis of UvrA bound to a DNA substrate containing a defined lesion revealed that ATP is not required for damage detection."]
+  [source: PMID:19208636 "UvrA (in absence of UvrB) binds DNA with a preference for single-stranded or damaged DNA (13,14)."]
 - ATPase: each monomer has two ABC-type ATPase sites; hydrolysis (not mere binding) drives dimerization.
-  [PMID:19208636 "This strongly suggests that it is not the binding of ATP that stimulates formation of UvrA dimers, but the hydrolysis of ATP to ADP."]
+  [source: PMID:19208636 "This strongly suggests that it is not the binding of ATP that stimulates formation of UvrA dimers, but the hydrolysis of ATP to ADP."]
 - UvrA acts catalytically to load UvrB onto lesions; it is not part of the incision complex.
-  [PMID:2546148 "Under conditions of saturating UvrB protein approximately one UvrB molecule binds to DNA per damaged site in a reaction that requires catalytic amounts of UvrA subunit."]
-  [PMID:19183285 "As in global repair, UvrA loads UvrB onto the damaged DNA to initiate repair."]
-  [PMID:19183285 "After the damage is found, UvrA hydrolyzes ATP, dissociates from the complex, and the UvrB-DNA preincision complex is formed."]
+  [source: PMID:2546148 "Under conditions of saturating UvrB protein approximately one UvrB molecule binds to DNA per damaged site in a reaction that requires catalytic amounts of UvrA subunit."]
+  [source: PMID:19183285 "As in global repair, UvrA loads UvrB onto the damaged DNA to initiate repair."]
+  [source: PMID:19183285 "After the damage is found, UvrA hydrolyzes ATP, dissociates from the complex, and the UvrB-DNA preincision complex is formed."]
 - The scanning complex is UvrA2B2.
-  [PMID:12145219 "we show here that the damage recognition complex consists of two UvrA and two UvrB subunits"]
+  [source: PMID:12145219 "we show here that the damage recognition complex consists of two UvrA and two UvrB subunits"]
 - UvrA is the docking point for the transcription-repair coupling factor Mfd and for the
   alkyltransferase-like protein Atl (YbaZ).
-  [PMID:22331906 "recruits the Uvr(A)BC nucleotide excision repair machinery via UvrA binding"]
-  [PMID:19269902 "The YbaZ protein is shown to interact with UvrA."]
+  [source: PMID:22331906 "recruits the Uvr(A)BC nucleotide excision repair machinery via UvrA binding"]
+  [source: PMID:19269902 "The YbaZ protein is shown to interact with UvrA."]
 - Substrate range includes oxidative lesions as well as bulky adducts.
-  [PMID:2690930 "In this study we show that the E. coli nucleotide excision repair enzyme (A)BC excinuclease removes from DNA the two major products of oxidative damage, thymine glycol and the baseless sugar (AP site)."]
+  [source: PMID:2690930 "In this study we show that the E. coli nucleotide excision repair enzyme (A)BC excinuclease removes from DNA the two major products of oxidative damage, thymine glycol and the baseless sugar (AP site)."]
 
 ## Regulation
 - uvrA is an SOS (LexA-repressed) gene; UvrA levels rise after UV.
-  [PMID:19183285 "The SOS regulon includes the uvrA and uvrB genes involved in the nucleotide excision repair (NER) pathway"]
+  [source: PMID:19183285 "The SOS regulon includes the uvrA and uvrB genes involved in the nucleotide excision repair (NER) pathway"]
 
 ## Zinc
 - About 2 Zn per molecule; Cys253 (first C4 zinc finger) mutation reduces activity

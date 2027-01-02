@@ -7,10 +7,10 @@ PseudoCAP paper, UniProt/HAMAP and live QuickGO queries for the co-seed.
 ## Literature
 
 - PA0336 is a Nudix RppH homologue that substitutes for E. coli RppH
-  [PMID:28833678 "Trans-complementation experiments showed that the P. aeruginosa enzyme can functionally substitute for RppH in E. coli cells"].
+  [source: PMID:28833678 "Trans-complementation experiments showed that the P. aeruginosa enzyme can functionally substitute for RppH in E. coli cells"].
 - Mutant overproduces pyocyanin, rescued by wild type but not catalytically
-  inactive PA0336 [PMID:28833678 "This phenotype was reversed by complementation with the wild type but not catalytically inactive PA0336"].
-- RNA-seq: 537 transcripts changed [PMID:28833678 "The level of 537 transcripts coding for proteins involved in a variety of cellular processes"].
+  inactive PA0336 [source: PMID:28833678 "This phenotype was reversed by complementation with the wild type but not catalytically inactive PA0336"].
+- RNA-seq: 537 transcripts changed [source: PMID:28833678 "The level of 537 transcripts coding for proteins involved in a variety of cellular processes"].
 - Abstract only (Mol Microbiol 2017, not in PMC).
 
 ## PseudoCAP IBA-seed assessment

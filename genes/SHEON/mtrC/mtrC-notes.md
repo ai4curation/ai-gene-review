@@ -11,9 +11,8 @@ Research done by hand (no deep-research provider available in this environment; 
   protein level" and there are seven PDB entries (4LM8, 7O7G, 7QTH, 8QBQ, 8QBZ, 8QC9,
   9EOV).
 - **Nomenclature trap.** In the Myers & Myers literature SO_1778 is called *OmcB*, not
-  MtrC [PMID:11133454 "OMCA1 and OMCB1 were 45 and 75% slower than MR-1, respectively,
-  at reducing MnO(2)"], and the Fur modulon paper uses the same naming
-  [PMID:15576789 "omcA (SO1779; 5.9- and 4.8-fold), omcB (SO1778; 5.3- and 4-fold)"].
+  MtrC [source: PMID:11133454 "OMCA1 and OMCB1 were 45 and 75% slower than MR-1, respectively, at reducing MnO(2)"], and the Fur modulon paper uses the same naming
+  [source: PMID:15576789 "omcA (SO1779; 5.9- and 4.8-fold), omcB (SO1778; 5.3- and 4-fold)"].
   Any claim quoted from those papers about "OmcB" is about this gene. Conversely,
   `omcB` in *Geobacter* is a different protein.
 - Features on the entry that the review relies on: SignalP signal peptide 1..21, lipobox
@@ -23,25 +22,13 @@ Research done by hand (no deep-research provider available in this environment; 
 
 ## What the evidence supports
 
-- Decaheme cytochrome: ten hemes counted in purified protein [PMID:16788180 "Each
-  purified cytochrome was confirmed to contain 10 hemes and exhibited Fe(III)-NTA
-  reductase activity."] and resolved in the 1.8 Å structure [PMID:26126857 "The 1.8 Å
-  x-ray crystal structure of the decaheme MtrC revealed a highly conserved CX8C
-  disulfide"].
-- Metal reductase: Fe(III)-NTA (above), U(VI) [PMID:16875436 "the outer membrane (OM)
-  decaheme cytochrome MtrC (metal reduction), previously implicated in Mn(IV) and
-  Fe(III) reduction, directly transferred electrons to U(VI)"], Cr(VI) with kinetics
-  [PMID:21498755 "purified MtrC and OmcA reduced Cr(VI) with apparent k(cat) values of
-  1.2 ± 0.2 (mean ± standard deviation) and 10.2 ± 1 s(-1)"].
-- Conduit subunit: [PMID:20018742 "demonstrate its capacity to move electrons across a
-  lipid bilayer after incorporation into proteoliposomes"]; stoichiometry
-  [PMID:17675441 "We show for the first time that MtrC, MtrA, and MtrB form a 198-kDa
-  complex with a 1:1:1 stoichiometry."].
-- Surface location: [PMID:18502849 "MtrC and OmcA are cell surface-exposed lipoproteins
-  important for reducing solid metal oxides."].
-- Partner binding with OmcA: [PMID:16788180 "Upon titration with OmcA, there was a
-  marked increase in fluorescence polarization indicating the formation of a
-  high-affinity protein complex"]. Not annotated here as `protein binding`
+- Decaheme cytochrome: ten hemes counted in purified protein [source: PMID:16788180 "Each purified cytochrome was confirmed to contain 10 hemes and exhibited Fe(III)-NTA reductase activity."] and resolved in the 1.8 Å structure [source: PMID:26126857 "The 1.8 Å x-ray crystal structure of the decaheme MtrC revealed a highly conserved CX8C disulfide"].
+- Metal reductase: Fe(III)-NTA (above), U(VI) [source: PMID:16875436 "the outer membrane (OM) decaheme cytochrome MtrC (metal reduction), previously implicated in Mn(IV) and Fe(III) reduction, directly transferred electrons to U(VI)"], Cr(VI) with kinetics
+  [source: PMID:21498755 "purified MtrC and OmcA reduced Cr(VI) with apparent k(cat) values of 1.2 ± 0.2 (mean ± standard deviation) and 10.2 ± 1 s(-1)"].
+- Conduit subunit: [source: PMID:20018742 "demonstrate its capacity to move electrons across a lipid bilayer after incorporation into proteoliposomes"]; stoichiometry
+  [source: PMID:17675441 "We show for the first time that MtrC, MtrA, and MtrB form a 198-kDa complex with a 1:1:1 stoichiometry."].
+- Surface location: [source: PMID:18502849 "MtrC and OmcA are cell surface-exposed lipoproteins important for reducing solid metal oxides."].
+- Partner binding with OmcA: [source: PMID:16788180 "Upon titration with OmcA, there was a marked increase in fluorescence polarization indicating the formation of a high-affinity protein complex"]. Not annotated here as `protein binding`
   (uninformative per the repository policy); it is used as evidence for the electron
   transfer role instead.
 

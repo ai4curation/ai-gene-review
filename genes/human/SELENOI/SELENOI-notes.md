@@ -13,15 +13,15 @@ the CDP-ethanolamine branch of the Kennedy pathway** for phosphatidylethanolamin
 (PE) biosynthesis.
 
 - RecName in UniProt: "Ethanolaminephosphotransferase 1"; Short "hEPT1"; EC 2.7.8.1
-  [file:human/SELENOI/SELENOI-uniprot.txt "RecName: Full=Ethanolaminephosphotransferase 1"].
+  [source: file:human/SELENOI/SELENOI-uniprot.txt "RecName: Full=Ethanolaminephosphotransferase 1"].
 - Selenoprotein: contains a **selenocysteine at residue 387** (`NON_STD 387 /note="Selenocysteine"`),
   established by [PMID:12775843] ("Characterization of mammalian selenoproteomes");
-  AltName "Selenoprotein I" [file:human/SELENOI/SELENOI-uniprot.txt "AltName: Full=Selenoprotein I"].
+  AltName "Selenoprotein I" [source: file:human/SELENOI/SELENOI-uniprot.txt "AltName: Full=Selenoprotein I"].
 - Multi-pass ER membrane protein: 10 TRANSMEM helices annotated; SUBCELLULAR LOCATION
   "Endoplasmic reticulum membrane ... Multi-pass membrane protein"
-  [file:human/SELENOI/SELENOI-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"].
+  [source: file:human/SELENOI/SELENOI-uniprot.txt "SUBCELLULAR LOCATION: Endoplasmic reticulum membrane"].
 - Family: "Belongs to the CDP-alcohol phosphatidyltransferase class-I family"
-  [file:human/SELENOI/SELENOI-uniprot.txt "Belongs to the CDP-alcohol phosphatidyltransferase class-I"].
+  [source: file:human/SELENOI/SELENOI-uniprot.txt "Belongs to the CDP-alcohol phosphatidyltransferase class-I"].
 
 ## Catalytic activity
 
@@ -40,7 +40,7 @@ requirement rather than a distinct informative MF.
 
 PATHWAY: "Phospholipid metabolism; phosphatidylethanolamine biosynthesis;
 phosphatidylethanolamine from ethanolamine: step 3/3"
-[file:human/SELENOI/SELENOI-uniprot.txt "phosphatidylethanolamine from ethanolamine: step 3/3"].
+[source: file:human/SELENOI/SELENOI-uniprot.txt "phosphatidylethanolamine from ethanolamine: step 3/3"].
 
 ## Experimental evidence for GO annotations
 
@@ -48,9 +48,9 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
   (full_text_available: false). Identified/characterized hEPT1: bacterial (E. coli)
   expression showed the product "specifically used CDP-ethanolamine as the phosphobase
   donor to produce PE with the activation by both Mn(2+) and Mg(2+)"
-  [PMID:17132865 "specifically used \nCDP-ethanolamine as the phosphobase donor to \nproduce PE"].
+  [source: PMID:17132865 "specifically used CDP-ethanolamine as the phosphobase donor to produce PE"].
   Supports GO:0004307 (IDA, HGNC) and GO:0006646 (IDA). CDP-alcohol phosphatidyltransferase
-  signature noted [PMID:17132865 "human selenoprotein I contained the CDP-alcohol \nphosphatidyltransferase signature"].
+  signature noted [source: PMID:17132865 "human selenoprotein I contained the CDP-alcohol phosphatidyltransferase signature"].
   Tissue specificity: ubiquitous; highest in brain cerebellum.
 
 - **PMID:28052917 (Ahmed et al. 2017, Brain)** — FULL TEXT available. First human disease
@@ -58,28 +58,28 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
   motif. WT and mutant human EPT1 expressed in an S. cerevisiae strain "devoid of endogenous
   ethanolaminephosphotransferase activity"; 14C-ethanolamine incorporation into PE by the
   mutant was "only 3% that of wild-type EPT1" — a loss-of-function
-  [PMID:28052917 "only 3% that of wild-type EPT1"]. Supports IMP GO:0004307 & GO:0006646.
+  [source: PMID:28052917 "only 3% that of wild-type EPT1"]. Supports IMP GO:0004307 & GO:0006646.
   ER-membrane / integral-membrane: the enzyme was "associated with the membrane fraction as
   would be expected for an integral membrane protein"
-  [PMID:28052917 "associated with \nthe membrane fraction as would be expected for an integral membrane protein"].
+  [source: PMID:28052917 "associated with the membrane fraction as would be expected for an integral membrane protein"].
   NOTE: the "is_active_in ER membrane" IDA (ECO:0000314, PubMed:28052917) rests on membrane-
   fraction association in the heterologous yeast system, not on direct human-cell imaging;
   the ER localization is nonetheless firmly established across sources (UniProt SUBCELLULAR
   LOCATION, Reactome). Kept as core location.
   Function: "catalyses the final step in the synthesis of PE via the Kennedy pathway"
-  [PMID:28052917 "catalyses the final step in the synthesis of PE via the Kennedy pathway"].
+  [source: PMID:28052917 "catalyses the final step in the synthesis of PE via the Kennedy pathway"].
 
 - **PMID:29500230 (Horibata et al. 2018, J Lipid Res)** — abstract-only cache. Patient with
   severe complicated HSP; EPT1 exon-skipping mutation. EPT "transfers phosphoethanolamine
   from cytidine diphosphate-ethanolamine to lipid acceptors to produce ethanolamine
   glycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and ether-linked
   plasmalogen [plasmenyl-PE]"
-  [PMID:29500230 "produce ethanolamine \nglycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and \nether-linked plasmalogen"].
+  [source: PMID:29500230 "produce ethanolamine glycerophospholipids, such as diacyl-linked phosphatidylethanolamine (PE) and ether-linked plasmalogen"].
   In patient fibroblasts and EPT1-KO HeLa cells: reduced PE species and "most plasmenyl-PE
-  species were significantly decreased" [PMID:29500230 "most plasmenyl-PE species were significantly decreased"].
+  species were significantly decreased" [source: PMID:29500230 "most plasmenyl-PE species were significantly decreased"].
   Concludes "the indispensable role of EPT1 in the myelination process and neurodevelopment,
   and in the maintenance of normal homeostasis of ether-linked phospholipids in humans"
-  [PMID:29500230 "the indispensable role of EPT1 in the myelination process and neurodevelopment"].
+  [source: PMID:29500230 "the indispensable role of EPT1 in the myelination process and neurodevelopment"].
   Supports IMP GO:0004307 & GO:0006646; underpins ISS/Ensembl myelination (GO:0042552) and
   ether-lipid (GO:0008611) annotations.
 
@@ -88,7 +88,7 @@ phosphatidylethanolamine from ethanolamine: step 3/3"
 **Spastic paraplegia 81, autosomal recessive (SPG81; MIM:618768)** — a complicated HSP with
 white-matter abnormalities / hypomyelination, delayed motor development, spasticity, impaired
 intellectual development, bifid uvula, microcephaly, seizures, ocular anomalies
-[file:human/SELENOI/SELENOI-uniprot.txt "Spastic paraplegia 81, autosomal recessive (SPG81)"].
+[source: file:human/SELENOI/SELENOI-uniprot.txt "Spastic paraplegia 81, autosomal recessive (SPG81)"].
 Refs: PubMed:28052917, 29500230, 36942482. This is a phenotypic/disease association, not a GO
 process the gene product directly executes; myelination (GO:0042552) is the closest BP but is
 downstream/consequential and only IEA/ISS-supported → KEEP_AS_NON_CORE.
@@ -142,8 +142,7 @@ Reactome). ACCEPT as core location.
 - The earlier action assumed SELENOI is an established ER enzyme. The UniProt ER item is ECO:0000305
   (curator inference), and none of the cached SELENOI papers images the protein.
 - A PubMed search (EPT1/SELENOI/selenoprotein I AND Golgi/localization) found Horibata, Ando and
-  Sugimoto 2020 [PMID:32576654 "Immunohistochemical analyses revealed that EPT1 localizes to the
-  Golgi apparatus and CEPT1 to the ER."]. Fetched with `ai-gene-review fetch-pmid`: abstract only.
+  Sugimoto 2020 [source: PMID:32576654 "Immunohistochemical analyses revealed that EPT1 localizes to the Golgi apparatus and CEPT1 to the ER."]. Fetched with `ai-gene-review fetch-pmid`: abstract only.
   The full text (PMC7397746, DOI 10.1194/jlr.RA120000898) could not be retrieved through the PubMed
   MCP or the Europe PMC REST API. So the Golgi marker and whether EPT1 was endogenous or tagged are
   unchecked. The positive author statement gets deference (P3H2/RP2 pattern).

@@ -12,16 +12,11 @@
 
 ## Key evidence
 
-- [PMID:12511575 "The N-1-(5'-phosphoribosyl)-ATP transferase catalyzes the first step of the
-  histidine biosynthetic pathway and is regulated by a feedback mechanism by the product histidine."]
-- [PMID:12511575 "The active enzyme exists primarily as a dimer, and the histidine-inhibited form is a
-  hexamer."] versus [PMID:22989207 "MtATP-phosphoribosyltransferase is a hexamer in solution, in the
-  presence or absence of l-histidine."] - oligomeric state is disputed; both are self-association.
-- [PMID:12511575 "The inhibitor AMP binds in the active site cavity formed between the two catalytic
-  domains."]
-- [PMID:22989207 "agent EDTA, indicating that Mg2+ is essential for activity"]
-- [PMID:18778048 "Inhibition activity was determined using an assay that followed the production of
-  PR-ATP spectrophotometrically."]
+- [source: PMID:12511575 "The N-1-(5'-phosphoribosyl)-ATP transferase catalyzes the first step of the histidine biosynthetic pathway and is regulated by a feedback mechanism by the product histidine."]
+- [source: PMID:12511575 "The active enzyme exists primarily as a dimer, and the histidine-inhibited form is a hexamer."] versus [source: PMID:22989207 "MtATP-phosphoribosyltransferase is a hexamer in solution, in the presence or absence of l-histidine."] - oligomeric state is disputed; both are self-association.
+- [source: PMID:12511575 "The inhibitor AMP binds in the active site cavity formed between the two catalytic domains."]
+- [source: PMID:22989207 "agent EDTA, indicating that Mg2+ is essential for activity"]
+- [source: PMID:18778048 "Inhibition activity was determined using an assay that followed the production of PR-ATP spectrophotometrically."]
 - Long-form HisG (HAMAP MF_00079 HisG_Long) with C-terminal histidine allosteric domain.
 
 ## Judgement calls

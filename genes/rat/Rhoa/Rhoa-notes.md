@@ -16,8 +16,7 @@
 
 - PMID:20858895 "microtubule depolymerization" (IMP): full text shows RhoA acts
   downstream of drug-induced MT depolymerisation (GEF-H1 -> RhoA -> ROCK -> CTGF/ERK
-  survival) ["MT depolymerization releases GEF-H1 that activates RhoA by inducing
-  exchange of GTP for GDP on RhoA"]. RhoA does not depolymerise microtubules, so
+  survival) [source: PMID:20858895 "MT depolymerization releases GEF-H1 that activates RhoA by inducing exchange of GTP for GDP on RhoA"]. RhoA does not depolymerise microtubules, so
   the row was MODIFIED to Rho protein signal transduction.
 - PMID:17488779 "positive regulation of cell migration" (IEP): the abstract says Nogo
   "inhibits the migration of OECs via NgR regulation of RhoA" - sign is wrong;
@@ -37,9 +36,9 @@
 
 ## Key quotes
 
-- [PMID:20472934 "free RhoA rapidly exchanged its bound nucleotide (GDP) with GTP, and the reaction was saturated after 15 min"]
-- [PMID:21423166 "RhoA and Cdc42 were rapidly activated in the stimulated spine"]
-- [PMID:17662049 "ICAM-1 cross-linking induces a strong activation of RhoA in RBE4 cells"]
+- [source: PMID:20472934 "free RhoA rapidly exchanged its bound nucleotide (GDP) with GTP, and the reaction was saturated after 15 min"]
+- [source: PMID:21423166 "RhoA and Cdc42 were rapidly activated in the stimulated spine"]
+- [source: PMID:17662049 "ICAM-1 cross-linking induces a strong activation of RhoA in RBE4 cells"]
 
 ## 2026-10-28: reason text on experimental rows
 

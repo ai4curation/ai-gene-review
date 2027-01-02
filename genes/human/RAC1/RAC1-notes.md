@@ -14,16 +14,13 @@ publications and the UniProt record.
 - `cytoplasm` marked TOO_GENERAL (entailed by cytosol/plasma membrane/lamellipodium);
   `membrane` and `cytoskeleton` modified to the specific supported terms; pericentriolar material
   and kinocilium marked over-annotated.
-- Nuclear pool retained as non-core: [PMID:12551911 "We show that the Rac1 PBR has significant NLS
-  activity when it is fused to green fluorescent protein (GFP) or in the context of full-length
-  Rac1."]
+- Nuclear pool retained as non-core: [source: PMID:12551911 "We show that the Rac1 PBR has significant NLS activity when it is fused to green fluorescent protein (GFP) or in the context of full-length Rac1."]
 
 ## Core activities
 1. GTPase switch driving branched actin polymerization, lamellipodia/ruffles, spreading, polarity
    and migration. UniProt: "small GTPase which cycles between active GTP-bound and inactive
    GDP-bound states"; "In its active state, binds to a variety of effector proteins".
-   [PMID:9312003 "remodels the actin cytoskeleton by inducing actin polymerization at the cell
-   periphery"]; [PMID:19625648 neutrophil chemotaxis].
+   [source: PMID:9312003 "remodels the actin cytoskeleton by inducing actin polymerization at the cell periphery"]; [PMID:19625648 neutrophil chemotaxis].
 2. NADPH oxidase subunit: UniProt "Subunit of the phagocyte NADPH oxidase complex that mediates the
    transfer of electrons from cytosolic NADPH to O2 to produce the superoxide anion"
    [PMID:38355798]; Nox1 regulation [PMID:16636067].

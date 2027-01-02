@@ -11,14 +11,13 @@ The S. pombe O60084 record curates `tim44` as mitochondrial import inner
 membrane translocase subunit Tim44, a member of the Tim44 family with the
 Tim44 InterPro signature `IPR017303` and with PANTHER placement in
 `PTHR10721:SF1`, the same subfamily as budding-yeast TIM44/Q01852
-[file:SCHPO/tim44/tim44-uniprot.txt, "PANTHER; PTHR10721:SF1"].
+[source: file:SCHPO/tim44/tim44-uniprot.txt "PANTHER; PTHR10721:SF1"].
 
 PTHR10721 PAINT places three assertions at the eukaryotic Tim44 node
 `PTN000076497`: `GO:0001405 PAM complex, Tim23 associated import motor`,
 `GO:0140378 protein complex scaffold activity`, and `GO:0030150 protein
 import into mitochondrial matrix`
-[file:interpro/panther/PTHR10721/PTHR10721-paint.tsv,
-"PTHR10721	PTN000076497"]. `just paint-losses SCHPO tim44` reported no IRD
+[source: file:interpro/panther/PTHR10721/PTHR10721-paint.tsv "PTHR10721 PTN000076497"]. `just paint-losses SCHPO tim44` reported no IRD
 or IKR losses on the S. pombe `tim44` lineage.
 
 ## PAM motor scaffold for matrix import
@@ -43,7 +42,7 @@ protein that helps assemble and position PAM modules at the translocase.
 
 UniProt places S. pombe tim44 at the mitochondrial inner membrane as a
 peripheral membrane protein by similarity to budding-yeast Tim44
-[file:SCHPO/tim44/tim44-uniprot.txt, "Mitochondrion inner membrane"]. That
+[source: file:SCHPO/tim44/tim44-uniprot.txt "Mitochondrion inner membrane"]. That
 matches the two current inner-membrane CC rows. The GO-CAM
 `69729a3800007453` activity for Tim44 instead has `occurs_in GO:0005759
 mitochondrial matrix`; this is not a conflict for an activity node because

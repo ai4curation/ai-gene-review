@@ -17,15 +17,12 @@
   usual propeptide position in proteinase K-like enzymes.
 - The sequence contains the S8A motifs that Arnesen et al. used for
   Entomophthoromycotina SLSPs: Asp-Ser-Gly ("YLIDSGIN"), His-Gly-Thr-His
-  ("NGHGTH") and Gly-Thr-Ser-Met-Ala-Xaa-Pro ("GTSMATP") [PMID:30111619
-  "contained active site residues closely resembling the motifs
-  Asp-Thr/Ser-Gly, His-Gly-Thr-His, and Gly-Thr-Ser-Met-Ala-Xaa-Pro
-  characteristic of the S8A subfamily"].
+  ("NGHGTH") and Gly-Thr-Ser-Met-Ala-Xaa-Pro ("GTSMATP") [source: PMID:30111619 "contained active site residues closely resembling the motifs Asp-Thr/Ser-Gly, His-Gly-Thr-His, and Gly-Thr-Ser-Met-Ala-Xaa-Pro characteristic of the S8A subfamily"].
 
 ## Paralog context
 
 - C. coronatus encodes a large family of subtilisin-like serine proteases
-  [PMID:30111619 "C. coronatus (n = 36)"]. A UniProt query (organism 796925 with
+  [source: PMID:30111619 "C. coronatus (n = 36)"]. A UniProt query (organism 796925 with
   Pfam PF00082; run 2026-10-28) returned 45 entries. A0A137NYV2 is one of
   dozens of paralogs, and nothing in the literature links it to a characterised
   enzyme.
@@ -34,15 +31,11 @@
 
 - C. coronatus "secretes several proteinases into culture broth"
   [PMID:16933280]. A purified 30-32 kDa enzyme was subtilisin-like by substrate
-  and inhibitor profile [PMID:16933280 "the purified proteinase from the
-  fermentation broth of Conidiobolus coronatus is a subtilisin-like serine
-  proteinase"].
+  and inhibitor profile [source: PMID:16933280 "the purified proteinase from the fermentation broth of Conidiobolus coronatus is a subtilisin-like serine proteinase"].
 - The National Chemical Laboratory (Pune) alkaline protease, the enzyme lineage
   behind the Shankar et al. 2010 silver-recovery work, is an alkaline serine
   protease. It is functionally like subtilisin Carlsberg but differs from it in
-  composition, immunology and peptide maps [PMID:9082920 "Our results demonstrate
-  that although they are functionally analogous, the Conidiobolus protease is
-  structurally distinct from subtilisin Carlsberg."]. These are not sequence
+  composition, immunology and peptide maps [source: PMID:9082920 "Our results demonstrate that although they are functionally analogous, the Conidiobolus protease is structurally distinct from subtilisin Carlsberg."]. These are not sequence
   data. A fungal proteinase K-like S8 enzyme would be expected to differ from a
   bacterial subtilisin in exactly these ways, so the paper does not exclude an
   S8 assignment. Nor does it identify a gene.

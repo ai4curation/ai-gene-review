@@ -15,43 +15,40 @@ GOA file, and primary papers fetched into `publications/` and read directly. No
   segment at 682-700, cytoplasmic tail 701-889 that is largely disordered and basic. A crystal
   structure of domain 3 (residues 500-620; PDB 9YC3) shows disulfides 515-525 and 548-594.
 - Plasmodium has two HAP2/GCS1 genes: PfHAP2 (this gene) and the paralog PfHAP2p
-  (PF3D7_0816300) [PMID:36241929 "This revealed two distinct HAP2/GCS1-encoding genes in all Plasmodium species, PfHAP2 (PlasmoDB ID PF3D7_1014200) and PfHAP2p (paralog of HAP2, PlasmoDB ID PF3D7_0816300)"].
+  (PF3D7_0816300) [source: PMID:36241929 "This revealed two distinct HAP2/GCS1-encoding genes in all Plasmodium species, PfHAP2 (PlasmoDB ID PF3D7_1014200) and PfHAP2p (paralog of HAP2, PlasmoDB ID PF3D7_0816300)"].
   Care is needed not to conflate the two in annotation.
 
 ## Family-level biology
 
 - HAP2 is the ancestral eukaryotic gamete fusogen and a class II fusion protein homologous to
-  viral fusogens [PMID:28235200 "These results demonstrate that HAP2 is the gamete fusogen and suggest a mechanism of action akin to viral fusion"].
+  viral fusogens [source: PMID:28235200 "These results demonstrate that HAP2 is the gamete fusogen and suggest a mechanism of action akin to viral fusion"].
 - In Chlamydomonas and P. berghei, hap2 mutant gametes still attach but cannot merge membranes
-  [PMID:18367645 "Membrane dye experiments show that HAP2 is essential for membrane merger."];
-  [PMID:18367645 "HAP2 disruption in Plasmodium blocked fertilization and thereby mosquito transmission of malaria."].
-- P. berghei GCS1 knockout gives male sterility [PMID:18403203 "PbGCS1 knockout parasites show male sterility, resulting in unsuccessful fertilization."].
+  [source: PMID:18367645 "Membrane dye experiments show that HAP2 is essential for membrane merger."];
+  [source: PMID:18367645 "HAP2 disruption in Plasmodium blocked fertilization and thereby mosquito transmission of malaria."].
+- P. berghei GCS1 knockout gives male sterility [source: PMID:18403203 "PbGCS1 knockout parasites show male sterility, resulting in unsuccessful fertilization."].
 
 ## P. falciparum-specific evidence
 
 Kumar et al. 2022 (PMID:36241929) is the key primary paper on this gene.
 
 - Expression/localization: male-specific; internal in stage V male gametocytes, then throughout
-  the flagellum of the microgamete [PMID:36241929 "This revealed that PfHAP2 was expressed internally in male stage V gametocytes while in the microgametes, it was expressed throughout the flagellum (Fig. 2A)."];
-  not seen in females [PMID:36241929 "PfHAP2 expression was not detected in female stage V gametocytes (Fig. 2B)."].
+  the flagellum of the microgamete [source: PMID:36241929 "This revealed that PfHAP2 was expressed internally in male stage V gametocytes while in the microgametes, it was expressed throughout the flagellum (Fig. 2A)."];
+  not seen in females [source: PMID:36241929 "PfHAP2 expression was not detected in female stage V gametocytes (Fig. 2B)."].
 - Knockout: no asexual or gametocyte or exflagellation defect, but no zygotes and no oocysts
-  [PMID:36241929 "These results indicate that both PfHAP2 and PfHAP2p are individually essential for zygote formation."].
-- Genetic crosses: male-restricted function [PMID:36241929 "These results show that Pfhap2¯ males are sterile but females are fertile."].
+  [source: PMID:36241929 "These results indicate that both PfHAP2 and PfHAP2p are individually essential for zygote formation."].
+- Genetic crosses: male-restricted function [source: PMID:36241929 "These results show that Pfhap2¯ males are sterile but females are fertile."].
 - Fusogenic activity: expressed in BHK cells, PfHAP2 drives cell-cell fusion to a level similar
   to Arabidopsis HAP2, and fusion needs the protein in both cells in that heterologous system
-  [PMID:36241929 "We found that both PfHAP2 and PfHAP2p induced cytoplasmic content mixing (i.e., cell fusion) to similar levels as the AtHAP2 (Fig. 5A–C)."];
-  [PMID:36241929 "The proteins must be present in both fusing cells."].
+  [source: PMID:36241929 "We found that both PfHAP2 and PfHAP2p induced cytoplasmic content mixing (i.e., cell fusion) to similar levels as the AtHAP2 (Fig. 5A–C)."];
+  [source: PMID:36241929 "The proteins must be present in both fusing cells."].
   The authors propose a female-side partner may make fusion unidirectional in vivo; unresolved.
 - Transmission-blocking target: anti-cd (fusion) loop antibodies against PfHAP2 reduced
-  P. falciparum transmission in field membrane feeds [PMID:29212032 "A corresponding reduction in
-  P. falciparum transmission (75.5%/36.4% reductions in intensity/prevalence) is
-  observed in complimentary field studies."] (note: line break in cached text; quote in YAML uses
+  P. falciparum transmission in field membrane feeds [source: PMID:29212032 "A corresponding reduction in P. falciparum transmission (75.5%/36.4% reductions in intensity/prevalence) is observed in complimentary field studies."] (note: line break in cached text; quote in YAML uses
   a single-line substring). Recombinant PfHAP2 elicits IgG with strong SMFA activity
-  [PMID:24042109 "all three IgGs showed 97 to
-  100% inhibition in oocyst intensity compared to control IgG"].
+  [source: PMID:24042109 "all three IgGs showed 97 to 100% inhibition in oocyst intensity compared to control IgG"].
 - Surface exposure: HAP2 is accessible to antibodies on non-permeabilized male gametes (shown in
-  P. berghei) [PMID:29212032 "Staining was absent in assays with HAP2-KO parasite lines, indicating the ability of these antibodies to recognize natively folded HAP2 on the gamete surface (Figures 2A and 2B)."].
-- Structure: domain 3 crystal structure with nanobodies [PMID:41498187 "The crystal structure of one nanobody in complex with domain 3 of PfHAP2 provides the first structural insights into this transmission-blocking target in P. falciparum."].
+  P. berghei) [source: PMID:29212032 "Staining was absent in assays with HAP2-KO parasite lines, indicating the ability of these antibodies to recognize natively folded HAP2 on the gamete surface (Figures 2A and 2B)."].
+- Structure: domain 3 crystal structure with nanobodies [source: PMID:41498187 "The crystal structure of one nanobody in complex with domain 3 of PfHAP2 provides the first structural insights into this transmission-blocking target in P. falciparum."].
 
 ## Annotation thinking
 
