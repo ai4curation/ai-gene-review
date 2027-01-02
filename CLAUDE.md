@@ -990,17 +990,20 @@ that copy with the quote.
 passage with `...`). This is the marker linkml-reference-validator uses for markdown reports.
 The marker is optional: a plain citation such as `[PMID:12345]`, with or without a quotation,
 is never an error. `just validate-quotes` checks only the markers, in the markdown we write
-under `projects/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `terms/` and `issues/`, and in
-analysis reports under `genes/` such as `RESULTS.md`. A marker must be verbatim and readable,
+under `projects/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `terms/`, `issues/` and `genes/`
+(not gene notes or provider research). A marker must be verbatim and readable,
 so a quote that is not in its source, or a marker split over two lines, is an error. A marker
 formatted as code is an example and is not checked. The check cannot see two mistakes: your own
 emphasis inside the quote (keep it outside), and a title that matches only because the cited
-paper lists it in its references.
+paper lists it in its references. When our copy of a source does not hold the words, do not
+present them as a checked quote: say `[PMID:12345; quoted from the paper, not in our copy: words]`.
 
 **Gene notes are not checked.** `GENE-notes.md` and its variants (`GENE-pn-notes.md`) are
 working notes: still cite a source for each claim, but do not spend time repairing the quotes
 or citation format in them, and do not block a PR on them. A curated YAML file that quotes a
-notes file is still checked against it.
+notes file is still checked against it, but that shows only that the notes say so. In
+`supporting_text`, quote the paper or record behind a claim, not the notes (an accepted ND may
+still quote notes as the record of a literature search).
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against

@@ -23,7 +23,8 @@ from typing import Iterator, List, Tuple
 MARKER = re.compile(r'\[source:[ \t]*(\S+)[ \t]+["“]([^"“”\n]+)["”]\]')
 
 _MARKER_START = re.compile(r"\[source:")
-#: A marker that only cites its source, so there is no quote to check.
+#: A marker with no quotation marks reads as a plain citation: there is no quote to check,
+#: even if its author meant the words after the source as one.
 _CITATION = re.compile(r"\[source:[^\[\]\"“]*\]")
 _FRONT_MATTER = re.compile(r"\A---\n.*?^---$", re.M | re.S)
 #: Fenced blocks and inline code show syntax; they do not quote anything.
@@ -82,7 +83,7 @@ def malformed_markers(text: str) -> List[str]:
     >>> malformed_markers('ok [source: PMID:1 "words"] and [PMID:1] and [a link](x)')
     []
     >>> malformed_markers('[source: PMID:1 "two\\nlines"]')
-    ['line 1: write the marker on one line, as [source: ID "exact words"], with no double quote inside the excerpt']
+    ['line 1: write the marker on one line, as [source: ID "exact words"], with the source first and no double quote inside the excerpt']
     >>> malformed_markers('[source: PMID:1 "2-[5-amino-4-"] and [source: PMID:2 "words"]')
     []
 
@@ -95,7 +96,7 @@ def malformed_markers(text: str) -> List[str]:
     good = {m.start() for m in MARKER.finditer(body)}
     return [
         f"line {body.count(chr(10), 0, m.start()) + 1}: write the marker on one line, "
-        'as [source: ID "exact words"], with no double quote inside the excerpt'
+        'as [source: ID "exact words"], with the source first and no double quote inside the excerpt'
         for m in _MARKER_START.finditer(body)
         if m.start() not in good and not _CITATION.match(body, m.start())
     ]
