@@ -12,9 +12,9 @@ searches. No `-deep-research-*.md` file was produced.
   LpxD subfamily of the transferase hexapeptide repeat family; InterPro IPR007691;
   NCBIfam TIGR01853 lipid_A_lpxD; PANTHER PTHR43378:SF2.
 - Paralog of LPXD1 (about 75% identical in our alignment; the paper says "more than
-  60%") [PMID:21709257 "these proteins share 41 and 34% identity with E. coli LpxD ( Table 1 ), with conservation of key catalytic residues"].
+  60%") [source: PMID:21709257 "these proteins share 41 and 34% identity with E. coli LpxD ( Table 1 ), with conservation of key catalytic residues"].
 - Keeps the acyl-ACP-binding arginine:
-  [PMID:21709257 "R293 is conserved between E. coli LpxD and AtLpxD2, but is replaced by lysine in AtLpxD1."]
+  [source: PMID:21709257 "R293 is conserved between E. coli LpxD and AtLpxD2, but is replaced by lysine in AtLpxD1."]
   Our alignment (`../LPXD1/LPXD1-bioinformatics/RESULTS.md`) maps E. coli H239 to
   LPXD2 H216 and R293 to LPXD2 R270.
 
@@ -22,23 +22,23 @@ searches. No `-deep-research-*.md` file was produced.
 
 - atlpxd2-1 (ET116191, CSHL gene trap, Landsberg erecta) is a homozygous null,
   compared with its Ler parent.
-- [PMID:21709257 "lipid X was undetectable in the atlpxd2-1 mutant compared with its parental plant"]
-  [PMID:21709257 "indicating that AtLpxD2 is the predominant UDP-3- O -acyl-GlcN N -acyltransferase"]
-- [PMID:21709257 "Introducing the atlpxd2-1 mutation into the atlpxb-1 mutant background significantly lowered lipid X levels"]
-- [PMID:21709257 "the genes encoding AtLpxA, AtLpxC, and AtLpxD2 are required for the efficient production of lipid X"]
-- [PMID:21709257 "These results suggest that AtLpxD2 is the primary UDP-3- O -acyl-GlcN N -acyltransferase in Arabidopsis"]
+- [source: PMID:21709257 "lipid X was undetectable in the atlpxd2-1 mutant compared with its parental plant"]
+  [source: PMID:21709257 "indicating that AtLpxD2 is the predominant UDP-3- O -acyl-GlcN N -acyltransferase"]
+- [source: PMID:21709257 "Introducing the atlpxd2-1 mutation into the atlpxb-1 mutant background significantly lowered lipid X levels"]
+- [source: PMID:21709257 "the genes encoding AtLpxA, AtLpxC, and AtLpxD2 are required for the efficient production of lipid X"]
+- [source: PMID:21709257 "These results suggest that AtLpxD2 is the primary UDP-3- O -acyl-GlcN N -acyltransferase in Arabidopsis"]
 - No visible phenotype:
-  [PMID:21709257 "Null mutants of AtLpxA , AtLpxD2 , AtLpxB , AtLpxK , and AtKdtA , as well as AtLpxC-RNAi knock-down plants, show no obvious phenotypic differences compared to wild type under laboratory conditions"]
+  [source: PMID:21709257 "Null mutants of AtLpxA , AtLpxD2 , AtLpxB , AtLpxK , and AtKdtA , as well as AtLpxC-RNAi knock-down plants, show no obvious phenotypic differences compared to wild type under laboratory conditions"]
 - Caveat: a single allele in a different accession from the other mutants; no
   complementation reported.
 
 ## Localisation
 
-- [PMID:21709257 "However, 5′-terminal fusions of AtLpxD1, AtLpxD2, AtLpxB, and AtLpxK to GFP showed the same mitochondrial pattern as full-length AtLpxA and AtLpxC"]
+- [source: PMID:21709257 "However, 5′-terminal fusions of AtLpxD1, AtLpxD2, AtLpxB, and AtLpxK to GFP showed the same mitochondrial pattern as full-length AtLpxA and AtLpxC"]
 - Lipid X enriched in mitochondria:
-  [PMID:21709257 "Lipid X levels in mitochondria were 3- and 48-fold higher than in chloroplasts or whole cell homogenates, respectively."]
+  [source: PMID:21709257 "Lipid X levels in mitochondria were 3- and 48-fold higher than in chloroplasts or whole cell homogenates, respectively."]
 - Not chloroplast:
-  [PMID:21709257 "In mesophyll cells, GFP signals were shown as 1 μm dots, but were not colocalized with chloroplasts"].
+  [source: PMID:21709257 "In mesophyll cells, GFP signals were shown as 1 μm dots, but were not colocalized with chloroplasts"].
 
 ## Other literature
 

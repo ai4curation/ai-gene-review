@@ -29,8 +29,8 @@ papers fetched with `just fetch-pmid` (8663154, 9070898, 10036234, 11354632,
 ### Experimentally established in human (human proteins / human cells)
 
 - Binds multiple syntaxins and VAMPs; identified from human B cells
-  [PMID:8663154 "we have identified a 23-kDa protein from human B lymphocytes (termed SNAP-23) that binds tightly to multiple syntaxins and synaptobrevins/VAMPs in vitro"].
-- Complex with STX11 in native human B cells [PMID:10036234 "exists in a complex with SNAP-23 in transfected HeLa cells and in native human B lymphocytes"]; STX11 binds SNAP23 in human NK cells [PMID:24910990].
+  [source: PMID:8663154 "we have identified a 23-kDa protein from human B lymphocytes (termed SNAP-23) that binds tightly to multiple syntaxins and synaptobrevins/VAMPs in vitro"].
+- Complex with STX11 in native human B cells [source: PMID:10036234 "exists in a complex with SNAP-23 in transfected HeLa cells and in native human B lymphocytes"]; STX11 binds SNAP23 in human NK cells [PMID:24910990].
 - N-terminal SNARE motif forms a heterotetramer with SNAP-23C, STX4 and VAMP3 (structure, PMID:12556468).
 - Mast-cell histamine release requires SNAP-23 (human intestinal mast cells, PMID:18253931), with VAMP7/VAMP8 and STX4 partners.
 - Neutrophil/eosinophil: SNAP-23 interacts with STX4 (PMID:16677249).

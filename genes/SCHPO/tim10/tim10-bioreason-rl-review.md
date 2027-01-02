@@ -17,7 +17,7 @@ The key claims are well-supported:
 
 > assembles into small oligomeric rings to bind and shield hydrophobic segments of precursor membrane proteins
 
-The curated review confirms the hexameric six-bladed alpha-propeller structure with "tentacle-like helices that engage hydrophobic client proteins" (PMID:16387659).
+The crystal structure resolves a six-bladed alpha-propeller (PMID:16387659). Mutating the binding surface of either subunit impairs binding of Ggc1 in budding yeast (PMID:30445040).
 
 > transiently capturing clients and handing them off between import and assembly pathways
 
@@ -27,7 +27,7 @@ All claims in the Functional Summary are supported. The issues below are omissio
 
 Minor issues:
 - The raw GO section writes GO:0005737 (cytoplasm) despite the narrative correctly saying mitochondrial. This diagnostic error is outside the score; the curated review places Tim10 in the mitochondrial intermembrane space (GO:0005758).
-- BioReason describes it generically as "protein binding" for molecular function. The curated review identifies the more specific GO:0140309 (unfolded protein carrier activity) and proposes GO:0140318 (protein transporter activity) as a replacement for the membrane insertase annotation.
+- BioReason describes it generically as "protein binding" for molecular function. The curated review identifies the more specific GO:0140309 (unfolded protein holdase activity). The former insertase assignment was withdrawn from GOA.
 - BioReason does not mention the twin CX3C motif that forms disulfide bonds in the IMS, which is an important structural feature.
 - BioReason does not mention the specific substrate class (mitochondrial carrier family/SLC25 proteins).
 

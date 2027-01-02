@@ -8,11 +8,11 @@
 ## Key decisions
 
 - Core MF: JUN kinase kinase activity (GO:0008545) in the JNK cascade; secondary MAP kinase kinase activity
-  (GO:0004708) toward p38 in the p38MAPK cascade [PMID:7839144 "MKK4 did activate JNK"].
+  (GO:0004708) toward p38 in the p38MAPK cascade [source: PMID:7839144 "MKK4 did activate JNK"].
 - NMJ development IMP (PMID:10521398): REMOVE, wrong gene (Erbb2 allele MGI:1929071; full text has no MKK4).
 - ERBB signaling IDA (PMID:8702681): UNDECIDED, abstract describes ERK-pathway MEK; full text unavailable.
 - negative regulation of motor neuron apoptotic process (PMID:25100604): MODIFY to positive regulation
-  [PMID:25100604 "completely resistant to axotomy-induced death"]; source defect recorded.
+  [source: PMID:25100604 "completely resistant to axotomy-induced death"]; source defect recorded.
 - UniProt DISRUPTION PHENOTYPE says cardiac deletion "prevents pathological cardiac hypertrophy" but
   PMID:19265040 reports exacerbated hypertrophy; recorded as a UniProt source defect on the cardiac growth row.
 - Bare protein binding rows (MEKK1, JIP3/JSAP1): REMOVE per protein-binding policy.

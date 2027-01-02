@@ -13,30 +13,23 @@ papers (queries recorded in the project page).
 ## Organism
 
 - Formerly *Methanobacterium thermoautotrophicum* strain Marburg; grows on H2/CO2
-  [PMID:2269306 "which grow on H2 and CO2 as energy source"].
+  [source: PMID:2269306 "which grow on H2 and CO2 as energy source"].
 - Two isoenzymes, MCR I (mcr) and MCR II (mrt); MCR I dominates under gas limitation
-  [PMID:2269306 "When growth was limited by the gas supply, MCR I predominated."].
+  [source: PMID:2269306 "When growth was limited by the gas supply, MCR I predominated."].
 
 ## Function
 
 - Purified enzyme reduces methyl-CoM with coenzyme B to methane and heterodisulfide,
-  specific for coenzyme B [PMID:3350018 "Methyl-CoM reductase was specific for H-S-HTP
-  as electron donor."].
-- Ordered ternary-complex mechanism, methyl-SCoM binds first [PMID:25691570 "only one
-  binary complex (MCR·methyl-SCoM) is productive"].
-- Requires Ni(I); 3-NOP oxidizes Ni(I) and inactivates the enzyme [PMID:27140643 "With
-  purified MCR, we found that 3-NOP indeed inactivates MCR at micromolar concentrations
-  by oxidation of its active site Ni(I)."].
-- Purified enzyme also runs the reverse, methane-activating reaction [PMID:20520712
-  "purified MCR from Methanothermobacter marburgensis converts methane into
-  methyl-coenzyme M under equilibrium conditions"]. GO:0050524 is written as a
+  specific for coenzyme B [source: PMID:3350018 "Methyl-CoM reductase was specific for H-S-HTP as electron donor."].
+- Ordered ternary-complex mechanism, methyl-SCoM binds first [source: PMID:25691570 "only one binary complex (MCR·methyl-SCoM) is productive"].
+- Requires Ni(I); 3-NOP oxidizes Ni(I) and inactivates the enzyme [source: PMID:27140643 "With purified MCR, we found that 3-NOP indeed inactivates MCR at micromolar concentrations by oxidation of its active site Ni(I)."].
+- Purified enzyme also runs the reverse, methane-activating reaction [source: PMID:20520712 "purified MCR from Methanothermobacter marburgensis converts methane into methyl-coenzyme M under equilibrium conditions"]. GO:0050524 is written as a
   reversible reaction, so this needs no separate MF; it is not a process of this
   organism.
 - Structure: alpha2beta2gamma2, two F430 between alpha, alpha', beta, gamma
-  [PMID:9367957 "forming two identical active sites"].
+  [source: PMID:9367957 "forming two identical active sites"].
 - Location: cytoplasm by immunogold; facultative membrane proximity under Ni limitation
-  [PMID:23533332 "MCR of Methanothermobacter marburgensis was located at the cytoplasmic
-  membrane under nickel-depleted growth conditions."].
+  [source: PMID:23533332 "MCR of Methanothermobacter marburgensis was located at the cytoplasmic membrane under nickel-depleted growth conditions."].
 
 ## Review decisions (2026-11-13)
 
@@ -50,8 +43,7 @@ papers (queries recorded in the project page).
 
 Fetched the six UniProt references not previously cached and added them to the review:
 - PMID:9030728: Ni(I) activation of purified MCR I (strain Marburg); specific activity
-  2 -> ~100 U/mg on reduction [PMID:9030728 "methyl-coenzyme-M reductase is activated when
-  the enzyme-bound coenzyme F430 is reduced to the Ni(I) oxidation state"]. Added to the
+  2 -> ~100 U/mg on reduction [source: PMID:9030728 "methyl-coenzyme-M reductase is activated when the enzyme-bound coenzyme F430 is reduced to the Ni(I) oxidation state"]. Added to the
   activity IEA row and the tetrapyrrole binding row.
 - PMID:10660523: methyl groups of the modified residues come from SAM. Description only.
 - PMID:11491299: 1.16 A structure with exact F430 geometry. Tetrapyrrole binding row.

@@ -10,14 +10,14 @@
   Both providers failed because no usable deep-research API credentials were available
   (`OPENAI_API_KEY`, `EDISON_API_KEY`, `ASTA_API_KEY`, or `PERPLEXITY_API_KEY`).
 - Cached the GOA-cited full-text paper:
-  [PMID:22106303 "reduced TAFC biosynthesis following lovastatin-mediated Hmg1 inhibition, and increased TAFC biosynthesis following Hmg1 overexpression"].
+  [source: PMID:22106303 "reduced TAFC biosynthesis following lovastatin-mediated Hmg1 inhibition, and increased TAFC biosynthesis following Hmg1 overexpression"].
 - Web/PubMed sweep for `Aspergillus fumigatus hmg1 HMG-CoA reductase`,
   `AFUA_2G03700`, and recent triazole-resistance literature found two additional
   full-text papers and a 2026 preprint.
 - Cached the clinical sterol-sensing-domain resistance paper:
-  [PMID:30226177 "We found mutations in hmg1 and erg6, encoding enzymes Hmg1 and Erg6, respectively, which are involved in ergosterol biosynthesis"].
+  [source: PMID:30226177 "We found mutations in hmg1 and erg6, encoding enzymes Hmg1 and Erg6, respectively, which are involved in ergosterol biosynthesis"].
 - Cached the 2026 directed-evolution paper:
-  [PMID:41778915 "Reintroduction of the novel mutations in hmg1, abcC, ptaB, and erg25B into wild-type A. fumigatus and correction of the srbA mutation in the evolved strain validated their contribution toward triazole resistance"].
+  [source: PMID:41778915 "Reintroduction of the novel mutations in hmg1, abcC, ptaB, and erg25B into wild-type A. fumigatus and correction of the srbA mutation in the evolved strain validated their contribution toward triazole resistance"].
 - The web sweep also found the 2026 bioRxiv preprint "Triazole Stress Induces
   Accelerated Degradation of Aspergillus fumigatus Hmg1"; this was left as
   background only because it is a preprint and not needed to adjudicate the
@@ -47,14 +47,14 @@
   biosynthesis and the mevalonate-derived TAFC siderophore branch. HMG-CoA
   reductase inhibition by lovastatin reduced TAFC output, while `hmg1`
   overexpression increased TAFC production, lovastatin resistance, and
-  ergosterol content [PMID:22106303 "To assess directly the involvement of Hmg1 in TAFC production, we tried to delete the hmg1 gene. However, these efforts remained futile, most likely because of the essentiality of this gene"].
+  ergosterol content [source: PMID:22106303 "To assess directly the involvement of Hmg1 in TAFC production, we tried to delete the hmg1 gene. However, these efforts remained futile, most likely because of the essentiality of this gene"].
 - `GO:1900551 N',N'',N'''-triacetylfusarinine C biosynthetic process` is a real
   downstream effect of mevalonate supply, but Hmg1 does not catalyze a dedicated
   TAFC step. It should be kept as non-core, not elevated to a primary siderophore
   biosynthetic enzyme role.
 - Hagiwara et al. and Handelman et al. show that Hmg1 sterol-sensing-domain
   mutations can contribute to triazole resistance by perturbing ergosterol
-  regulation [PMID:30226177 "All mutations of hmg1 found in this study are present in SSD, suggesting that mutations in SSD are important for conferring azole resistance"].
+  regulation [source: PMID:30226177 "All mutations of hmg1 found in this study are present in SSD, suggesting that mutations in SSD are important for conferring azole resistance"].
   These papers support Hmg1's centrality in sterol homeostasis and feedback
   regulation, but they do not add a separate GO molecular function beyond the
   reductase activity.

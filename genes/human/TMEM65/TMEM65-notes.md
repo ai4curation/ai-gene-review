@@ -7,19 +7,15 @@ N-terminal mitochondrial targeting sequence that is cleaved on import, followed 
 soluble segment and three transmembrane helices.
 
 - Mitochondrial import and IMM integration:
-  [PMID:24765583 "Alkali extraction analysis and digitonin extraction test using isolated mitochondria
-  revealed that TMEM65 is an integral membrane protein that localizes to the inner-membrane of
-  mitochondria."]
+  [source: PMID:24765583 "Alkali extraction analysis and digitonin extraction test using isolated mitochondria revealed that TMEM65 is an integral membrane protein that localizes to the inner-membrane of mitochondria."]
 - Independent confirmation in human fibroblasts, plus a pathogenic splice variant:
-  [PMID:28295037 "Subcellular fractionation confirmed that the TMEM65 protein was present in the inner
-  mitochondrial membrane."]
+  [source: PMID:28295037 "Subcellular fractionation confirmed that the TMEM65 protein was present in the inner mitochondrial membrane."]
 - Both 2025 mitochondrial-calcium papers also place it in the IMM (GOA carries `is_active_in
   GO:0005743` IDA from each).
 
 A separate, earlier line of work reported Tmem65 as a **cardiac intercalated-disc / plasma-membrane**
 protein that stabilises connexin 43:
-[PMID:26403541 "We identify Tmem65 as a cardiac-enriched, intercalated disc protein that increases
-during development in both mouse and human hearts."]
+[source: PMID:26403541 "We identify Tmem65 as a cardiac-enriched, intercalated disc protein that increases during development in both mouse and human hearts."]
 This is the origin of the `plasma membrane`, `intercalated disc`, `cardiac conduction`,
 `regulation of cardiac conduction` and `cardiac ventricle development` annotations (plus their
 ISS/Ensembl-orthology projections). It sits uneasily with the IMM consensus — a protein with a
@@ -36,51 +32,35 @@ disagree about *what TMEM65 does*.
 
 ### Position A — TMEM65 *is* the exchanger (Zhang et al., Nat Cell Biol 2025)
 
-[PMID:40691517 "Heterologous expression of TMEM65 induces Na+/Ca2+ exchange in cells lacking native
-mito-NCX activity. Moreover, purified, liposome-reconstituted TMEM65 exhibits key mito-NCX features."]
+[source: PMID:40691517 "Heterologous expression of TMEM65 induces Na+/Ca2+ exchange in cells lacking native mito-NCX activity. Moreover, purified, liposome-reconstituted TMEM65 exhibits key mito-NCX features."]
 
 The strongest arguments are the heterologous-reconstitution ones:
-- [PMID:40691517 "Expression of human TMEM65 in these cells produced robust mito-NCX, which was
-  inhibited by CGP-37157 (Fig. 3a-b)"] — in Sf9 mitochondria, which have a uniporter but no native
+- [source: PMID:40691517 "Expression of human TMEM65 in these cells produced robust mito-NCX, which was inhibited by CGP-37157 (Fig. 3a-b)"] — in Sf9 mitochondria, which have a uniporter but no native
   mito-NCX.
-- [PMID:40691517 "Lastly, we verified that no NCLX was co-purified or co-reconstituted with TMEM65
-  (Extended Data Fig. 9b–c), ensuring that the observed activity is unrelated to NCLX."]
+- [source: PMID:40691517 "Lastly, we verified that no NCLX was co-purified or co-reconstituted with TMEM65 (Extended Data Fig. 9b–c), ensuring that the observed activity is unrelated to NCLX."]
 - Tissue distribution matches mito-NCX activity where NCLX's does not:
-  [PMID:40691517 "TMEM65 is highly expressed in the heart and brain but absent in the liver,
-  correlating with mito-NCX activity in these tissues."]
-- Conclusion asserted flatly: [PMID:40691517 "These findings firmly establish TMEM65 as the protein
-  mediating mito-NCX, offering a new therapeutic target for diseases associated with mitochondrial
-  Ca2+ dysregulation."]
+  [source: PMID:40691517 "TMEM65 is highly expressed in the heart and brain but absent in the liver, correlating with mito-NCX activity in these tissues."]
+- Conclusion asserted flatly: [source: PMID:40691517 "These findings firmly establish TMEM65 as the protein mediating mito-NCX, offering a new therapeutic target for diseases associated with mitochondrial Ca2+ dysregulation."]
 
 ### Position B — TMEM65 is a required *regulator* of NCLX (Garbincius et al., Nat Metab 2025)
 
-[PMID:40200126 "we identify the mitochondrial inner membrane protein TMEM65 as an NCLX binding
-partner that enhances sodium (Na+)-dependent mCa2+ efflux. Mechanistically, acute pharmacological
-NCLX inhibition or genetic deletion of NCLX ablates the TMEM65-dependent increase in mCa2+ efflux,
-and loss-of-function studies show that TMEM65 is required for Na+-dependent mCa2+ efflux."]
+[source: PMID:40200126 "we identify the mitochondrial inner membrane protein TMEM65 as an NCLX binding partner that enhances sodium (Na+)-dependent mCa2+ efflux. Mechanistically, acute pharmacological NCLX inhibition or genetic deletion of NCLX ablates the TMEM65-dependent increase in mCa2+ efflux, and loss-of-function studies show that TMEM65 is required for Na+-dependent mCa2+ efflux."]
 
 The decisive experiment is epistatic: TMEM65 has no effect in cells lacking NCLX.
-[PMID:40200126 "These findings suggest that TMEM65 limits net matrix Ca2+ accumulation upon increased
-cytosolic Ca2+, but that this effect requires NCLX."]
-[PMID:40200126 "Here we report the identification of TMEM65, an inner mitochondrial membrane protein,
-as a genetically confirmed regulator of NCLX-dependent mCa2+ efflux and demonstrate its critical role
-in preventing pathogenic mCa2+ overload in excitable tissues."]
+[source: PMID:40200126 "These findings suggest that TMEM65 limits net matrix Ca2+ accumulation upon increased cytosolic Ca2+, but that this effect requires NCLX."]
+[source: PMID:40200126 "Here we report the identification of TMEM65, an inner mitochondrial membrane protein, as a genetically confirmed regulator of NCLX-dependent mCa2+ efflux and demonstrate its critical role in preventing pathogenic mCa2+ overload in excitable tissues."]
 
 ### The field has not resolved it
 
 A Cell Metab commentary (Garbincius & Elrod — note: same lab as Position B, so not a neutral referee,
 but the methodological point is concrete) frames the dispute and identifies the specific gap:
 
-[PMID:41061666 "In a recent study published in Nature Cell Biology, Zhang et al. challenge the
-prevailing view that NCLX is the main mediator of mitochondrial sodium (Na+)/Ca2+ exchange (mito-NCX)
-by proposing that transmembrane protein 65 (TMEM65) is responsible for this phenomenon."]
+[source: PMID:41061666 "In a recent study published in Nature Cell Biology, Zhang et al. challenge the prevailing view that NCLX is the main mediator of mitochondrial sodium (Na+)/Ca2+ exchange (mito-NCX) by proposing that transmembrane protein 65 (TMEM65) is responsible for this phenomenon."]
 
-[PMID:41061666 "Unfortunately, this experiment cannot distinguish simple binding of Ca2+ to TMEM65
-protein embedded in the proteoliposome membrane from actual transport of Ca2+ across the membrane."]
+[source: PMID:41061666 "Unfortunately, this experiment cannot distinguish simple binding of Ca2+ to TMEM65 protein embedded in the proteoliposome membrane from actual transport of Ca2+ across the membrane."]
 
 and, even-handedly:
-[PMID:41061666 "Zhang et al. provide compelling evidence supporting a critical role for TMEM65 in
-mCa2+ extrusion."]
+[source: PMID:41061666 "Zhang et al. provide compelling evidence supporting a critical role for TMEM65 in mCa2+ extrusion."]
 
 So the 45Ca2+ proteoliposome accumulation assay — the one experiment that would make TMEM65 a
 transporter rather than an accessory factor — is contested on the grounds that accumulation could
@@ -114,10 +94,8 @@ at the IMM. `GO:0099093 calcium export from the mitochondrion` (IDA from *both* 
 
 Both 2025/2026 cryo-EM structures of NCLX note it lacks the canonical Na+ sites — which is also
 Position A's structural argument against NCLX:
-[PMID:40691517 "However, it is unclear whether NCLX binds Na+, since it lacks multiple
-Na+-coordinating residues found in canonical CaCA Na+/Ca2+ exchangers, such as cardiac NCX1"]
-[PMID:40931067 "Structural comparison indeed reveals that NCLX lacks the Na+-binding sites identified
-in MjNCX (Sext and Sint)."]
+[source: PMID:40691517 "However, it is unclear whether NCLX binds Na+, since it lacks multiple Na+-coordinating residues found in canonical CaCA Na+/Ca2+ exchangers"]
+[source: PMID:40931067 "Structural comparison indeed reveals that NCLX lacks the Na+-binding sites identified in MjNCX (Sext and Sint)."]
 
 Note on provenance: PMID:40691517 (TMEM65 = mito-NCX) and PMID:40931067 (NCLX = H+/Ca2+ exchanger)
 share senior authors (Feng L., Tsai M.-F.). They are one internally consistent model — TMEM65 does

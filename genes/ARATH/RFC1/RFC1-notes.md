@@ -6,8 +6,8 @@
 - Literature: see RFC1-deep-research-manual.md (manual synthesis; no provider run).
   Full text read: PMID:23144629, PMID:20639449, PMID:29971074. Abstract only: PMID:22974522,
   PMID:17556804, PMID:24053948.
-- Picture: RFC1 is the large subunit of the RFC clamp loader [PMID:29971074 "AtRFC1, like p140, binds to the core complex with the help of the other subunits."];
-  nuclear [PMID:20639449 "GFP fluorescence was mainly detected in the nucleus"]; essential
+- Picture: RFC1 is the large subunit of the RFC clamp loader [source: PMID:29971074 "AtRFC1, like p140, binds to the core complex with the help of the other subunits."];
+  nuclear [source: PMID:20639449 "GFP fluorescence was mainly detected in the nucleus"]; essential
   (rfc1-3 seed lethal, PMID:23144629); required for somatic DNA-damage tolerance (MMS, cisplatin;
   PMID:20639449) and for class I meiotic crossovers downstream of RAD51 (PMID:23144629).
 

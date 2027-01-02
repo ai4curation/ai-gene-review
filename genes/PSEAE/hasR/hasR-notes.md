@@ -5,10 +5,8 @@
 Fetched with `just fetch-gene PSEAE hasR`. No deep-research provider file was generated.
 PMID:10658665 is abstract-only in the cache, but its abstract carries the phenotypes, the
 complementation and the fractionation, so the haem rows are well grounded:
-[PMID:10658665 "A deltahasR mutant also exhibited decreased utilization of haem and haemoglobin,
-and a deltaphuR deltahasR double mutant was virtually unable to take up either compound."] and
-[PMID:10658665 "Both the PhuR and HasR proteins were detected in the outer-membrane fraction of
-P. aeruginosa grown in low-iron media."]
+[source: PMID:10658665 "A deltahasR mutant also exhibited decreased utilization of haem and haemoglobin, and a deltaphuR deltahasR double mutant was virtually unable to take up either compound."] and
+[source: PMID:10658665 "Both the PhuR and HasR proteins were detected in the outer-membrane fraction of P. aeruginosa grown in low-iron media."]
 
 ### The finding: siderophore terms on a haem receptor
 

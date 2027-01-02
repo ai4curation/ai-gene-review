@@ -8,13 +8,13 @@ This review is therefore based on the cached publications and the UniProt record
 
 ## Biology
 
-- CcmE is the periplasmic heme chaperone of system I [PMID:9712585 "an Escherichia coli hemoprotein, CcmE, was shown to bind heme in the bacterial periplasm by way of a single covalent bond to a histidine"].
-- Monotopic inner-membrane protein; the anchor matters for heme receipt but not delivery [PMID:16364305 "heme delivery from CcmE does not involve the membrane anchor"].
-- Heme loading occurs in a CcmCDE ternary complex [PMID:15513913 "We demonstrate the formation of a ternary complex consisting of CcmCDE."]; CcmC His60/His184 ligate the heme and CcmE His130 forms the adduct [PMID:19629033 "contributions from which are shown to include CcmC His60 and His184 as iron axial ligands and the CcmE His130 as a covalent adduct"].
-- Holo-CcmE heme is oxidized [PMID:19629033 "HoloCcmE is purified in the oxidized (Fe 3+ ) form"].
-- CcmAB-dependent ATP hydrolysis releases holo-CcmE from CcmC [PMID:16824107 "In the absence of CcmA or CcmB, holo(haem)CcmE binds to CcmC in a stable dead-end complex"].
-- The CcmABC heme-transporter model is disproven [PMID:24044352 "It was thought that CcmABC form a ATP-driven heme transporter,14 but this has since been disproven."].
-- Holo-CcmE delivers heme to CcmF/CcmH [PMID:11744735 "CcmF interacts directly with the heme donor CcmE and with CcmH but not with apocytochrome c"].
+- CcmE is the periplasmic heme chaperone of system I [source: PMID:9712585 "an Escherichia coli hemoprotein, CcmE, was shown to bind heme in the bacterial periplasm by way of a single covalent bond to a histidine"].
+- Monotopic inner-membrane protein; the anchor matters for heme receipt but not delivery [source: PMID:16364305 "heme delivery from CcmE does not involve the membrane anchor"].
+- Heme loading occurs in a CcmCDE ternary complex [source: PMID:15513913 "We demonstrate the formation of a ternary complex consisting of CcmCDE."]; CcmC His60/His184 ligate the heme and CcmE His130 forms the adduct [source: PMID:19629033 "contributions from which are shown to include CcmC His60 and His184 as iron axial ligands and the CcmE His130 as a covalent adduct"].
+- Holo-CcmE heme is oxidized [source: PMID:19629033 "HoloCcmE is purified in the oxidized (Fe 3+ ) form"].
+- CcmAB-dependent ATP hydrolysis releases holo-CcmE from CcmC [source: PMID:16824107 "In the absence of CcmA or CcmB, holo(haem)CcmE binds to CcmC in a stable dead-end complex"].
+- The CcmABC heme-transporter model is disproven [source: PMID:24044352 "It was thought that CcmABC form a ATP-driven heme transporter,14 but this has since been disproven."].
+- Holo-CcmE delivers heme to CcmF/CcmH [source: PMID:11744735 "CcmF interacts directly with the heme donor CcmE and with CcmH but not with apocytochrome c"].
 
 ## Curation decisions
 

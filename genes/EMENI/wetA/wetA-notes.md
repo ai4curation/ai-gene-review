@@ -8,15 +8,15 @@ conidiation cascade. Member of the `conidiation_regulatory_cascade` module.
 - **Required for conidial wall maturation / impermeability.** wetA is needed for
   synthesis of the cell-wall layers that make conidia impermeable; wetA mutants
   ("wet-white") take up water and autolyse instead of maturing.
-  [PMID:1986246 "The Aspergillus nidulans wetA gene is required for synthesis of cell wall layers that make asexual spores (conidia) impermeable"].
+  [source: PMID:1986246 "The Aspergillus nidulans wetA gene is required for synthesis of cell wall layers that make asexual spores (conidia) impermeable"].
 - **Late tier, activated by brlA and abaA.**
-  [PMID:1986246 "wetA is activated during conidiogenesis by sequential expression of the brlA and abaA regulatory genes"].
+  [source: PMID:1986246 "wetA is activated during conidiogenesis by sequential expression of the brlA and abaA regulatory genes"].
 - **Activates spore-specific gene expression.** Forced wetA expression in hyphae
   drives accumulation of spore-specific transcripts (but not brlA/abaA).
-  [PMID:1986246 "Aspergillus nidulans wetA activates spore-specific gene expression"].
+  "Aspergillus nidulans wetA activates spore-specific gene expression" (PMID:1986246).
 - **Maturation defect is Stage II/III.** wetA6 conidia form normally but fail to
   mature (inner wall layer fails to condense).
-  [PMID:2180753 "Conidia of the wetA6 mutant strain formed normally but failed to mature during Stages II and III"].
+  [source: PMID:2180753 "Conidia of the wetA6 mutant strain formed normally but failed to mature during Stages II and III"].
 
 ## Curation judgments
 

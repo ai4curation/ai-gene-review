@@ -27,9 +27,7 @@ prediction-evidence folder was opened for this review.
   fly Sec23, Arabidopsis, worm, trypanosome), so they encode functions ancestral to all SEC23s.
 
 ### Literature
-- Sec23 is a GTPase-activating protein for Sar1 [PMID:8451644 "The isolated Sec23p subunit and
-  the oligomeric complex stimulated guanosine triphosphatase (GTPase) activity of Sar1p 10- to
-  15-fold"].
+- Sec23 is a GTPase-activating protein for Sar1 [source: PMID:8451644 "The isolated Sec23p subunit and the oligomeric complex stimulated guanosine triphosphatase (GTPase) activity of Sar1p 10- to 15-fold"].
 - Human SEC23A is the functional counterpart of yeast Sec23p (complements sec23-1), cytosolic in a
   ~350 kDa complex and localised to transitional ER and associated vesicles [PMID:8898360].
 - CLSD F382L in SEC23A causes loss of function in budding assays, ER dilation, SEC31 mislocalisation

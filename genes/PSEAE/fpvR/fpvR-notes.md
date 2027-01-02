@@ -9,14 +9,9 @@ the cognate sigma reviews fpvI and pvdS for consistency.
 
 ### Literature
 
-- Seed paper PMID:12492864 (Beare et al. 2003), abstract only (no PMC copy). [PMID:12492864
-  "FpvR negatively regulates the activity of a second ECF sigma factor, FpvI, which is required
-  for the synthesis of FpvA"]; FpvR also controls PvdS, which drives pyoverdine production.
-- PMID:25433393 (Edgar et al. 2014, full text cached): [PMID:25433393 "The cytoplasmic region of
-  FpvR bound to and inhibited both FpvI and PvdS when the proteins were co-expressed in
-  Escherichia coli."]; tandem affinity purification showed FpvR-PvdS binding in P. aeruginosa;
-  FpvI binding involves sigma region 4. [PMID:25433393 "the anti-sigma factor FpvR that spans
-  the cytoplasmic membrane"].
+- Seed paper PMID:12492864 (Beare et al. 2003), abstract only (no PMC copy). [source: PMID:12492864 "FpvR negatively regulates the activity of a second ECF sigma factor, FpvI, which is required for the synthesis of FpvA"]; FpvR also controls PvdS, which drives pyoverdine production.
+- PMID:25433393 (Edgar et al. 2014, full text cached): [source: PMID:25433393 "The cytoplasmic region of FpvR bound to and inhibited both FpvI and PvdS when the proteins were co-expressed in Escherichia coli."]; tandem affinity purification showed FpvR-PvdS binding in P. aeruginosa;
+  FpvI binding involves sigma region 4. [source: PMID:25433393 "the anti-sigma factor FpvR that spans the cytoplasmic membrane"].
 - UniProt Q9I192: FecR_N (PF16220), FecR (PF04773), PIRSF018266, one Phobius TM helix (93-114).
 
 ### Annotation decisions

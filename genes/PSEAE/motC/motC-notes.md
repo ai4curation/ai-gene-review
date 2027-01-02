@@ -14,34 +14,25 @@ motA and motB.
   UniProt family line says exbB/tolQ (RuleBase), reflecting the shared
   ion-channel fold.
 - MotCD (PA1460-PA1461) is the second stator
-  [PMID:15629949 "The second putative stator was designated MotCD (PA1460-1461)
-  based on its lower degree of sequence similarity to MotAB."]. **Caution:**
+  [source: PMID:15629949 "The second putative stator was designated MotCD (PA1460-1461) based on its lower degree of sequence similarity to MotAB."]. **Caution:**
   Doyle et al. 2004 call this locus *motAB*.
 - Single-mutant swarming defect, with complementation
-  [PMID:15629949 "In contrast, the Δ motCD mutant can swarm to a degree
-  comparable to that of the WT in a relatively low agar concentration (0.45%),
-  but not at higher concentrations tested (above or equal to 0.5%)."];
-  [PMID:15629949 "The Δ motAB Δ motCD /pMMB66EH- motCD strain swarmed (31.8 ±
-  2.5 mm) to a degree comparable to that of the WT (42.2 ± 4.2 mm) on 0.5% agar"].
+  [source: PMID:15629949 "In contrast, the Δ motCD mutant can swarm to a degree comparable to that of the WT in a relatively low agar concentration (0.45%), but not at higher concentrations tested (above or equal to 0.5%)."];
+  [source: PMID:15629949 "The Δ motAB Δ motCD /pMMB66EH- motCD strain swarmed (31.8 ± 2.5 mm) to a degree comparable to that of the WT (42.2 ± 4.2 mm) on 0.5% agar"].
 - Doyle et al. saw the same for PA1460 mutants in PAK and PAO1, with severe
   defects both in semisolid agar and on swarm plates
-  [PMID:15375113 "Effects of motor mutations on swarming: MotA, MotB, and MotY
-  are necessary to power movement on surfaces."], while swimming speed in liquid
+  [source: PMID:15375113 "Effects of motor mutations on swarming: MotA, MotB, and MotY are necessary to power movement on surfaces."], while swimming speed in liquid
   was near wild type — the locus contributes to, rather than being exclusively
   responsible for, motor function.
 - Swimming is also supported: motCD in trans partially complements the swimming
   defect of the double stator mutant
-  [PMID:15629949 "The pMMB66EH- motCD plasmid also partially complemented the
-  swimming defect of the Δ motAB Δ motCD mutant"], and the double mutant does
+  [source: PMID:15629949 "The pMMB66EH- motCD plasmid also partially complemented the swimming defect of the Δ motAB Δ motCD mutant"], and the double mutant does
   not swim.
 - Chemotaxis was assayed directly in the PA1460-PA1461 mutants and is normal
-  [PMID:15375113 "Therefore, the radial expansion defect observed for motAB
-  strains in semisolid motility agar cannot be attributed to polar effects that
-  disturb chemotaxis."], so the InterPro2GO chemotaxis row is an
+  [source: PMID:15375113 "Therefore, the radial expansion defect observed for motAB strains in semisolid motility agar cannot be attributed to polar effects that disturb chemotaxis."], so the InterPro2GO chemotaxis row is an
   over-annotation.
 - c-di-GMP context: MotAB may displace MotCD from the motor at high c-di-GMP
-  [PMID:25349157 "We propose that when c-di-GMP level is high, the MotAB stator
-  can displace MotCD from the motor, thereby affecting motor function."].
+  [source: PMID:25349157 "We propose that when c-di-GMP level is high, the MotAB stator can displace MotCD from the motor, thereby affecting motor function."].
 
 ## PseudoCAP IBA-seed assessment
 

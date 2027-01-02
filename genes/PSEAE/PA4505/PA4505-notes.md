@@ -15,16 +15,11 @@ braF (ABC ATPase subunit).
   PROSITE ABC_TRANSPORTER_1/2; Walker A at 39-46. Peripheral inner-membrane
   protein.
 - Pletzer et al. 2014 (PMID:25338022; full text cached), strain PA14:
-  [PMID:25338022 "two encoding the hydrophilic nucleotide- and ATP-binding
-  proteins PA14_58470 (dppD) and PA14_58490 (dppF)"]; PA14_58470 corresponds to
+  [source: PMID:25338022 "two encoding the hydrophilic nucleotide- and ATP-binding proteins PA14_58470 (dppD) and PA14_58490 (dppF)"]; PA14_58470 corresponds to
   PAO1 PA4505 by operon order.
-  - [PMID:25338022 "Numerous dipeptides could not be used as N-source by the
-    mutant lacking the DppBCDF transporter system"]
-  - [PMID:25338022 "Our results demonstrate that PA14 is sensitive to
-    phaseolotoxin and that it is specifically taken up by the dipeptide ABC
-    transporter DppBCDF."]
-  - [PMID:25338022 "The substrate specificity of ABC transporters is determined by
-    its associated substrate-binding proteins (SBPs)."]
+  - [source: PMID:25338022 "Numerous dipeptides could not be used as N-source by the mutant lacking the DppBCDF transporter system"]
+  - [source: PMID:25338022 "Our results demonstrate that PA14 is sensitive to phaseolotoxin and that it is specifically taken up by the dipeptide ABC transporter DppBCDF."]
+  - [source: PMID:25338022 "The substrate specificity of ABC transporters is determined by its associated substrate-binding proteins (SBPs)."]
 
 Evidence: deletion of the whole dppBCDF operon, Biolog and phaseolotoxin
 sensitivity. No direct assay and no single dppD mutant, so the PseudoCAP IDA

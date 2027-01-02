@@ -1,6 +1,6 @@
 # EXOSC7 notes
 
-EXOSC7/RRP42 is one of the six RNase PH-like subunits of the human Exo-9 RNA exosome core. It is a non-catalytic scaffold component: the human core binds and presents RNA substrates, while hydrolysis is carried by associated DIS3, DIS3L, and EXOSC10/RRP6 ribonucleases rather than by EXOSC7 itself [PMID:20531389, "The nine-subunit core of the eukaryotic exosome is catalytically inactive and may have an architectural function and mediate substrate binding."].
+EXOSC7/RRP42 is one of the six RNase PH-like subunits of the human Exo-9 RNA exosome core. It is a non-catalytic scaffold component: the human core binds and presents RNA substrates, while hydrolysis is carried by associated DIS3, DIS3L, and EXOSC10/RRP6 ribonucleases rather than by EXOSC7 itself [source: PMID:20531389 "The nine-subunit core of the eukaryotic exosome is catalytically inactive and may have an architectural function and mediate substrate binding."].
 
 The accepted complex calls are nuclear, nucleolar, and cytoplasmic variants of the RNA exosome. Human core-exosome preparations and ComplexPortal records place EXOSC7 with EXOSC8 and EXOSC9 in all of those variants, and the Reactome cytosolic/nuclear/nucleolar events all use the same Exo-9 core with different cofactors or catalytic subunits.
 

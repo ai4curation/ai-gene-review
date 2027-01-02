@@ -10,12 +10,9 @@ scanned article with no extractable body text; checked online).
 ### Literature
 
 - PMID:7860605 (Masduki et al. 1995), abstract. Chemotaxis mutants were selected on swarm
-  plates [PMID:7860605 "These mutants were fully motile but incapable of swarming, suggesting that
-  they had a defect in the intracellular signalling pathway."]. Those mutants were PC1 (cheY)
+  plates [source: PMID:7860605 "These mutants were fully motile but incapable of swarming, suggesting that they had a defect in the intracellular signalling pathway."]. Those mutants were PC1 (cheY)
   and PC2 (cheY cheZ). The cheZ single mutant was built by cassette insertion and phenotyped by
-  swimming behaviour [PMID:7860605 "A chromosomal cheZ mutant, constructed by inserting a
-  kanamycin resistance gene cassette into the wild-type gene, changed its swimming direction
-  much more frequently than did wild-type strain PAO1."].
+  swimming behaviour [source: PMID:7860605 "A chromosomal cheZ mutant, constructed by inserting a kanamycin resistance gene cassette into the wild-type gene, changed its swimming direction much more frequently than did wild-type strain PAO1."].
 - "Swarm plate" in this 1995 chemotaxis screen is the classical soft-agar chemotaxis assay of
   swimming cells, not flagellum-dependent surface swarming (GO:0071978, a later concept in
   P. aeruginosa requiring rhamnolipid and harder agar). The abstract ties the swarm-plate defect

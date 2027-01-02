@@ -2,7 +2,7 @@
 
 Q7CS46 / Atu3308 is827 aa, with GenBankAAK90084.2 and RefSeqWP_010972930.1 crossreferences. The 2018 Table2's2484 bp(828 aa) is consistent with counting the stop triplet as a codon; the current protein is827 residues. No exact historical construct sequence is asserted.
 
-The target has AcsB/BcsB-family carbohydrate-binding and flavodoxin-like domains, a signal peptide at1–24 and a C-terminal membrane segment at798–820. The homolog Rhodobacter structure [PMID:23222542, “BcsB is a periplasmic protein that is anchored to the inner membrane via a single, C-terminal TM-helix.”] supports a membrane-anchored periplasmic structural partner. This is a homology-supported core role, not a C58 stoichiometry or direct glucan-binding measurement. The1995 polar-insertion evidence is not treated as a purified CelB activity.
+The target has AcsB/BcsB-family carbohydrate-binding and flavodoxin-like domains, a signal peptide at1–24 and a C-terminal membrane segment at798–820. The homolog Rhodobacter structure [source: PMID:23222542 "BcsB is a periplasmic protein that is anchored to the inner membrane via a single, C-terminal TM-helix."] supports a membrane-anchored periplasmic structural partner. This is a homology-supported core role, not a C58 stoichiometry or direct glucan-binding measurement. The1995 polar-insertion evidence is not treated as a purified CelB activity.
 
 UniProt's RuleBaseRU365021 direct c-di-GMP-binding statement is flagged for reassessment. The established direct switch is BcsA/CelA's cytoplasmic PilZ domain [PMID:24704788]; the old BcsB name and broad family propagation are insufficient target binding evidence. No NEW c-di-GMP-binding or catalytic glycosyltransferase annotation is added.
 

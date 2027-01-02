@@ -5,8 +5,7 @@
 - `just fetch-gene worm gbf-1` timed out on the UniProt gene-name search three times; the entry was
   fetched by accession instead (`just fetch-gene worm G5EGS5 --alias gbf-1`). UniProt G5EGS5
   (Swiss-Prot GBF1_CAEEL), folder genes/worm/gbf-1, 15 GOA rows.
-- Literature: PMID:23840591 full text read [PMID:23840591 "GBF-1 is present on the cis-face of the
-  Golgi at so-called transitional ER-Golgi elements"]; PMID:25190516 abstract only; PMID:26115433 full
+- Literature: PMID:23840591 full text read [source: PMID:23840591 "GBF-1 is present on the cis-face of the Golgi at so-called transitional ER-Golgi elements"]; PMID:25190516 abstract only; PMID:26115433 full
   text (SGK-1 interactor screen); PMID:35998789 abstract only (miRNA target, not informative).
   Summary with quotes in `gbf-1-deep-research-manual.md`.
 - Isoform b (G5EGS5-2) lacks residues 1-1490 and so lacks the Sec7 domain (624-812); it cannot be an

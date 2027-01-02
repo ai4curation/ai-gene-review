@@ -5,9 +5,9 @@
 Context: yeast LIS1 ortholog, comparative member of `modules/nucleokinesis.yaml` (human PAFAH1B1 reviewed).
 
 Key evidence
-- Pac1 in dynein/dynactin pathway; required for MT sliding along bud cortex and spindle movement; at MT plus ends; targets dynein to plus ends [PMID:12566428 "Our results suggest that Pac1 targets dynein to microtubule tips, which is necessary for sliding of microtubules along the bud cortex."]. Commentary [PMID:12566423].
+- Pac1 in dynein/dynactin pathway; required for MT sliding along bud cortex and spindle movement; at MT plus ends; targets dynein to plus ends [source: PMID:12566428 "Our results suggest that Pac1 targets dynein to microtubule tips, which is necessary for sliding of microtubules along the bud cortex."]. Commentary [PMID:12566423].
 - Ndl1 needed for efficient Pac1 plus-end targeting; Pac1-Ndl1 co-IP [PMID:15965467].
-- Lis1 binds motor at AAA ring/stalk interface; "clutch" [PMID:22939623]; structure and yeast mutants [PMID:34994688 "In yeast, Lis1 is required for dynein’s localization to SPBs, microtubule plus ends, and the cell cortex"].
+- Lis1 binds motor at AAA ring/stalk interface; "clutch" [PMID:22939623]; structure and yeast mutants [source: PMID:34994688 "In yeast, Lis1 is required for dynein’s localization to SPBs, microtubule plus ends, and the cell cortex"].
 - Stabilizes uninhibited dynein [PMID:32341548]; Num1 relieves Pac1-mediated inhibition at cortex [PMID:26483554].
 - Motor domain targets dynein to plus ends in Pac1-dependent manner [PMID:19185494].
 - Falcon deep research (PAC1-deep-research-falcon.md) consistent: non-catalytic dimeric dynein regulator; used as supporting text for dynein complex binding and core function.

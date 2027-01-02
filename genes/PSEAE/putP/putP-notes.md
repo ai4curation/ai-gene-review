@@ -9,14 +9,9 @@ the AraC/XylS activator PruR.
 
 - Nakada et al. 2002 (full text read). putA and putP form an operon; PruR
   activates it in response to proline. A putP::ΩSp/Sm knockout grows poorly on
-  proline [PMID:12270821 "In contrast, the growth of strain PAO4503 ( putP
-  ::ΩSp/Sm) on proline was significantly handicapped (Fig. 4 )."], and the
-  authors conclude PutP is the major proline transporter [PMID:12270821 "PutP
-  PAO is the major proline transporter for proline utilization in strain
-  PAO1, as it is in enteric bacteria"]. PutP is 77% identical to E. coli PutP
-  [PMID:12270821 "PutP PAO is highly homologous to the PutP proteins of P.
-  fluorescens (84% identity), P. putida (80% identity), and E. coli (77%
-  identity)."]. No direct uptake assay is reported in this paper.
+  proline [source: PMID:12270821 "In contrast, the growth of strain PAO4503 ( putP ::ΩSp/Sm) on proline was significantly handicapped (Fig. 4 )."], and the
+  authors conclude PutP is the major proline transporter [source: PMID:12270821 "PutP PAO is the major proline transporter for proline utilization in strain PAO1, as it is in enteric bacteria"]. PutP is 77% identical to E. coli PutP
+  [source: PMID:12270821 "PutP PAO is highly homologous to the PutP proteins of P. fluorescens (84% identity), P. putida (80% identity), and E. coli (77% identity)."]. No direct uptake assay is reported in this paper.
 - No other PAO1 PutP functional papers found. The function rests on this
   genetics plus close homology to E. coli PutP, a well-studied Na+/proline
   symporter (QuickGO: P07117 IDA/EXP GO:0005298).

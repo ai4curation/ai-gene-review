@@ -4,7 +4,7 @@
   all IBA/IEA/ISS/ISO (no rat experimental rows). No deep research run (no API keys); see
   `Tes-deep-research-manual.md` for the literature synthesis.
 - Key rat paper PMID:21278383 (full text): Tes-Arp7A-Mena complex co-IP from rat testis, and localisation
-  to the subacrosomal layer (acroplaxome) of round spermatids [PMID:21278383 "Arp7A, Tes, and Mena are complexed to each other in rat testes extracts"].
+  to the subacrosomal layer (acroplaxome) of round spermatids [source: PMID:21278383 "Arp7A, Tes, and Mena are complexed to each other in rat testes extracts"].
   GO has no acroplaxome CC term (searched `acrosom` in GO); not proposed as NEW.
 - Decisions:
   - focal adhesion (IEA, ISO): ACCEPT, core location [PMID:12571287; PMID:12695497].

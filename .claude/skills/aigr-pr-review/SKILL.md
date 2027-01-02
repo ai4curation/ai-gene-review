@@ -78,6 +78,10 @@ evidence quality, and whether the curation narrative is coherent.
 - `ACCEPT` and `KEEP_AS_NON_CORE` need positive support, not just absence of contradiction.
 - `REMOVE` and `MARK_AS_OVER_ANNOTATED` need a clear explanation of why the current term overshoots the evidence.
 - `MODIFY` should explain both why the current term is off and why the replacement is better.
+- Ignore the `acts_upstream_of*` qualifiers and judge the GO term in its own right (CLAUDE.md,
+  "Ignore the `acts_upstream_of*` qualifiers"). Flag a `reason` that rests an action on the
+  qualifier, and do not ask for one. Check process rows against the participation test in the
+  same section.
 
 ## Common Issues To Catch
 

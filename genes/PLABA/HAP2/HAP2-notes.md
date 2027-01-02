@@ -20,24 +20,24 @@ so its quote in the YAML comes only from the abstract.
   HAP2-GFP. The mutants underwent normal gametocyte and gamete development but
   failed to form ookinetes and mosquito oocysts; the gametes still attached to
   partners, localizing the defect to the post-adhesion membrane-merger step
-  [PMID:18367645 "hap2 gametes in both Chlamydomonas and Plasmodium recognized and adhered to gametes of the opposite sex indicated that HAP2 is not essential for species-limited membrane recognition or the tight, prefusion attachment of the fusogenic membranes that precedes membrane fusion."].
+  [source: PMID:18367645 "hap2 gametes in both Chlamydomonas and Plasmodium recognized and adhered to gametes of the opposite sex indicated that HAP2 is not essential for species-limited membrane recognition or the tight, prefusion attachment of the fusogenic membranes that precedes membrane fusion."].
 - Hirai et al. 2008 independently knocked out PbGCS1/HAP2 and reported male
   sterility and failed fertilization; only the abstract is cached
-  [PMID:18403203 "PbGCS1 knockout parasites show male sterility, resulting in unsuccessful fertilization."].
+  [source: PMID:18403203 "PbGCS1 knockout parasites show male sterility, resulting in unsuccessful fertilization."].
 - Mori et al. 2010 replaced the native PbGCS1 locus with constructs deleting the
   HAP2/GCS1 domain, the transmembrane plus C-terminal region or only the
   C-terminal tail. The intact and tail-deleted proteins retained fertility, but
   the HAP2/GCS1-domain and TM/C deletions produced no ookinetes
-  [PMID:21209845 "no ookinates were detected in –HG- and –TM/C-KI parasites, suggesting that the highly conserved N-terminal domain and TM of PbGCS1 are similarly critical to parasite gamete fusion"].
+  [source: PMID:21209845 "no ookinates were detected in –HG- and –TM/C-KI parasites, suggesting that the highly conserved N-terminal domain and TM of PbGCS1 are similarly critical to parasite gamete fusion"].
 - Angrisano et al. 2017 stained native male gametes with antibodies raised to
   the P. berghei cd fusion loop and an upstream HAP2 peptide, used HAP2-KO
   gametocytes/gametes as the specificity control, and showed that the cd-loop
   antibodies inhibit ookinete conversion
-  [PMID:29212032 "Staining was absent in assays with HAP2-KO parasite lines, indicating the ability of these antibodies to recognize natively folded HAP2 on the gamete surface (Figures 2A and 2B)."].
+  [source: PMID:29212032 "Staining was absent in assays with HAP2-KO parasite lines, indicating the ability of these antibodies to recognize natively folded HAP2 on the gamete surface (Figures 2A and 2B)."].
 - Kumar et al. 2022 showed that P. falciparum has distinct PfHAP2 and PfHAP2p
   paralogs and that either protein can independently fuse heterologous BHK cells
-  [PMID:36241929 "This revealed two distinct HAP2/GCS1-encoding genes in all Plasmodium species, PfHAP2 (PlasmoDB ID PF3D7_1014200) and PfHAP2p (paralog of HAP2, PlasmoDB ID PF3D7_0816300)"];
-  [PMID:36241929 "both PfHAP2 and PfHAP2p possess independent fusogenic activity as their expression mediated cell fusion, cell content mixing, and syncytia formation."]. This is comparator support for PbHAP2 and not direct
+  [source: PMID:36241929 "This revealed two distinct HAP2/GCS1-encoding genes in all Plasmodium species, PfHAP2 (PlasmoDB ID PF3D7_1014200) and PfHAP2p (paralog of HAP2, PlasmoDB ID PF3D7_0816300)"];
+  [source: PMID:36241929 "both PfHAP2 and PfHAP2p possess independent fusogenic activity as their expression mediated cell fusion, cell content mixing, and syncytia formation."]. This is comparator support for PbHAP2 and not direct
   evidence on P. berghei HAP2.
 
 ## GO decisions

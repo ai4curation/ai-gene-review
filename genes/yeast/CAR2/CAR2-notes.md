@@ -5,7 +5,7 @@ Evidence journal (no paid deep research run; built from UniProt and cached publi
 - Ornithine aminotransferase (OTAse), EC 2.6.1.13, class-III PLP-dependent aminotransferase; transaminates L-ornithine with 2-oxoglutarate to L-glutamate 5-semialdehyde + L-glutamate, the second step of arginine degradation [UniProt:P07991].
 - Gene identity: "The cargB or CAR2 gene, coding for ornithine aminotransferase, was isolated by functional complementation of a cargB- mutation in Saccharomyces cerevisiae" [PMID:3036506].
 - Regulation: inducible; "The cargB transcript was not detected in the wild-type strain grown under non-induced conditions"; Ty1 insertions upstream give constitutive, mating-type-dependent expression [PMID:3036506]. UniProt: regulated by arginine and urea.
-- Location: soluble (cytosolic) fraction [PMID:205532 "the two first catabolic enzymes, arginase and ornithine aminotransferase, were in the"]. Contrast with mammalian/plant OAT (mitochondrial matrix).
+- Location: soluble (cytosolic) fraction [source: PMID:205532 "the two first catabolic enzymes, arginase and ornithine aminotransferase, were in the"]. Contrast with mammalian/plant OAT (mitochondrial matrix).
 
 ## Curation decisions
 - Core MF GO:0004587; BP GO:0006527; CC GO:0005829.

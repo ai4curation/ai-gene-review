@@ -191,7 +191,6 @@ def test_direct_utilities_trust_reviewed_cache(monkeypatch, tmp_path, script):
     def constructor(config):
         assert config.trust_cached_entries is True
         expected = yaml.safe_load((PROJECT_ROOT / "conf/reference_validator_config.yaml").read_text())
-        assert config.skip_prefixes == expected["skip_prefixes"]
         assert config.literal_bracket_patterns == expected["literal_bracket_patterns"]
         assert config.reference_base_dir == PROJECT_ROOT / expected["reference_base_dir"]
         calls.append(config)

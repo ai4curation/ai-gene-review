@@ -13,15 +13,15 @@ essential.
 - MurG catalyses the last intracellular step of peptidoglycan subunit assembly:
   transfer of GlcNAc from UDP-GlcNAc to lipid I
   (undecaprenyl-PP-MurNAc-pentapeptide) to give lipid II
-  [PMID:1649817 "In vitro assays for phospho-MurNAc-pentapeptide translocase and N-acetylglucosaminyl transferase activities finally confirm the identification of the murG gene product as the transferase that catalyzes the conversion of lipid intermediate I to lipid intermediate II in the peptidoglycan synthesis pathway."].
+  [source: PMID:1649817 "In vitro assays for phospho-MurNAc-pentapeptide translocase and N-acetylglucosaminyl transferase activities finally confirm the identification of the murG gene product as the transferase that catalyzes the conversion of lipid intermediate I to lipid intermediate II in the peptidoglycan synthesis pathway."].
 - Depletion rapidly blocks peptidoglycan synthesis with accumulation of
-  UDP-GlcNAc, UDP-MurNAc-pentapeptide and lipid I [PMID:1649817 "The inactivation of the murG gene rapidly inhibits peptidoglycan synthesis in exponentially growing cells."].
+  UDP-GlcNAc, UDP-MurNAc-pentapeptide and lipid I [source: PMID:1649817 "The inactivation of the murG gene rapidly inhibits peptidoglycan synthesis in exponentially growing cells."].
 - Purified (His-tagged) MurG is active and complements in vivo; ramoplanin
-  inhibits it [PMID:10338150 "The enzymatic activity of each purified MurG protein was determined and found to be inhibited to the same extent by ramoplanin."].
+  inhibits it [source: PMID:10338150 "The enzymatic activity of each purified MurG protein was determined and found to be inhibited to the same extent by ramoplanin."].
 - Crystal structures: apo 1.9 A [PMID:10892798] and with UDP-GlcNAc 2.5 A
-  [PMID:12538870 "MurG is an essential glycosyltransferase that forms the glycosidic linkage between N-acetyl muramyl pentapeptide and N-acetyl glucosamine in the biosynthesis of the bacterial cell wall."].
+  [source: PMID:12538870 "MurG is an essential glycosyltransferase that forms the glycosidic linkage between N-acetyl muramyl pentapeptide and N-acetyl glucosamine in the biosynthesis of the bacterial cell wall."].
   The N-terminal domain binds the acceptor and probably the membrane
-  [PMID:10892798 "Structural analysis suggests that the C-terminal domain contains the UDP-GlcNAc binding site while the N-terminal domain contains the acceptor binding site and likely membrane association site."].
+  [source: PMID:10892798 "Structural analysis suggests that the C-terminal domain contains the UDP-GlcNAc binding site while the N-terminal domain contains the acceptor binding site and likely membrane association site."].
   UniProt records kinetic constants (Km 0.053 mM for lipid I and UDP-GlcNAc,
   kcat 837 min-1) and mutagenesis of T15, H18, N127, S191, Q288 (PMID:12538870).
 
@@ -46,13 +46,13 @@ irrespective of the stem-peptide residue, which is a GO structure issue
 
 ## Location
 
-- Membrane-associated after fractionation [PMID:1649817 "In cell fractionation experiments, the transferase is essentially associated with membranes when it is recovered."].
+- Membrane-associated after fractionation [source: PMID:1649817 "In cell fractionation experiments, the transferase is essentially associated with membranes when it is recovered."].
 - Trypsin probing of maxicell spheroplasts shows peripheral association with the
   inner (cytoplasmic) face of the inner membrane
-  [PMID:8449890 "we show that this enzyme is peripherally associated with the inner face of the cytoplasmic membrane"].
+  [source: PMID:8449890 "we show that this enzyme is peripherally associated with the inner face of the cytoplasmic membrane"].
 - Immunofluorescence: dispersed in the envelope with enrichment at the division
   site; midcell localization needs a mature divisome, lateral localization needs
-  MreCD [PMID:17640276 "MurG exhibited a random distribution in the cell envelope with a relatively higher intensity at the division site."].
+  MreCD [source: PMID:17640276 "MurG exhibited a random distribution in the cell envelope with a relatively higher intensity at the division site."].
 - Cytoplasmic side is supported by two independent lines (protease protection,
   PMID:8449890; acceptor lipid I head group is cytoplasmic and the structure
   places the membrane-association site in the acceptor domain, PMID:10892798),
@@ -61,7 +61,7 @@ irrespective of the stem-peptide residue, which is a GO structure issue
 
 ## Interactions
 
-- Co-immunoprecipitation with MreB and MraY [PMID:17640276 "Investigating this by immunoprecipitation revealed the association of MurG with MreB and MraY in the same protein complex."].
+- Co-immunoprecipitation with MreB and MraY [source: PMID:17640276 "Investigating this by immunoprecipitation revealed the association of MurG with MreB and MraY in the same protein complex."].
 - High-throughput interactions with YfiF (TAP, PMID:15690043; Y2H, PMID:24561554)
   and with YhcB/ZapG (B2H, PMID:27335665, PMID:33895137). None defines a MurG
   molecular function; all GO:0005515 rows are REMOVE under the protein-binding

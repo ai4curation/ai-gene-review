@@ -37,11 +37,11 @@ ProtNLM2 output was not consulted for this re-review (no *-protnlm-* file or pre
 - The earlier review called NCU07379 "related to fungal Yap1" and used S. cerevisiae YAP1 (PMID:2542125) as its main support. N. crassa, however, has two PTHR40621:SF6 members: NCU07379 and NCU03905 (F5HEL0, 577 aa). The new analysis (NCU07379-bioinformatics/sf6_placement_rereview.py, RESULTS-rereview.md) gives:
   - NCU07379 falls in a FlbB clade with 100% bootstrap support (A. nidulans FlbB C8VBM8, M. oryzae MGG_00342, C. militaris CCM_01128, S. macrospora F7VKT3), at 47% local identity to FlbB.
   - NCU03905 falls in the Yap1/NapA clade (100%, with MGG_12814, A. fumigatus Yap1 and NapA). It is therefore the N. crassa Yap1 ortholog.
-  - [PMID:21423749 "The gross phenotype of a knockout of the FlbB ortholog in Ncras (NCU07379) was characterized by the Neurospora Genome Project (NGP)"] [PMID:21423749 "This mutant conidiates normally."]
+  - [source: PMID:21423749 "The gross phenotype of a knockout of the FlbB ortholog in Ncras (NCU07379) was characterized by the Neurospora Genome Project (NGP)"] [source: PMID:21423749 "This mutant conidiates normally."]
 - Both clades descend from PAINT node PTN008082960. The three IBA rows (cis-regulatory binding, Pol II activator, Pol II regulator complex) therefore stand, but Yap1-specific biology (peroxide sensing, oxidative-stress regulon) must not be transferred.
 - FlbB evidence for the same clade:
-  - [PMID:17993569 "FlbB accumulates at the hyphal apex during early vegetative growth but is later found in apical nuclei"]
-  - [PMID:20132447 "activates the expression of c-Myb transcription factor FlbD"]
+  - [source: PMID:17993569 "FlbB accumulates at the hyphal apex during early vegetative growth but is later found in apical nuclei"]
+  - [source: PMID:20132447 "activates the expression of c-Myb transcription factor FlbD"]
 - I add no conidiation process term. The N. crassa deletion conidiates normally, and the FlbB-FlbD branch is dispensable in N. crassa (PMID:21423749). The FlbB hyphal-tip location is also not added, because there is no Neurospora data and PAINT did not propagate it.
 
 ### Actions

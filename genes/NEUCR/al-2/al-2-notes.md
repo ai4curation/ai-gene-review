@@ -5,15 +5,13 @@
 - UniProt P37295, LCPS_NEUCR, "Bifunctional lycopene cyclase/phytoene synthase",
   AltName "Protein albino-2". 602 aa. Gene al-2, ORFNames B22I21.230, NCU00585.
 - Two enzymatic activities are recorded by UniProt with experimental evidence:
-  - Phytoene synthase, EC 2.5.1.32 [file:NEUCR/al-2/al-2-uniprot.txt "EC=2.5.1.32"]
-  - Lycopene beta-cyclase, EC 5.5.1.19 [file:NEUCR/al-2/al-2-uniprot.txt "EC=5.5.1.19"]
+  - Phytoene synthase, EC 2.5.1.32 [source: file:NEUCR/al-2/al-2-uniprot.txt "EC=2.5.1.32"]
+  - Lycopene beta-cyclase, EC 5.5.1.19 [source: file:NEUCR/al-2/al-2-uniprot.txt "EC=5.5.1.19"]
 - N-terminal region (1..241) = lycopene beta-cyclase; C-terminal region (248..602)
-  = phytoene synthase [file:NEUCR/al-2/al-2-uniprot.txt "Lycopene beta-cyclase";
-  "Phytoene synthase"]. Deep research independently gives ~1-244 cyclase /
-  remaining 358 residues synthase [file:...deep-research-falcon.md "N-terminal
-  residues 1–244 form the cyclase region"].
+  = phytoene synthase [source: file:NEUCR/al-2/al-2-uniprot.txt "Lycopene beta-cyclase"] [source: file:NEUCR/al-2/al-2-uniprot.txt "Phytoene synthase"]. Deep research independently gives ~1-244 cyclase /
+  remaining 358 residues synthase [source: file:NEUCR/al-2/al-2-deep-research-falcon.md "N-terminal residues 1–244 form the cyclase region"].
 - Distinct from al-1 (NCU00552, phytoene desaturase) and al-3 (GGPP synthase)
-  [file:...deep-research-falcon.md "al-3, geranylgeranyl-diphosphate synthase"].
+  [source: file:NEUCR/al-2/al-2-deep-research-falcon.md "al-3, geranylgeranyl-diphosphate synthase"].
   This matters because two IEA InterPro rows try to give al-2 the activities of
   neighbouring/paralogous enzymes.
 
@@ -43,18 +41,15 @@
 ## Reaction / pathway (UniProt CATALYTIC ACTIVITY + PATHWAY)
 
 - 2 GGPP = 15-cis-phytoene + 2 diphosphate (RHEA:34475, EC 2.5.1.32)
-  [file:...uniprot.txt "Reaction=2 (2E,6E,10E)-geranylgeranyl diphosphate =
-  15-cis-phytoene + 2"].
+  [source: file:NEUCR/al-2/al-2-uniprot.txt "Reaction=2 (2E,6E,10E)-geranylgeranyl diphosphate = 15-cis-phytoene + 2"].
 - all-trans-lycopene = gamma-carotene (RHEA:32219); gamma-carotene =
   all-trans-beta-carotene (RHEA:32239); both EC 5.5.1.19
-  [file:...uniprot.txt "Reaction=all-trans-lycopene = gamma-carotene";
-  "Reaction=gamma-carotene = all-trans-beta-carotene"].
+  [source: file:NEUCR/al-2/al-2-uniprot.txt "Reaction=all-trans-lycopene = gamma-carotene"] [source: file:NEUCR/al-2/al-2-uniprot.txt "Reaction=gamma-carotene = all-trans-beta-carotene"].
 - Native flux: al-2 phytoene synthase -> al-1 desaturations -> al-2 cyclase forms
   torulene (from 3,4-didehydrolycopene) / gamma-carotene; cao-2 cleaves, ylo-1
-  oxidizes to neurosporaxanthin [file:...uniprot.txt "Torulene is the substrate of
-  the dioxidase cao-2"; deep-research pathway section]. Single cyclizations
+  oxidizes to neurosporaxanthin [source: file:NEUCR/al-2/al-2-uniprot.txt "Torulene is the substrate of the dioxidase cao-2"] (deep-research pathway section). Single cyclizations
   preferred, so monocyclic products dominate natively
-  [PMID:16928467 "single cyclizations were preferentially catalyzed"].
+  [source: PMID:16928467 "single cyclizations were preferentially catalyzed"].
 
 ## Annotation-by-annotation reasoning
 
@@ -98,8 +93,7 @@ Cellular component:
 - GO:0016020 membrane (IEA, UniProtKB-SubCell SL-0162). UniProt: "Membrane;
   Multi-pass membrane protein {ECO:0000255}", 7 predicted TM helices in the feature
   table. Sequence-based (no experimental localization in N. crassa
-  [file:...deep-research-falcon.md "No direct study was found that localizes native
-  AL-2"]), but carotenoid biosynthesis enzymes act on membrane-embedded hydrophobic
+  [source: file:NEUCR/al-2/al-2-deep-research-falcon.md "No direct study was found that localizes native AL-2"]), but carotenoid biosynthesis enzymes act on membrane-embedded hydrophobic
   substrates and the 7-TM prediction is strong. ACCEPT (general but correct).
 
 Biological process:
@@ -124,8 +118,7 @@ the better-supported level; raised instead as a suggested question.
 ## Knowledge gaps
 
 - No experimental subcellular localization in N. crassa (which membrane, whether
-  processed) [file:...deep-research-falcon.md "No direct study was found that
-  localizes native AL-2"].
+  processed) [source: file:NEUCR/al-2/al-2-deep-research-falcon.md "No direct study was found that localizes native AL-2"].
 - No purified-enzyme kinetics / cofactor determination for native al-2.
 - Structural basis of monocyclic (single-cyclization) preference vs bicyclic
   cyclases is unknown.

@@ -12,10 +12,10 @@ and dimerization.
 
 - It was cloned by positional cloning and shown to encode a bZIP TF; the abi5-1 allele
   encodes a truncated protein lacking the DNA-binding and dimerization domains, demonstrating
-  these are required for function [PMID:10760247 "it encodes a member of the basic leucine zipper transcription factor family. The previously characterized abi5-1 allele encodes a protein that lacks the DNA binding and dimerization domains required for ABI5 function"].
+  these are required for function [source: PMID:10760247 "it encodes a member of the basic leucine zipper transcription factor family. The previously characterized abi5-1 allele encodes a protein that lacks the DNA binding and dimerization domains required for ABI5 function"].
 - DNA binding (direct): yeast one-hybrid shows ABI5 binds directly to the AtEm6 (LEA gene)
-  promoter fragment [PMID:11489176 "only ABI5 binds directly to this promoter fragment"]. ABI5
-  also forms homodimers and heterodimer with ABI3 partner loci [PMID:11489176 "only ABI3 and ABI5 physically interact with each other, and ABI5 can form homodimers"].
+  promoter fragment [source: PMID:11489176 "only ABI5 binds directly to this promoter fragment"]. ABI5
+  also forms homodimers and heterodimer with ABI3 partner loci [source: PMID:11489176 "only ABI3 and ABI5 physically interact with each other, and ABI5 can form homodimers"].
 - UniProt FUNCTION: "Binds to the embryo specification element and the ABA-responsive element
   (ABRE) of the Dc3 gene promoter and to the ABRE of the Em1 and Em6 genes promoters. Can also
   trans-activate its own promoter" — establishes both DNA-binding TF activity and
@@ -25,22 +25,22 @@ and dimerization.
 
 - Activates RD29B in seeds via ABREs; transient transactivation: "ABI3, ABI5 and AREB1
   activated transcription of a GUS reporter gene driven by the RD29B promoter strongly"
-  [PMID:16463099 "ABI3, ABI5 and AREB1 activated transcription of a GUS reporter gene driven by the RD29B promoter strongly"].
-- Activates LEA genes Em1/Em6 conferring osmotolerance [PMID:18941053 "ABI5 activates the transcription of Late Embryonic and Abundant (LEA) genes, whose products confer osmotolerance to the embryo"].
+  [source: PMID:16463099 "ABI3, ABI5 and AREB1 activated transcription of a GUS reporter gene driven by the RD29B promoter strongly"].
+- Activates LEA genes Em1/Em6 conferring osmotolerance [source: PMID:18941053 "ABI5 activates the transcription of Late Embryonic and Abundant (LEA) genes, whose products confer osmotolerance to the embryo"].
 - Directly binds the ABR (LEA) promoter and regulates it (involved in dark-induced leaf
-  senescence) [PMID:27095403 "In vitro and in vivo assays showed that ABI5 bind to the ABR promoter, indicating that ABI5 directly regulates the expression of ABR"].
+  senescence) [source: PMID:27095403 "In vitro and in vivo assays showed that ABI5 bind to the ABR promoter, indicating that ABI5 directly regulates the expression of ABR"].
 - Coactivator partnership: LEC1/L1L NF-YB act with seed-specific ABRE-binding factors; ABI5
-  is a seed ABRE-binding factor in this class [PMID:19207209 "LEC1/L1L-[NF-YC2] can strongly activate the CRC promoter in the absence of ABA when co-expressed with a seed-specific ABA-response element (ABRE)-binding factor, bZIP67"]. (This paper validates bZIP67 specifically; ABI5 was the TAIR-assigned IDA for positive regulation of transcription.)
+  is a seed ABRE-binding factor in this class [source: PMID:19207209 "LEC1/L1L-[NF-YC2] can strongly activate the CRC promoter in the absence of ABA when co-expressed with a seed-specific ABA-response element (ABRE)-binding factor, bZIP67"]. (This paper validates bZIP67 specifically; ABI5 was the TAIR-assigned IDA for positive regulation of transcription.)
 
 ## Biological roles
 
 - Central effector of ABA signaling in seeds. Mediates ABA inhibition of germination /
   postgermination growth arrest: ABI5 confers enhanced ABA response and is necessary to
-  maintain germinated embryos in a quiescent state [PMID:11287670 "ABI5 is necessary to maintain germinated embryos in a quiescent state thereby protecting plants from drought"].
-- "final common repressor of germination" in response to ABA/GA balance [PMID:18941053 "These data support the notion that ABI5 acts as the final common repressor of germination in response to changes in ABA and GA levels"]. Negative regulation of seed germination is supported by abi5 mutant analysis [PMID:18941053].
-- ABI5 expression is induced by ABA, drought, salt, glucose; autoregulated [PMID:11287670 "ABI5 expression is regulated by drought and salt exposure"]. Note these IEP annotations to response-to-stress terms reflect that ABI5 transcription is regulated by the stress, i.e. ABI5 acts downstream within these responses (acts_upstream_of_or_within).
+  maintain germinated embryos in a quiescent state [source: PMID:11287670 "ABI5 is necessary to maintain germinated embryos in a quiescent state thereby protecting plants from drought"].
+- "final common repressor of germination" in response to ABA/GA balance [source: PMID:18941053 "These data support the notion that ABI5 acts as the final common repressor of germination in response to changes in ABA and GA levels"]. Negative regulation of seed germination is supported by abi5 mutant analysis [PMID:18941053].
+- ABI5 expression is induced by ABA, drought, salt, glucose; autoregulated [source: PMID:11287670 "ABI5 expression is regulated by drought and salt exposure"]. Note these IEP annotations to response-to-stress terms reflect that ABI5 transcription is regulated by the stress, i.e. ABI5 acts downstream within these responses (acts_upstream_of_or_within).
 - Seed development / late embryogenesis: regulates a subset of LEA genes during seed
-  maturation [PMID:10760247 "ABI5 regulates a subset of late embryogenesis-abundant genes during both developmental stages"]; expressed in embryo during latest stages of maturation.
+  maturation [source: PMID:10760247 "ABI5 regulates a subset of late embryogenesis-abundant genes during both developmental stages"]; expressed in embryo during latest stages of maturation.
 - Sugar/glucose signaling: ABI5 is part of the ABA-sugar crosstalk network in seedling
   development [PMID:12663220 — review of sugar-hormone connections]. TAS annotation.
 - Gibberellin response: abi5 affects GA-controlled germination via RGL2-ABA-ABI5 module
@@ -49,7 +49,7 @@ and dimerization.
 ## Subcellular location
 
 - Nucleus. GFP fusions of ABI5-family proteins constitutively localize to nuclei
-  [PMID:15642716 "the three fusion proteins were expressed with a largely overlapping pattern and constitutively localized in the nuclei"]. UniProt: SUBCELLULAR LOCATION Nucleus
+  [source: PMID:15642716 "the three fusion proteins were expressed with a largely overlapping pattern and constitutively localized in the nuclei"]. UniProt: SUBCELLULAR LOCATION Nucleus
   (ECO:0000269|PubMed:12410810). Consistent with bZIP TF and PROSITE bZIP NLS rule.
 
 ## Protein interactions (mostly regulatory/stability, not core MF)
@@ -57,7 +57,7 @@ and dimerization.
 Many GO:0005515 "protein binding" IPI annotations exist; these capture regulators of ABI5
 rather than its own informative molecular function:
 - KEG (KEEP ON GOING) RING E3 ligase — mediates ABI5 degradation [PMID:17194765].
-- SUMO1 / SIZ1 — sumoylation at Lys-391 protects ABI5 from degradation [PMID:19276109 "Sumoylation of ABI5 by the Arabidopsis SUMO E3 ligase SIZ1 negatively regulates abscisic acid signaling"].
+- SUMO1 / SIZ1 — sumoylation at Lys-391 protects ABI5 from degradation "Sumoylation of ABI5 by the Arabidopsis SUMO E3 ligase SIZ1 negatively regulates abscisic acid signaling" (PMID:19276109).
 - SRK2A (SnRK2) — kinase, phosphorylates/regulates ABI5 [PMID:32612234 phytohormone network].
 - TAP46 / PP2A — phosphatase-related positive regulator [PMID:24357600].
 - VQ18/VQ26 — negative modulators of ABA response via ABI5 [PMID:29771466].
@@ -87,12 +87,12 @@ the core review with recent (2021-2024) literature and adds nuance:
 - Core MF and pathway role confirmed: ABI5 is a group-A AREB/ABF bZIP TF binding ABRE/ACGT-core
   cis-elements (consensus (C/T)ACGTGGC; G-box CACGTG), acting as the central downstream
   transcriptional effector of the PYR/PYL/RCAR -> PP2C -> SnRK2 module, predominantly in
-  seeds/early seedlings [file:ARATH/ABI5/ABI5-deep-research-falcon.md "ABI5 is a **sequence-specific transcription factor** (bZIP/AREB/ABF family) that binds ABRE/ACGT-core motifs and modulates transcription of ABA-responsive genes, functioning as a central transcriptional effector downstream of SnRK2 kinases."]. Used to strengthen GO:0003700, GO:0043565, GO:0006355, GO:0009737/germination, and both core_functions.
+  seeds/early seedlings [source: file:ARATH/ABI5/ABI5-deep-research-falcon.md "ABI5 is a **sequence-specific transcription factor** (bZIP/AREB/ABF family) that binds ABRE/ACGT-core motifs and modulates transcription of ABA-responsive genes, functioning as a central transcriptional effector downstream of SnRK2 kinases."]. Used to strengthen GO:0003700, GO:0043565, GO:0006355, GO:0009737/germination, and both core_functions.
 - Localization confirmed as nuclear, refined to nucleoplasmic after ABA treatment; in nup1
-  mutants ABI5 is retained in the nucleolus rather than cleared [file:ARATH/ABI5/ABI5-deep-research-falcon.md "ABI5 acts in the nucleus. In native-promoter ABI5-GFP lines, ABI5 was predominantly nucleoplasmic after 4 h ABA treatment"]. Used to strengthen GO:0005634.
+  mutants ABI5 is retained in the nucleolus rather than cleared [source: file:ARATH/ABI5/ABI5-deep-research-falcon.md "ABI5 acts in the nucleus. In native-promoter ABI5-GFP lines, ABI5 was predominantly nucleoplasmic after 4 h ABA treatment"]. Used to strengthen GO:0005634.
 - DUAL ACTIVITY / repressor role (new emphasis): beyond its classical activator role,
   ABI5 also acts as a direct transcriptional REPRESSOR. ABI5 directly represses PME31
-  (pectin methylesterase 31) during ABA-inhibited germination [file:ARATH/ABI5/ABI5-deep-research-falcon.md "A 2024 study connects ABI5 to cell-wall remodeling during ABA-inhibited germination by showing ABI5 **directly represses** **PME31** (pectin methylesterase 31)."], and the ABI5-FLZ13 module represses suites of growth-related genes (photosynthesis, cell-wall organization) during the embryo-to-seedling transition. This suggests a possible future GO:0045892 (negative regulation of DNA-templated transcription) annotation — recorded as a suggested_question rather than a NEW annotation, because GO:0045892 is not present in the current GOA/UniProt set and the schema reserves proposed_new_terms for terms that do not yet exist.
+  (pectin methylesterase 31) during ABA-inhibited germination [source: file:ARATH/ABI5/ABI5-deep-research-falcon.md "A 2024 study connects ABI5 to cell-wall remodeling during ABA-inhibited germination by showing ABI5 **directly represses** **PME31** (pectin methylesterase 31)."], and the ABI5-FLZ13 module represses suites of growth-related genes (photosynthesis, cell-wall organization) during the embryo-to-seedling transition. This suggests a possible future GO:0045892 (negative regulation of DNA-templated transcription) annotation — recorded as a suggested_question rather than a NEW annotation, because GO:0045892 is not present in the current GOA/UniProt set and the schema reserves proposed_new_terms for terms that do not yet exist.
 - New regulators of ABI5 proteostasis reported (PUB8 U-box E3 ligase promoting ABI5
   ubiquitin/26S-proteasome degradation; NUP1/nuclear-pore-associated degradation; FLZ13
   cofactor enhancing ABI5 promoter occupancy; AFPs as phospho-regulated negative regulators).

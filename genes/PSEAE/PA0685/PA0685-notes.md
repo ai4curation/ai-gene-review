@@ -9,33 +9,25 @@ protein" (a submitter name), but the record places it in the bacterial secretin 
 GSP D subfamily, and the GOA IDA row cites the paper that characterised it under the name
 HxcQ.
 
-The system it belongs to was defined in [PMID:11985723 "In this study, we characterized a novel gene
-cluster, called hxc for homologous to xcp."], which also identified its substrate: an
+The system it belongs to was defined in [source: PMID:11985723 "In this study, we characterized a novel gene cluster, called hxc for homologous to xcp."], which also identified its substrate: an
 *hxcR* mutant under phosphate limitation loses the alkaline phosphatase LapA from the
 supernatant while *xcp* mutants retain it. Hxc also exports, in clinical isolates carrying it
 instead of LapA/LapB, the DING/PstS-family protein LapC
-[PMID:22835944 "We show that LapC is secreted in an Hxc-dependent manner and is under the control of
-the PhoB response regulator."].
+[source: PMID:22835944 "We show that LapC is secreted in an Hxc-dependent manner and is under the control of the PhoB response regulator."].
 
 ## The interesting part: HxcQ is a liposecretin
 
 Secretins are large multimers that form the outer-membrane pore, and getting them there
 normally requires a dedicated **pilotin**. HxcQ does without one. The GOA IDA row's paper
 shows, in order: that HxcQ behaves as a secretin
-[PMID:19815547 "We found that HxcQ forms high molecular mass structures resistant to heat and
-SDS, revealing its secretin nature."]; that it is lipidated
-[PMID:19815547 "Interestingly, we showed that HxcQ is a lipoprotein."]; that the lipid is
+[source: PMID:19815547 "We found that HxcQ forms high molecular mass structures resistant to heat and SDS, revealing its secretin nature."]; that it is lipidated
+[source: PMID:19815547 "Interestingly, we showed that HxcQ is a lipoprotein."]; that the lipid is
 required, not decorative
-[PMID:19815547 "Construction of a recombinant nonlipidated HxcQ (HxcQnl) revealed that lipidation is
-essential for HxcQ function."]; and — the diagnostic result — that removing the lipid
+[source: PMID:19815547 "Construction of a recombinant nonlipidated HxcQ (HxcQnl) revealed that lipidation is essential for HxcQ function."]; and — the diagnostic result — that removing the lipid
 reproduces the phenotype of a secretin stranded without its pilotin
-[PMID:19815547 "Further phenotypic analysis indicated that HxcQnl accumulates as multimers in the
-inner membrane of P. aeruginosa, a typical phenotype observed for secretins in the absence
-of their cognate pilotin."]. Hence
-[PMID:19815547 "Our observations led us to the conclusion that the lipid anchor of HxcQ plays a pilotin
-role."], confirmed heterologously
-[PMID:19815547 "The self-piloting of HxcQ to the OM was further confirmed by its correct multimeric OM
-localization when expressed in the heterologous host Escherichia coli."].
+[source: PMID:19815547 "Further phenotypic analysis indicated that HxcQnl accumulates as multimers in the inner membrane of P. aeruginosa, a typical phenotype observed for secretins in the absence of their cognate pilotin."]. Hence
+[source: PMID:19815547 "Our observations led us to the conclusion that the lipid anchor of HxcQ plays a pilotin role."], confirmed heterologously
+[source: PMID:19815547 "The self-piloting of HxcQ to the OM was further confirmed by its correct multimeric OM localization when expressed in the heterologous host Escherichia coli."].
 
 Note what the nonlipidated mutant does: it still **multimerises**, just in the wrong
 membrane. So lipidation is a targeting determinant, not an assembly determinant — the ring
@@ -45,8 +37,8 @@ builds either way.
 
 803 aa. UniProt independently predicts exactly the lipoprotein the paper demonstrated:
 `SIGNAL 1..27`, `CHAIN 28..803`, and two LIPID features on residue 28 —
-[file:PSEAE/PA0685/PA0685-uniprot.txt "N-palmitoyl cysteine"] and
-[file:PSEAE/PA0685/PA0685-uniprot.txt "S-diacylglycerol cysteine"], from PROSITE-ProRule
+[source: file:PSEAE/PA0685/PA0685-uniprot.txt "N-palmitoyl cysteine"] and
+[source: file:PSEAE/PA0685/PA0685-uniprot.txt "S-diacylglycerol cysteine"], from PROSITE-ProRule
 PRU00303. The sequence shows the canonical lipobox: residues 25–28 are `V-A-A-C`, fitting
 [LVI][ASTVI][GAS]C, with Cys28 the lipidated residue and the first residue of the mature
 chain. Two independent instruments, one experimental and one sequence-based, agree.
@@ -105,9 +97,7 @@ process term. Raised as a question instead.
 Likewise no phosphate-starvation or virulence process term. Hxc is *induced* under
 phosphate limitation and an *hxcR* mutant shows reduced pyocyanin and rhamnolipid and
 altered biofilm
-[PMID:40499597 "The results indicated that the hxcR mutation led
-to a decrease in rhamnolipid and pyocyanin production by regulating phosphate
-acquisition and the PhoR/PhoB two-component regulatory system."], but HxcQ's work is forming the channel; the exported phosphatase does the
+[source: PMID:40499597 "The results indicated that the hxcR mutation led to a decrease in rhamnolipid and pyocyanin production by regulating phosphate acquisition and the PhoR/PhoB two-component regulatory system."], but HxcQ's work is forming the channel; the exported phosphatase does the
 phosphate scavenging and the rest is downstream of losing the system.
 
 Note also `GO:0046658` anchored component of plasma membrane is **obsolete**, so it is not

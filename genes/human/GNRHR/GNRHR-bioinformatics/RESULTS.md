@@ -161,8 +161,9 @@ which.
 
 P146S (34.50, 3.6 A from G-alpha-q, conserved in all ten mammals) is listed by UniProt
 as an HH7 variant, has conflicting classifications in ClinVar, and has four homozygotes
-in gnomAD (three in exomes, as in the table, and one in genomes). Position alone would predict a coupling defect; the frequency argues against
-a fully penetrant recessive allele. No functional assay was found for it.
+in gnomAD (three in exomes, as in the table, and one in genomes). Position alone would
+predict a coupling defect; the frequency argues against a fully penetrant recessive
+allele. No functional assay was found for it.
 
 ## Contact lists (human numbering)
 

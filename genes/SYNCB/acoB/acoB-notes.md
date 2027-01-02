@@ -44,5 +44,5 @@ Full PMID20508247 explains the TPP-bound hydroxyethyl intermediate and E2 lipoyl
   written by hand. The review rests on the cached primary publications, the UniProt record and the
   PANTHER/PAINT family files cited in the review.
 - Added NEW IDA GO:0045150 acetoin catabolic process from the purified-component reconstitution
-  [PMID:1898934 "resulted in a coenzyme A-dependent reduction of NAD"], so that the core-function
+  [source: PMID:1898934 "resulted in a coenzyme A-dependent reduction of NAD"], so that the core-function
   process is reflected in existing_annotations.

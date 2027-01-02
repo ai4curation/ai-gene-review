@@ -20,10 +20,7 @@
   ECO:0000250). That is why both cofactor annotations are ACCEPTed rather than
   argued from family membership alone.
 - The ADP1 oxygenase was purified and reconstituted with BenC, and prefers
-  benzoate over substituted benzoates [PMID:12949084 "Reconstituted BADO ADP1
-  utilized four of the seven tested benzoates in the following order of apparent
-  specificity: benzoate > 3-methylbenzoate > 3-chlorobenzoate >
-  2-methylbenzoate."]. Subunit-swap hybrids place the principal
+  benzoate over substituted benzoates [source: PMID:12949084 "Reconstituted BADO ADP1 utilized four of the seven tested benzoates in the following order of apparent specificity: benzoate > 3-methylbenzoate > 3-chlorobenzoate > 2-methylbenzoate."]. Subunit-swap hybrids place the principal
   substrate-specificity determinants in this alpha subunit.
 - GO:0043639 is added as NEW with IDA: BenA itself catalyses a step of the
   pathway, and the conversion was assayed directly in the heterologous host.

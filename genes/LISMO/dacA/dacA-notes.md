@@ -22,6 +22,6 @@ Focused validation and HTML rendering pass. Generated HTML and local execution l
 
 Rechecked QuickGO for c-di-AMP and cyclic-dinucleotide biosynthesis. No specific BP was found. [GO:0009190](https://www.ebi.ac.uk/QuickGO/term/GO:0009190) defines a phosphate diester between positions on one sugar; it is not used as an unqualified replacement for dinucleotide synthesis. The shared proposal **cyclic di-AMP biosynthetic process**, under verified [GO:0009165 nucleotide biosynthetic process](https://www.ebi.ac.uk/QuickGO/term/GO:0009165), defines formation of 3′,3′-cyclic diadenosine monophosphate. The original GO:0006171 row now uses MODIFY with the matching NTR. CdaA/DacA performs the synthesis itself; this is not a process inferred from being necessary for a phenotype. Source corrections remain NOT_REPORTED.
 
-Evidence: [PMID:25605729 Structural and biochemical analysis of the essential diadenylate cyclase CdaA, "both truncated DACs form c-di-AMP in vivo"](https://pubmed.ncbi.nlm.nih.gov/25605729/). The membrane quote now includes the curated subcellular-location context; record_section is derived by the helper.
+Evidence: [source: PMID:25605729 "both truncated DACs form c-di-AMP in vivo"] (Structural and biochemical analysis of the essential diadenylate cyclase CdaA). The membrane quote now includes the curated subcellular-location context; record_section is derived by the helper.
 
 Follow-up focused validation passes. Original machine annotation payloads and both raw-source SHA-256 hashes still match the preserved seed baseline.

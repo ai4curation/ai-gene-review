@@ -8,14 +8,14 @@
 ### Genetics
 
 - ufo affects floral meristem identity, whorl pattern, determinacy, and AP3/PI activation
-  [PMID:7780306 "UFO is involved in establishing the whorled pattern of floral organs, controlling the determinacy of the floral meristem, and activating the APETALA3 and PISTILLATA genes required for petal and stamen identity."]
-- 35S::UFO activates AP3 only with LFY [PMID:9016705 "However, 35S::UFO could not restore petal and stamen development in lfy mutants, indicating that UFO can only function in the presence of LFY activity."]
+  [source: PMID:7780306 "UFO is involved in establishing the whorled pattern of floral organs, controlling the determinacy of the floral meristem, and activating the APETALA3 and PISTILLATA genes required for petal and stamen identity."]
+- 35S::UFO activates AP3 only with LFY [source: PMID:9016705 "However, 35S::UFO could not restore petal and stamen development in lfy mutants, indicating that UFO can only function in the presence of LFY activity."]
 
 ### Mechanism
 
 - F-box protein binding ASK (SKP1-like) proteins [PMID:10607296]; SCF(UFO) with CSN [PMID:12724534]; genetic interaction with CUL1 [PMID:15047903].
 - UFO-LFY physical interaction; recruitment to AP3 promoter; proteasome needed [PMID:18287201].
-- Ubiquitination link mostly dispensable; LFY-UFO-DNA complex at new cis-elements; cryo-EM [PMID:36732360 "This work reveals a unique mechanism of an F-box protein directly modulating the DNA binding specificity of a master transcription factor."]
+- Ubiquitination link mostly dispensable; LFY-UFO-DNA complex at new cis-elements; cryo-EM [source: PMID:36732360 "This work reveals a unique mechanism of an F-box protein directly modulating the DNA binding specificity of a master transcription factor."]
 
 ### Identifier issue
 

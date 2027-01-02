@@ -14,8 +14,9 @@ from typer.testing import CliRunner
 
 from ai_gene_review.cli import app
 from ai_gene_review.sequence_read import core
+from tests.frozen_repo import FROZEN_REPO
 
-PTEN_UNIPROT = Path("genes/human/PTEN/PTEN-uniprot.txt")
+PTEN_UNIPROT = FROZEN_REPO / "genes/human/PTEN/PTEN-uniprot.txt"
 STUB = Path("tests/input/sequence_read/stub_claude.py").resolve()
 # Rich colours and wraps error panels to the terminal width, which differs on CI.
 PLAIN = {"NO_COLOR": "1", "TERM": "dumb", "COLUMNS": "400"}
@@ -170,7 +171,7 @@ def test_cli_run_requires_uniprot_file(tmp_path: Path):
 
 def test_choose_probe_prefers_acidic_binding_residue():
     """With no ACT_SITE (ADPRH), an acidic UniProt BINDING residue beats list order."""
-    adprh = core.read_uniprot(Path("genes/human/ADPRH/ADPRH-uniprot.txt"))
+    adprh = core.read_uniprot(FROZEN_REPO / "genes/human/ADPRH/ADPRH-uniprot.txt")
     assert not adprh.of_type("ACT_SITE")
     wt = {
         "enzyme_family": "ADP-ribosylhydrolase",

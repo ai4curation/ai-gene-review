@@ -20,8 +20,7 @@ Date: 2026-07-18
   experimentally established mammalian ER site.
 - GO:0005789 endoplasmic reticulum membrane (IEA and ISS group): **ACCEPT**.
   Rat Serinc1 co-localizes with lipid-biosynthetic enzymes in ER membranes
-  [PMID:16120614, "rat Serinc1 protein co-localizes with lipid biosynthetic
-  enzymes in endoplasmic reticulum membranes"].
+  [source: PMID:16120614 "rat Serinc1 protein co-localizes with lipid biosynthetic enzymes in endoplasmic reticulum membranes"].
 - GO:0005886 plasma membrane (ISS): **UNDECIDED**. The source rat record has an
   experimental annotation, but the cached paper is abstract-only and emphasizes
   ER localization; do not overrule the curator without the assayed full-text
@@ -35,8 +34,7 @@ Date: 2026-07-18
   activation of an acetyltransferase.
 - GO:0030674 protein-macromolecule adaptor activity (ISS): **ACCEPT**. The
   mammalian/yeast study supports a scaffold that links serine-synthetic and
-  lipid-biosynthetic machinery [PMID:16120614, "forms an intracellular complex
-  with key enzymes"].
+  lipid-biosynthetic machinery [source: PMID:16120614 "forms an intracellular complex with key enzymes"].
 - GO:0044091 membrane biogenesis, GO:0006658 phosphatidylserine metabolic
   process, and GO:0006665 sphingolipid metabolic process (ISS): **ACCEPT** as
   the processes captured by the direct rat and family-level experiments.

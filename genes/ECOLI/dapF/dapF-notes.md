@@ -8,7 +8,7 @@
 - Literature checked (cached abstracts; full text available only where the cache says so):
   PMID:15911532, PMID:23426375, PMID:25313159, PMID:2689171, PMID:3031013, PMID:3042781, PMID:6378903.
 - Core function: diaminopimelate epimerase activity (GO:0008837),
-  [PMID:3042781 "DAP epimerase was assayed by coupling the epimerization of LL-DAP to DL-DAP (Km = 0.26 mM)"].
+  [source: PMID:3042781 "DAP epimerase was assayed by coupling the epimerization of LL-DAP to DL-DAP (Km = 0.26 mM)"].
 - Used as the experimentally characterised E. coli exemplar for its step in
   `modules/lysine_biosynthesis.yaml`; the P. putida KT2440 ortholog is the second,
   family-rule-only exemplar.

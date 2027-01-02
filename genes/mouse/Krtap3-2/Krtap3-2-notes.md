@@ -4,14 +4,14 @@ Family-batched review of mammalian keratin-associated proteins (KRTAPs). No deep
 
 ## Family-level evidence
 
-- KAPs form the matrix cross-linking hair keratin IFs [PMID:16382671 "Hair keratin-associated proteins (KAP) are a major component of the hair fiber, and play crucial roles in forming a strong hair shaft through a cross-linked network with keratin intermediate filaments (KIF), which are produced from hair keratins."]
-- [PMID:22298953 "These filaments have a matrix surrounding them, that contains the keratin-associated proteins (KAPs), which cross-link with the IFs through extensive disulfide bonding"]
-- Mammal-specific family [PMID:18721477 "These results indicate that the KRTAP gene clusters are unique to mammals and have been inserted into in the ancestral mammalian genome."]
-- HGT function less clear [PMID:23791804 "While HS and UHS KAPs are known to function in disulfide bond crosslinking, the function of HGT KAPs remains unknown."]
+- KAPs form the matrix cross-linking hair keratin IFs [source: PMID:16382671 "Hair keratin-associated proteins (KAP) are a major component of the hair fiber, and play crucial roles in forming a strong hair shaft through a cross-linked network with keratin intermediate filaments (KIF), which are produced from hair keratins."]
+- [source: PMID:22298953 "These filaments have a matrix surrounding them, that contains the keratin-associated proteins (KAPs), which cross-link with the IFs through extensive disulfide bonding"]
+- Mammal-specific family [source: PMID:18721477 "These results indicate that the KRTAP gene clusters are unique to mammals and have been inserted into in the ancestral mammalian genome."]
+- HGT function less clear [source: PMID:23791804 "While HS and UHS KAPs are known to function in disulfide bond crosslinking, the function of HGT KAPs remains unknown."]
 
 ## Gene-specific notes
 
-- Mouse Krtap3-2 (PE 3, inferred from homology) has no gene-specific functional literature; UniProt cites only genome/cDNA sequencing (PMID:15489334, PMID:16141072, PMID:19468303). Assessment rests on the KAP3 family: ovine KAP3-1 (BIIIB2) was sequenced directly from wool high-sulfur protein [PMID:27240405 "BIIIB2 or KAP3-1"].
+- Mouse Krtap3-2 (PE 3, inferred from homology) has no gene-specific functional literature; UniProt cites only genome/cDNA sequencing (PMID:15489334, PMID:16141072, PMID:19468303). Assessment rests on the KAP3 family: ovine KAP3-1 (BIIIB2) was sequenced directly from wool high-sulfur protein [source: PMID:27240405 "BIIIB2 or KAP3-1"].
 
 
 ## Curation decisions

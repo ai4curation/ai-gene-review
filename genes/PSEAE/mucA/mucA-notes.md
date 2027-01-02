@@ -9,13 +9,9 @@ this session. Read with the algU, mucB and fpvR/PA0471/foxR reviews for consiste
 
 ### Literature
 
-- PMID:8759866 (Schurr et al. 1996), abstract only in cache: [PMID:8759866 "MucA was shown to
-  act as an anti-sigma factor by binding to AlgU and inhibiting its activity."]
-- PMID:19226327 (Wood and Ohman 2009), abstract: [PMID:19226327 "MucA sequesters
-  extracytoplasmic function (ECF) sigma(22) (algT/U encoded) from target promoters including
-  PalgD for alginate biosynthesis."]; cell wall stress triggers AlgW then YaeL cleavage (RIP).
-- PMID:19298369 (Cezairliyan and Sauer 2009), full text: [PMID:19298369 "proteolytic cleavage
-  of MucA, a transmembrane protein that inhibits the transcription factor AlgU"]; MucB binding
+- PMID:8759866 (Schurr et al. 1996), abstract only in cache: [source: PMID:8759866 "MucA was shown to act as an anti-sigma factor by binding to AlgU and inhibiting its activity."]
+- PMID:19226327 (Wood and Ohman 2009), abstract: [source: PMID:19226327 "MucA sequesters extracytoplasmic function (ECF) sigma(22) (algT/U encoded) from target promoters including PalgD for alginate biosynthesis."]; cell wall stress triggers AlgW then YaeL cleavage (RIP).
+- PMID:19298369 (Cezairliyan and Sauer 2009), full text: [source: PMID:19298369 "proteolytic cleavage of MucA, a transmembrane protein that inhibits the transcription factor AlgU"]; MucB binding
   blocks AlgW cleavage.
 - PMID:22842599 (Pulcrano et al. 2012), abstract only: mucA mutations in CF isolates and algU
   expression.

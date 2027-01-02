@@ -6,12 +6,9 @@ MCP; UniProt curated text from the same paper; QuickGO for E. coli DadA P0A6J5).
 
 ## Literature
 
-- He, Li & Lu 2011 (PMID:21378189, abstract): ["purified recombinant DadA alone was sufficient to
-  demonstrate the proposed enzymatic activity with very broad substrate specificity"]; dadA mutant
+- He, Li & Lu 2011 (PMID:21378189, abstract): [source: PMID:21378189 "purified recombinant DadA alone was sufficient to demonstrate the proposed enzymatic activity with very broad substrate specificity"]; dadA mutant
   cannot use L-Ala, D-Ala and a set of D-amino acids as nitrogen source; DadR binds the dadA
-  regulatory region and L-Ala is the inducing signal; ["the results from this study clearly
-  demonstrate DadA to be the enzyme solely responsible for the proposed D-amino acid
-  dehydrogenase activity of broad substrate specificity"]. UniProt records Km/kcat for nine
+  regulatory region and L-Ala is the inducing signal; [source: PMID:21378189 "the results from this study clearly demonstrate DadA to be the enzyme solely responsible for the proposed D-amino acid dehydrogenase activity of broad substrate specificity"]. UniProt records Km/kcat for nine
   D-amino acids from this paper.
 - dadX review (genes/PSEAE/dadX) treats DadX-DadA as the L-alanine catabolic route; consistent.
 - dsdA review records that D-serine use is abolished in a dadA mutant; consistent.

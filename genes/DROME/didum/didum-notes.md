@@ -8,10 +8,10 @@
 - Full text read: PMID:22105348 (Crb stabilizes MyoV; MyoV at rhabdomere base; Rh1 transport), PMID:17517962 (Rab11/dRip11/MyoV), PMID:18585038 (pigment granules). Others abstract-only.
 
 ### Key decisions
-- Core MF: microfilament motor activity (ensemble, non-processive) [PMID:15980429 "it is a nonprocessive, ensemble motor"].
+- Core MF: microfilament motor activity (ensemble, non-processive) [source: PMID:15980429 "it is a nonprocessive, ensemble motor"].
 - myosin complex rows -> MODIFY to myosin V complex (already carried by IPI).
 - cytoskeletal motor activity (IEA) -> MODIFY to microfilament motor activity.
-- mitochondrion transport along microtubule (IDA, PMID:20592219): RNAi depletion INCREASES MT-based transport; MyoV opposes it [PMID:20592219 "they oppose, rather than complement, protracted MT-based movements"]. MODIFY to regulation of organelle transport along microtubule (no negative-organelle term exists; GO:0061882 is anterograde-only, while effect was bidirectional).
+- mitochondrion transport along microtubule (IDA, PMID:20592219): RNAi depletion INCREASES MT-based transport; MyoV opposes it [source: PMID:20592219 "they oppose, rather than complement, protracted MT-based movements"]. MODIFY to regulation of organelle transport along microtubule (no negative-organelle term exists; GO:0061882 is anterograde-only, while effect was bidirectional).
 - IBA endocytosis: node PTN008546178 seeds checked against UniProt: MYO6 (human/pig/chicken), mouse Myo6, Myo7a, and yeast MYO2 (only class V seed). Endocytosis is a myosin VI hallmark; no fly evidence for MyoV in endocytosis -> MARK_AS_OVER_ANNOTATED with propagation_review.
 - ARBA developmental terms: imaginal disc morphogenesis, tissue development -> over-annotated; regionalization -> MODIFY to A/P axis specification, embryo (posterior group gene).
 - Calmodulin binding / myosin V complex IPI from PMID:15178316: abstract is about murine myosin-V IQ peptides; calmodulin is nonetheless a genuine Drosophila MyoV light chain (IPI from PMID:15980429 for light chain binding with Cam). ACCEPT, defer to curator; flagged for expert.

@@ -12,9 +12,7 @@ GOA/UniProt literature directly.
 - Structural work on TrkB-d5 bound to neurotrophin-4/5 supports the ligand
   recognition surface used by the Trk-family extracellular d5 domain, including
   a conserved site analogous to TrkA:NGF and a ligand-specific N-terminal
-  recognition site [PMID:11738045, "Together, the structures of the
-  TrkB-d5:NT-4/5 and TrkA-d5:NGF complexes confirm a consistent pattern of
-  recognition in Trk receptor:neurotrophin complex formation"].
+  recognition site [source: PMID:11738045 "Together, the structures of the TrkB-d5:NT-4/5 and TrkA-d5:NGF complexes confirm a consistent pattern of recognition in Trk receptor:neurotrophin complex formation"].
 - TrkB is a plasma-membrane receptor and, by orthology to rodent TrkB, also
   traffics through endosomal and postsynaptic compartments. The endosome rows
   were retained as core trafficking contexts for active receptor signaling,
@@ -22,7 +20,4 @@ GOA/UniProt literature directly.
 - The PMID:26094765 gamma-secretase-associated-protein rows are peripheral.
   NTRK2 appeared as a hit in a screen affecting amyloid-beta production, but the
   cached abstract does not establish BACE1 or PSEN1 binding as an evolved TrkB
-  function [PMID:26094765, "Silencing of probable phospholipid-transporting
-  ATPase IIA, brain-derived neurotrophic factor/neurotrophin-3 growth factor
-  receptor precursor and proton myo-inositol cotransporter (SLC2A13) showed a
-  clear reduction of A-beta"].
+  function [source: PMID:26094765 "Silencing of probable phospholipid-transporting ATPase IIA, brain-derived neurotrophic factor/neurotrophin-3 growth factor receptor precursor and proton myo-inositol cotransporter (SLC2A13) showed a clear reduction of Aβ"].

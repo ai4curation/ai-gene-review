@@ -20,10 +20,8 @@ electrochemical gradient — a symporter, not an antiporter or uniporter.
   dopamine(in) + chloride(in) + Na(+)(in)"; a second Rhea (RHEA:70931) with 2 Na+ is the
   structurally-resolved 2 Na+ : 1 Cl- : 1 DA stoichiometry [PubMed:39112701].
   ChEBI: dopamine(1+) CHEBI:59905, Na+ CHEBI:29101, chloride CHEBI:17996.
-- Cloning + sodium-dependent DA uptake: [PMID:1406597 "the human clone is able to induce
-  a saturable, time- and sodium-dependent, dopamine uptake"].
-- Na+/Cl- coupling mapped to transporter domains: [PMID:11093780 "the Na(+)- and
-  Cl(-)-dependence of dopamine transport"].
+- Cloning + sodium-dependent DA uptake: [source: PMID:1406597 "the human clone is able to induce a saturable, time- and sodium-dependent, dopamine uptake"].
+- Na+/Cl- coupling mapped to transporter domains: [source: PMID:11093780 "the Na(+)- and Cl(-)-dependence of dopamine transport"].
 - Recent cryo-EM: DAT is a **monomer** in detergent/nanodisc structures
   [PubMed:39112701, 39112703, 39112705] (earlier work reported a disulphide-linked
   homodimer, Ref.16). Cocaine, amphetamine, benztropine, GBR12909 etc. occupy/overlap the
@@ -48,8 +46,7 @@ REMOVE. Internalized/trafficking pools explain the old "cytoplasm" TAS row
 (MARK_AS_OVER_ANNOTATED — DAT is an integral membrane protein).
 
 **Disease**: biallelic loss-of-function → infantile parkinsonism-dystonia 1 (PKDYS1,
-MIM:613135) [PMID:19478460 "loss-of-function SLC6A3 mutations that impair DAT-mediated
-dopamine transport activity are associated with an early-onset complex movement disorder"].
+MIM:613135) [source: PMID:19478460 "loss-of-function SLC6A3 mutations that impair DAT-mediated dopamine transport activity are associated with an early-onset complex movement disorder"].
 
 ## Process-term strategy (participation test)
 

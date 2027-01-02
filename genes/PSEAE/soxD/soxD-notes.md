@@ -22,8 +22,8 @@ from the same *J Bacteriol* issue block. Recorded as a `WRONG_REFERENCE` defect 
 - `DE   SubName: Full=Sarcosine oxidase delta subunit {ECO:0000313|EMBL:AAG08802.1}` — a
   submitter-supplied name (`ECO:0000313`), which the project rules class as an unvetted
   import and therefore not valid support. Not cited.
-- `[file:PSEAE/soxD/soxD-uniprot.txt "DR   InterPro; IPR006279; SoxD."]` and
-  `[file:PSEAE/soxD/soxD-uniprot.txt "DR   Pfam; PF04267; SoxD; 1."]` — a subunit-specific
+- [source: file:PSEAE/soxD/soxD-uniprot.txt "InterPro; IPR006279; SoxD."] and
+  [source: file:PSEAE/soxD/soxD-uniprot.txt "Pfam; PF04267; SoxD; 1."] — a subunit-specific
   family signature, which *is* good support for membership.
 - `PE   4: Predicted;` — the weakest existence level. Recorded because it bears on how much
   the rows can carry, never cited to support an ACCEPT.
@@ -41,10 +41,10 @@ But SoxD is **not** the CcoQ case, where the review used `MARK_AS_OVER_ANNOTATED
 things distinguish it:
 
 1. The characterised enzyme is a four-subunit complex, not a three-subunit core with an
-   accessory chain: `[PMID:17951379 "a heterotetrameric sarcosine oxidase converts sarcosine into glycine"]`.
+   accessory chain: [source: PMID:17951379 "a heterotetrameric sarcosine oxidase converts sarcosine into glycine"].
 2. The operon is `soxBDAG` — delta is one of the four genes the paper names, and its
    transposon mutants share the class II phenotype:
-   `[PMID:17951379 "The 10 mutants in class II were unable to grow on choline, GB, or DMG"]`.
+   [source: PMID:17951379 "The 10 mutants in class II were unable to grow on choline, GB, or DMG"].
 3. `IPR006279` is a dedicated, conserved SoxD family signature. A protein with its own
    subunit family across the sarcosine oxidase systems is a recognised structural subunit,
    not an ORF that happens to sit in the operon.

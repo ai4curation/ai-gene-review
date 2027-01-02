@@ -15,14 +15,11 @@ ACR expression).
 ## Evidence
 
 - Ethane is the sole growth substrate; ethyl-CoM is the activation product; single MCR
-  in genome [PMID:32317322 "Combined substrate and metabolite analysis showed ethane as
-  the sole growth substrate and production of ethyl-coenzyme M as the activation
-  product."; "Its genome encodes only one MCR."].
+  in genome [source: PMID:32317322 "Combined substrate and metabolite analysis showed ethane as the sole growth substrate and production of ethyl-coenzyme M as the activation product."] [source: PMID:32317322 "Its genome encodes only one MCR."].
 - 0.99 A structure: widened chamber, dimethylated F430, Met lower-axial Ni ligand,
-  33 A tunnel [PMID:34210888 "A sulfur from methionine replaces the oxygen from a
-  canonical glutamine as the nickel lower-axial ligand"].
+  33 A tunnel [source: PMID:34210888 "A sulfur from methionine replaces the oxygen from a canonical glutamine as the nickel lower-axial ligand"].
 - No activity assay with methyl-CoM reported; the culture paper only raises a possible
-  side reaction [PMID:32317322 "might be formed as a side reaction of the MCR"].
+  side reaction [source: PMID:32317322 "might be formed as a side reaction of the MCR"].
 - The entry lacks IPR016212 (MCR alpha family); InterPro2GO rows come from the domain
   entries (IPR003183 etc.), all of which map to methanogenesis and GO:0050524.
 - Residue comparison: Q147->M181 (F430 ligand), R225->A259, Q332->N375, C452->Q497.

@@ -14,13 +14,9 @@ PTHR43247 SerC/PSAT PAINT node PTN000475655.
 
 ## Function
 
-- Dual pathway role. [PMID:2121717 "Chromosomal insertions in serC caused a
-  requirement for pyridoxine, serine, and aromatic compounds, which directly
-  verified that SerC functions in the pyridoxine biosynthetic pathway."]
-- Phosphorylated substrate in the B6 branch. [PMID:8706854 "Both enzymes used
-  4-O-phosphoryl-L-threonine rather than 4-hydroxy-L-threonine as a substrate"]
-- Serine auxotrophy. [PMID:4570768 "The auxotrophy was caused by a mutation in
-  the structural gene for phosphohydroxy-pyruvate transaminase (serC)"]
+- Dual pathway role. [source: PMID:2121717 "Chromosomal insertions in serC caused a requirement for pyridoxine, serine, and aromatic compounds, which directly verified that SerC functions in the pyridoxine biosynthetic pathway."]
+- Phosphorylated substrate in the B6 branch. [source: PMID:8706854 "Both enzymes used 4-O-phosphoryl-L-threonine rather than 4-hydroxy-L-threonine as a substrate"]
+- Serine auxotrophy. [source: PMID:4570768 "The auxotrophy was caused by a mutation in the structural gene for phosphohydroxy-pyruvate transaminase (serC)"]
 - Kinetics (UniProt, from PMID:8706854): Km 17 uM phosphoserine, 15 uM
   3-phosphonooxypyruvate, 110 uM 4-phosphonooxy-L-threonine.
 

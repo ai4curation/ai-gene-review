@@ -1,0 +1,21 @@
+# Human NDUFC1 (KFYI)
+
+## Structural contribution
+
+Human complex I contains NDUFC1 as chain f of 5XTD, assigned to O43677 residues 28–74. The nearest protein contacts to this chain in the deposited coordinates are NDUFC2 and NDUFA10. Bovine 5LC5 contains Q02376 as chain c. The cardiolipin pocket illustrated in Figure 10F of Padavannil et al. is from sheep (6ZKC). The structural role is well supported in humans. Whether human assembly depends specifically on retaining that lipid remains open. [Human structure, PMID:28844695](https://pubmed.ncbi.nlm.nih.gov/28844695/) · [Bovine structure, PMID:27509854](https://pubmed.ncbi.nlm.nih.gov/27509854/) · [Structural comparison, PMID:35047558](https://pubmed.ncbi.nlm.nih.gov/35047558/)
+
+Stroud et al. generated knockout lines from parental HEK293T cells. In the NDUFC1 knockout, the median log2 abundance ratios for NDUFA10, NDUFC2 and NDUFS1 were −3.01917, −2.53017 and −2.53646 in supplementary Table S7. The selected worksheet cells are in NDUFC1-source-records.md. The accumulation of an intermediate lacking the N module, described by Padavannil et al., places the defect in assembly. The steady-state abundance data leave the rates of incorporation and degradation unresolved. [Human knockout study, PMID:27626371](https://pubmed.ncbi.nlm.nih.gov/27626371/) · [Interpretation of the assembly intermediate, PMID:35047558](https://pubmed.ncbi.nlm.nih.gov/35047558/)
+
+Knockdown in SK-HEP-1 and BEL-7404 cells reduces the activity of complex I. This independently supports a requirement for NDUFC1 in the respiratory enzyme. Effects on ROS, cell growth, migration and apoptosis after knockdown do not identify NDUFC1 as an effector of those processes. The earlier human cDNA papers identify subunits and describe the reaction of complex I. They provide no assay of isolated KFYI redox activity. [Han et al., PMID:36119539](https://pubmed.ncbi.nlm.nih.gov/36119539/) · [Ton et al., PMID:9425316](https://pubmed.ncbi.nlm.nih.gov/9425316/) · [Loeffen et al., PMID:9878551](https://pubmed.ncbi.nlm.nih.gov/9878551/)
+
+## Localization and GO scope
+
+HPA044556 stains mitochondria in A-431, U-251MG and U2OS cells. The Approved ICC/IF grade applies to one antibody. MitoCoP Table S1B row 729 independently identifies O43677 at the organelle. Human cryo-EM and the single membrane span resolve the inner membrane. The seven Reactome TAS records supply event context for that compartment. [HPA](https://www.proteinatlas.org/ENSG00000109390-NDUFC1/subcellular) · [MitoCoP, PMID:34800366](https://pubmed.ncbi.nlm.nih.gov/34800366/)
+
+Checked QuickGO on 2026-12-31. GO:0006120 entails GO:0009060 by is_a/part_of. Membership in complex I and residence in the inner membrane describe different properties from supporting its structural integrity (GO:0005198) or assembling it (GO:0032981). The human NDUFB1 review proposes both terms. The NDUFS5 exact-term control returned GO:0032981 by IMP. The case for KFYI depends on its human knockout and the mapped structural interface. The human GO-CAM index contains no O43677 activity. [GO:0006120 ancestry](https://www.ebi.ac.uk/QuickGO/services/ontology/go/terms/GO:0006120/ancestors?relations=is_a,part_of) · [NDUFS5 comparator](https://www.ebi.ac.uk/QuickGO/services/annotation/search?geneProductId=O43920&goId=GO:0032981&goUsage=exact)
+
+## Family boundary and sources
+
+The PANTHER 19.0 tree places the human, bovine and mouse seeds on the mammalian branch of Euteleostomi. All three fish leaves preserve a continuous hydrophobic segment matching the human membrane span. Membership on that branch is inferred. There is no loss on the human path. The fly reconstruction reports the absence of KFYI in the isolated enzyme. Fly falls outside this PAINT node. [PAINT node summary](../../../interpro/panther/PTHR17097/PTHR17097-tree-nodes.yaml) · [Alignment comparison](../../../interpro/panther/PTHR17097/PTHR17097-alignment.md) · [Fly structure](https://pubmed.ncbi.nlm.nih.gov/36622099/)
+
+Literature searches covered NDUFC1, KFYI, complex I assembly, loss of expression and fish orthologs. Checked the HPA record, UniProt, the deposited structures, the MitoCoP and Stroud workbooks, and QuickGO's annotation records. The automated deep-research provider and fallback were unavailable.

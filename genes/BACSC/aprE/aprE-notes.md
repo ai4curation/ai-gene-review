@@ -7,9 +7,7 @@
 - The sequence comes from a PCR amplicon, not from a genome or protein study. The
   only reference is a multiplex-PCR detection assay for rope-forming bacilli in
   bread dough, which chose aprE as the B. subtilis ATCC 6633 target and deposited
-  the amplicon sequence [PMID:22555872 "lpaL and aprE genes (497 and 744 bp target
-  sequences) respectively were chosen"; "The results were registered with GenBank
-  under accession numbers HQ877873 and HQ871154."]. EMBL HQ871154 / ADX87424.1 is
+  the amplicon sequence [source: PMID:22555872 "lpaL and aprE genes (497 and 744 bp target sequences) respectively were chosen"] [source: PMID:22555872 "The results were registered with GenBank under accession numbers HQ877873 and HQ871154."]. EMBL HQ871154 / ADX87424.1 is
   the source of F1DKR8.
 - No full-length aprE entry for this strain (taxon 703612) or for any
   "spizizenii" taxon was returned by a UniProt query `gene:aprE AND
@@ -34,13 +32,8 @@
 
 - B. subtilis ATCC 6633 (now classified as B. spizizenii) is the subtilin
   producer. In this strain, AprE is one of the extracellular serine proteases
-  that cleave the leader from subtilin precursors [PMID:12705882 "Two
-  extracellular B. subtilis proteases were able to activate subtilin precursors,
-  the commercially available serine protease prototype subtilisin (AprE) and
-  WprA."]. An aprE wprA double mutant of ATCC 6633 still made active subtilin
-  [PMID:12705882 "Surprisingly, the aprE wprA double mutant of the ATCC 6633
-  strain was still able to produce active subtilin, however, with a reduced
-  production rate."], so AprE is one of several redundant processing proteases.
+  that cleave the leader from subtilin precursors [source: PMID:12705882 "Two extracellular B. subtilis proteases were able to activate subtilin precursors, the commercially available serine protease prototype subtilisin (AprE) and WprA."]. An aprE wprA double mutant of ATCC 6633 still made active subtilin
+  [source: PMID:12705882 "Surprisingly, the aprE wprA double mutant of the ATCC 6633 strain was still able to produce active subtilin, however, with a reduced production rate."], so AprE is one of several redundant processing proteases.
   The abstract does not say whether the "subtilisin (AprE)" used in vitro was
   the strain's own enzyme or a commercial prototype.
 - The PAINT IBD for serine-type endopeptidase activity and proteolysis in

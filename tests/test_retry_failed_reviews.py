@@ -6,6 +6,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 import pytest
+import yaml
 
 ROOT = Path(__file__).resolve().parents[1]
 SPEC = importlib.util.spec_from_file_location(
@@ -25,6 +26,7 @@ def run(**overrides):
         "status": "completed",
         "conclusion": "failure",
         "head_sha": "abc",
+        "head_branch": "feature",
         "run_attempt": 1,
         "pull_requests": [{"number": 7}],
         "created_at": (NOW - timedelta(hours=5)).isoformat(),
@@ -120,12 +122,25 @@ def test_missing_or_wrong_repository_metadata_fails_closed():
     assert reason(pull=pr(head=pr()["head"] | {"repo": None}))
 
 
+def open_pulls(numbers=range(1, 100)):
+    """A paginated open-PR listing; every fixture PR is open unless narrowed."""
+    return lambda path, *args: (
+        [{"number": number, "head": {"ref": "feature"}} for number in numbers]
+        if path.endswith("/pulls?state=open")
+        else []
+    )
+
+
 def harness(monkeypatch, rows=None, current=None, reviews=None, fresh=None):
     rows = rows or [run()]
     writes = []
     monkeypatch.setenv("GH_RETRY_TOKEN", "writer")
     monkeypatch.setattr(retry, "workflow_runs", lambda *args: list(rows))
-    monkeypatch.setattr(retry, "pages", lambda *args: reviews or [])
+    monkeypatch.setattr(retry, "query_runs", lambda *args: [])  # no triage runs
+    listing = open_pulls()
+    monkeypatch.setattr(
+        retry, "pages", lambda path, *args: listing(path) or reviews or []
+    )
 
     def read(path):
         if "/actions/runs/" in path:
@@ -184,7 +199,9 @@ def test_current_verdict_does_not_strand_failed_check(
 def test_recovery_does_not_depend_on_formal_review_lookup(monkeypatch):
     writes = harness(monkeypatch)
 
-    def unavailable(*args):
+    def unavailable(path, *args):
+        if path.endswith("/pulls?state=open"):
+            return [{"number": 7, "head": {"ref": "feature"}}]
         raise subprocess.CalledProcessError(1, ["gh", "api", "reviews"])
 
     monkeypatch.setattr(retry, "pages", unavailable)
@@ -239,8 +256,12 @@ def test_read_failure_does_not_retry(monkeypatch):
 
     monkeypatch.setattr(retry, "api", fail)
     rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    # One transient failure in a one-PR sweep is not an outage.
+    assert not writes and errors == 0
+    assert "warning; lookup failed (CalledProcessError)" in rows[0]
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False, specific_pr=7)
     assert not writes and errors == 1
-    assert "error" in rows[0]
+    assert rows[-1].startswith("PR lookups failed for 1 of 1 candidate PRs")
 
 
 @pytest.mark.parametrize("field,error", [("base", "AttributeError"), ("head", "TypeError")])
@@ -265,6 +286,7 @@ def test_null_pr_metadata_does_not_abort_other_prs(monkeypatch, field, error, re
 
     monkeypatch.setattr(retry, "api", read)
     rows, errors = retry.sweep("owner/repo", NOW, limit=1, dry_run=False)
+    # A malformed payload is a bug, not a transient read failure.
     assert errors == 1
     assert f"PR #8, run 10: error ({error}); no further action on this PR." in rows
     assert len(writes) == 1 and writes[0][0][2] == "20"
@@ -654,7 +676,7 @@ def test_summary_links_actions_first_and_keeps_diagnostics():
     assert "[PR #7](https://github.com/owner/repo/pull/7)" in summary
     assert "[run 20](https://github.com/owner/repo/actions/runs/20)" in summary
     assert "[Run 30](https://github.com/owner/repo/actions/runs/30)" in summary
-    assert summary.index("### Restarted reviews") < summary.index("<details>")
+    assert summary.index("### Restarted runs") < summary.index("<details>")
     assert "PR lookup diagnostics (2 messages)" in summary
     assert "Messages, not unique PRs or runs" in summary
     assert "they have not been queued" in summary
@@ -668,7 +690,7 @@ def test_summary_dry_run_does_not_claim_restarts():
     )
     assert "Dry run: no rerun requests issued; 1 would restart (limit: 5)." in summary
     assert "### Would restart (dry run) (1)" in summary
-    assert "### Restarted reviews" not in summary
+    assert "### Restarted runs" not in summary
 
 
 @pytest.mark.parametrize(
@@ -697,9 +719,17 @@ def test_main_writes_same_linked_summary_to_stdout_and_actions(
         "sweep",
         lambda *args: (["PR #7, run 20: would retry failed jobs (attempt 2)."], 0),
     )
+    monkeypatch.setattr(
+        retry,
+        "sweep_issues",
+        lambda *args: (["Issue #9, run 30: would retry failed jobs (attempt 2)."], 0),
+    )
     assert retry.main(["--repo", "owner/repo"]) == 0
     assert capsys.readouterr().out.strip() == output.read_text().strip()
-    assert "https://github.com/owner/repo/actions/runs/20" in output.read_text()
+    text = output.read_text()
+    assert "https://github.com/owner/repo/actions/runs/20" in text
+    assert "## Issue-triage retry sweep" in text
+    assert "[Issue #9](https://github.com/owner/repo/issues/9)" in text
 
 
 @pytest.mark.parametrize(
@@ -769,3 +799,306 @@ def test_execute_cli_uses_explicit_live_mode(monkeypatch):
     writes = harness(monkeypatch)
     assert retry.main(["--repo", "owner/repo", "--execute", "--min-delay-hours", "0"]) == 0
     assert len(writes) == 1
+
+
+# --- #9340: lookup failures are per-PR warnings, and lookups are bounded ---
+
+
+def failing_prs(monkeypatch, failing, stderr="gh: API rate limit exceeded (HTTP 403)"):
+    """Make every read of the given PR numbers fail as gh does."""
+    original = retry.api
+
+    def read(path):
+        if any(path.endswith(f"/pulls/{number}") for number in failing):
+            raise subprocess.CalledProcessError(1, ["gh", "api", path], stderr=stderr)
+        return original(path)
+
+    monkeypatch.setattr(retry, "api", read)
+
+
+def candidates(*numbers):
+    return [
+        run(
+            id=100 + number,
+            pull_requests=[{"number": number}],
+            updated_at=(NOW - timedelta(hours=2 + number)).isoformat(),
+        )
+        for number in numbers
+    ]
+
+
+def test_one_failed_pr_lookup_is_a_warning_and_others_are_retried(monkeypatch):
+    writes = harness(monkeypatch, rows=candidates(1, 2, 3))
+    failing_prs(monkeypatch, {2})
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    assert errors == 0
+    assert sorted(w[0][2] for w in writes) == ["101", "103"]
+    assert (
+        "PR #2, run 102: warning; lookup failed (CalledProcessError: gh - API rate "
+        "limit exceeded (HTTP 403)); skipped this sweep."
+    ) in rows
+
+
+def test_most_pr_lookups_failing_fails_the_job(monkeypatch):
+    writes = harness(monkeypatch, rows=candidates(1, 2, 3, 4))
+    failing_prs(monkeypatch, {1, 2, 3})
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    assert errors == 1
+    assert [w[0][2] for w in writes] == ["104"]
+    assert "PR lookups failed for 3 of 4 candidate PRs" in rows[-1]
+
+
+def test_specific_pr_lookup_failure_fails_the_job(monkeypatch):
+    harness(monkeypatch, rows=candidates(1, 2))
+    failing_prs(monkeypatch, {2})
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False, specific_pr=2)
+    assert errors == 1
+
+
+def test_closed_prs_are_dropped_without_per_pr_reads(monkeypatch):
+    writes = harness(monkeypatch, rows=candidates(1, 2, 3))
+    listing = open_pulls([3])
+    monkeypatch.setattr(retry, "pages", lambda path, *args: listing(path))
+    reads = []
+    original = retry.api
+
+    def read(path):
+        reads.append(path)
+        return original(path)
+
+    monkeypatch.setattr(retry, "api", read)
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    assert errors == 0
+    assert [w[0][2] for w in writes] == ["103"]
+    assert not any(p.endswith(("/pulls/1", "/pulls/2", "/runs/101", "/runs/102")) for p in reads)
+    assert "Failed review runs of PRs that are no longer open, not retried: 2." in rows
+
+
+def test_comment_run_with_run_name_resolves_without_jobs_or_logs(monkeypatch):
+    def unexpected(*args, **kwargs):
+        pytest.fail("jobs or logs were read for a comment run with a trusted run-name")
+
+    monkeypatch.setattr(retry, "pages", unexpected)
+    monkeypatch.setattr(retry, "gh", unexpected)
+    comment = run(
+        event="issue_comment",
+        pull_requests=[],
+        display_title="Review PR #8891",
+        created_at="2026-12-19T05:23:24+00:00",
+    )
+    assert retry.run_pr(comment, "o/r") == 8891
+
+
+def test_comment_run_before_run_name_still_reads_logs(monkeypatch):
+    calls = []
+    monkeypatch.setattr(
+        retry, "pages",
+        lambda *args: [{"id": 99, "name": "claude-review", "status": "completed"}],
+    )
+
+    def log(*args):
+        calls.append(args)
+        return "2026-09-06T12:00:00Z   PR_NUMBER: 2804"
+
+    monkeypatch.setattr(retry, "gh", log)
+    comment = run(
+        event="issue_comment",
+        pull_requests=[],
+        display_title="Review PR #999",
+        created_at="2026-09-27T12:00:00+00:00",
+    )
+    assert retry.run_pr(comment, "o/r") == 2804
+    # gh >= 2.101 exits 1 on job logs (ANSI colour) without this flag.
+    assert calls == [("api", "--allow-escape-sequences", "repos/o/r/actions/jobs/99/logs")]
+
+
+def test_describe_keeps_both_ends_of_long_stderr():
+    stderr = "gh: https://api.github.com/" + "x" * 400 + " (HTTP 403) rate limit"
+    text = retry.describe(subprocess.CalledProcessError(1, ["gh"], stderr=stderr))
+    assert text.startswith("CalledProcessError: gh - https://api.github.com/")
+    assert text.endswith("(HTTP 403) rate limit")
+    assert len(text) < 240 and "\n" not in text
+
+
+def test_stderr_cannot_reroute_a_warning_row():
+    row = (
+        "PR #2, run 102: warning; lookup failed (CalledProcessError: x - "
+        "retried failed jobs); skipped this sweep."
+    )
+    assert retry.row_group(row) == "Warnings"
+    summary = retry.render_summary("owner/repo", [row], False, 5)
+    assert "### Warnings (1)" in summary
+    assert "Live run: 0 rerun requests accepted" in summary
+
+
+def test_main_exits_zero_and_annotates_isolated_lookup_warning(monkeypatch, capsys):
+    row = "PR #2, run 102: warning; lookup failed (CalledProcessError); skipped this sweep."
+    monkeypatch.setattr(retry, "sweep", lambda *args: ([row], 0))
+    monkeypatch.setattr(retry, "sweep_issues", lambda *args: ([], 0))
+    assert retry.main(["--repo", "owner/repo"]) == 0
+    assert f"::warning title=retry-reviews::{row}" in capsys.readouterr().out
+
+
+def test_finished_pr_runs_on_closed_branches_are_not_resolved(monkeypatch):
+    writes = harness(monkeypatch)
+    merged = run(id=40, pull_requests=[], head_branch="merged-branch")
+    active = run(
+        id=41, pull_requests=[], head_branch="merged-branch", status="queued", conclusion=None
+    )
+    resolved = []
+    monkeypatch.setattr(retry, "workflow_runs", lambda *args: [run(), merged, active])
+    original = retry.resolve_run
+    monkeypatch.setattr(
+        retry, "resolve_run", lambda r, repo: resolved.append(r["id"]) or original(r, repo)
+    )
+    monkeypatch.setattr(retry, "run_pr", lambda r, repo: 7 if r["id"] == 20 else None)
+    monkeypatch.setattr(
+        retry, "unassociated_active_disposition", lambda *args: (True, "Run 41: ignored.")
+    )
+    rows, errors = retry.sweep("owner/repo", NOW, dry_run=False)
+    # The finished run is dropped unread; an active one is still checked.
+    assert sorted(resolved) == [20, 41]
+    assert "Finished review runs on branches with no open PR, not resolved: 1." in rows
+    assert errors == 0 and len(writes) == 1
+
+
+# --- Failed issue-triage runs ---
+
+
+def issue_run(**overrides):
+    return run(
+        **{"event": "issues", "pull_requests": [], "display_title": "Triage issue #9"}
+        | overrides
+    )
+
+
+def issue(**overrides):
+    return {"number": 9, "state": "open"} | overrides
+
+
+def issue_reason(row=None, item=None, peers=()):
+    return retry.issue_skip_reason(row or issue_run(), item or issue(), peers, NOW, 1)
+
+
+def test_issue_run_is_keyed_by_run_name_not_title():
+    assert retry.run_issue(issue_run()) == 9
+    assert retry.run_issue(issue_run(event="workflow_dispatch")) == 9
+    assert retry.run_issue(issue_run(display_title="Review TP53 (#9)")) is None
+    assert retry.run_issue(issue_run(event="issue_comment")) is None
+
+
+def test_issue_retry_guards():
+    assert issue_reason() is None
+    assert issue_reason(item=issue(state="closed"))
+    assert issue_reason(item=issue(pull_request={}))
+    assert issue_reason(issue_run(conclusion="success"))
+    assert issue_reason(issue_run(run_attempt=50))
+    assert issue_reason(issue_run(created_at=(NOW - timedelta(days=30)).isoformat()))
+    assert issue_reason(issue_run(updated_at=(NOW - timedelta(minutes=30)).isoformat()))
+    assert issue_reason(peers=[issue_run(id=21, status="queued", conclusion=None)])
+    newer = issue_run(id=21, created_at=(NOW - timedelta(hours=1)).isoformat())
+    assert issue_reason(peers=[newer])
+    succeeded = issue_run(id=21, conclusion="success", updated_at=NOW.isoformat())
+    assert issue_reason(peers=[succeeded])
+    assert issue_reason(peers=[issue_run(id=21, conclusion="skipped")]) is None
+
+
+def issue_harness(monkeypatch, rows, fresh=(), item=None):
+    writes = []
+
+    def runs(repo, workflow, since, until):
+        assert workflow == "claude-issue-triage.yml"
+        return list(fresh if since == NOW else rows)
+
+    def read(path):
+        if "/actions/runs/" in path:
+            return next(r for r in rows if path.endswith(f"/{r['id']}"))
+        assert "/issues/" in path
+        return item or issue()
+
+    monkeypatch.setattr(retry, "query_runs", runs)
+    monkeypatch.setattr(retry, "api", read)
+    monkeypatch.setattr(
+        retry, "gh", lambda *args, **kwargs: writes.append((args, kwargs))
+    )
+    return writes
+
+
+def test_issue_sweep_reruns_latest_failure_once(monkeypatch):
+    old = issue_run(id=10, created_at=(NOW - timedelta(days=1)).isoformat())
+    writes = issue_harness(monkeypatch, [old, issue_run()])
+    rows, errors = retry.sweep_issues("owner/repo", NOW, dry_run=False)
+    assert errors == 0
+    assert writes == [
+        (("run", "rerun", "20", "--failed", "--repo", "owner/repo"), {"write": True})
+    ]
+    assert rows == ["Issue #9, run 20: retried failed jobs (attempt 2)."]
+
+
+@pytest.mark.parametrize("kwargs", [{}, {"dry_run": False, "limit": 0}])
+def test_issue_sweep_dry_run_and_zero_budget_never_write(monkeypatch, kwargs):
+    writes = issue_harness(monkeypatch, [issue_run()])
+    retry.sweep_issues("owner/repo", NOW, **kwargs)
+    assert not writes
+
+
+def test_issue_sweep_budget_defers_the_rest(monkeypatch):
+    rows = [issue_run(id=20 + n, display_title=f"Triage issue #{n}") for n in (1, 2, 3)]
+    writes = issue_harness(monkeypatch, rows)
+    report, _ = retry.sweep_issues("owner/repo", NOW, limit=2, dry_run=False)
+    assert len(writes) == 2
+    assert sum("retry budget reached" in row for row in report) == 1
+
+
+def test_issue_sweep_leaves_closed_issue_and_new_dispatch_alone(monkeypatch):
+    writes = issue_harness(monkeypatch, [issue_run()], item=issue(state="closed"))
+    retry.sweep_issues("owner/repo", NOW, dry_run=False)
+    assert not writes
+    dispatched = issue_run(
+        id=40, event="workflow_dispatch", status="in_progress", conclusion=None
+    )
+    writes = issue_harness(monkeypatch, [issue_run()], fresh=[dispatched])
+    retry.sweep_issues("owner/repo", NOW, dry_run=False)
+    assert not writes
+
+
+def test_issue_sweep_counts_unnamed_failures_on_one_line(monkeypatch):
+    legacy = [issue_run(id=n, display_title=f"Some issue title {n}") for n in (20, 21, 22)]
+    writes = issue_harness(monkeypatch, legacy)
+    rows, errors = retry.sweep_issues("owner/repo", NOW, dry_run=False)
+    assert not writes and errors == 0
+    assert sum("not retried: 3." in row for row in rows) == 1
+
+
+def test_issue_sweep_read_failure_warns_and_write_failure_errors(monkeypatch):
+    def fail(*args, **kwargs):
+        raise subprocess.CalledProcessError(1, ["gh"], stderr="gh: HTTP 502")
+
+    issue_harness(monkeypatch, [issue_run()])
+    monkeypatch.setattr(retry, "gh", fail)
+    rows, errors = retry.sweep_issues("owner/repo", NOW, dry_run=False)
+    assert errors == 1 and "error (CalledProcessError" in rows[0]
+    monkeypatch.setattr(retry, "api", fail)
+    rows, errors = retry.sweep_issues("owner/repo", NOW, dry_run=False)
+    assert errors == 0
+    assert [retry.row_group(row) for row in rows] == ["Warnings"]
+
+
+def test_specific_pr_skips_issues_and_issue_errors_fail_the_job(monkeypatch):
+    calls = []
+    monkeypatch.setattr(retry, "sweep", lambda *args: ([], 0))
+    monkeypatch.setattr(
+        retry, "sweep_issues", lambda *args: calls.append(args) or (["x: error (E)"], 1)
+    )
+    assert retry.main(["--repo", "o/r", "--specific-pr", "7"]) == 0
+    assert not calls
+    assert retry.main(["--repo", "o/r"]) == 1
+    assert len(calls) == 1
+
+
+def test_triage_workflow_sets_the_run_name_and_dispatch_input_the_sweep_needs():
+    path = ROOT / ".github/workflows" / retry.ISSUE_WORKFLOW
+    config = yaml.safe_load(path.read_text())
+    assert config["run-name"].startswith(f"{retry.ISSUE_RUN_NAME} #${{{{")
+    # PyYAML reads the bare `on:` key as True.
+    assert config[True]["workflow_dispatch"]["inputs"]["issue_number"]["required"] is True

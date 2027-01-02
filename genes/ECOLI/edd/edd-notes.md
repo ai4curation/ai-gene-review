@@ -21,10 +21,8 @@ could not be retrieved (Europe PMC 500, publisher 403).
 
 - First enzyme of the Entner-Doudoroff pathway: 6-phospho-D-gluconate ->
   2-dehydro-3-deoxy-6-phospho-D-gluconate (KDPG) + H2O.
-  [PMID:5337844 "A mutant lacking gluconate-6-phosphate dehydrase (the first enzyme of the
-  Entner-Doudoroff pathway) was isolated"]
-- Oxidant-labile iron-sulfur enzyme. [PMID:1846355 "The O2(-)-sensitive target site is
-  proposed to be an iron-sulfur cluster which is readily destroyed by oxidation."]
+  [source: PMID:5337844 "A mutant lacking gluconate-6-phosphate dehydrase (the first enzyme of the Entner-Doudoroff pathway) was isolated"]
+- Oxidant-labile iron-sulfur enzyme. [source: PMID:1846355 "The O2(-)-sensitive target site is proposed to be an iron-sulfur cluster which is readily destroyed by oxidation."]
 - [4Fe-4S] dehydratases are damaged by micromolar H2O2 (PMID:17102132); UniProt cites
   this paper with ECO:0000269 for the Edd catalytic activity and activity regulation.
 
@@ -32,8 +30,7 @@ could not be retrieved (Europe PMC 500, publisher 403).
 
 - edd mutant: gluconate carbon goes only through the oxidative pentose phosphate pathway;
   slower growth on gluconate, normal growth on glucose and fructose.
-  [PMID:5337844 "Thus, in E. coli, the Entner-Doudoroff pathway is used for gluconate
-  metabolism but not for glucose metabolism."]
+  [source: PMID:5337844 "Thus, in E. coli, the Entner-Doudoroff pathway is used for gluconate metabolism but not for glucose metabolism."]
 - edd-eda operon induced on gluconate (GntR, promoter P1). [PMID:1624451]
 
 ### Annotation decisions (summary)

@@ -8,7 +8,7 @@
 
 ## Holdase and ontology decision
 
-HdeA is an ATP-independent, acid-activated in-situ holdase. At neutral pH it is an inactive folded dimer; below pH 3 it becomes a disordered client-binding monomer. [PMID:15911614 “it possesses an ordered conformation that is unable to bind denatured substrate proteins under normal physiological conditions (i.e. at neutral pH) and transforms into a globally disordered conformation that is able to bind substrate proteins under stress conditions (i.e. at a pH below 3)”]
+HdeA is an ATP-independent, acid-activated in-situ holdase. At neutral pH it is an inactive folded dimer; below pH 3 it becomes a disordered client-binding monomer. [source: PMID:15911614 "it possesses an ordered conformation that is unable to bind denatured substrate proteins under normal physiological conditions (i.e. at neutral pH) and transforms into a globally disordered conformation that is able to bind substrate proteins under stress conditions (i.e. at a pH below 3)"]
 
 No cached study demonstrates escort to a defined acceptor molecule or destination. HdeA binds clients within the periplasm, prevents aggregation, then releases them when pH is neutralized. Therefore carrier-specific GO:0140309 does not fit. The physical GO:0051082 IDA row is retained as an interim annotation but `MODIFY` now points machine-readably to `NTR` holdase chaperone activity, following the CRYAA/project convention. [file:projects/UNFOLDED_PROTEIN_BINDING.md]
 

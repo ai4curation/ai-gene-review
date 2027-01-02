@@ -21,8 +21,8 @@ Recorded as a `WRONG_REFERENCE` defect at `CONFIRMED`; the full table is in `sox
 - `DE   SubName: Full=Sarcosine oxidase gamma subunit {ECO:0000313|EMBL:AAG08804.1}` — a
   submitter-supplied name (`ECO:0000313`), an unvetted import under the project rules, so not
   cited as support.
-- `[file:PSEAE/soxG/soxG-uniprot.txt "DR   InterPro; IPR007375; SoxG."]` and
-  `[file:PSEAE/soxG/soxG-uniprot.txt "DR   Pfam; PF04268; SoxG; 1."]` — a subunit-specific
+- [source: file:PSEAE/soxG/soxG-uniprot.txt "InterPro; IPR007375; SoxG."] and
+  [source: file:PSEAE/soxG/soxG-uniprot.txt "Pfam; PF04268; SoxG; 1."] — a subunit-specific
   family signature, which is good support for membership. The record also lists
   `IPR006280 SoxG_het`, a signature for the gamma subunit of the *heterotetrameric* enzyme
   specifically, and `IPR027266 TrmE/GcvT-like`.

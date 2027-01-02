@@ -236,7 +236,15 @@ WITH_LIST = "id: P1\nreferences:\n- id: PMID:1\n  title: A paper\n"
 WITHOUT_LIST = "id: P1\nexisting_annotations: []\n"
 
 
-def test_a_review_with_a_reference_list_gets_its_tree_file_listed() -> None:
+@pytest.fixture
+def cirbp_tree_file(tmp_path: Path, monkeypatch: pytest.MonkeyPatch) -> None:
+    """A tree file that names its release; the live one moves with PANTHER."""
+    path = tmp_path / "CIRBP-phylo.yaml"
+    path.write_text("panther_release: '19.0'\n")
+    monkeypatch.setattr(tr, "tree_file_of", lambda unit: path)
+
+
+def test_a_review_with_a_reference_list_gets_its_tree_file_listed(cirbp_tree_file: None) -> None:
     text, problem = tr.with_tree_reference(WITH_LIST, "human/CIRBP")
     assert problem == ""
     assert text.endswith("- id: file:human/CIRBP/CIRBP-phylo.yaml\n  title: Placement of the IBA rows of CIRBP in the PANTHER 19.0 tree and family alignment\n")
@@ -244,7 +252,7 @@ def test_a_review_with_a_reference_list_gets_its_tree_file_listed() -> None:
     assert tr.with_tree_reference(text, "human/CIRBP") == (text, "")
 
 
-def test_a_review_without_a_reference_list_is_left_alone_and_says_why() -> None:
+def test_a_review_without_a_reference_list_is_left_alone_and_says_why(cirbp_tree_file: None) -> None:
     text, problem = tr.with_tree_reference(WITHOUT_LIST, "human/CIRBP")
     assert text == WITHOUT_LIST
     assert "references" in problem

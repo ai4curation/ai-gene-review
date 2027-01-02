@@ -19,9 +19,9 @@ degradation.
   mediates 'Lys-6'-linked ubiquitination of target proteins, leading to their degradation"
 - UniProt FUNCTION: "Mediates ubiquitination of EEF1A1/eEF1A and ETF1/eRF1 translation factors
   on stalled ribosomes, leading to their degradation"
-- [PMID:36638793 "An E3 ligase network engages GCN1 to promote the degradation of translation factors on stalled ribosomes"]
-- [PMID:37651229 "involves the translational stress sensor GCN1 and the catalytic activity of the E3 ubiquitin ligases RNF14 and RNF25"]
-- [PMID:37951215 "marked by atypical K6-linked ubiquitylation catalyzed by the RING-in-between-RING (RBR) E3 ligase RNF14, and subsequently resolved by the ubiquitin- and ATP-dependent unfoldase VCP"]
+- "An E3 ligase network engages GCN1 to promote the degradation of translation factors on stalled ribosomes" (PMID:36638793)
+- [source: PMID:37651229 "involves the translational stress sensor GCN1 and the catalytic activity of the E3 ubiquitin ligases RNF14 and RNF25"]
+- [source: PMID:37951215 "marked by atypical K6-linked ubiquitylation catalyzed by the RING-in-between-RING (RBR) E3 ligase RNF14, and subsequently resolved by the ubiquitin- and ATP-dependent unfoldase VCP"]
 - EC 2.3.2.31 (RBR-type).
 
 ## Specific GO annotations (experimental)

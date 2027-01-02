@@ -299,7 +299,7 @@ reviewer's reason.
 ARL3 carried `NOT|located_in cilium` (IDA, PMID:17646400). The full text
 shows the basis was a screen of EGFP-tagged Rab and Arl GTPases
 overexpressed in serum-starved RPE1 cells. Arl family members other than
-ARL13B "were also absent from primary cilia (Fig. S2 A)". That shows only
+ARL13B [source: PMID:17646400 "were also absent from primary cilia (Fig. S2 A)"]. That shows only
 that tagged ARL3 is not selectively enriched in cilia under one condition.
 It says nothing about where ARL3 acts, and ARL3 acts inside the cilium:
 ARL13B, its GEF, is confined to the ciliary membrane, so ARL3-GTP is made

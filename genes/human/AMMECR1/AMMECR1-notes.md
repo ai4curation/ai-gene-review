@@ -3,8 +3,8 @@
 ## 2026-10-04: PAINT/affinage review
 
 AMMECR1 is a nuclear AMME-syndrome gene with no demonstrated molecular activity.
-- **Localization:** [PMID:27811305 "Nuclear localisation of AMMECR1 was observed in both wild type and mutant; however, the non-uniform expression pattern of AMMECR1 was only found in cells transfected with mutant AMMECR1."]
-- **Dimerization:** [PMID:29193635 "AMMECR1 and AMMECR1L proteins dimerize and localize to the nucleus as suggested by their nucleic acid-binding RAGNYA folds."]
+- **Localization:** [source: PMID:27811305 "Nuclear localisation of AMMECR1 was observed in both wild type and mutant; however, the non-uniform expression pattern of AMMECR1 was only found in cells transfected with mutant AMMECR1."]
+- **Dimerization:** [source: PMID:29193635 "AMMECR1 and AMMECR1L proteins dimerize and localize to the nucleus as suggested by their nucleic acid-binding RAGNYA folds."]
 
 Decisions:
 - **Four nucleus/nucleoplasm rows: ACCEPT.** The nucleoplasm row rests on the HPA image (GO_REF:0000052).

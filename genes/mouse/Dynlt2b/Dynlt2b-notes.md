@@ -28,7 +28,7 @@ full-text publications listed below.
 
 - 3xFLAG knock-in: TCTEX1D2 "localized along the flagella from round spermatids to elongated
   spermatids" and "was also localized in the manchette"; also in motile cilia of ventricle,
-  trachea, oviduct [PMID:39827215 "TCTEX1D2 was also expressed in cilia of these tissues"].
+  trachea, oviduct [source: PMID:39827215 "TCTEX1D2 was also expressed in cilia of these tissues"].
 - Testis co-IP: "TCTEX1D2 interacted not only with WDR60 and DYNLT1, but also with WDR34";
   and "TCTEX1D2 interacted with WDR63 and WDR78" (inner-arm ICs).
 - Sperm fractionation: "These results showed that TCTEX1D2 is an axoneme component in mice."

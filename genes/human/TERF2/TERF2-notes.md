@@ -17,19 +17,19 @@ Sources checked, 2026-11-04:
 ## Key findings
 
 - Duplex TTAGGG binding via C-terminal Myb/homeodomain, as a TRFH-domain homodimer
-  [PMID:9326950 "bound specifically to duplex TTAGGG repeats in vitro and localized to all human telomeres in metaphase chromosomes"].
+  [source: PMID:9326950 "bound specifically to duplex TTAGGG repeats in vitro and localized to all human telomeres in metaphase chromosomes"].
 - End protection: dominant-negative TRF2 causes end-to-end fusions
-  [PMID:9476899 "Here, we show that the human telomeric protein TRF2 plays a key role in the protective activity of telomeres."].
+  [source: PMID:9476899 "Here, we show that the human telomeric protein TRF2 plays a key role in the protective activity of telomeres."].
 - NHEJ repression requires TRF2, and ERCC1/XPF removes the overhang in its absence
-  [PMID:14690602 "establish that TRF2  prevents NHEJ at telomeres through protection of the telomeric overhang from  ERCC1/XPF"].
-- T-loop formation [PMID:10338214 "Electron microscopy reported here demonstrated that TRF2 can remodel linear telomeric DNA into large duplex loops (t loops) in vitro."].
-- Basic domain represses HR-mediated t-loop excision [PMID:15507207 "TRF2DeltaB-induced deletions depended on XRCC3, a protein implicated in Holliday junction resolution, and created t-loop-sized telomeric circles."].
+  [source: PMID:14690602 "establish that TRF2 prevents NHEJ at telomeres through protection of the telomeric overhang from ERCC1/XPF"].
+- T-loop formation [source: PMID:10338214 "Electron microscopy reported here demonstrated that TRF2 can remodel linear telomeric DNA into large duplex loops (t loops) in vitro."].
+- Basic domain represses HR-mediated t-loop excision [source: PMID:15507207 "TRF2DeltaB-induced deletions depended on XRCC3, a protein implicated in Holliday junction resolution, and created t-loop-sized telomeric circles."].
 - TRFH docking hub: YxLxP/[Y/F]xL motifs of Apollo, NBS1, SLX4, PNUTS, MCPH1
-  [PMID:19287395 "Our findings indicate that an array of TRF2 molecules functions as a protein hub and regulates telomeres by recruiting different signaling molecules via a linear sequence code."];
-  RTEL1 recruitment in S phase [PMID:25620558 "Here, we establish that the shelterin protein TRF2 recruits RTEL1 to telomeres in S phase"].
-- ATM/MRN repression and NBS1 docking [PMID:28216226 "Telomeres employ TRF2 to protect chromosome ends from activating the DNA damage sensor MRE11-RAD50-NBS1 (MRN), thereby repressing ATM-dependent DNA damage checkpoint responses."].
-- Length regulation is telomerase-independent in the targeting assay [PMID:11971978 "In contrast, TRF2 targeting and telomerase inhibition have additive effects."].
-- Telomerase co-IP in the HOT1 paper is attributed to TPP1 [PMID:23685356 "Antibodies against TRF1 and TRF2 immunoprecitated telomerase activity, putatively dependent on the previously established link between the shelterin component TPP1 and telomerase"] -> contributes_to telomerase activity removed.
+  [source: PMID:19287395 "Our findings indicate that an array of TRF2 molecules functions as a protein hub and regulates telomeres by recruiting different signaling molecules via a linear sequence code."];
+  RTEL1 recruitment in S phase [source: PMID:25620558 "Here, we establish that the shelterin protein TRF2 recruits RTEL1 to telomeres in S phase"].
+- ATM/MRN repression and NBS1 docking [source: PMID:28216226 "Telomeres employ TRF2 to protect chromosome ends from activating the DNA damage sensor MRE11-RAD50-NBS1 (MRN), thereby repressing ATM-dependent DNA damage checkpoint responses."].
+- Length regulation is telomerase-independent in the targeting assay [source: PMID:11971978 "In contrast, TRF2 targeting and telomerase inhibition have additive effects."].
+- Telomerase co-IP in the HOT1 paper is attributed to TPP1 [source: PMID:23685356 "Antibodies against TRF1 and TRF2 immunoprecitated telomerase activity, putatively dependent on the previously established link between the shelterin component TPP1 and telomerase"] -> contributes_to telomerase activity removed.
 - Neuronal TRF2-S (rat) lacks the DNA-binding domain and transports axonal mRNAs [PMID:26586091]; not shown for human, so axon / axonal mRNP transport IEA rows marked over-annotated.
 
 ## Curation decisions to remember

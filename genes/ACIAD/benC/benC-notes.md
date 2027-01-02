@@ -15,8 +15,7 @@
 ## This gene
 
 - The only member of this module with a solved structure: PDB 1KRH at 1.5 A
-  [PMID:12051836 "BenC contains three domains, each binding a redox cofactor:
-  iron-sulfur, FAD and NADH, respectively."]. The cluster and the flavin sit
+  [source: PMID:12051836 "BenC contains three domains, each binding a redox cofactor: iron-sulfur, FAD and NADH, respectively."]. The cluster and the flavin sit
   about 9 A apart, which is what makes the intramolecular electron transfer fast.
   FAD binding (GO:0071949) is proposed as NEW on that basis.
 - GO:0042203 toluene catabolic process is REMOVEd, and this overrules a *curated*
@@ -28,6 +27,5 @@
   `review.source_defects` against UNIPROT, at PROBABLE confidence because the
   flat file does not state the line's own evidence.
 - BenC is promiscuous in its choice of oxygenase partner: it substitutes for
-  AntC in vivo [PMID:9721284 "In Acinetobacter mutants, benC substituted for
-  antC during growth on anthranilate"]. This is one reason the module models it
+  AntC in vivo [source: PMID:9721284 "In Acinetobacter mutants, benC substituted for antC during growth on anthranilate"]. This is one reason the module models it
   as a sibling annoton rather than a subunit of the BenAB complex.

@@ -24,27 +24,27 @@ pectate lyase/pectin and trichome; Kirik V [Author] AND trichome since 2018).
 Only the abstract is cached. PMC13540736 returned no full text through PubMed
 Central, so the methods (alleles, enzyme assays, constructs) were not reviewed.
 
-- Mutant phenotype: [PMID:42555921 "Papillae do not develop in the Arabidopsis glassy hair3 (glh3) mutant."]
-- Gene identity: [PMID:42555921 "Cloning of the GLH3 gene revealed that a member of the pectate lyase gene family is required for papillae formation."]
-- Expression: [PMID:42555921 "GLH3 pectate lyase expression is trichome-specific in leaves, and it precedes the appearance of papillae."]
-- Regulation: [PMID:42555921 "The transcriptional Mediator complex containing Med25 and Med16 subunits activates GLH3 gene expression in trichomes."]
-- Localization: [PMID:42555921 "Following transport to the apoplast through a canonical secretion pathway, the GLH3-GFP fusion protein accumulates in papillae."]
-- Model: [PMID:42555921 "Focused accumulation of the GLH3 pectate lyase in papillae suggests that papillae formation is driven by focal pectin hydrolysis."]
-- Pectin link: [PMID:42555921 "Trichome overexpression of another pectin metabolism gene, pectin methylesterase QRT1, prevented papillae formation."]
+- Mutant phenotype: [source: PMID:42555921 "Papillae do not develop in the Arabidopsis glassy hair3 (glh3) mutant."]
+- Gene identity: [source: PMID:42555921 "Cloning of the GLH3 gene revealed that a member of the pectate lyase gene family is required for papillae formation."]
+- Expression: [source: PMID:42555921 "GLH3 pectate lyase expression is trichome-specific in leaves, and it precedes the appearance of papillae."]
+- Regulation: [source: PMID:42555921 "The transcriptional Mediator complex containing Med25 and Med16 subunits activates GLH3 gene expression in trichomes."]
+- Localization: [source: PMID:42555921 "Following transport to the apoplast through a canonical secretion pathway, the GLH3-GFP fusion protein accumulates in papillae."]
+- Model: [source: PMID:42555921 "Focused accumulation of the GLH3 pectate lyase in papillae suggests that papillae formation is driven by focal pectin hydrolysis."]
+- Pectin link: [source: PMID:42555921 "Trichome overexpression of another pectin metabolism gene, pectin methylesterase QRT1, prevented papillae formation."]
 
 The abstract does not say whether pectate lyase activity was assayed on GLH3 protein.
 
 ### Original glh screen (PMID:24014871, Suo et al. 2013, J Exp Bot; full text cached)
 
-- glh3 was one of five new GLH loci. [PMID:24014871 "Complementation tests within this group showed that the mutants were affected in five different genes: GLH1, GLH2, GLH3, GLH4, and GLH5."]
-- The phenotype is limited to papillae: [PMID:24014871 "Trichomes in glh1 and glh3 mutants displayed cell-wall defects restricted to papillae formation."] and [PMID:24014871 "We did not detect a significant change in trichome cellulose in glh1 and glh3 mutants."]
-- The allele was weak in this study: [PMID:24014871 "The most transparent glh1 and glh2 trichomes showed the strongest defects in papillae development, while the weaker glassy mutants glh3 and glh4 showed a moderate decrease in papillae density and coverage."]
+- glh3 was one of five new GLH loci. [source: PMID:24014871 "Complementation tests within this group showed that the mutants were affected in five different genes: GLH1, GLH2, GLH3, GLH4, and GLH5."]
+- The phenotype is limited to papillae: [source: PMID:24014871 "Trichomes in glh1 and glh3 mutants displayed cell-wall defects restricted to papillae formation."] and [source: PMID:24014871 "We did not detect a significant change in trichome cellulose in glh1 and glh3 mutants."]
+- The allele was weak in this study: [source: PMID:24014871 "The most transparent glh1 and glh2 trichomes showed the strongest defects in papillae development, while the weaker glassy mutants glh3 and glh4 showed a moderate decrease in papillae density and coverage."]
   This differs from the 2026 abstract ("Papillae do not develop"). The 2026 paper may
   have used other alleles or measures; this cannot be checked without its full text.
-- Extra branching: [PMID:24014871 "In contrast, glh3 mutants formed more trichome branches exhibiting 29% four-branched and 1% five-branched trichomes."]
+- Extra branching: [source: PMID:24014871 "In contrast, glh3 mutants formed more trichome branches exhibiting 29% four-branched and 1% five-branched trichomes."]
   It is not known whether the GLH3 lesion itself causes this. The 2026 abstract does not mention it.
-- Genetic interaction with HDG2: [PMID:24014871 "This additive double-mutant phenotype suggested that the HDG2 and GLH3 genes promote papillae formation independently and that the GLH3 gene is not a probable target of the HDG2 transcription factor."]
-- Papillae function: [PMID:24014871 "Taken together, our data suggested that GLH genes promote papillae development and that papillae confer light-reflective properties on trichomes."]
+- Genetic interaction with HDG2: [source: PMID:24014871 "This additive double-mutant phenotype suggested that the HDG2 and GLH3 genes promote papillae formation independently and that the GLH3 gene is not a probable target of the HDG2 transcription factor."]
+- Papillae function: [source: PMID:24014871 "Taken together, our data suggested that GLH genes promote papillae development and that papillae confer light-reflective properties on trichomes."]
 
 ### Upstream regulators (the other GLH genes)
 

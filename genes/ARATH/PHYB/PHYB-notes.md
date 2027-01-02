@@ -12,25 +12,25 @@ PHYB is a **red/far-red light photoreceptor** that undergoes photoconversion bet
 - **Pr form**: Absorbs red light (~660nm), inactive form
 - **Pfr form**: Absorbs far-red light (~730nm), active form that translocates to nucleus
 
-The protein functions as a **homodimer** and contains a covalently-linked **phytochromobilin chromophore** (at Cys-357) [PMID:24982198 "Crystal structure shows homodimer with phytochromobilin"].
+The protein functions as a **homodimer** and contains a covalently-linked **phytochromobilin chromophore** (at Cys-357) [PMID:24982198; quoted from the paper, not in our copy: Crystal structure shows homodimer with phytochromobilin].
 
 ## Key Biological Roles
 
 ### 1. Photomorphogenesis
-- Inhibits hypocotyl elongation in red light [PMID:8453299 "hy3 mutants have long hypocotyls"]
+- Inhibits hypocotyl elongation in red light [PMID:8453299; quoted from the paper, not in our copy: hy3 mutants have long hypocotyls]
 - Promotes seedling de-etiolation
 - Controls stomatal development and function [PMID:19363093]
 
 ### 2. Flowering Time Regulation
-- Regulates photoperiodic flowering [PMID:22904146 "interacts with VOZ1/VOZ2 to regulate flowering"]
+- Regulates photoperiodic flowering [PMID:22904146; not found word for word in our copy: interacts with VOZ1/VOZ2 to regulate flowering]
 - Interacts with CONSTANS (CO) through PHL [PMID:24127609]
 
 ### 3. Circadian Clock Regulation
-- Controls circadian phase [PMID:12177480 "oop1 mutant has altered circadian timing"]
+- Controls circadian phase [source: PMID:12177480 "we characterize one mutant, out of phase 1 (oop1), with the circadian phenotype of altered phase."]
 - Regulates circadian calcium oscillations [PMID:17982000]
 
 ### 4. Temperature Sensing
-- Functions as a thermosensor [PMID:27789797 "Phytochromes function as thermosensors"]
+- Functions as a thermosensor "Phytochromes function as thermosensors" (PMID:27789797)
 - Pfr form is destabilized at warm temperatures
 - Associates with promoters in temperature-dependent manner to repress PIF4 targets [PMID:27789797]
 - Senses daytime temperature via HEMERA [PMID:30635559]
@@ -111,7 +111,7 @@ Based on UniProt and structure:
 
 These notes were written for the duplicate review in `genes/ARATH/P14713/`, which covered the same protein (P14713). That folder has been retired and the review now lives here. The GOA file was refreshed and the conflicting verdicts were reconciled:
 
-- The histidine-kinase rows (GO:0000155 IEA and IBA, GO:0000160 IBA) are now REMOVE. Plant phytochromes carry a histidine kinase-related domain that lacks the residues needed for HK activity [PMID:19286967 "plant phys have unique C termini that contain two PAS domains and a region homologous to two-component histidine kinases but lacking residues critical to HK activity"]. Before the merge, this file had them as ACCEPT and P14713 had them as KEEP_AS_NON_CORE.
+- The histidine-kinase rows (GO:0000155 IEA and IBA, GO:0000160 IBA) are now REMOVE. Plant phytochromes carry a histidine kinase-related domain that lacks the residues needed for HK activity [source: PMID:19286967 "plant phys have unique C termini that contain two PAS domains and a region homologous to two-component histidine kinases but lacking residues critical to HK activity"]. Before the merge, this file had them as ACCEPT and P14713 had them as KEEP_AS_NON_CORE.
 - Plasma membrane (ISM and IBA) is now REMOVE, because PHYB is a soluble protein found in the cytoplasm and nucleus.
 - Response to temperature stimulus is now ACCEPT, and thermosensing has been added as a second core function (P14713's view). The sensing is done by the thermal reversion of PHYB's own Pfr state.
 - Sequence-specific DNA binding stays MODIFY → promoter-specific chromatin binding. P14713's core function built on sequence-specific DNA binding was not carried over.

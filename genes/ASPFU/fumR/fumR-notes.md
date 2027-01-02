@@ -13,11 +13,8 @@ Southern blot, and found no obvious growth-rate or developmental defect in the
 deletion strain. The transcriptional effect was specific and strong:
 `Afu8g00370`, the PKS gene, had negligible expression at 48 h and 72 h in the
 deletion background, and other predicted fumagillin-cluster genes were
-minimally expressed as well [PMID:24116213, "Our results indicate that all
-genes were minimally expressed in the ∆fumR mutant compared to the wild type at
-both time points tested"]. Consistent with that expression loss, LC-MS detected
-no fumagillin in the mutant [PMID:24116213, "Deletion of fumR resulted in
-complete absence of fumagillin production."].
+minimally expressed as well [source: PMID:24116213 "Our results indicate that all genes were minimally expressed in the ∆fumR mutant compared to the wild type at both time points tested"]. Consistent with that expression loss, LC-MS detected
+no fumagillin in the mutant [source: PMID:24116213 "Deletion of fumR resulted in complete absence of fumagillin production."].
 
 The positive regulation rows are the most exact biological-process annotations.
 The biosynthetic enzymes in this cluster make fumagillin and pseurotin A; FumR

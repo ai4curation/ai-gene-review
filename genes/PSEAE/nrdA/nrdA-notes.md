@@ -4,13 +4,9 @@ No deep-research provider was available. Literature: PMID:16829681 (abstract onl
 
 ## Biology
 
-- Class Ia RNR R1 subunit [PMID:16829681 "The RNR of this study (class Ia) is a complex of the NrdA
-  protein harboring the active site and the allosteric sites and the NrdB protein harboring a tyrosyl
-  radical necessary to initiate catalysis."].
-- Duplicated ATP-cone, only the first functional [PMID:16829681 "The N-terminal ATP-cone (ATP-c1) is
-  allosterically functional, whereas the internal ATP-cone lacks allosteric activity."].
-- Complex [PMID:16829681 "The P. aeruginosa wild type NrdA and NrdB proteins form an extraordinarily
-  tight complex with a suggested alpha4beta4 composition."].
+- Class Ia RNR R1 subunit [source: PMID:16829681 "The RNR of this study (class Ia) is a complex of the NrdA protein harboring the active site and the allosteric sites and the NrdB protein harboring a tyrosyl radical necessary to initiate catalysis."].
+- Duplicated ATP-cone, only the first functional [source: PMID:16829681 "The N-terminal ATP-cone (ATP-c1) is allosterically functional, whereas the internal ATP-cone lacks allosteric activity."].
+- Complex [source: PMID:16829681 "The P. aeruginosa wild type NrdA and NrdB proteins form an extraordinarily tight complex with a suggested alpha4beta4 composition."].
 - P. aeruginosa also has class II (nrdJab; genes/PSEAE/nrdJa) and class III RNRs.
 
 ### Annotation decisions

@@ -22,7 +22,8 @@ def build_supporting_text_validator(publications_dir: Optional[Path] = None):
     ``--config`` — so the repo-local ``findings`` path and the CLI/``supported_by``
     path agree. In particular this loads ``literal_bracket_patterns``, which keep
     bracketed chemical notation such as ``[4Fe-4S]`` or ``[Na(+)]`` from being
-    stripped as citation markers, and ``skip_prefixes`` / ``unknown_prefix_severity``.
+    stripped as citation markers. Only references it can read are judged (see
+    ``reference_scope``).
     ``cache_dir`` is taken from ``publications_dir`` and ``fetch_full_text`` is
     forced off regardless of what the config declares. A literature quote may
     also match the cached record's title (see ``title_matching``), or exactly match
@@ -38,9 +39,11 @@ def build_supporting_text_validator(publications_dir: Optional[Path] = None):
         )
     except ImportError:
         return None, publications_dir
+    from ai_gene_review.validation.reference_scope import install_reference_scope
     from ai_gene_review.validation.title_matching import install_title_matching
 
     install_title_matching()
+    install_reference_scope()
 
     config_data: dict = {}
     config_path = project_root / "conf" / "reference_validator_config.yaml"

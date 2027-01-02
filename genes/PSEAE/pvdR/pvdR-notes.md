@@ -4,19 +4,19 @@
 
 - Imperi et al. 2009 (full text read, PMC2787144) identify PA2389-PA2390-opmQ as a
   tripartite ABC exporter and rename the genes pvdR/pvdT
-  [PMID:19906986 "we identified a tripartite ATP-binding cassette efflux transporter, here named PvdRT-OpmQ, which translocates PVD from the periplasmic space to the extracellular milieu"].
+  [source: PMID:19906986 "we identified a tripartite ATP-binding cassette efflux transporter, here named PvdRT-OpmQ, which translocates PVD from the periplasmic space to the extracellular milieu"].
   All evidence is mutant phenotype with complementation
-  [PMID:19906986 "Conversely, PA2389 , PA2390 , and opmQ mutants accumulated five- to sixfold higher amounts of PVD than wild-type PAO1, suggesting an involvement of these genes in PVD export."].
+  [source: PMID:19906986 "Conversely, PA2389 , PA2390 , and opmQ mutants accumulated five- to sixfold higher amounts of PVD than wild-type PAO1, suggesting an involvement of these genes in PVD export."].
   No antibiotic resistance contribution
-  [PMID:19906986 "the PvdRT-OpmQ efflux system does not provide any contribution to P. aeruginosa resistance to antibiotics belonging to the classes of tetracyclines, aminoglycosides, β-lactams and macrolides, and chloramphenicol"].
+  [source: PMID:19906986 "the PvdRT-OpmQ efflux system does not provide any contribution to P. aeruginosa resistance to antibiotics belonging to the classes of tetracyclines, aminoglycosides, β-lactams and macrolides, and chloramphenicol"].
   Lower PVD yield of mutants attributed to reduced synthesis secondary to the export defect
-  [PMID:19906986 "our preliminary results suggest that the lower PVD levels in their culture supernatants are a result of reduced PVD synthesis rather than of impaired secretion of de novo synthesized PVD"].
+  [source: PMID:19906986 "our preliminary results suggest that the lower PVD levels in their culture supernatants are a result of reduced PVD synthesis rather than of impaired secretion of de novo synthesized PVD"].
 - Hannauer et al. 2010 (abstract): pump also secretes newly made PVD
-  [PMID:21035449 "due to their inability to efficiently secrete into the media newly synthesized PVD"].
+  [source: PMID:21035449 "due to their inability to efficiently secrete into the media newly synthesized PVD"].
 - Hannauer et al. 2012 (abstract): exports PVD-metal complexes
-  [PMID:22187978 "the PvdRT-OpmQ efflux pump exports unwanted metals complexed with PVD from the bacterium"].
+  [source: PMID:22187978 "the PvdRT-OpmQ efflux pump exports unwanted metals complexed with PVD from the bacterium"].
 - Yeterian et al. 2010 (abstract): recycling
-  [PMID:23766114 "prevented recycling of PVDI from the periplasm into the extracellular medium"].
+  [source: PMID:23766114 "prevented recycling of PVDI from the periplasm into the extracellular medium"].
 
 ## PseudoCAP IBA-seed assessment
 

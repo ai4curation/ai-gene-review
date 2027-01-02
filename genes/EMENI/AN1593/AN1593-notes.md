@@ -12,18 +12,11 @@ full text for PMID:22506079, and a manual web/literature sweep.
   reports that pbcR overexpression strongly upregulated the cluster HMGR
   `AN1593.4`, and proposes that AN1593 provides mevalonate-derived isoprenoid
   precursors for ent-pimara-8(14),15-diene biosynthesis
-  [PMID:22506079, "The highly upregulated genes were homologous to GGPP synthase;
-  AN1592.4 (307,000-fold), HMG-CoA reductase; AN1593.4 (12,000-fold), diterpene
-  synthase; AN1594.4 (21,700-fold)"; PMID:22506079, "Based on the data presented
-  here, we suggest a model for ent-pimara-8(14),15-diene biosynthesis in
-  Aspergillus nidulans. Specifically, HMG-CoA reductase (AN1593.4) functions in
-  the mevalonate pathway, which produces isoprenoid precursors."].
+  [source: PMID:22506079 "The highly upregulated genes were homologous to GGPP synthase; AN1592.4 (307,000-fold), HMG-CoA reductase; AN1593.4 (12,000-fold), diterpene synthase; AN1594.4 (21,700-fold)"] [source: PMID:22506079 "Based on the data presented here, we suggest a model for ent-pimara-8(14),15-diene biosynthesis in Aspergillus nidulans. Specifically, HMG-CoA reductase (AN1593.4) functions in the mevalonate pathway, which produces isoprenoid precursors."].
 - Bromann et al. 2016 was checked because UniProt cites it, but the cached record
   is abstract-only and mainly describes using A. nidulans as a heterologous
   monoterpene/diterpene host while referring back to the previously identified
-  pbcR cluster [PMID:27098256, "Previously, we identified a novel diterpene gene
-  cluster in A. nidulans and showed that overexpression of the cluster-specific
-  transcription factor (pbcR) led to ent-pimara-8(14),15-diene (PD) production."].
+  pbcR cluster [source: PMID:27098256 "Previously, we identified a novel diterpene gene cluster in A. nidulans and showed that overexpression of the cluster-specific transcription factor (pbcR) led to ent-pimara-8(14),15-diene (PD) production."].
 
 ### PAINT alignment
 

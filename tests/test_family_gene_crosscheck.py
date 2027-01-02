@@ -23,6 +23,7 @@ from ai_gene_review.validation.family_gene_crosscheck import (
     gene_actions_for_term,
     index_genes_by_family,
 )
+from tests.frozen_repo import FROZEN_REPO
 
 FAMILY = "PANTHER:PTHR11022"
 CATALYTIC_SF = "PANTHER:PTHR11022:SF77"
@@ -402,15 +403,16 @@ def test_viral_records_are_indexed_as_out_of_paint_tree(tmp_path):
 
 
 # --------------------------------------------------------------------------
-# Against the real corpus
+# Against frozen copies of real reviews
 # --------------------------------------------------------------------------
 
 
 @pytest.mark.integration
 def test_real_pgrp_family_and_genes_agree():
-    """The committed PGRP family review does not contradict any ANOGA PGRP gene review."""
+    """The PGRP family review does not contradict any ANOGA PGRP gene review."""
     results = crosscheck_family_review(
-        Path("interpro/panther/PTHR11022/PTHR11022-review.yaml")
+        FROZEN_REPO / "interpro/panther/PTHR11022/PTHR11022-review.yaml",
+        genes_dir=FROZEN_REPO / "genes",
     )
     conflicts = [r for r in results if r.verdict is Verdict.CONFLICT]
     assert not conflicts, [str(c) for c in conflicts]
@@ -421,7 +423,7 @@ def test_real_pgrp_family_and_genes_agree():
 @pytest.mark.integration
 def test_flipping_a_real_gene_to_accept_produces_a_conflict(tmp_path):
     """Corrupting PGRPLC's action to ACCEPT makes the cross-check fire."""
-    src = Path("genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml")
+    src = FROZEN_REPO.joinpath("genes/ANOGA/PGRPLC/PGRPLC-ai-review.yaml")
     doc = yaml.safe_load(src.read_text())
     flipped = 0
     for ann in doc["existing_annotations"]:
@@ -439,7 +441,7 @@ def test_flipping_a_real_gene_to_accept_produces_a_conflict(tmp_path):
         "DR   PANTHER; PTHR11022:SF41; PEPTIDOGLYCAN-RECOGNITION PROTEIN LC-RELATED; 1.\n"
     )
     review = yaml.safe_load(
-        Path("interpro/panther/PTHR11022/PTHR11022-review.yaml").read_text()
+        FROZEN_REPO.joinpath("interpro/panther/PTHR11022/PTHR11022-review.yaml").read_text()
     )
     index = index_genes_by_family(tmp_path / "genes")
     results = check_scope_violations(review, index) + check_pruning_conflicts(review, index)
@@ -453,7 +455,8 @@ def test_real_pias_family_excepts_gei17_jak_stat():
     """PTHR10782 excepts C. elegans GEI-17 from the SF94 JAK-STAT scope, and the
     gei-17 review's REMOVE agrees with it rather than conflicting."""
     results = crosscheck_family_review(
-        Path("interpro/panther/PTHR10782/PTHR10782-review.yaml")
+        FROZEN_REPO / "interpro/panther/PTHR10782/PTHR10782-review.yaml",
+        genes_dir=FROZEN_REPO / "genes",
     )
     conflicts = [r for r in results if r.verdict is Verdict.CONFLICT]
     assert not conflicts, [str(c) for c in conflicts]

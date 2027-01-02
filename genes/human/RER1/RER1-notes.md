@@ -1,0 +1,44 @@
+# RER1 evidence notes
+
+## Membrane cargo retrieval
+
+Myc-tagged human RER1 complements mislocalization of a Sec12 reporter in budding yeast. In HeLa cells, tagged receptor occurs at Golgi and peripheral ER–Golgi elements. High expression changes that distribution (PMID:9309388). Endogenous hRer1p overlaps more extensively with ERGIC-53 than with GM130. The nicastrin work distinguishes endogenous co-IP in HeLa cells, mouse nicastrin/PEN-2 constructs expressed in HeLa, and APH-1 knockout mouse fibroblasts (PMID:17325205). It did not recover PEN-2 under its particular co-IP conditions. The independent PEN-2 study reports that interaction with Rer1 depends on a transmembrane asparagine and limits surface delivery of the unassembled subunit (PMID:17668005). This evidence supports recognition of some unassembled membrane clients. It does not establish recognition of every subunit by the same determinant.
+
+GO:7770094 ER membrane protein retrieval receptor activity. QuickGO checked 2027-01-01. The definition expressly includes exposed transmembrane determinants. It descends from GO:0038024, cargo receptor activity. Its soluble-client sibling GO:0046923 covers KDEL receptors. Human KDELR1 (P24390) and KDELR3 (O43731) both carry that sibling. Human RER1 and budding yeast Rer1 (P25560) lack the exact membrane-client term in the QuickGO snapshot, as does the complete exact-term query. The human binding and complementation experiments establish the function independently. The production GO-CAM index on main contained no RER1/O15258 entry.
+
+QuickGO defines GO:0006621 in terms of soluble ER resident proteins. Its later examples mention transmembrane signals. The yeast seed PMID:8707815 demonstrates retrieval through the membrane span of integral Sec12p. GO:0035437 covers this result. Support for retrograde traffic extends to all three tested Arabidopsis proteins in a common yeast rescue assay (PMID:10737146). AtRer1B is independently described as a Golgi membrane reporter in plant cells (PMID:10972878).
+
+## Location, cargo identity and downstream phenotypes
+
+The strongest site evidence is endogenous ERGIC-53 colocalization in HeLa cells (PMID:17325205). Both untagged and myc-tagged wild-type protein overlap GM130 in HEK293 cells, and the C-terminal deletion alters that pattern (PMID:28877262). The HPA human subcellular summary for HPA051400 is consistent with a Golgi pool. The retained Golgi and ERGIC rows supply the location of the receptor. Yeast Rer1p-GFP cycles back to the ER (PMID:11238450). The electronic human ER assignment comes from the client's destination. Strong overexpression in HeLa produces ER-like structures, and basal receptor residence in the human ER is not established by that manipulation.
+
+Mouse C2C12 involvement in AChR alpha retention and altered delivery of the cargo to the surface are explicit in PMID:21187406. The mouse binding IPI instead points to PMID:20956802, a study of beta1 integrins and erythropoiesis. Figure 3 and the surface fractions in Fig. S1 of the muscle paper need traceable excerpts to verify the binding and the proposed localization of Rer1 itself. The human ERGIC result is independent of these questions. Mouse neuromuscular junction size and changes in amyloid-beta output after changing RER1 abundance are physiological consequences of client trafficking. No direct neurotransmitter signaling or proteolytic activity follows (PMID:21187406, PMID:23043097). Unassembled DAP12 interaction and the human THP-1 deletion phenotype extend the substrate repertoire (PMID:39008111). Alpha-synuclein levels fell upon RER1 overexpression in human kidney and neuroglioma cells (PMID:28877262). That study does not establish direct recognition of a membrane-spanning retrieval signal in alpha-synuclein.
+
+The human review was checked against primary papers, the HPA entry, the human UniProt record and the live QuickGO annotations and definitions. The Perplexity runner was unavailable. All 19 imported records, including three separate HuRI partners, were compared with the live response. None included an annotation extension.
+
+## Ontology version
+
+GO:0038024 cargo receptor activity. The repository validator rejects the active QuickGO child GO:7770094 both as an ontology term and in its molecular-activity enum. Use the parent until the ontology refresh permits the exact term. Yeast Rer1p physically couples Sec12p to the coatomer route (PMID:11238450), whereas KDELR1 and KDELR3 recognize the soluble-client signals. The human phenotype, rescue and interaction evidence support a membrane-cargo receptor independently of the comparator annotations.
+
+## Superseded extension interpretation (earlier review on 2027-01-01)
+
+GO:0031333 negative regulation of protein-containing complex assembly. QuickGO places it under GO:0043254 and defines regulation in terms of the frequency, rate or extent of assembly. The HeLa experiment measured assembly intermediates and mature gamma-secretase. Endogenous immature nicastrin is the shared binding partner for RER1 and APH-1. The process extension names nicastrin as input and gamma-secretase as the complex whose assembly is regulated. [source: PMID:17325205 "The simplest interpretation of our data is that the Rer1p–NCT interaction titrates the amount of NCT available for binding to APH-1."]
+
+## Gamma-secretase assembly and retrieval (revised 2027-01-01)
+
+GO:0031333 negative regulation of protein-containing complex assembly. The sole extension identifies the shared client, nicastrin, as input (RO:0002233). RO:0002234 requires the process to leave its participant in a new state at the end. The gel measures how RER1 dosage limits assembly of gamma-secretase. The regulated complex is named in the row reason. [Relation Ontology record](https://www.ebi.ac.uk/ols4/ontologies/ro/properties/http%253A%252F%252Fpurl.obolibrary.org%252Fobo%252FRO_0002234)
+
+RER1 dosage changed the mature complex in opposite directions in the HeLa system. [source: PMID:17325205 "When Rer1p is down-regulated, the relative amount of mature γ-secretase complex is clearly increased both in HeLa cells and in WT MEFs, in line with the cell surface biotinylation data discussed in the previous paragraph."] [source: PMID:17325205 "This was confirmed in an overexpression experiment showing that high expression of Rer1p in HeLa cells resulted in relatively lower levels of mature complexes and an increase of subcomplexes (Fig. 7 B)."]
+
+Chronic knockout in HAP1 cells instead reduces complex stability. [source: PMID:30260951 "Notably, the reduction in γ-secretase complex was recovered upon addition of BafA1, which inhibits lysosomal function, suggesting that γ-secretase subunits are largely targeted to and degraded in lysosomes in the absence of Rer1."]
+
+Comparator check, QuickGO 2027-01-01. The retrieval proteins KDELR1 and KDELR3 and budding yeast Rer1p lack GO:0031333. Other proteins that sequester client proteins during assembly, including CLU and CRYAB, carry GO:0031333 with cargo or complex extensions. The RER1 decision rests on the competition and native-gel experiments. Neither the existing retrieval rows nor the production GO-CAM index describes this RER1 regulatory step.
+
+The Golgi and ERGIC evidence includes endogenous HeLa imaging. [source: PMID:17325205 "Fixed HeLa cells were processed for indirect double immunofluorescence labeling using antibodies against hRer1p and GM130 (A) or ERGIC-53 (B)."] For the Sec12p cargo class, the yeast study identifies its topology. [source: PMID:8707815 "Yeast Sec12p is a type II transmembrane protein in the ER, which is essential for the formation of transport vesicles."]
+
+
+The request mirrored at `issues/go-annotation/6719` names PTN000078466 and proposes GO:0046923 for soluble ER lumen cargo. The determinants tested on nicastrin, PEN-2 and yeast Sec12p lie in membrane spans, supporting the membrane-cargo child GO:7770094. The closing comment reports that annotations were made, without identifying their final term. [Nicastrin](https://pubmed.ncbi.nlm.nih.gov/17325205/) · [PEN-2](https://pubmed.ncbi.nlm.nih.gov/17668005/) · [Sec12p](https://pubmed.ncbi.nlm.nih.gov/11238450/)
+
+## Cargo receptor term after the ontology refresh
+
+When the repository ontology and molecular-function enum include GO:7770094, change GO:0038024 to GO:7770094 on the NEW molecular-function row and in `core_functions.molecular_function`. The HeLa coimmunoprecipitation establishes cargo recognition. Coat engagement is inferred from yeast Rer1p tail binding, alpha-COP-dependent Sec12p reporter recycling and complementation by myc-tagged human RER1. [HeLa assay](https://pubmed.ncbi.nlm.nih.gov/17325205/) · [Coatomer binding](https://pubmed.ncbi.nlm.nih.gov/11238450/) · [Yeast recycling](https://pubmed.ncbi.nlm.nih.gov/9152025/) · [Human complementation](https://pubmed.ncbi.nlm.nih.gov/9309388/)

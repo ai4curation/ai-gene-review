@@ -40,11 +40,11 @@ rests on the PANTHER tree; both copies are on zebrafish chromosome 5 and synteny
 
 **Literature.** The pair was named by Maeda et al. 2014. Later papers attribute it to the teleost duplication by
 citation, not by analysis:
-[PMID:25114259 "There are two zebrafish tmc2 genes in the Ensembl genome database (release 73), and we designated the paralogous gene isolated in the screen as tmc2a , and the gene duplicate as tmc2b ."]
-[PMID:33490059 "Tmc2a and tmc2b paralogs are the result of a whole-genome duplication that occurred in teleost fish between 300 and 450 million years ago (Taylor et al., 2001)."]
+[source: PMID:25114259 "There are two zebrafish tmc2 genes in the Ensembl genome database (release 73), and we designated the paralogous gene isolated in the screen as tmc2a , and the gene duplicate as tmc2b ."]
+[source: PMID:33490059 "Tmc2a and tmc2b paralogs are the result of a whole-genome duplication that occurred in teleost fish between 300 and 450 million years ago (Taylor et al., 2001)."]
 Both copies, and tmc1, are on one chromosome:
-[PMID:25114259 "All three genes are located on chromosome 5, with tmc1 and tmc2b directly adjacent to one another ( Fig. S2 )."]
-[PMID:29269857 "To determine if tmc2a and tmc2b genetically interact to enable mechanotransduction, we successfully lesioned both of these genes, which reside on Chromosome 5, separated by ~39.9 centiMorgans."]
+[source: PMID:25114259 "All three genes are located on chromosome 5, with tmc1 and tmc2b directly adjacent to one another ( Fig. S2 )."]
+[source: PMID:29269857 "To determine if tmc2a and tmc2b genetically interact to enable mechanotransduction, we successfully lesioned both of these genes, which reside on Chromosome 5, separated by ~39.9 centiMorgans."]
 
 **My check** ([RESULTS.md](../../../../genes/DANRE/tmc2a/tmc2a-bioinformatics/RESULTS.md)).
 
@@ -69,7 +69,7 @@ around tmc2b. A small-scale duplication in the teleost stem cannot be excluded w
 ## 2. Protein-level comparison
 
 - **Identity.** 68.0% identity and 78.5% similarity over 937 columns
-  ([annotation-comparison.md](annotation-comparison.md)); published: [PMID:29269857 "Tmc2a and Tmc2b have a 69% amino acid sequence similarity."]
+  ([annotation-comparison.md](annotation-comparison.md)); published: [source: PMID:29269857 "Tmc2a and Tmc2b have a 69% amino acid sequence similarity."]
 - **Against the outgroup.** Tmc2a is closer to gar TMC2 than Tmc2b is (71.8% versus 67.2% identity; RESULTS.md). Ensembl
   Compara gives the same picture against medaka: tmc2a is 77% identical to its one-to-one medaka orthologue, tmc2b
   68% to its own (RESULTS.md). Tmc2b has changed more since the duplication. What
@@ -77,15 +77,15 @@ around tmc2b. A small-scale duplication in the teleost stem cannot be excluded w
 - **Architecture.** Both are full-length TMC proteins with the TMC domain (InterPro IPR012496) and the TM helices of
   the family (UniProt entries).
 - **Partner binding.** The Tmc2a N-terminus binds the Pcdh15a cytoplasmic domain; Tmc2b binding was not tested:
-  [PMID:25114259 "Tmc2a interacted with both CD1 and CD3 isoforms of Pcdh15a, demonstrating that binding is not restricted to a particular Pcdh15a isoform."]
+  [source: PMID:25114259 "Tmc2a interacted with both CD1 and CD3 isoforms of Pcdh15a, demonstrating that binding is not restricted to a particular Pcdh15a isoform."]
 - **Rescue.** A hair-cell Tmc2b transgene rescues all end organs of the triple mutant:
-  [PMID:32371604 "The results described above (1) confirm the expectation that concurrent disruption of tmc1/2a/2b leads to complete loss of MET activity and (2) reveal that exogenous Tmc2b-mEGFP can rescue auditory/vestibular deficits and restore FM labeling in all mechanosensory end organs."]
+  [source: PMID:32371604 "The results described above (1) confirm the expectation that concurrent disruption of tmc1/2a/2b leads to complete loss of MET activity and (2) reveal that exogenous Tmc2b-mEGFP can rescue auditory/vestibular deficits and restore FM labeling in all mechanosensory end organs."]
   The reciprocal test was attempted and failed for technical reasons:
-  [PMID:32371604 "The Tg(myo6b:tmc2a-mEGFP-pA) construct failed to express Tmc2a-mEGFP."]
+  [source: PMID:32371604 "The Tg(myo6b:tmc2a-mEGFP-pA) construct failed to express Tmc2a-mEGFP."]
 - **Possible functional difference.** Neuromast hair cells that also express Tmc2a respond more strongly than cells
   with Tmc2b alone, and the difference disappears in tmc2a mutants:
-  [PMID:36905930 "This idea is supported by our results, as we show that the calcium signals in hair bundles expressing both Tmc2b and Tmc2a are larger compared to those expressing just Tmc2b (Figure 6)."]
-  [PMID:36905930 "Molecular mechanisms that may permit P-to-A sensitive hair cells to have enhanced responses are Tmc2a and Tmc2b homomerization or Tmc2a and Tmc2b heteromerization within mechanotransduction channels (Figure S6)."]
+  [source: PMID:36905930 "This idea is supported by our results, as we show that the calcium signals in hair bundles expressing both Tmc2b and Tmc2a are larger compared to those expressing just Tmc2b (Figure 6)."]
+  [source: PMID:36905930 "Molecular mechanisms that may permit P-to-A sensitive hair cells to have enhanced responses are Tmc2a and Tmc2b homomerization or Tmc2a and Tmc2b heteromerization within mechanotransduction channels (Figure S6)."]
   This could be a property of the Tmc2a protein or simply more channel subunits in those cells; the data do not
   separate the two.
 
@@ -96,28 +96,28 @@ do the same is untested.
 ## 3. Expression
 
 - **Hair cells only, both copies.**
-  [PMID:25114259 "In contrast to the broad expression pattern of pcdh15a in the larval brain and sensory hair cells ( 5 ), expression of tmc1 , tmc2a , and tmc2b genes was restricted to hair cells of the inner ear and lateral line organ"]
+  [source: PMID:25114259 "In contrast to the broad expression pattern of pcdh15a in the larval brain and sensory hair cells ( 5 ), expression of tmc1 , tmc2a , and tmc2b genes was restricted to hair cells of the inner ear and lateral line organ"]
 - **Organ bias.**
-  [PMID:25114259 "However, semiquantitative PCR with larval tissues suggests that tmc2a is expressed predominantly in the inner ear, whereas tmc1 and tmc2b appear to be more abundant in lateral-line hair cells."]
-  [PMID:25114259 "In the lateral-line neuromasts, only tmc2b was robustly detected by in situ hybridization"]
+  [source: PMID:25114259 "However, semiquantitative PCR with larval tissues suggests that tmc2a is expressed predominantly in the inner ear, whereas tmc1 and tmc2b appear to be more abundant in lateral-line hair cells."]
+  [source: PMID:25114259 "In the lateral-line neuromasts, only tmc2b was robustly detected by in situ hybridization"]
 - **Within the lateral line.** tmc2a is only in hair cells of one orientation:
-  [PMID:36905930 "Interestingly, Tmc2b and Tmc2a proteins, which constitute the mechanotransduction channels in neuromasts, distribute asymmetrically so that Tmc2a is expressed in hair cells of only one orientation."]
+  [source: PMID:36905930 "Interestingly, Tmc2b and Tmc2a proteins, which constitute the mechanotransduction channels in neuromasts, distribute asymmetrically so that Tmc2a is expressed in hair cells of only one orientation."]
 - **Within the ear (HCR, 1-15 dpf).** Zonal split with overlap:
-  [PMID:38035267 "tmc1, tmc2b, and cib3 are largely expressed in peripheral or extrastriolar hair cells, whereas tmc2a and cib2 are enriched in central or striolar hair cells."]
-  [PMID:38035267 "Our data indicate that the top layer largely expresses tmc2a, whereas the bottom layer of hair cells expresses all three tmc paralogues (Figure 4E)."]
-  [PMID:37952940 "The expression of tmc2b was also observed in a subset of hair cells within the striolar region that overlapped with tmc2a expression ( Fig. 3 C )."]
+  [source: PMID:38035267 "tmc1, tmc2b, and cib3 are largely expressed in peripheral or extrastriolar hair cells, whereas tmc2a and cib2 are enriched in central or striolar hair cells."]
+  [source: PMID:38035267 "Our data indicate that the top layer largely expresses tmc2a, whereas the bottom layer of hair cells expresses all three tmc paralogues (Figure 4E)."]
+  [source: PMID:37952940 "The expression of tmc2b was also observed in a subset of hair cells within the striolar region that overlapped with tmc2a expression ( Fig. 3 C )."]
 - **Different regulators.** tmc2a behaves as an ear gene that prdm1a represses in the lateral line; tmc2b does not:
-  [PMID:40825768 "In prdm1a mutants all lateral line hair cells express tmc2a, suggesting that mutant lateral line hair cells acquired an ear hair cell fate (Fig. 2p)."]
-  [PMID:40825768 "On the other hand, the paralog tmc2b is highly expressed in the sibling and prdm1a mutant lateral line hair cells, suggesting that it is not regulated by prdm1a (Supplementary Fig. 2l)."]
+  [source: PMID:40825768 "In prdm1a mutants all lateral line hair cells express tmc2a, suggesting that mutant lateral line hair cells acquired an ear hair cell fate (Fig. 2p)."]
+  [source: PMID:40825768 "On the other hand, the paralog tmc2b is highly expressed in the sibling and prdm1a mutant lateral line hair cells, suggesting that it is not regulated by prdm1a (Supplementary Fig. 2l)."]
   Esrp1/2 stabilize tmc2a but not tmc2b mRNA:
-  [PMID:40086870 "Meanwhile, our data demonstrated that Esrp1/2 regulates the mRNA stability of tmc1 and tmc2a but not tmc2b ."]
+  [source: PMID:40086870 "Meanwhile, our data demonstrated that Esrp1/2 regulates the mRNA stability of tmc1 and tmc2a but not tmc2b ."]
 - **Public resources.** ZFIN curated records place both copies in the ear and neuromasts; Bgee has no calls for tmc2a
   and three for tmc2b (neuromast hair cell by in situ; low bulk RNA-seq calls in muscle and tail that are not
   hair-cell resolved) ([expression_output.txt](../../../../genes/DANRE/tmc2a/tmc2a-bioinformatics/expression_output.txt)).
 - **Pre-duplication state.** Not measured in gar. In mouse, Tmc2 is expressed in vestibular hair cells, at lower
   levels than Tmc1, and is not detected in adult cochlear hair cells. Mammals have no lateral line.
-  [PMID:39773557 "Tmc2 expression increases during development but remains below Tmc1 levels in both type I and type II hair cells upon maturation (Figure 1C)."]
-  [PMID:39484049 "Tmc2 is not detected in adult mouse HCs; however, both tmc2a and tmc2b are highly expressed in zHCs with expression values greater than tmc1."]
+  [source: PMID:39773557 "Tmc2 expression increases during development but remains below Tmc1 levels in both type I and type II hair cells upon maturation (Figure 1C)."]
+  [source: PMID:39484049 "Tmc2 is not detected in adult mouse HCs; however, both tmc2a and tmc2b are highly expressed in zHCs with expression values greater than tmc1."]
 
 The copies overlap in many cells. The difference is in which cells each dominates, and it is set by different
 regulators (prdm1a, Esrp1/2).
@@ -140,35 +140,35 @@ None of these alleles was characterized for mutant mRNA decay. No RNA-less allel
 **tmc2a**
 
 - Hearing: reduced saccular microphonics; the main hearing Tmc:
-  [PMID:32371604 "Interestingly, the tmc2a single mutants ( n = 8) had significantly reduced microphonic signals compared with WT siblings ( n = 7) and were the only single-gene mutants with such a deficit"]
-  [PMID:32371604 "Together, these results demonstrate a Tmc2a > Tmc2b > Tmc1 hierarchy in the detection of sound."]
+  [source: PMID:32371604 "Interestingly, the tmc2a single mutants ( n = 8) had significantly reduced microphonic signals compared with WT siblings ( n = 7) and were the only single-gene mutants with such a deficit"]
+  [source: PMID:32371604 "Together, these results demonstrate a Tmc2a > Tmc2b > Tmc1 hierarchy in the detection of sound."]
 - Cristae: upper-layer hair cells need Tmc2a:
-  [PMID:32371604 "Together, our experiments reveal that, in cristae, hair cells stratify into an upper, Tmc2a-dependent layer of teardrop-shaped cells, and a lower, Tmc1/2b-dependent tier of gourd-shaped cells."]
+  [source: PMID:32371604 "Together, our experiments reveal that, in cristae, hair cells stratify into an upper, Tmc2a-dependent layer of teardrop-shaped cells, and a lower, Tmc1/2b-dependent tier of gourd-shaped cells."]
 - Utricle: high-frequency sensitivity:
-  [PMID:37952940 "We found that Tmc2a function correlates with the broadest range of frequency sensitivity, whereas Tmc2b mainly contributes to lower-frequency responses."]
+  [source: PMID:37952940 "We found that Tmc2a function correlates with the broadest range of frequency sensitivity, whereas Tmc2b mainly contributes to lower-frequency responses."]
 - Lateral line: loss of the response asymmetry between hair-cell orientations:
-  [PMID:36905930 "Remarkably, loss of Tmc2a does not impact hair cell orientation but abolishes the functional asymmetry as measured by recording extracellular potentials and calcium imaging."]
+  [source: PMID:36905930 "Remarkably, loss of Tmc2a does not impact hair cell orientation but abolishes the functional asymmetry as measured by recording extracellular potentials and calcium imaging."]
 
 **tmc2b**
 
 - Lateral line: most hair cells lose transduction, hearing is normal:
-  [PMID:29269857 "94 ± 1.2% (n = 55) of control hair cells loaded fluorophore; in contrast, 35 ± 1.8% (n = 48) of tmc2b −/− hair cells loaded (Fig. 3d), confirming Tmc2b is absolutely required for a subpopulation of hair cells within a single neuromast."]
-  [PMID:29269857 "In mutants, no defects in hair bundle morphology (Supplementary Fig. 2a–d) or hearing (Supplementary Fig. 2f, g) were observed."]
+  [source: PMID:29269857 "94 ± 1.2% (n = 55) of control hair cells loaded fluorophore; in contrast, 35 ± 1.8% (n = 48) of tmc2b −/− hair cells loaded (Fig. 3d), confirming Tmc2b is absolutely required for a subpopulation of hair cells within a single neuromast."]
+  [source: PMID:29269857 "In mutants, no defects in hair bundle morphology (Supplementary Fig. 2a–d) or hearing (Supplementary Fig. 2f, g) were observed."]
 - Vestibular: the main copy for the utricle:
-  [PMID:32371604 "The two double-mutant combinations that gave rise to a deficit included the tmc2b sa8817 allele, suggesting that Tmc2b is the primary contributor to vestibular end organ function."]
+  [source: PMID:32371604 "The two double-mutant combinations that gave rise to a deficit included the tmc2b sa8817 allele, suggesting that Tmc2b is the primary contributor to vestibular end organ function."]
 
 **Both copies**
 
 - Lateral line: the double mutant abolishes all transduction, and the residual activity of tmc2b mutants depends on
   tmc2a:
-  [PMID:29269857 "Overall, these findings indicate that the residual activity in the tmc2b −/− mutant is dependent on Tmc2a."]
-  [PMID:32167554 "Since it is known that lateral line function is wholly dependent on Tmc2a and Tmc2b, our results demonstrate that normal hearing uses at least one protein beyond that used by the lateral line, Tmc1 ( Fig. 10 )."]
+  [source: PMID:29269857 "Overall, these findings indicate that the residual activity in the tmc2b −/− mutant is dependent on Tmc2a."]
+  [source: PMID:32167554 "Since it is known that lateral line function is wholly dependent on Tmc2a and Tmc2b, our results demonstrate that normal hearing uses at least one protein beyond that used by the lateral line, Tmc1 ( Fig. 10 )."]
 - Ear: the double mutant hears intermittently, and the triple (with tmc1) is deaf:
-  [PMID:32167554 "By examining tmc2b cwr2 tmc2a cwr3 double and tmc2b cwr8 tmc1 cwr4 tmc2a cwr6 triple mutants, we demonstrate that the double mutant has attenuated hearing attributable to diminished mechanotransduction, but the triple mutant is deaf owing to extinguished mechanotransduction"]
-  [PMID:32371604 "While tmc2b single mutants do not have a significant reduction in microphonic potentials, the reduction in tmc2a/2b double mutants ( p = 0.0001; n = 6; t = 6.77; df = 8.43) is more severe than when tmc2a alone is disrupted ( Fig. 7 A )."]
+  [source: PMID:32167554 "By examining tmc2b cwr2 tmc2a cwr3 double and tmc2b cwr8 tmc1 cwr4 tmc2a cwr6 triple mutants, we demonstrate that the double mutant has attenuated hearing attributable to diminished mechanotransduction, but the triple mutant is deaf owing to extinguished mechanotransduction"]
+  [source: PMID:32371604 "While tmc2b single mutants do not have a significant reduction in microphonic potentials, the reduction in tmc2a/2b double mutants ( p = 0.0001; n = 6; t = 6.77; df = 8.43) is more severe than when tmc2a alone is disrupted ( Fig. 7 A )."]
 - Compensation: no upregulation of tmc2a or tmc1 in tmc2b mutants, and none of tmc2a or tmc2b in tmc1 mutants:
-  [PMID:29269857 "These findings indicate that these genes are not upregulated in response to genetic inactivation of tmc2b."]
-  [PMID:32167554 "Expression of tmc2a mRNA or tmc2b mRNA in the tmc1 mutants did not increase and was similar to controls ( Supplementary Material, Figure S2 )."]
+  [source: PMID:29269857 "These findings indicate that these genes are not upregulated in response to genetic inactivation of tmc2b."]
+  [source: PMID:32167554 "Expression of tmc2a mRNA or tmc2b mRNA in the tmc1 mutants did not increase and was similar to controls ( Supplementary Material, Figure S2 )."]
   Paralog upregulation in tmc2a mutants was not reported.
 
 ## 5. Fate classification

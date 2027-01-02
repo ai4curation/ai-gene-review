@@ -8,24 +8,17 @@ remains PENDING or UNDECIDED.
 - Q88HU8 is an unreviewed KT2440 protein, so the Ku mechanism is treated as a
   family-supported inference, not as direct experimentation on this protein.
 - The target UniProt record supports double-stranded-DNA-end binding and LigD
-  recruitment [file:PSEPK/ku/ku-uniprot.txt "Binds linear dsDNA with 5'- and
-  3'- overhangs"] [file:PSEPK/ku/ku-uniprot.txt "Recruits and stimulates the
-  ligase activity of LigD."].
+  recruitment [source: file:PSEPK/ku/ku-uniprot.txt "Binds linear dsDNA with 5'- and 3'- overhangs"] [source: file:PSEPK/ku/ku-uniprot.txt "Recruits and stimulates the ligase activity of LigD."].
 - PTHR41251 PAINT places double-stranded DNA binding at PTN002222140 using
   P9WKD9 and the Pseudomonas aeruginosa Ku Q9I1W5 as experimental seeds
-  [file:interpro/panther/PTHR41251/PTHR41251-paint.tsv
-  "PTN002222140	GO:0003690"].
+  [source: file:interpro/panther/PTHR41251/PTHR41251-paint.tsv "PTN002222140 GO:0003690"].
 - Pseudomonas aeruginosa Ku protects both DNA ends and works with LigD
-  [PMID:20018881 "Ku afforded virtually complete protection from both
-  exonucleases"] [PMID:20018881 "PaeKu stimulated ribonucleotide addition to
-  DSB ends by PaePOL and DSB end sealing by LigD."].
+  [source: PMID:20018881 "Ku afforded virtually complete protection from both exonucleases"] [source: PMID:20018881 "PaeKu stimulated ribonucleotide addition to DSB ends by PaePOL and DSB end sealing by LigD."].
 - Direct P. putida genetics shows that Ku loss changes the mutation spectrum
-  under carbon starvation [PMID:25942369 "Both the absence of LigD or Ku
-  resulted in"]. The cached paper is abstract-only, so it supports the
+  under carbon starvation [source: PMID:25942369 "Both the absence of LigD or Ku resulted in"]. The cached paper is abstract-only, so it supports the
   physiological phenotype but is not treated as a direct biochemical assay.
 - A second target-organism study perturbed NHEJ-associated enzymes during
-  Cas9-induced DSB repair [PMID:36475478 "removal or overproduction of
-  NHEJ-associated P. putida KT2440 enzymes on"]. This directly anchors the NHEJ
+  Cas9-induced DSB repair [source: PMID:36475478 "removal or overproduction of NHEJ-associated P. putida KT2440 enzymes on"]. This directly anchors the NHEJ
   process assignment while leaving detailed Ku chemistry to family evidence.
 
 The broad DNA-binding annotation is modified to GO:0003690. Broad DNA repair
@@ -50,7 +43,7 @@ the presence of Ku is required at some sites.” The strongest Ku dependence is 
 mcb1; pyrF repair persists. LigD overexpression changes mcb1 mutation spectra.
 Cas9 survivors, altered mutation spectra and direct protein chemistry are different
 evidence types: not every survivor establishes an end-joining event.
-[file:analysis/module_audits/bacterial_nonhomologous_end_joining/literature-acquisition-20261107/Sharaev2022-English.txt]
+[DOI:10.1134/S0026893322060152, open-access English edition of PMID:36475478]
 
 PMID:25942369 examines carbon-starvation mutagenesis in P. putida. Its available
 canonical abstract does not identify the strain. An earlier uncached publisher
@@ -114,3 +107,10 @@ Fresh validation, history and rendering results are recorded separately under
 ## 2026-11-08 — recovery PR review follow-up
 
 Replace functional methods-only quotes with result statements; retain construct provenance in reference findings and notes. Restore and distinguish three primary sources behind the original NHEJ assessment; retain the newer native-pathway limits. Original annotation payloads and raw-source files remain unchanged.
+
+## Follow-up 2026-12-25
+
+The repository copy of the Sharaev et al. 2022 English full text was removed from
+`analysis/module_audits/` (no full-text copies are retained per review). The review now cites
+`DOI:10.1134/S0026893322060152`; the RESULTS sentence on LigD dispensability is recorded as
+`supporting_text_fulltext`, because the cached DOI record holds only the abstract.

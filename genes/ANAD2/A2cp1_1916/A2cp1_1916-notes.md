@@ -25,8 +25,7 @@ GO:0016798 (medium).
   AVDGETLGHH) at the GH57 nucleophile and proton-donor HMM columns; conserved family-wide in
   DUF3536 proteins (583/583, 582/583).
 - CAZy GH57_6 (run `gh57-cazy`), with GSU2359 and DVU_2472. Characterized GH57_6:
-  three alpha-amylases and PoGH57 [PMID:38930854 "Both enzymes exhibited activity on
-  amylose and MD18."].
+  three alpha-amylases and PoGH57 [source: PMID:38930854 "Both enzymes exhibited activity on amylose and MD18."].
 - Identities (run `gh57-identity`): GSU2359 45.4%, DVU_2472 39.1%, PoGH57 38.9%, Amo45 37.6%.
 - Neighbourhood (run `gh57-synteny`): no alpha-glucan or trehalose gene within 5 genes in
   2CP-1 (neighbours: vWA protein, ThiD, MarC, GDSL lipase, ABC transporter), nor in 2CP-C or

@@ -2,10 +2,10 @@
 
 Reviewed UniProt Q88C19 is cardiolipin synthase A. It contains two PLD
 phosphodiesterase domains and is assigned the PG+PG cardiolipin reaction
-RHEA:31451 [UniProtKB:Q88C19, "Reaction=2 a 1,2-diacyl-sn-glycero-3-phospho-(1'-sn-glycerol) = a"].
+RHEA:31451 [source: file:PSEPK/clsA/clsA-uniprot.txt "Reaction=2 a 1,2-diacyl-sn-glycero-3-phospho-(1'-sn-glycerol) = a cardiolipin + glycerol"].
 
 P. putida KT2440 lipidomics detects cardiolipin and the pathway reconstruction
-includes two cardiolipin synthase loci [PMID:21895997, "cls, cls‐2 – cardiolipin synthase"].
+includes two cardiolipin synthase loci [source: PMID:21895997 "cls, cls‐2 – cardiolipin synthase"].
 This supports the pathway context but does not resolve the condition-specific
 division of labor among KT2440 paralogs.
 

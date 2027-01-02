@@ -103,7 +103,7 @@ def test_guard_passes_on_root_commit(tmp_path: Path):
 
 def test_guard_runs_ungated_before_the_path_filter():
     workflow = yaml.safe_load((ROOT / ".github/workflows/main.yaml").read_text())
-    steps = workflow["jobs"]["validation"]["steps"]
+    steps = workflow["jobs"]["test"]["steps"]
     names = [s.get("name") for s in steps]
     guard = steps[names.index("Reject newly added gene review HTML")]
     assert guard["run"] == "bash .github/scripts/reject_added_review_html.sh"

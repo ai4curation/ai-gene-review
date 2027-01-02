@@ -1,0 +1,12 @@
+# Trm112 interface in the PANTHER 19.0 alignment
+
+Human TRMT112 Phe107 (Q9UI30, sequence version 1) maps to alignment column 106.
+
+PTHR12773:SF0 (125 leaves): - 5, F 95, V 1, Y 24.
+PTHR12773:SF3 (2 leaves): F 2.
+PTHR12773:SF5 (3 leaves): F 3.
+HUMAN Q9UI30 (PTN002489670): F.
+YEAST P53738 (PTN000299425): Y.
+TRYB2 Q57X98 (PTN002291815): Y.
+ARATH Q9C9R3 (PTN000299441): F.
+ARATH Q8LFJ5 (PTN001400093): F.

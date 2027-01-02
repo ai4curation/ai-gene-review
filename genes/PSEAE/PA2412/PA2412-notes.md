@@ -5,10 +5,10 @@ PA2412 could not be retrieved; all three PseudoCAP papers are abstract only.
 
 ## Literature
 
-- Deletion phenotype [PMID:17502378 "Our results demonstrate that PA2412 is necessary for the production or secretion of pyoverdine at normal levels. The PA2412 deletion strain is able to use exogenously produced pyoverdine"].
-- Co-expression [PMID:17502378 "Coexpressed with the pyoverdine synthetic enzymes is a 72-amino acid MbtH-like family member designated PA2412."].
-- Ochsner 2002 is a GeneChip study [PMID:12207696 "Under low-iron conditions, expression of 26 genes or operons was reduced in a DeltapvdS mutant"]; the abstract does not state a PA2412 mutant was assayed.
-- Lamont and Martin 2003 mutated candidates [PMID:12686626 "The candidate genes were mutated and the effects of the mutations on pyoverdine production were determined."]; PA2412 not named in the abstract.
+- Deletion phenotype [source: PMID:17502378 "Our results demonstrate that PA2412 is necessary for the production or secretion of pyoverdine at normal levels. The PA2412 deletion strain is able to use exogenously produced pyoverdine"].
+- Co-expression [source: PMID:17502378 "Coexpressed with the pyoverdine synthetic enzymes is a 72-amino acid MbtH-like family member designated PA2412."].
+- Ochsner 2002 is a GeneChip study [source: PMID:12207696 "Under low-iron conditions, expression of 26 genes or operons was reduced in a DeltapvdS mutant"]; the abstract does not state a PA2412 mutant was assayed.
+- Lamont and Martin 2003 mutated candidates [source: PMID:12686626 "The candidate genes were mutated and the effects of the mutations on pyoverdine production were determined."]; PA2412 not named in the abstract.
 
 ## PseudoCAP IBA-seed assessment
 

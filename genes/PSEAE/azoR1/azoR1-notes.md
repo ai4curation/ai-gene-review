@@ -12,20 +12,20 @@ search returned API errors during this session.
 ### Literature
 
 - PA0785, annotated as acpD, is an FMN azoreductase
-  [PMID:17904577 "The purified recombinant enzyme exhibits activity corresponding to that of azoreductase but not acpD."],
+  [source: PMID:17904577 "The purified recombinant enzyme exhibits activity corresponding to that of azoreductase but not acpD."],
   with one FMN per subunit
-  [PMID:17904577 "Each recombinant protein molecule has an estimated molecular mass of 23,050 Da and one non-covalently bound FMN as co-factor."].
+  [source: PMID:17904577 "Each recombinant protein molecule has an estimated molecular mass of 23,050 Da and one non-covalently bound FMN as co-factor."].
 - Quinone reductase activity of the purified enzyme, NADPH as donor
-  [PMID:24915188 "Rates of quinone reduction were obtained by monitoring the absorbance at 340 nm for oxidation of either NADPH (paAzoR1) or NADH (paAzoR2 and paAzoR3)."];
+  [source: PMID:24915188 "Rates of quinone reduction were obtained by monitoring the absorbance at 340 nm for oxidation of either NADPH (paAzoR1) or NADH (paAzoR2 and paAzoR3)."];
   quinones are far better substrates than azo compounds
-  [PMID:24915188 "Rates of quinone reduction in all cases were up to two orders of magnitude higher than were observed for reduction of azo substrates"].
+  [source: PMID:24915188 "Rates of quinone reduction in all cases were up to two orders of magnitude higher than were observed for reduction of azo substrates"].
   The paper frames the family as two-electron reducers
-  [PMID:24915188 "Two electron reduction reactions of quinones are carried out by a group of enzymes known as NAD(P)H quinone oxidoreductases."]
+  [source: PMID:24915188 "Two electron reduction reactions of quinones are carried out by a group of enzymes known as NAD(P)H quinone oxidoreductases."]
   but did not determine the product.
 - Nitrofurazone reduction
-  [PMID:22355582 "azoreductases have a wider role in drug metabolism than previously thought as they can also reduce and hence activate nitrofurazone"].
+  [source: PMID:22355582 "azoreductases have a wider role in drug metabolism than previously thought as they can also reduce and hence activate nitrofurazone"].
 - E. coli ortholog AzoR protects against electrophilic quinones
-  [PMID:19666717 "These data indicated that AzoR is a quinone reductase providing resistance to thiol-specific stress caused by electrophilic quinones."].
+  [source: PMID:19666717 "These data indicated that AzoR is a quinone reductase providing resistance to thiol-specific stress caused by electrophilic quinones."].
   No P. aeruginosa mutant phenotype is reported for any of the three azoR genes.
 
 ### Decisions

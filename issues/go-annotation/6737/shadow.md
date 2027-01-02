@@ -74,9 +74,7 @@ human ALKBH7, both with direct experimental support, and the Fe2OG core is retai
 throughout. That row is sound and should stay at the Eukaryota node.
 
 The primary literature reaches the same view of the relationship independently:
-[PMID:21949882 "Ofd2, on the other hand, does not show strong similarity to any of the
-human AlkB homologs, and might represent a unique fungal evolutionary clade of AlkB
-homologs."] The PANTHER alignment agrees — 23% identity over 180 columns between ofd2 and
+[source: PMID:21949882 "Ofd2, on the other hand, does not show strong similarity to any of the human AlkB homologs, and might represent a unique fungal evolutionary clade of AlkB homologs."] The PANTHER alignment agrees — 23% identity over 180 columns between ofd2 and
 Q9BT30 — yet places both in subfamily SF0, whose name is ALKBH7's.
 
 ## Where the mitochondrial assertion should go, and why not Metazoa
@@ -103,8 +101,7 @@ hold.
 ## The fatty-acid row is weaker than the mitochondrial one
 
 `GO:0006631` rests on a single IMP on mouse Alkbh7 from the knockout obesity study, whose
-authors hedge the link themselves: [PMID:23572141 "Alkbh7, directly or indirectly,
-facilitates the utilization of short-chain fatty"]. A knockout metabolic phenotype
+authors hedge the link themselves: [source: PMID:23572141 "Alkbh7, directly or indirectly, facilitates the utilization of short-chain fatty"]. A knockout metabolic phenotype
 establishes that the gene product is *required* for normal fatty-acid use; it does not
 establish that the product performs any step of fatty-acid metabolism, and ALKBH7's known
 activity is demethylation of mitochondrial tRNA. This should not be propagated anywhere in
@@ -117,10 +114,8 @@ GO_REF:0000002 from **InterPro:IPR032870**, "Alpha-ketoglutarate-dependent dioxy
 homologue 7-like" — a family-level entry whose mapping carries ALKBH7's mammalian
 damage-response biology to every member, the same mechanism as the PAINT problem in a
 different resource. For ofd2 the cognate activity was sought and not found
-[PMID:21949882 "We were not able to detect DNA repair activities for Ofd2, as previously
-observed"] and the deletion has no survival phenotype
-[PMID:21949882 "This result was supported by survival analysis of the ofd2− mutant,
-suggesting that Ofd2 is not a functional AlkB homolog."]. The row is removed in the gene
+[source: PMID:21949882 "We were not able to detect DNA repair activities for Ofd2, as previously observed"] and the deletion has no survival phenotype
+[source: PMID:21949882 "This result was supported by survival analysis of the ofd2− mutant, suggesting that Ofd2 is not a functional AlkB homolog."]. The row is removed in the gene
 review. The mapping should not be withdrawn: human ALKBH7 has its own IDA for that term.
 
 ## Work done

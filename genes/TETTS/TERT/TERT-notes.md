@@ -25,26 +25,19 @@
 TERT is the protein half of a ribonucleoprotein; the RNA half (TER) supplies the template.
 This is explicit in the founding Tetrahymena work:
 
-- [PMID:10944124 "The ribonucleoprotein enzyme telomerase extends chromosome ends by copying a
-  specific template sequence within its integral RNA component."]
-- [PMID:10944124 "Only two telomerase components are known to be essential for properly
-  templated telomerase activity assayed on oligonucleotide substrates: the telomerase RNA and
-  the telomerase reverse transcriptase (TERT) protein."]
-- [PMID:10944124 "An active recombinant telomerase RNP is minimally composed of this RNA and
-  the telomerase reverse transcriptase (TERT) protein"]
+- [source: PMID:10944124 "The ribonucleoprotein enzyme telomerase extends chromosome ends by copying a specific template sequence within its integral RNA component."]
+- [source: PMID:10944124 "Only two telomerase components are known to be essential for properly templated telomerase activity assayed on oligonucleotide substrates: the telomerase RNA and the telomerase reverse transcriptase (TERT) protein."]
+- [source: PMID:10944124 "An active recombinant telomerase RNP is minimally composed of this RNA and the telomerase reverse transcriptase (TERT) protein"]
 
 So the activity is a property of the TERT+TER pair. TERT, however, is the subunit that carries
 the RT active site and that determines template use — the discriminating result of
 PMID:10944124 is that single substitutions *in TERT* change template boundaries, processivity
 and nucleotide selectivity:
 
-- [PMID:10944124 "several residues in reverse transcriptase motifs 1, 2, A and D are critical
-  for specific aspects of internal template use"]
-- [PMID:10944124 "Our results indicate that TERT contributes directly to RNA template
-  definition and the characteristics of template use."]
+- [source: PMID:10944124 "several residues in reverse transcriptase motifs 1, 2, A and D are critical for specific aspects of internal template use"]
+- [source: PMID:10944124 "Our results indicate that TERT contributes directly to RNA template definition and the characteristics of template use."]
 - The Y623A (motif A) substitution destroys deoxy/ribo discrimination:
-  [PMID:10944124 "We conclude that the major qualitative change in activity of the Class 5
-  enzyme derives from a loss of dNTP/rNTP selectivity."]
+  [source: PMID:10944124 "We conclude that the major qualitative change in activity of the Class 5 enzyme derives from a loss of dNTP/rNTP selectivity."]
 
 Catalytically this is an RNA-templated DNA polymerase (EC 2.7.7.49; Rhea:RHEA:22508 per
 `TERT-uniprot.txt`), but one whose template is internal — which is exactly the distinction GO
@@ -57,19 +50,16 @@ ancestors (QuickGO ancestor query), i.e. true but entailed.
 **Telomerase RNA (TER).** The TRBD is the high-affinity TER-binding module, and the TEN domain
 adds non-sequence-specific RNA contact:
 
-- [PMID:23552895 "Two TER regions, loop 4 (L4) next to the p65 "] xRRM2 interaction site and
+- [source: PMID:23552895 "Two TER regions, loop 4 (L4) next to the p65"] xRRM2 interaction site and
   the TERT high-affinity binding element (TBE) 5′ to the template bind the TERT TRBD (the
   sentence continues past the quotable ASCII run).
-- [PMID:16462747 "The positively charged C terminus, which becomes ordered upon interaction
-  with other macromolecules, is involved in binding RNA in a non-sequence-specific manner."]
-- [PMID:26472759 "This study reveals the paths of TER in the TERT-TER-p65 catalytic core and
-  single-stranded DNA exit"]
+- [source: PMID:16462747 "The positively charged C terminus, which becomes ordered upon interaction with other macromolecules, is involved in binding RNA in a non-sequence-specific manner."]
+- [source: PMID:26472759 "This study reveals the paths of TER in the TERT-TER-p65 catalytic core and single-stranded DNA exit"]
 
 **Telomeric DNA.** Importantly, what TERT binds is the *single-stranded* 3′ telomeric primer,
 not duplex telomeric repeat DNA. The TEN crystal structure paper is explicit:
 
-- [PMID:16462747 "These residues are crucial for telomerase catalytic activity, and several of
-  them are required for sequence-specific binding of a single-stranded telomeric DNA primer."]
+- [source: PMID:16462747 "These residues are crucial for telomerase catalytic activity, and several of them are required for sequence-specific binding of a single-stranded telomeric DNA primer."]
 
 This is the basis for proposing `GO:0043047 single-stranded telomeric DNA binding`
 (a child of `GO:0042162 telomeric repeat DNA binding`, QuickGO) in place of the parent term.
@@ -80,56 +70,37 @@ The composition is *Tetrahymena*-specific and must not be read off human telomer
 cached primary literature:
 
 - Catalytic core = TERT + TER + **p65/TAP65** (a La-family protein):
-  [PMID:23552895 "Three of these subunits are required for in vivo assembly of a catalytically
-  active RNP: TERT, TER, and the La-family protein p65"]
+  [source: PMID:23552895 "Three of these subunits are required for in vivo assembly of a catalytically active RNP: TERT, TER, and the La-family protein p65"]
 - Seven (later nine) reciprocally co-purifying subunits, each needed for telomere maintenance:
-  [PMID:19941821 "Each of seven telomerase proteins is required for telomere maintenance and
-  copurifies active RNP."]
-  [PMID:19941821 "The catalytic core (p65-TER-TERT) is assembled with a three-protein
-  subcomplex (p75-p45-p19) and two peripheral subunits (p82 and p50)."]
+  [source: PMID:19941821 "Each of seven telomerase proteins is required for telomere maintenance and copurifies active RNP."]
+  [source: PMID:19941821 "The catalytic core (p65-TER-TERT) is assembled with a three-protein subcomplex (p75-p45-p19) and two peripheral subunits (p82 and p50)."]
 - p75-p45-p19 was later identified as a **CST** (CTC1-STN1-TEN1) paralog, and Teb1 as part of
   an RPA paralog **TEB**:
-  [PMID:26472759 "The p75-p45-p19 subcomplex is identified as another RPA-related complex, CST
-  (CTC1-STN1-TEN1)."]
-  [PMID:26472759 "we identify two additional proteins that form a complex (TEB) with
-  single-stranded telomere DNA-binding protein Teb1, paralogous to heterotrimeric replication
-  protein A (RPA)"]
+  [source: PMID:26472759 "The p75-p45-p19 subcomplex is identified as another RPA-related complex, CST (CTC1-STN1-TEN1)."]
+  [source: PMID:26472759 "we identify two additional proteins that form a complex (TEB) with single-stranded telomere DNA-binding protein Teb1, paralogous to heterotrimeric replication protein A (RPA)"]
 - Architecture: TERT sits at the centre; p50 is the hub to 7-1-4 and Teb1:
-  [PMID:23552895 "Fitting with high-resolution structures reveals the organization of TERT,
-  TER and p65 in the ribonucleoprotein (RNP) catalytic core."]
-  [PMID:23552895 "The TERT TRBD, RT domain, and C-terminal extension (CTE) form a ring that
-  encircles an active site cavity"]
-  [PMID:26472759 "extensive subunit interactions of the TERT essential N-terminal domain, p50,
-  and TEB"]
+  [source: PMID:23552895 "Fitting with high-resolution structures reveals the organization of TERT, TER and p65 in the ribonucleoprotein (RNP) catalytic core."]
+  [source: PMID:23552895 "The TERT TRBD, RT domain, and C-terminal extension (CTE) form a ring that encircles an active site cavity"]
+  [source: PMID:26472759 "extensive subunit interactions of the TERT essential N-terminal domain, p50, and TEB"]
 
 **Division of labour that matters for annotation.** High repeat-addition processivity and the
 tether to the chromosome end are supplied by Teb1/p82 and p50, *not* by TERT:
-[PMID:19941821 "DNA-interacting subunits other than telomerase reverse transcriptase (TERT)
-and telomerase RNA (TER) have been hypothesized to account for high repeat addition
-processivity of telomerase holoenzyme compared to the minimal catalytic RNP."] and
-[PMID:23552895 "reveals the organization of holoenzyme subunits that confer processivity and
-bridge telomerase to telomeres"]. So processivity-specific or telomere-recruitment-specific
+[source: PMID:19941821 "DNA-interacting subunits other than telomerase reverse transcriptase (TERT) and telomerase RNA (TER) have been hypothesized to account for high repeat addition processivity of telomerase holoenzyme compared to the minimal catalytic RNP."] and
+[source: PMID:23552895 "reveals the organization of holoenzyme subunits that confer processivity and bridge telomerase to telomeres"]. So processivity-specific or telomere-recruitment-specific
 terms belong to those subunits, not to TERT.
 
 ## 5. p65/TAP65 relationship (reviewed in parallel; do not duplicate here)
 
 p65 is an assembly/architectural factor acting on TER, upstream of and within the RNP:
 
-- [PMID:15696174 "The telomerase reverse transcriptase (TERT) and telomerase RNA (TER) alone
-  can assemble into active enzyme in a heterologous cell extract"] — i.e. p65 is dispensable
+- [source: PMID:15696174 "The telomerase reverse transcriptase (TERT) and telomerase RNA (TER) alone can assemble into active enzyme in a heterologous cell extract"] — i.e. p65 is dispensable
   *in vitro* in rabbit reticulocyte lysate but required *in vivo*.
-- [PMID:15696174 "These findings demonstrate that in the presence of TER, p65 and TERT
-  associate to form a ternary complex."] — the p65–TERT association is **TER-bridged**, not a
+- [source: PMID:15696174 "These findings demonstrate that in the presence of TER, p65 and TERT associate to form a ternary complex."] — the p65–TERT association is **TER-bridged**, not a
   direct protein–protein interaction.
-- [PMID:15696174 "Coassembly of p65 did not affect the primer-extension activity of
-  T. thermophila TERT reconstituted with TER in RRL"] — p65 does not add catalytic activity.
-- [PMID:20713447 "the binding of p65 to stems I and IV of telomerase RNA (TER) causes a
-  conformational change that facilitates the subsequent binding of telomerase reverse
-  transcriptase (TERT) to TER"]
-- [PMID:20713447 "p65 acts as a molecular buttress within the assembled RNP, mutually
-  stabilizing TER and TERT in catalytically active conformations"]
-- [PMID:20713447 "Several TER mutants exhibited telomerase activity only in the presence of
-  p65"]
+- [source: PMID:15696174 "Coassembly of p65 did not affect the primer-extension activity of T. thermophila TERT reconstituted with TER in RRL"] — p65 does not add catalytic activity.
+- [source: PMID:20713447 "the binding of p65 to stems I and IV of telomerase RNA (TER) causes a conformational change that facilitates the subsequent binding of telomerase reverse transcriptase (TERT) to TER"]
+- [source: PMID:20713447 "p65 acts as a molecular buttress within the assembled RNP, mutually stabilizing TER and TERT in catalytically active conformations"]
+- [source: PMID:20713447 "Several TER mutants exhibited telomerase activity only in the presence of p65"]
 
 Annotation consequence: both TERT and p65 are legitimately `part_of GO:0000333 telomerase
 catalytic core complex` and `part_of GO:0005697 telomerase holoenzyme complex`. The
@@ -182,8 +153,7 @@ acted on.
 No `NEW` rows were proposed. The obvious candidates were tested and rejected:
 
 - *"telomerase holoenzyme complex assembly" (GO:1905323)* — TERT is the thing being assembled;
-  the assembly work is done by p65 ([PMID:20713447 "p65 acts as a molecular buttress within the
-  assembled RNP, mutually stabilizing TER and TERT in catalytically active conformations"]).
+  the assembly work is done by p65 ([source: PMID:20713447 "p65 acts as a molecular buttress within the assembled RNP, mutually stabilizing TER and TERT in catalytically active conformations"]).
   Being required for and consumed by an assembly process is not participation in it.
 - *processivity / telomere-recruitment terms* — the cached literature assigns these to Teb1,
   p82 and p50, explicitly in contrast to TERT ([PMID:19941821], [PMID:23552895]).

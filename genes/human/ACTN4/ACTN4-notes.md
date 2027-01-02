@@ -28,3 +28,15 @@ Falcon deep research could not be generated locally because `just deep-research-
 - Pseudopodium and integrin-binding TAS rows from early neutrophil work predate the cloning of ACTN4 and describe alpha-actinin as a class rather than actinin-4 specifically [PMID:8104223; PMID:1629252].
 - The SCN5A/Nav1.5 paper is principally an ACTN2 study: its abstract identifies alpha-actinin-2 as the channel partner, and ACTN4 appears only as a heterologous isoform tested for binding, with no ACTN4-specific channel trafficking or electrophysiology result [PMID:19943616].
 - The PTHR11915 PAINT nodes for F-actin binding and actin-cytoskeleton organization are compatible with ACTN4, but the Z-disc and muscle-development node is dominated by muscle alpha-actinin evidence and over-propagates sarcomeric biology onto nonmuscle ACTN4.
+
+## Force-dependent binding to F-actin
+
+Mulla et al. measured binding between individual ACTN4 molecules and actin filaments in a cell-free assay [source: PMID:36008604 "To directly test this idea, we tethered single α-actinin-4 molecules to polystyrene beads via DNA handles, and probed their binding to fluorescently tagged actin filaments, which fully coated another set of beads (Figure 1c)."].
+
+Wild-type ACTN4 stayed attached longest at intermediate force [source: PMID:36008604 "The bond lifetime for the wild type α-actinin-4 showed a load dependence consistent with catch bond behavior: short lifetimes at low loads, peaking at an intermediate load (around 4 pN), and decreasing for further increasing loads (Figure 1f, red data)."]. K255E reversed that force dependence over the low-to-intermediate range [source: PMID:36008604 "By contrast, the K255E point mutant showed slip bond behavior, with a lifetime higher than the wild type variant at low loads, consistent with the biochemical data (Figure 1e, and Extended Data Figure 1 and 2), and monotonically decreasing for increasing tensions (Figure 1f, blue data)."].
+
+## ACTN4 and fibroblast spreading
+
+Ehrlicher et al. compared fibroblasts from four human donors, two homozygous for wild-type ACTN4 and two heterozygous for K255E. Figure 3B measures spread area. The K255E cells covered roughly twice the area of the wild-type cells. K255E increases actin-binding affinity, so this comparison leaves the direction of wild-type regulation open. [Ehrlicher et al., Figure 3](https://doi.org/10.1073/pnas.1505652112)
+
+Shao et al. followed mouse lung fibroblasts over time after plating on fibronectin. Actn4-depleted cells spread sooner, and re-expression of human wild-type ACTN4-eGFP slowed them to near-wild-type kinetics. Human ACTN1-eGFP also rescued spreading. The ACTN4 rescue supports GO:1900025 as a context-specific consequence of actin crosslinking. [Shao et al., Figure 2](https://doi.org/10.1371/journal.pone.0013921)

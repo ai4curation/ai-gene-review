@@ -11,4 +11,4 @@ cluster, and no direct substrate or genetic evidence establishes its in-vivo
 reaction or route. Final actions: 1 ACCEPT, 1 MARK_AS_OVER_ANNOTATED, 2
 UNDECIDED; no PENDING row.
 
-Provenance: [UniProt Q88QJ2, "Catalyzes the reduction of dTDP-6-deoxy-L-lyxo-4-hexulose to yield dTDP-L-rhamnose"] and `projects/P_PUTIDA/deep-research/PSEPK__dtdp_l_rhamnose_biosynthesis__ppu00523-deep-research-openscientist.md`.
+Provenance: [source: file:PSEPK/PP_0500/PP_0500-uniprot.txt "Catalyzes the reduction of dTDP-6-deoxy-L-lyxo-4-hexulose to yield dTDP-L-rhamnose"] (UniProt Q88QJ2) and `projects/P_PUTIDA/deep-research/PSEPK__dtdp_l_rhamnose_biosynthesis__ppu00523-deep-research-openscientist.md`.

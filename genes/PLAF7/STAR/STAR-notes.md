@@ -9,8 +9,7 @@ both failed because only the `claude_code` provider was available through
 The 2008 secretome paper identified PFA0210c as a conserved exported protein and
 showed that full-length PFA0210c-GFP is exported into the infected erythrocyte,
 with signal throughout the erythrocyte compartment and in the PV
-[PMID:18551176, "Five GFP-fusions, PFA0210c, PFL0600w, PF14_0607, PFD0495c and
-PFC0435w, were found to be exported to the erythrocyte"]. This supports the PV
+[source: PMID:18551176 "Five GFP-fusions, PFA0210c, PFL0600w, PF14_0607, PFD0495c and PFC0435w, were found to be exported to the erythrocyte"]. This supports the PV
 and host-cell localization rows but did not identify the direct lipid-transfer
 activity.
 
@@ -18,26 +17,18 @@ The 2013 JBC paper is the biochemical anchor. It recognized PF3D7_0104200 as a
 START-domain protein, showed that recombinant PFA0210c transfers PC, PI, PE and
 sphingomyelin between vesicles, mapped PC transfer to a fragment containing the
 START domain, and showed that endogenous protein associates peripherally with
-infected-erythrocyte membranes [PMID:24043620, "recombinant PFA0210 confirmed
-that it can transfer phosphatidylcholine, phosphatidylinositol,
-phosphatidylethanolamine, and sphingomyelin between phospholipid vesicles";
-"PFA0210c associates with membranes in infected erythrocytes at mature stages of
-intracellular parasite growth"].
+infected-erythrocyte membranes [source: PMID:24043620 "recombinant PFA0210 confirmed that it can transfer phosphatidylcholine, phosphatidylinositol, phosphatidylethanolamine, and sphingomyelin between phospholipid vesicles"] [source: PMID:24043620 "PFA0210c associates with membranes in infected erythrocytes at mature stages of intracellular parasite growth"].
 
 The 2016 follow-up showed that the unusual C-terminal extension conserved in
 PFA0210c orthologs negatively regulates phospholipid transfer, and conditional
 excision of the P. falciparum gene in early rings caused severe growth and ring
-morphology defects [PMID:27694132, "the unusual C-terminal extension negatively
-regulates phospholipid transfer activity"; "the protein is essential for growth
-of the parasite during the clinically relevant asexual blood stage life cycle"].
+morphology defects [source: PMID:27694132 "the unusual C-terminal extension negatively regulates phospholipid transfer activity"] [source: PMID:27694132 "the protein is essential for growth of the parasite during the clinically relevant asexual blood stage life cycle"].
 
 The 2024 Nat Commun paper renamed the protein PfSTART1 for a drug-target study:
 M-833-selected resistant parasites carried START-domain substitutions in
 PF3D7_0104200, CRISPR reconstruction of the N309K and N330K substitutions
 conferred resistance, and solvent-PISA/ITC assays supported direct aryl amino
-acetamide binding [PMID:38890312, "Introducing PfSTART1 mutations into wildtype
-parasites reproduces resistance to M-833"; "PfSTART1 binding to the analogues is
-validated using organic solvent-based Proteome Integral Solubility Alteration"].
+acetamide binding [source: PMID:38890312 "Introducing PfSTART1 mutations into wildtype parasites reproduces resistance to M-833"] [source: PMID:38890312 "PfSTART1 binding to the analogues is validated using organic solvent-based Proteome Integral Solubility Alteration"].
 This strengthens the early-ring-development model but is pharmacological target
 validation rather than a source for a new GO term.
 

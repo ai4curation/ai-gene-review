@@ -23,21 +23,13 @@ these searches.
 ## Mouse-specific evidence
 
 - Structure: the 2.1 A structure of the first seven MVP repeats used mouse MVP cDNA
-  [PMID:19779459 "together with the 2.1-A structure of the seven N-terminal domains
-  (R1-R7) of MVP, reveal the interactions governing vault association"].
+  [source: PMID:19779459 "together with the 2.1-A structure of the seven N-terminal domains (R1-R7) of MVP, reveal the interactions governing vault association"].
 - Composition: vaults purified from mouse liver; TEP1 needed for vRNA association
-  [PMID:11149928 "we have uncovered a novel role for TEP1 in vivo as an integral vault
-  protein important for the stabilization and recruitment of the vault RNA to the vault
-  particle"].
-- Knockout: viable and healthy [PMID:12499273 "The MVP(-/-) mice are viable, healthy, and
-  show no obvious abnormalities"]; dendritic cells normal [PMID:12941141 "In conclusion,
-  vaults are not required for primary DC functions"].
+  [source: PMID:11149928 "we have uncovered a novel role for TEP1 in vivo as an integral vault protein important for the stabilization and recruitment of the vault RNA to the vault particle"].
+- Knockout: viable and healthy [source: PMID:12499273 "The MVP(-/-) mice are viable, healthy, and show no obvious abnormalities"]; dendritic cells normal [source: PMID:12941141 "In conclusion, vaults are not required for primary DC functions"].
 - Myeloid phenotypes (Nanjing groups): obesity/atherosclerosis via TRAF6/NF-kappaB
-  [PMID:30996248 "MVP interacts with TRAF6 preventing its recruitment to IRAK1 and
-  subsequent oligomerization and ubiquitination"]; plaque instability via ASK1-JNK
-  [PMID:35387478]; osteoclastogenesis via calcineurin-NFATc1 [PMID:34158848 "MVP
-  negatively regulates osteoclast differentiation and bone resorption via inhibition of
-  calcineurin-NFATc1 signaling"]; osteoclast apoptosis via Fas [PMID:37704623]; fracture
+  [source: PMID:30996248 "MVP interacts with TRAF6 preventing its recruitment to IRAK1 and subsequent oligomerization and ubiquitination"]; plaque instability via ASK1-JNK
+  [PMID:35387478]; osteoclastogenesis via calcineurin-NFATc1 [source: PMID:34158848 "MVP negatively regulates osteoclast differentiation and bone resorption via inhibition of calcineurin-NFATc1 signaling"]; osteoclast apoptosis via Fas [PMID:37704623]; fracture
   repair / M2 polarisation [PMID:37267856].
 - Antiviral: IL-6/IL-8 induction and influenza susceptibility [PMID:26843330]; antibody
   and germinal centre responses [PMID:39069011]; ferroptosis [PMID:41782382].

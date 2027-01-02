@@ -9,9 +9,8 @@
   FAILED. Falcon returned "Failed to authenticate", and the perplexity-lite fallback returned HTTP 401
   insufficient_quota. No deep-research file exists. The review uses the cached literature directly.
 - Literature: there are no horse studies. The only functional study is on the human protein
-  [PMID:18715871 "Our data demonstrate that PP4R4 forms a novel cytosolic complex with PP4c, independent from
-  the complexes containing PP4R1, PP4R2.PP4R3, and alpha4"]. Human PP4R4 binds PP4c specifically
-  [PMID:18715871 "specifically associates with PP4c (and not with the related PP2Ac or PP6c phosphatases)"]
+  [source: PMID:18715871 "Our data demonstrate that PP4R4 forms a novel cytosolic complex with PP4c, independent from the complexes containing PP4R1, PP4R2.PP4R3, and alpha4"]. Human PP4R4 binds PP4c specifically
+  [source: PMID:18715871 "specifically associates with PP4c (and not with the related PP2Ac or PP6c phosphatases)"]
   and the complex is less active than free PP4c in vitro.
 - Evolutionary grounding: A0A9L0S938 is in PANTHER PTHR21467:SF0, the family's only subfamily and the same one as
   human Q6NUP7. Its IBAs come from PTN001087371, the same node as human. My global alignment

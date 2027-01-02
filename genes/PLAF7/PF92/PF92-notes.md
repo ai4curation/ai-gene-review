@@ -19,14 +19,11 @@ UniProt and PubMed records.
 - Gilson et al. 2006 confirmed PF92 GPI anchoring in the clinically relevant
   blood stage by radioactive-glucosamine proteomics and included PF92 in the 11
   proteins that represent most of the detected schizont/merozoite GPI-anchored
-  proteome [PMID:16603573, "proteomic analysis of proteins labeled with
-  radioactive glucosamine identified GPI anchoring"].
+  proteome [source: PMID:16603573 "proteomic analysis of proteins labeled with radioactive glucosamine identified GPI anchoring"].
 - Kennedy et al. 2016 showed that P. falciparum merozoites recruit host factor
   H/FHL-1, identified PF92 as the direct parasite interaction partner, and
   connected PF92 loss to less regulated C3b cleavage and greater
-  complement-mediated merozoite lysis [PMID:26700768, "identified Pf92, a
-  member of the six-cysteine family of Plasmodium surface proteins, as its
-  direct interaction partner"].
+  complement-mediated merozoite lysis [source: PMID:26700768 "identified Pf92, a member of the six-cysteine family of Plasmodium surface proteins, as its direct interaction partner"].
 
 ## Curation decisions
 

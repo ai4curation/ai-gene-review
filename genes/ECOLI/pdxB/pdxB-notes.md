@@ -14,18 +14,11 @@ module; P05459 is the sole seed of PAINT node PTN000107798 (PTHR42938:SF9).
 
 ## Function
 
-- Reaction. [PMID:20831184 "PdxB catalyzes the second step in the biosynthesis
-  of pyridoxal phosphate by oxidizing 4-phospho-d-erythronate (4PE) to
-  2-oxo-3-hydroxy-4-phosphobutanoate (OHPB) with concomitant reduction of
-  NAD(+) to NADH."]
-- Nicotino-enzyme reoxidized by alpha-keto acids. [PMID:20831184 "a variety of
-  physiologically available α-keto acids serve as oxidants of PdxB to sustain
-  multiple turnovers"]
-- Kinetics. [PMID:20831184 "a k(cat) of 1.4 s⁻¹, a K(m) of 2.9 μM"]
-- Dimer. [PMID:20831184 "The protein migrated as an apparent dimer by gel
-  filtration chromatography"]
-- Genetics. [PMID:3029017 "Complementation experiments confirmed that usg-2 is
-  indeed pdxB"]
+- Reaction. [source: PMID:20831184 "PdxB catalyzes the second step in the biosynthesis of pyridoxal phosphate by oxidizing 4-phospho-d-erythronate (4PE) to 2-oxo-3-hydroxy-4-phosphobutanoate (OHPB) with concomitant reduction of NAD(+) to NADH."]
+- Nicotino-enzyme reoxidized by alpha-keto acids. [source: PMID:20831184 "a variety of physiologically available α-keto acids serve as oxidants of PdxB to sustain multiple turnovers"]
+- Kinetics. [source: PMID:20831184 "a k(cat) of 1.4 s⁻¹, a K(m) of 2.9 μM"]
+- Dimer. [source: PMID:20831184 "The protein migrated as an apparent dimer by gel filtration chromatography"]
+- Genetics. [source: PMID:3029017 "Complementation experiments confirmed that usg-2 is indeed pdxB"]
 
 ## Curation decisions
 

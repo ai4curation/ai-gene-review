@@ -64,10 +64,10 @@ Scope: re-examined both GOA rows, description and core functions without using a
 - Pairwise global identity (Rhp-bioinformatics/compare_rhophilins_rereview.py, RESULTS-rereview.md): Rhp is ~34-36% identical to each of human/mouse RHPN1 and RHPN2, which are 41% identical to each other, consistent with Rhp being a pre-duplication co-ortholog of both.
 
 ### Literature
-- [PMID:12221077 "Rhophilin-1 and Rhophilin-2 interacted with both GDP- and GTP-bound RhoA in vitro"; "Rhophilin-2-expressing HeLa cells showed a loss of actin stress fibers"; "the Bro1 and PDZ domains of Rhophilin-2 were required for disassembly"].
-- [PMID:25071083 "Taken together, these results indicate that Rhophilin-1 is an inhibitor of Rho-dependent stress fiber formation in vitro"] — podocyte knockout and overexpression; the IDA source for the PAINT donors.
+- [source: PMID:12221077 "Rhophilin-1 and Rhophilin-2 interacted with both GDP- and GTP-bound RhoA in vitro"] [source: PMID:12221077 "Rhophilin-2-expressing HeLa cells showed a loss of actin stress fibers"] [source: PMID:12221077 "the Bro1 and PDZ domains of Rhophilin-2 were required for disassembly"].
+- [source: PMID:25071083 "Taken together, these results indicate that Rhophilin-1 is an inhibitor of Rho-dependent stress fiber formation in vitro"] — podocyte knockout and overexpression; the IDA source for the PAINT donors.
 - [PMID:12975351] S2-cell RNAi screen lists rhophilin under "No effect on lamellae" (depletion not confirmed by immunoblot). Lamella formation is a Rac/SCAR/Arp2/3 readout, not a stress-fibre assay, so this does not contradict GO:0051497.
-- [PMID:31792377 "active RhoA binds and dissociates rhophilin and NF2/Kibra from STRIPAK"] — mammalian only; kept as a suggested question, not used for annotation.
+- [source: PMID:31792377 "active RhoA binds and dissociates rhophilin and NF2/Kibra from STRIPAK"] — mammalian only; kept as a suggested question, not used for annotation.
 - The deep-research report repeats a secondary statement (Peck 2002 full text) that the single fly rhophilin knockout is embryonic lethal; the primary fly data are unpublished (GenBank submission "Mutations in the Drosophila Rhophilin gene at 13E"), so this is not used as evidence.
 - Note: PMID:14504265 was fetched into publications/ by mistake (a guessed id; it is an unrelated lamin B1 paper) and is not cited.
 

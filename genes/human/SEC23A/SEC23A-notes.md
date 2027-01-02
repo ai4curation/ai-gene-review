@@ -29,15 +29,11 @@ publications, the UniProt record and Reactome entries.
 
 - Localisation to the transitional ER / ER exit sites and associated vesicles by
   immuno-EM; soluble cytosolic ~350 kDa complex; complementation of yeast sec23-1
-  [PMID:8898360 "hSec23Ap is a functional homologue of the yeast Sec23p as the hSec23A
-  isoform complemented the temperature sensitivity of the Saccharomyces cerevisiae
-  sec23-1 mutation at a restrictive temperature of 34 degrees C."]
-- CLSD F382L is a loss of function in cell-free budding [PMID:16980979 "Cell-free vesicle
-  budding assays show that the F382L substitution results in loss of SEC23A function."]
+  [source: PMID:8898360 "hSec23Ap is a functional homologue of the yeast Sec23p as the hSec23A isoform complemented the temperature sensitivity of the Saccharomyces cerevisiae sec23-1 mutation at a restrictive temperature of 34 degrees C."]
+- CLSD F382L is a loss of function in cell-free budding [source: PMID:16980979 "Cell-free vesicle budding assays show that the F382L substitution results in loss of SEC23A function."]
   and the mutant poorly recruits SEC13-SEC31 [PMID:17981132].
 - Structures with SEC22B cargo at the Sec23/24 interface [PMID:17499046] and PPP-motif
-  binding by the gelsolin-like domain to TANGO1/cTAGE5 PRDs and SEC31 [PMID:27551091
-  "Sec23 recognizes merely a PPP motif"].
+  binding by the gelsolin-like domain to TANGO1/cTAGE5 PRDs and SEC31 [source: PMID:27551091 "Sec23 recognizes merely a PPP motif"].
 - Preferential binding to SAR1B [PMID:32358066].
 
 ### Inferred, not shown directly in human (in the cached literature)

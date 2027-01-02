@@ -3,9 +3,9 @@
 ## 2026-11-13
 
 - Des is the cold-induced membrane phospholipid Delta5 desaturase
-  [PMID:9555904 "indicating that the B. subtilis des gene product is a delta5 acyl-lipid desaturase"];
+  [source: PMID:9555904 "indicating that the B. subtilis des gene product is a delta5 acyl-lipid desaturase"];
   des null mutants make no unsaturated fatty acids after a cold shift
-  [PMID:9555904 "the resulting null mutant strains were unable to synthesize UFAs upon a shift to low growth temperatures"].
+  [source: PMID:9555904 "the resulting null mutant strains were unable to synthesize UFAs upon a shift to low growth temperatures"].
 - GO has no Delta5 acyl-lipid desaturase term, so the core MF is the
   oxygen-dependent desaturase class GO:0016717. A new term is proposed in the
   review.

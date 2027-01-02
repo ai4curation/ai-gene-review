@@ -4,7 +4,7 @@
 - UniProt P21687, CRTY_PANAN, 382 aa, EC 5.5.1.19, "Lycopene beta-cyclase" / "Lycopene cyclase".
 - Organism Pantoea ananatis (historically Erwinia uredovora), NCBITaxon:553. The historical
   name "Erwinia uredovora" in the primary papers is the same organism as the UniProt entry
-  [file:PANAN/crtY/crtY-uniprot.txt "Pantoea ananas (Erwinia uredovora)."].
+  [source: file:PANAN/crtY/crtY-uniprot.txt "Pantoea ananas (Erwinia uredovora)."].
 - Deep research confirms correct identity: "The target is correctly identified as CrtY, the
   lycopene β-cyclase of Pantoea ananatis" and it is not a plant LCYB or fungal bifunctional
   cyclase [file:PANAN/crtY/crtY-deep-research-falcon.md].
@@ -15,8 +15,7 @@
 ## Function
 - Catalyses the double cyclization of all-trans-lycopene to all-trans-beta-carotene, forming a
   beta-ionone ring at each psi-end, via the monocyclic intermediate gamma-carotene
-  [file:PANAN/crtY/crtY-uniprot.txt "Catalyzes the double cyclization reaction which converts"
-  / "lycopene to beta-carotene"]. UniProt records the sub-reactions
+  [source: file:PANAN/crtY/crtY-uniprot.txt "Catalyzes the double cyclization reaction which converts"] [source: file:PANAN/crtY/crtY-uniprot.txt "lycopene to beta-carotene"]. UniProt records the sub-reactions
   all-trans-lycopene = gamma-carotene (RHEA:32219) and gamma-carotene = all-trans-beta-carotene
   (RHEA:32239), plus the generic RHEA:55620.
 - Two-end cyclase: "The enzyme creates one β-ionone ring at each acyclic ψ-end of lycopene"
@@ -31,7 +30,7 @@
 
 ## Mechanism / cofactor (key to the oxidoreductase call)
 - CrtY is an ISOMERASE (EC 5.5.1.19), not an oxygenase. It requires FAD as cofactor
-  [file:PANAN/crtY/crtY-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692;"], catalytically active
+  [source: file:PANAN/crtY/crtY-uniprot.txt "Name=FAD; Xref=ChEBI:CHEBI:57692;"], catalytically active
   in the reduced state, but the carotenoid reaction is NON-REDOX.
 - PMID:20178989 (abstract-only cache; full_text_available: false) title: "catalyzes an
   FADred-dependent non-redox reaction." Abstract: "We show that reduced FAD is the essential
@@ -39,9 +38,8 @@
   electron transfer can be refuted"; "Lycopene cyclase, thus, ranks among the novel class of
   non-redox flavoproteins."
 - Activity is increased by NAD(P)H but NADPH is not incorporated and acts indirectly
-  [file:PANAN/crtY/crtY-uniprot.txt "Activity is increased in the presence of NAD(P)H"].
-- E199A mutant loses activity but still binds FAD [file:PANAN/crtY/crtY-uniprot.txt
-  "E->A: Loss of activity. Still binds FAD."].
+  [source: file:PANAN/crtY/crtY-uniprot.txt "Activity is increased in the presence of NAD(P)H"].
+- E199A mutant loses activity but still binds FAD [source: file:PANAN/crtY/crtY-uniprot.txt "E->A: Loss of activity. Still binds FAD."].
 - Consequence for annotation: the InterPro2GO row GO:0016705 (oxidoreductase acting on paired
   donors, with incorporation or reduction of molecular oxygen) is biologically wrong — no O2 is
   incorporated and there is no net redox change ("no net oxidation or reduction of the

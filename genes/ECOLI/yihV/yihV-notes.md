@@ -7,9 +7,7 @@ dependency unresolvable offline); review built from UniProt and cached literatur
 PMID:24463506 (abstract), PMID:33791429 (full text), PMID:41676062 (review).
 
 - SF kinase, second sulfo-EMP step [PMID:24463506].
-- PfkB-family ATP-dependent kinase, SF + ATP -> SFP + ADP [PMID:33791429 "YihV is a
-  member of the Pfam pfkB carbohydrate kinase family22 and is an ATP-dependent kinase
-  that mediates phosphoryl transfer from ATP to SF to give SFP."]
+- PfkB-family ATP-dependent kinase, SF + ATP -> SFP + ADP [source: PMID:33791429 "YihV is a member of the Pfam pfkB carbohydrate kinase family22 and is an ATP-dependent kinase that mediates phosphoryl transfer from ATP to SF to give SFP."]
 - kcat 3.1 s-1, KM(ATP) 1.0 mM; no activity on F6P; complex regulation by SQ, SLA, DHAP,
   F6P, FBP, PEP, citrate, ADP; "important control point" [PMID:33791429].
 - Homodimer (beta-clasp lid dimerization), minor tetramer; KRN sulfonate triad

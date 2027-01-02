@@ -10,12 +10,12 @@ The refreshed UniProt record (P50233) is substantially expanded relative to the 
 the original review quoted: it now documents the androgen-directed activities
 (11beta-hydroxytestosterone to 11-ketotestosterone, 11beta-hydroxyandrostenedione to
 11-ketoandrostenedione), the oxysterol activity
-[UniProtKB:P50233 "Catalyzes the conversion of 7-beta-hydroxycholesterol into 7-ketocholesterol (7-oxocholesterol), a precursor of 7-keto,27-hydroxycholesterol, which activates smoothened (SMO) and the smoothened signaling pathway"],
+[source: file:rat/Hsd11b2/Hsd11b2-uniprot.txt "Catalyzes the conversion of 7-beta-hydroxycholesterol into 7-ketocholesterol (7-oxocholesterol), a precursor of 7-keto,27-hydroxycholesterol, which activates smoothened (SMO) and the smoothened signaling pathway"],
 the corresponding Rhea reaction (RHEA:68656), a KM of 10 nM for corticosterone, a
 microsome/ER subcellular location, the SAME-rat disruption phenotype
-[UniProtKB:P50233 "manifesting hypokalaemia by 15 days of age and contributing to salt sensitive hypertension"],
+[source: file:rat/Hsd11b2/Hsd11b2-uniprot.txt "manifesting hypokalaemia by 15 days of age and contributing to salt sensitive hypertension"],
 and a CAUTION note
-[UniProtKB:P50233 "Rats and mice do not produce appreciable cortisol, because they do not express the 17-alpha hydroxylase (Cyp17a1) enzyme in the adrenals."].
+[source: file:rat/Hsd11b2/Hsd11b2-uniprot.txt "Rats and mice do not produce appreciable cortisol, because they do not express the 17-alpha hydroxylase (Cyp17a1) enzyme in the adrenals."].
 
 ### Actions changed
 
@@ -26,13 +26,13 @@ and a CAUTION note
    The mouse donor (UniProtKB:P51661 / MGI:MGI:104720) annotation comes from
    PMID:30340023, where HSD11B2 is characterized as an oxysterol synthase acting
    upstream of SMO
-   [PMID:30340023 "Either genetic or pharmacologic inhibition of HSD11β2, an oxysterol synthase, attenuates HH signal transduction and the growth of HH pathway-associated medulloblastoma."],
+   [source: PMID:30340023 "Either genetic or pharmacologic inhibition of HSD11β2, an oxysterol synthase, attenuates HH signal transduction and the growth of HH pathway-associated medulloblastoma."],
    positioned between PTCH1 and SUFU
-   [PMID:30340023 "Like sterol depletion, depleting HSD11β2 attenuated HH signaling in Ptch1−/− MEFs, but not Sufu−/− MEFs, suggesting that HSD11β2 modulates HH signaling downstream of PTCH1 and upstream of SUFU"],
+   [source: PMID:30340023 "Like sterol depletion, depleting HSD11β2 attenuated HH signaling in Ptch1−/− MEFs, but not Sufu−/− MEFs, suggesting that HSD11β2 modulates HH signaling downstream of PTCH1 and upstream of SUFU"],
    with rescue by the downstream oxysterols
-   [PMID:30340023 "Following genetic or pharmacologic inhibition of HSD11β2, the addition of 7k-C, 7β,27-DHC, and 7k,27-OHC restored HH pathway activity"].
+   [source: PMID:30340023 "Following genetic or pharmacologic inhibition of HSD11β2, the addition of 7k-C, 7β,27-DHC, and 7k,27-OHC restored HH pathway activity"].
    The glucocorticoid-mediated explanation was tested and excluded in that paper
-   [PMID:30340023 "However, deletion of HSD11β2 in the cerebellum did not affect glucocorticoid target gene expression (Figures S5A and S5B), suggesting that HSD11β2 may not be critical for restraining physiological levels of glucocorticoids in the cerebellum."].
+   [source: PMID:30340023 "However, deletion of HSD11β2 in the cerebellum did not affect glucocorticoid target gene expression (Figures S5A and S5B), suggesting that HSD11β2 may not be critical for restraining physiological levels of glucocorticoids in the cerebellum."].
    Kept as non-core (not ACCEPT) because the enzyme catalyses a biosynthetic step
    upstream of the SMO ligand rather than acting within the pathway, and because the
    effect is confined to cell types expressing the enzyme in Hedgehog-active domains
@@ -46,9 +46,9 @@ and a CAUTION note
    MARK_AS_OVER_ANNOTATED -> KEEP_AS_NON_CORE.**
    The previous reason called this a family-level SDR transfer. It is not: the
    oxidation is directly demonstrated and isomer-specific
-   [PMID:30340023 "HSD11β2 increased 7k-C production in 7β-OHC-treated cells, but not in 7a-OHC-treated cells (Figure 4B)."],
+   [source: PMID:30340023 "HSD11β2 increased 7k-C production in 7β-OHC-treated cells, but not in 7a-OHC-treated cells (Figure 4B)."],
    inhibitor-sensitive in cells and cilia
-   [PMID:30340023 "Pharmacologic inhibition of HSD11β2 reduced 7k-C in LLC-PK1 cells and cilia (Figure 4E), further indicating that HSD11β2 generates 7k-C."],
+   [source: PMID:30340023 "Pharmacologic inhibition of HSD11β2 reduced 7k-C in LLC-PK1 cells and cilia (Figure 4E), further indicating that HSD11β2 generates 7k-C."],
    and the rat UniProt record carries both the conversion and RHEA:68656.
    Retained as non-core with an explicit caveat: the GO term names NADP(+) as
    cofactor, and the cofactor actually used for the 7beta-oxidation by the rat enzyme
@@ -71,7 +71,7 @@ and a CAUTION note
   replaced with the SUBCELLULAR LOCATION line.
 - GO:0007565 female pregnancy (ISO): kept KEEP_AS_NON_CORE, support replaced with the
   UniProt statement that actually bears on pregnancy
-  [UniProtKB:P50233 "Plays an important role in maintaining glucocorticoids balance during preimplantation and protects the fetus from excessive maternal corticosterone exposure"],
+  [source: file:rat/Hsd11b2/Hsd11b2-uniprot.txt "Plays an important role in maintaining glucocorticoids balance during preimplantation and protects the fetus from excessive maternal corticosterone exposure"],
   and a `propagation_review` added for the mouse donor.
 - GO:0034650 cortisol metabolic process (IEA, ISO): MARK_AS_OVER_ANNOTATED retained;
   the UniProt CAUTION note on Cyp17a1 and cortisol in rats and mice was added as

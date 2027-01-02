@@ -8,10 +8,8 @@ kinase whose core function is proline-directed serine/threonine MAP kinase
 activity.
 
 Four new `GO:0005515 protein binding` rows were removed. Three came from the
-AfCS signaling-database review [PMID:15102471 "databases such as the Alliance
-for Cellular Signaling (AfCS) Molecule Pages"] and one from the pseudorabies
-virus Us2/ERK membrane-recruitment study [PMID:20554783 "Us2 regulates ERK
-activity by spatially restricting ERK localization"]. The PMID:16148006 ERK2
+AfCS signaling-database review [source: PMID:15102471 "databases such as the Alliance for Cellular Signaling (AfCS) Molecule Pages"] and one from the pseudorabies
+virus Us2/ERK membrane-recruitment study [source: PMID:20554783 "Us2 regulates ERK activity by spatially restricting ERK localization"]. The PMID:16148006 ERK2
 docking-groove row was instead narrowed from generic binding to
 `GO:0019902 phosphatase binding` because the abstract directly supports
 selective ERK2 binding to MKP-3/DUSP6 phosphatase.
@@ -20,8 +18,7 @@ Accepted refreshed nucleoplasm, cytoplasm, and cytosol rows because they match
 the established ERK2 nuclear-cytosolic shuttling model already used in the
 review. Kept `regulation of ossification` and `myelination` as non-core
 developmental ERK outputs; the new myelination row is from the neuregulin/ErbB
-study [PMID:18760695 "myelination is markedly different between Schwann cells
-and oligodendrocytes"], consistent with the existing non-core myelination rows.
+study [source: PMID:18760695 "Thus, NRG1/ErbB signaling is markedly different between Schwann cells and oligodendrocytes"], consistent with the existing non-core myelination rows.
 
 Handled the transferred pathway rows consistently with the existing review:
 `GO:0045542 positive regulation of cholesterol biosynthetic process` and

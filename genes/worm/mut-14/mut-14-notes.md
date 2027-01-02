@@ -5,11 +5,11 @@ deep-research file was generated. The key primary paper PMID:24684932 is cached 
 abstract only.
 
 ## Key facts with provenance
-- MUT-14 is a DEAD-box helicase redundant with SMUT-1 [PMID:24684932 "Here, we show that the DEAD box RNA helicase smut-1 functions redundantly in the mutator pathway with its paralog mut-14 during RNAi."].
-- Its catalytic activity is required in vivo [PMID:24684932 "A catalytically inactive, dominant-negative missense mutant of MUT-14 is RNAi defective in vivo"].
-- Endo-siRNAs are lost in the double mutant [PMID:24684932 "Mutations in both smut-1 and mut-14 also cause widespread loss of endogenous siRNAs."].
+- MUT-14 is a DEAD-box helicase redundant with SMUT-1 [source: PMID:24684932 "Here, we show that the DEAD box RNA helicase smut-1 functions redundantly in the mutator pathway with its paralog mut-14 during RNAi."].
+- Its catalytic activity is required in vivo [source: PMID:24684932 "A catalytically inactive, dominant-negative missense mutant of MUT-14 is RNAi defective in vivo"].
+- Endo-siRNAs are lost in the double mutant [source: PMID:24684932 "Mutations in both smut-1 and mut-14 also cause widespread loss of endogenous siRNAs."].
 - It is required for antisense-RNA-triggered silencing [PMID:11809977].
-- It is in Mutator foci, which are separate from P granules [PMID:22713602 "The Mutator foci are adjacent to P granules but are not dependent on core P-granule components or other RNAi pathway factors for their formation or stability."].
+- It is in Mutator foci, which are separate from P granules [source: PMID:22713602 "The Mutator foci are adjacent to P granules but are not dependent on core P-granule components or other RNAi pathway factors for their formation or stability."].
 - It is recruited by the MUT-16 B-C region [PMID:30036386].
 
 ## Decisions

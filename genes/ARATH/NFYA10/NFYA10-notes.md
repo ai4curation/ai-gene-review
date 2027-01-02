@@ -8,8 +8,8 @@
   ChIP at YUC2), PMID:40051141 (full text, ChIP at LAZY1/2, GFP nuclear), PMID:24533947 (abstract).
   Wheat TaNF-YA10 papers (PMID:26083807, PMID:25461698) are about a different gene; not used.
 - Key experimental points not in GOA:
-  - nuclear localization of GFP-NF-YA10 [PMID:40051141 "We observed GFP:NF‐YA10 accumulation in the nuclei of root vasculature, endodermis, and cortex cells"]
-  - in vivo promoter binding at CCAAT boxes [PMID:40051141 "ChIP‐qPCR showed that LAZY1 and LAZY2 promoters are bound by NF‐YA10"; PMID:28469131 "YUC2, a key speed-limiting gene in auxin homeostasis, acts as a direct target of NF-YA2 and NF-YA10."]
+  - nuclear localization of GFP-NF-YA10 [source: PMID:40051141 "We observed GFP:NF‐YA10 accumulation in the nuclei of root vasculature, endodermis, and cortex cells"]
+  - in vivo promoter binding at CCAAT boxes [source: PMID:40051141 "ChIP‐qPCR showed that LAZY1 and LAZY2 promoters are bound by NF‐YA10"] [source: PMID:28469131 "YUC2, a key speed-limiting gene in auxin homeostasis, acts as a direct target of NF-YA2 and NF-YA10."]
 - Decisions:
   - MF: GO:0000981 kept as core but in contributes_to (NF-YA needs NF-YB/NF-YC dimer to bind DNA,
     UniProt by-similarity SUBUNIT note). GO:0003700 rows MODIFY to GO:0000981 (is_a checked with OAK).

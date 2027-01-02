@@ -20,13 +20,13 @@ exports ATP to fuel the cell.
 
 - UniProt FUNCTION: "ADP:ATP antiporter that mediates import of ADP into the
   mitochondrial matrix for ATP synthesis, and export of ATP out to fuel the cell"
-  [file:human/SLC25A5/SLC25A5-uniprot.txt "mitochondrial matrix for ATP synthesis, and export of ATP out to fuel"].
+  [source: file:human/SLC25A5/SLC25A5-uniprot.txt "mitochondrial matrix for ATP synthesis, and export of ATP out to fuel"].
 - CATALYTIC ACTIVITY: "Reaction=ADP(in) + ATP(out) = ADP(out) + ATP(in)" (Rhea:RHEA:34999)
   [file:human/SLC25A5/SLC25A5-uniprot.txt].
 - Alternating access: "operates by the alternating access mechanism with a single
-  substrate-binding site" [file:human/SLC25A5/SLC25A5-uniprot.txt "operates by the alternating"].
+  substrate-binding site" [source: file:human/SLC25A5/SLC25A5-uniprot.txt "operates by the alternating"].
 - Family: "Belongs to the mitochondrial carrier (TC 2.A.29) family"
-  [file:human/SLC25A5/SLC25A5-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family"].
+  [source: file:human/SLC25A5/SLC25A5-uniprot.txt "Belongs to the mitochondrial carrier (TC 2.A.29) family"].
 - Localization: "Mitochondrion inner membrane ... Multi-pass membrane protein"
   [file:human/SLC25A5/SLC25A5-uniprot.txt].
 
@@ -44,7 +44,7 @@ Note: this is a **transporter, not an enzyme** — do not assign a catalytic MF.
    phosphorylation, contributing to thermogenesis in tissues lacking UCP1; this is
    antagonized by its ADP:ATP antiport activity, so ANT2 acts as a "master
    regulator" balancing ATP output vs thermogenesis
-   [file:human/SLC25A5/SLC25A5-uniprot.txt "proton transporter: proton transport uncouples the proton flows via the"].
+   [source: file:human/SLC25A5/SLC25A5-uniprot.txt "proton transporter: proton transport uncouples the proton flows via the"].
    All proton-transport / uncoupler / adaptive-thermogenesis annotations are ISS/IEA
    transferred from paralogs (P51881 = mouse Ant1/Slc25a4 or bovine) — plausible but
    not directly demonstrated for human ANT2; treat as KEEP_AS_NON_CORE.
@@ -53,27 +53,27 @@ Note: this is a **transporter, not an enzyme** — do not assign a catalytic MF.
    regulator (possibly component) of the mPTP. Human-specific ARHGAP11B imported
    into mitochondria "interacts with the adenine nucleotide translocase (ANT) and
    inhibits the mitochondrial permeability transition pore (mPTP)"
-   [PMID:31883789 "nucleotide translocase (ANT) and inhibits the mitochondrial permeability"];
+   [source: PMID:31883789 "nucleotide translocase (ANT) and inhibits the mitochondrial permeability"];
    this mPTP inhibition promotes basal-progenitor expansion/proliferation.
    UniProt: "Also plays a key role in mPTP opening ... which contributes to cell
    death (PubMed:31883789). It is however unclear if SLC25A5/ANT2 constitutes a
    pore-forming component of mPTP or regulates it"
-   [file:human/SLC25A5/SLC25A5-uniprot.txt "do not express UCP1 (By similarity). Also plays a key role in mPTP"].
+   [source: file:human/SLC25A5/SLC25A5-uniprot.txt "do not express UCP1 (By similarity). Also plays a key role in mPTP"].
    Treat mPTP-complex / regulation-of-permeability / apoptosis annotations as
    KEEP_AS_NON_CORE.
 
 3. **Mitophagy (By similarity).** "Acts as a regulator of mitophagy independently of
    ADP:ATP antiporter activity: promotes mitophagy via interaction with TIMM44 ...
    promoting stabilization of PINK1"
-   [file:human/SLC25A5/SLC25A5-uniprot.txt "ADP:ATP antiporter activity: promotes mitophagy via interaction with"].
+   [source: file:human/SLC25A5/SLC25A5-uniprot.txt "ADP:ATP antiporter activity: promotes mitophagy via interaction with"].
    ISS/IEA from paralog; non-core.
 
 4. **MMXD complex / chromosome segregation.** ANT2 is a component of the mitotic
    spindle-associated MMXD (MMS19-MIP18-XPD) cytosolic iron-sulfur assembly complex.
    Ito et al.: "it included FAM96B (now designated MIP18), Ciao1, and ANT2"
-   [PMID:20797633 "it included FAM96B (now designated MIP18), Ciao1, and ANT2"]; the
+   [source: PMID:20797633 "it included FAM96B (now designated MIP18), Ciao1, and ANT2"]; the
    complex "led to improper chromosome segregation" on knockdown
-   [PMID:20797633 "led to improper chromosome segregation"]. This is a genuine IDA
+   [source: PMID:20797633 "led to improper chromosome segregation"]. This is a genuine IDA
    finding (part_of MMXD complex, GO:0071817) — a legitimate moonlighting role,
    non-core relative to the antiporter function.
 
@@ -84,18 +84,18 @@ co-precipitation screens and are individually uninformative:
 - SIRT4 (Q9Y6E7), PMID:17715127 (mitochondrial ADP-ribosyltransferase screen).
 - SLC35F6 / C2orf18 / ANT2BP (Q8N357), PMID:19154410 — ANT2-binding protein in PDAC;
   "it could interact with adenine nucleotide translocase 2 (ANT2)"
-  [PMID:19154410 "it could interact with adenine nucleotide translocase 2 (ANT2)"].
+  [source: PMID:19154410 "it could interact with adenine nucleotide translocase 2 (ANT2)"].
 - LRRK2 (Q5S007), PMIDs 21370995, 24725412, 35266954 — LRRK2 interactome screens.
 - ADCK2 (Q7Z695), PMID:27499296 (mitochondrial interaction map).
 - ARHGAP11B (Q3KRB8), PMID:31883789 — functional, mPTP-inhibiting interaction (see above).
 - AK4 (P27144) / adenylate kinase, PMID:19130895 — "ANTs) interacted with AK4"
-  [PMID:19130895 "interacted with AK4 and higher amount of ANT was"]; the paper also
+  [source: PMID:19130895 "interacted with AK4 and higher amount of ANT was"]; the paper also
   co-precipitates prohibitin (P21796). Physiologically plausible (AK4 in matrix,
   ANT in inner membrane, both in adenine-nucleotide handling).
 - PHB2 (Q99623), PMID:19116139 — capsaicin/prohibitin-2 study; ANT2 pulled down.
 - Parkin/PRKN (O60260), PMID:19725078 — "ubiquitin protein ligase binding"
   (GO:0031625); SLC25A5 co-purified as a Parkin interactant. "potential interactants
-  of Parkin; ... SLC25A5" [PMID:19725078 "SLC25A5, TPI1, UCHL1, UQCRC1, VCL, YWHAZ, YWHAE"].
+  of Parkin; ... SLC25A5" [source: PMID:19725078 "SLC25A5, TPI1, UCHL1, UQCRC1, VCL, YWHAZ, YWHAE"].
 
 Per policy, bare "protein binding" IPI is not removed; mark as
 MARK_AS_OVER_ANNOTATED (uninformative MF) or, for informative specific ones
@@ -109,7 +109,7 @@ MARK_AS_OVER_ANNOTATED (uninformative MF) or, for informative specific ones
 - Membrane (GO:0016020): high-level parent; IDA PMID:27641616 found ANT in
   non-mitochondrial (erythrocyte plasma) membranes; UniProt: "May localize to
   non-mitochondrial membranes" and "Expressed in erythrocytes (at protein level)"
-  [file:human/SLC25A5/SLC25A5-uniprot.txt "Expressed in erythrocytes (at protein level)"].
+  [source: file:human/SLC25A5/SLC25A5-uniprot.txt "Expressed in erythrocytes (at protein level)"].
   Keep as uninformative parent / non-core.
 - Plasma membrane (GO:0005886), TAS PMID:2168878: that paper is only a genomic
   cloning/sequence of the fibroblast ANT gene (no localization assay) — the TAS is

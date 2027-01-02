@@ -12,13 +12,13 @@ subunit. The enzyme resides in the **ER lumen** and catalyzes formation of trans
 hydroxy-L-proline at the Y position of -Xaa-Pro-Gly- repeats in procollagen; 4-Hyp is
 essential for folding and thermal stability of the collagen triple helix.
 
-[PMID:9211872 "Prolyl 4-hydroxylase (proline hydroxylase, EC 1.14.11.2) catalyzes the formation of 4-hydroxyproline in collagens. The vertebrate enzyme is an alpha2beta2 tetramer, the beta subunit of which is identical to protein disulfide-isomerase (PDI, EC 5.3.4.1)."]
+[source: PMID:9211872 "Prolyl 4-hydroxylase (proline hydroxylase, EC 1.14.11.2) catalyzes the formation of 4-hydroxyproline in collagens. The vertebrate enzyme is an alpha2beta2 tetramer, the beta subunit of which is identical to protein disulfide-isomerase (PDI, EC 5.3.4.1)."]
 
-[PMID:9211872 "the presence of the corresponding polypeptide and the (alpha(II))2beta2 tetramer was demonstrated in cultured human WI-38 and HT-1080 cells. The type II tetramer was found to represent about 30% of the total prolyl 4-hydroxylase in these cells"]
+[source: PMID:9211872 "the presence of the corresponding polypeptide and the (alpha(II))2beta2 tetramer was demonstrated in cultured human WI-38 and HT-1080 cells. The type II tetramer was found to represent about 30% of the total prolyl 4-hydroxylase in these cells"]
 
 The alpha(I) and alpha(II) subunits do **not** form mixed alpha(I)alpha(II)beta2 tetramers
-[PMID:9211872 "The results of coexpression in insect cells argued strongly against the formation of a mixed alpha(I)alpha(II)beta2 tetramer."]. Type II enzyme is kinetically very similar to type I, differing mainly in Ki for poly(L-proline)
-[PMID:9211872 "The properties of the purified human type II enzyme were very similar to those of the type I enzyme, but the Ki of the former for poly(L-proline) was about 200-1000 times that of the latter."].
+[source: PMID:9211872 "The results of coexpression in insect cells argued strongly against the formation of a mixed alpha(I)alpha(II)beta2 tetramer."]. Type II enzyme is kinetically very similar to type I, differing mainly in Ki for poly(L-proline)
+[source: PMID:9211872 "The properties of the purified human type II enzyme were very similar to those of the type I enzyme, but the Ki of the former for poly(L-proline) was about 200-1000 times that of the latter."].
 
 ## Catalysis / cofactors (UniProt O15460)
 
@@ -72,11 +72,11 @@ Connective-tissue/collagen role in scleral ECM is the likely mechanistic link.
   DOI 10.1038/s41375-024-02313-8). Falcon corroborates both; PMIDs re-verified against PubMed.
 - NEW: SP1 transcriptionally activates P4HA2 in colorectal cancer — SP1 binds the P4HA2 promoter (ChIP
   + luciferase), and P4HA2 drives proliferation/EMT with AGO1 as a probable downstream target.
-  [PMID:38857058 "the transcription factor SP1 binds to the promoter sequence of P4HA2, activating its expression in CRC"]
+  [source: PMID:38857058 "the transcription factor SP1 binds to the promoter sequence of P4HA2, activating its expression in CRC"]
 - NEW (review): Hironaka & Xiong 2025 (PMID:41096640) provides an up-to-date C-P4H review covering the
   alpha2-beta2/PDI tetramer, ER localization, Fe(II)/2-OG/O2/ascorbate chemistry, and both canonical
   collagen-deposition and non-canonical (stemness, hypoxia, glucose metabolism, angiogenesis, TIL
-  modulation) cancer roles. [PMID:41096640 "not only in the canonical collagen deposition role, but also in non-canonical functions, such as cell stemness, hypoxic response, glucose metabolism, angiogenesis"]
+  modulation) cancer roles. [source: PMID:41096640 "not only in the canonical collagen deposition role, but also in non-canonical functions, such as cell stemness, hypoxic response, glucose metabolism, angiogenesis"]
 - Falcon reiterates the isoform substrate-bias concept: P4HA1 vs P4HA2 differ in sequence preference
   across X-Pro-Gly triplets (isoenzyme-biased substrate selection rather than strict collagen-type
   specificity), consistent with the existing review's suggested_questions on isoenzyme substrate

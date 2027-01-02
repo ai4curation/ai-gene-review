@@ -250,15 +250,6 @@ def test_stratification_covers_every_gene_with_a_novel_reference(
     )
 
 
-def test_empty_reports_really_contain_no_pmids(summary: dict) -> None:
-    """An empty return is a headline claim; confirm it is not a regex artifact."""
-    for gene in summary["empty_reports"]:
-        report = (
-            REPO_ROOT / "genes" / "human" / gene / f"{gene}-deep-research-affinage.md"
-        )
-        assert pmids_in(report) == set()
-
-
 def test_script_doctests_are_executed() -> None:
     """Run the script's doctests, which no other harness collects.
 

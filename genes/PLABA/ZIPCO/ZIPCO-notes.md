@@ -4,9 +4,9 @@ PbZIPCO is A0A509AFM3 (PBANKA_0506500, called PBANKA_050650 in the 2014 paper). 
 
 ## Evidence in the focal organism
 
-Figure 4B of Sahu et al. shows partial overlap between tagged PbZIPCO and the parasite plasma membrane marker MSP-1 in liver-stage schizonts. Swiss-Prot attributes the location to that experiment (CC SUBCELLULAR LOCATION, “Cell membrane {ECO:0000269|PubMed:25257508}”). The published figure can be checked in PMC. The cached abstract establishes the developmental stage [PMID:25257508, “a ZIP protein having a crucial role in Plasmodium liver-stage development”]. [Figure 4B](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237467/#fig04)
+Figure 4B of Sahu et al. shows partial overlap between tagged PbZIPCO and the parasite plasma membrane marker MSP-1 in liver-stage schizonts. Swiss-Prot attributes the location to that experiment (CC SUBCELLULAR LOCATION, “Cell membrane {ECO:0000269|PubMed:25257508}”). The published figure can be checked in PMC. The cached abstract establishes the developmental stage [source: PMID:25257508 "a ZIP protein having a crucial role in Plasmodium liver-stage development"]. [Figure 4B](https://pmc.ncbi.nlm.nih.gov/articles/PMC4237467/#fig04)
 
-The physiological experiments implicate iron and possibly zinc. They do not measure flux through PbZIPCO, substrate preference or transport direction. The authors characterize the transport inference as indirect in Results. The family assignment and phenotype together support the metal ion class [PMID:25257508, “utilization of iron and possibly zinc, consistent with its predicted function as a metal transporter”]. [Primary study](https://doi.org/10.15252/emmm.201403868)
+The physiological experiments implicate iron and possibly zinc. They do not measure flux through PbZIPCO, substrate preference or transport direction. The authors characterize the transport inference as indirect in Results. The family assignment and phenotype together support the metal ion class [source: PMID:25257508 "utilization of iron and possibly zinc, consistent with its predicted function as a metal transporter"]. [Primary study](https://doi.org/10.15252/emmm.201403868)
 
 ## Phylogenetic evidence and candidate PAINT request
 

@@ -32,13 +32,11 @@ not traceable to one of the sources above were not asserted.
 
 ALDH2 is the mitochondrial, NAD+-dependent, low-Km aldehyde dehydrogenase. It is a
 homotetramer of 517-residue precursors whose N-terminal 17 residues are a cleaved
-mitochondrial transit peptide [file:human/ALDH2/ALDH2-uniprot.txt, "TRANSIT         1..17"],
+mitochondrial transit peptide [source: file:human/ALDH2/ALDH2-uniprot.txt "TRANSIT 1..17"],
 giving a soluble matrix enzyme. Catalysis runs through the canonical ALDH dyad: Cys319
 (precursor numbering; Cys302 in the mature-protein numbering used in the enzymology
 literature) attacks the aldehyde carbonyl, hydride goes to NAD+, and Glu285 (Glu268 mature)
-activates the hydrolytic water [PMID:19506075, "Although the C302S mutation led to >90% loss
-of all enzyme activities, the E268Q mutant exhibited virtually unaffected rates of GTN
-denitration despite low dehydrogenase and esterase activities."].
+activates the hydrolytic water [source: PMID:19506075 "Although the C302S mutation led to >90% loss of all enzyme activities, the E268Q mutant exhibited virtually unaffected rates of GTN denitration despite low dehydrogenase and esterase activities."].
 
 Substrate scope and affinity (UniProt kinetics block): acetaldehyde KM 0.02 µM, propanal
 0.5 µM, 4-HNE 0.9 µM (pH 7.4), acrolein 1.1 µM, malondialdehyde 26 µM, nitroglycerin

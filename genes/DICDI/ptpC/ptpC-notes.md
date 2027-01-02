@@ -14,23 +14,18 @@
   signature), flanked by long disordered N- and C-terminal regions (UniProt). PANTHER
   PTHR19134:SF549.
 - Two genomic copies in JH10/Ax3 background; one could be disrupted (slow growth), the other was
-  refractory, suggesting essentiality [PMID:8628311 "There are two copies of the PTP3 gene in this
-  haploid organism"; "We were unable to obtain a strain with disruptions in both PTP3 genes"].
+  refractory, suggesting essentiality [source: PMID:8628311 "There are two copies of the PTP3 gene in this haploid organism"] [source: PMID:8628311 "We were unable to obtain a strain with disruptions in both PTP3 genes"].
 
 ## Catalytic activity
 
-- Recombinant PTP3 has vanadate-sensitive phosphatase activity [PMID:8628311 "Recombinant PTP3
-  exhibited phosphatase activity that was inhibited by vanadate"]. Intrinsic activity of the
+- Recombinant PTP3 has vanadate-sensitive phosphatase activity [source: PMID:8628311 "Recombinant PTP3 exhibited phosphatase activity that was inhibited by vanadate"]. Intrinsic activity of the
   bacterial enzyme is low and the PTP3 sequence is divergent at otherwise conserved residues
-  [PMID:18305004 "the bacterially produced enzyme has a very low intrinsic phosphatase activity"].
+  [source: PMID:18305004 "the bacterially produced enzyme has a very low intrinsic phosphatase activity"].
 - C-to-S substrate-trapping mutant forms a stable complex with tyrosine-phosphorylated p130 (pp130)
-  [PMID:10207040 "Mutation of the catalytically essential Cys to a Ser results in inactive PTP3 that
-  forms a stable complex with tyrosine-phosphorylated p130 (pp130) in vivo and in vitro"].
-- pp130 was later identified as STATc [PMID:18305004 "STATc is the 130 kDa stress-responsive
-  tyrosine phosphorylated protein"]. PTP3 directly interacts with and dephosphorylates STATc
-  [PMID:18305004 "We show that PTP3 directly interacts with and dephosphorylates STATc"], removing
-  phosphate from Tyr922 [PMID:24587195 "PTP3 is constitutively active in its non-phosphorylated form
-  and removes the phosphate from Tyr922 of STATc."].
+  [source: PMID:10207040 "Mutation of the catalytically essential Cys to a Ser results in inactive PTP3 that forms a stable complex with tyrosine-phosphorylated p130 (pp130) in vivo and in vitro"].
+- pp130 was later identified as STATc [source: PMID:18305004 "STATc is the 130 kDa stress-responsive tyrosine phosphorylated protein"]. PTP3 directly interacts with and dephosphorylates STATc
+  [source: PMID:18305004 "We show that PTP3 directly interacts with and dephosphorylates STATc"], removing
+  phosphate from Tyr922 [source: PMID:24587195 "PTP3 is constitutively active in its non-phosphorylated form and removes the phosphate from Tyr922 of STATc."].
 
 ## Biological role: STATc deactivation and its regulation
 
@@ -40,17 +35,14 @@
   induce Ser/Thr phosphorylation of PTP3, an atypical STAT-activation mechanism where the phosphatase
   arm is regulated [PMID:18305004].
 - Phosphosites S448 and S747; Ca2+-elevating agents stimulate their phosphorylation and activate
-  STATc [PMID:20159963 "stress-induced Ca(2+) signalling represses STATc dephosphorylation through
-  its inhibitory effect on PTP3"].
+  STATc [source: PMID:20159963 "stress-induced Ca(2+) signalling represses STATc dephosphorylation through its inhibitory effect on PTP3"].
 - Actin cytoskeleton disruption (latrunculin A, cytochalasin A) and DIF-1 increase S747
   phosphorylation [PMID:22365144].
 - The TKL kinase Phg2 binds PTP3 in vitro and is required for full S747 phosphorylation
-  [PMID:24587195 "The pull-down experiments showed for both approaches in vitro binding of Phg2 to
-  PTP3."].
+  [source: PMID:24587195 "The pull-down experiments showed for both approaches in vitro binding of Phg2 to PTP3."].
 - CblA (Cbl homologue) positively regulates STATc by downregulating PTP3 [PMID:18840649].
 - Pyk2 (the STATc Tyr922 kinase) co-IPs with PTP3 and they co-localize in stress-induced granules
-  [PMID:25143406 "Biochemical coimmunoprecipitation analysis confirms that there is a Pyk2 and PTP3
-  interaction"]. STATc kinase is constitutive; the PTP3 phosphatase arm is the regulated arm for
+  [source: PMID:25143406 "Biochemical coimmunoprecipitation analysis confirms that there is a Pyk2 and PTP3 interaction"]. STATc kinase is constitutive; the PTP3 phosphatase arm is the regulated arm for
   DIF-1 [PMID:22699506].
 - ptpC expression is induced by sorbitol in a STATc- and cGMP-dependent manner (positive feedback)
   [PMID:24587195].

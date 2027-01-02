@@ -24,12 +24,7 @@
   EnsemblMetazoa biological-process rows transfer C. elegans BEN-1 behavior
   phenotypes to this unassayed B. malayi beta-tubulin.
 - The UniProt record ties Q66T51 to EMBL AY705382 / AAU12501.1 from Schwab et
-  al. 2005 [PMID:16103581 Detection of benzimidazole resistance-associated
-  mutations in the filarial nematode Wuchereria bancrofti and evidence for
-  selection by albendazole and ivermectin combination treatment.,
-  "Resistance to albendazole in veterinary nematodes is known to be caused by
-  either of two single amino acid substitutions from phenylalanine to tyrosine
-  in parasite beta-tubulin at position 167 or 200"]. The abstract describes W.
+  al. 2005 [source: PMID:16103581 "Resistance to albendazole in veterinary nematodes is known to be caused by either of two single amino acid substitutions from phenylalanine to tyrosine in parasite beta-tubulin at position 167 or 200"] (Detection of benzimidazole resistance-associated mutations in the filarial nematode Wuchereria bancrofti and evidence for selection by albendazole and ivermectin combination treatment). The abstract describes W.
   bancrofti SNP surveillance under albendazole/ivermectin treatment, but does
   not assign Q66T51 to a B. malayi benzimidazole-sensitive isotype.
 - Reading the Q66T51 sequence from the local UniProt `SQ` block shows the

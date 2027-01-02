@@ -87,11 +87,9 @@ established for the full-length two-pass membrane protein (human Q15005 and mous
 both PANTHER PTHR13085:SF0, PAINT node PTN000317824 IBD for GO:0005787 signal peptidase
 complex, GO:0045047, GO:0051604). The fragment has no PANTHER assignment and lacks the
 membrane region through which SPCS2 contacts the complex
-[PMID:42173868 "The TM helix of SPCS2 displays a limited set of contacts"], so neither
+[source: PMID:42173868 "The TM helix of SPCS2 displays a limited set of contacts"], so neither
 complex membership nor ER-membrane localization can be transferred. The SPC is catalysed
-by SEC11A/C [PMID:42173868 "the catalytic SPC subunit (paralog Sec11A or Sec11C,
-respectively) is joined by SPCS1 (also known as SPC12), SPCS2 (SPC25), and SPCS3
-(SPC22/23)."], so peptidase activity would be wrong even for full-length Spcs2.
+by SEC11A/C [source: PMID:42173868 "the catalytic SPC subunit (paralog Sec11A or Sec11C, respectively) is joined by SPCS1 (also known as SPC12), SPCS2 (SPC25), and SPCS3 (SPC22/23)."], so peptidase activity would be wrong even for full-length Spcs2.
 core_functions left empty deliberately.
 
 ### Changes vs previous review

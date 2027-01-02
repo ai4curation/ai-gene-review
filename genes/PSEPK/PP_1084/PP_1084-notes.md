@@ -27,23 +27,12 @@ H2O2 in a thioredoxin-coupled assay and directly suppressed thermal aggregation
 of malate dehydrogenase and citrate synthase. The same paper explicitly reports
 that foldase activity was not detected. It also found substantially greater
 chaperone activity in the HMW fraction and greater peroxidase activity in the
-LMW fraction [PMID:21104173, "PpPrx suppressed the thermal aggregation of the
-model substrate MDH at 43°C in a concentration-dependent manner (Fig.2B). At a
-subunit molar ratio of PpPrx to MDH of 0.5 vs. 1, MDH aggregation was completely
-suppressed. PpPrx can also efficiently protect the thermal aggregation of CS
-(Fig.2C), suggesting that PpPrx can indeed act as an efficient molecular
-chaperone. However, foldase activity as another chaperone activity was not
-detected (data not shown)."] [PMID:21104173, "The HMW complex fraction (F-1)
-exhibited high chaperone activity about fivefold compare to LMW fraction (F-2)
-and total protein fraction (Fig.3E), indicating that the chaperone activity of
-PpPrx was significantly affected by the structural composition."]
+LMW fraction [source: PMID:21104173 "PpPrx suppressed the thermal aggregation of the model substrate MDH at 43°C in a concentration-dependent manner (Fig.2B). At a subunit molar ratio of PpPrx to MDH of 0.5 vs. 1, MDH aggregation was completely suppressed. PpPrx can also efficiently protect the thermal aggregation of CS (Fig.2C), suggesting that PpPrx can indeed act as an efficient molecular chaperone. However, foldase activity as another chaperone activity was not detected (data not shown)."] [source: PMID:21104173 "The HMW complex fraction (F-1) exhibited high chaperone activity about fivefold compare to LMW fraction (F-2) and total protein fraction (Fig.3E), indicating that the chaperone activity of PpPrx was significantly affected by the structural composition."]
 
 PMID:26278368 is abstract-only. Its abstract independently supports that PpPrx
 predominates as an HMW complex with chaperone activity and attributes the
 PpPrx/PaPrx difference to the additional PpPrx cysteine, but assay-level claims
-were anchored to the full-text 2011 study [PMID:26278368, "PpPrx predominates
-with a high molecular weight (HMW) complex and chaperone activity, whereas PaPrx
-has mainly low molecular weight (LMW) structures and peroxidase activity."]
+were anchored to the full-text 2011 study [source: PMID:26278368 "PpPrx predominates with a high molecular weight (HMW) complex and chaperone activity, whereas PaPrx has mainly low molecular weight (LMW) structures and peroxidase activity."]
 
 ## GO:0051082 and ontology gap
 

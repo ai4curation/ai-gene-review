@@ -9,11 +9,11 @@ TM 230-250, cytoplasmic 251-282). Member of the LDLR family: two LDLR class A (L
 - Cell-surface receptor that captures transcobalamin-bound cobalamin (holo-TC / TC-Cbl) from
   plasma and internalizes it by receptor-mediated endocytosis, supplying cobalamin (vitamin B12)
   to cells throughout the body; the only physiologic route for TC-bound Cbl uptake.
-  [PMID:18779389 "The transcobalamin (TC, TCII) receptor (TCblR) on the plasma membrane binds TC- cobalamin (Cbl) and internalizes the complex by endocytosis"]
-  [PMID:20524213 "TCblR expressed on the plasma membrane binds transcobalamin (TC) saturated with Cbl (holo-TC) and mediates cellular uptake of Cbl"; "The only route for physiologic transport of TC-bound Cbl into cells is via TCblR"]
+  [source: PMID:18779389 "The transcobalamin (TC, TCII) receptor (TCblR) on the plasma membrane binds TC- cobalamin (Cbl) and internalizes the complex by endocytosis"]
+  [source: PMID:20524213 "TCblR expressed on the plasma membrane binds transcobalamin (TC) saturated with Cbl (holo-TC) and mediates cellular uptake of Cbl"] [source: PMID:20524213 "The only route for physiologic transport of TC-bound Cbl into cells is via TCblR"]
 - Uptake is Ca2+-dependent; each LDLR-A domain binds a central Ca2+ ion.
-  [PMID:27411955 "transcobalamin (TC)-bound Cbl is transported into cells by receptor-mediated endocytosis, which requires Ca2+-dependent complex formation of TC with its cognate cell surface receptor CD320"]
-  [PMID:27411955 "Both LDLR-A domains contain central Ca2+ ions bound by four conserved acidic residues and two backbone carbonyls in an octahedral coordination"]
+  [source: PMID:27411955 "transcobalamin (TC)-bound Cbl is transported into cells by receptor-mediated endocytosis, which requires Ca2+-dependent complex formation of TC with its cognate cell surface receptor CD320"]
+  [source: PMID:27411955 "Both LDLR-A domains contain central Ca2+ ions bound by four conserved acidic residues and two backbone carbonyls in an octahedral coordination"]
 - Expression is coupled to cell cycle; highest in actively proliferating cells and upregulated
   in cancer cells (drug-delivery target). [PMID:20524213; PMID:27411955]
 - Binds TC with high affinity/specificity (KD ~1.5 nM); does NOT bind haptocorrin. [PMID:27411955]
@@ -23,7 +23,7 @@ TM 230-250, cytoplasmic 251-282). Member of the LDLR family: two LDLR class A (L
 - CD320-related transient/mild methylmalonic aciduria (MATR / MMATC; MIM:613646), autosomal
   recessive, detected on newborn screening. Common in-frame p.E88del (loss of Glu88 in LDLR-A1)
   decreases cobalamin-transport function; most patients clinically asymptomatic.
-  [PMID:20524213 "identified a homozygous single codon deletion, c.262_264GAG (p.E88del) ... Inserting the codon by site-directed mutagenesis fully restored TCblR function"]
+  [source: PMID:20524213 "identified a homozygous single codon deletion, c.262_264GAG (p.E88del) ... Inserting the codon by site-directed mutagenesis fully restored TCblR function"]
   UniProt DISEASE MATR; variants E88del, R129L, S142G, G220R.
 
 ## Immunology (historic first description; likely secondary/over-annotated)

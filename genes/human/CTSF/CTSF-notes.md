@@ -63,21 +63,14 @@ Two things worth recording from reading the sources again.
 **The ECM row is a regulator row, not a structural one.** `GO:0031012` on CTSF
 comes from matrisome proteomics of colon carcinoma and liver metastasis, where
 remodelling proteases are classified as ECM regulators rather than core matrisome
-[PMID:25037231, "ECM regulators include ECM remodeling enzymes (crosslinking
-enzymes, proteases and their regulators; D), ECM-affiliated proteins (E) and
-ECM-associated secreted factors"]. That reading is independently coherent for
+[source: PMID:25037231 "ECM regulators include ECM remodeling enzymes (crosslinking enzymes, proteases and their regulators; D), ECM-affiliated proteins (E) and ECM-associated secreted factors"]. That reading is independently coherent for
 cathepsin F, whose secreted pool degrades apoB-100 and acts in the
-proteoglycan-rich intima [PMID:15184381, "proteolytic modification of LDL by
-cathepsin F may be one mechanism leading to the extracellular accumulation of
-LDL-derived lipid droplets within the proteoglycan-rich extracellular matrix of
-the arterial intima during atherogenesis"]. The row stays `KEEP_AS_NON_CORE`.
+proteoglycan-rich intima [source: PMID:15184381 "proteolytic modification of LDL by cathepsin F may be one mechanism leading to the extracellular accumulation of LDL-derived lipid droplets within the proteoglycan-rich extracellular matrix of the arterial intima during atherogenesis"]. The row stays `KEEP_AS_NON_CORE`.
 
 **The 1998 trafficking inference is recorded as overturned, not quietly dropped.**
 PMID:9822672 concluded that CTSF reaches the lysosome by a signal-peptide-
 independent route because its cDNA encoded no signal sequence. The clone was
-partial; the full-length precursor does carry one [PMID:10318784, "with the same
-domain organization as other cysteine proteinases, including a hydrophobic signal
-sequence, a prodomain, and a catalytic region"]. That is now a `finding_review`
+partial; the full-length precursor does carry one [source: PMID:10318784 "with the same domain organization as other cysteine proteinases, including a hydrophobic signal sequence, a prodomain, and a catalytic region"]. That is now a `finding_review`
 with `finding_status: OVERTURNED` and `superseded_by: [PMID:10318784]` on the
 affected finding, rather than only prose in the annotation reasons.
 

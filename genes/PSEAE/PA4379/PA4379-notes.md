@@ -7,12 +7,10 @@ on 2026-11-05; the cached publications were searched for WarA/PA4379, and only
 PMID:28263305 was found.
 
 - WarA was identified as a SadC partner by bacterial two-hybrid screening, and
-  forms a complex with WarB [PMID:28263305 "WarA was shown to specifically
-  interact with the cytoplasmic part of SadC and form a complex with WarB"].
-- It binds c-di-GMP by DRaCALA, specifically [PMID:28263305 "WarA was capable of
-  binding to c-di-GMP (Fig. 4b) in the low micromolar range"].
+  forms a complex with WarB [source: PMID:28263305 "WarA was shown to specifically interact with the cytoplasmic part of SadC and form a complex with WarB"].
+- It binds c-di-GMP by DRaCALA, specifically [source: PMID:28263305 "WarA was capable of binding to c-di-GMP (Fig. 4b) in the low micromolar range"].
 - It is a SAM-dependent methyltransferase with LPS as substrate, stimulated by
-  c-di-GMP [PMID:28263305 "LPS was shown to be a substrate for WarA"].
+  c-di-GMP [source: PMID:28263305 "LPS was shown to be a substrate for WarA"].
 - It affects CPA O-antigen modal distribution and immune evasion in zebrafish.
 
 ## PseudoCAP IBA-seed assessment

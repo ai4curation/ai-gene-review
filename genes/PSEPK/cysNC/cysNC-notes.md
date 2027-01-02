@@ -3,11 +3,9 @@
 ## First-pass synthesis
 
 - Q88NA8 is the CysN-family GTPase subunit that partners with CysD for APS
-  formation [UniProtKB:Q88NA8, "With CysD forms the ATP sulfurylase (ATPS) that
-  catalyzes the adenylation of sulfate"].
+  formation [source: file:PSEPK/cysNC/cysNC-uniprot.txt "With CysD forms the ATP sulfurylase (ATPS) that catalyzes the adenylation of sulfate"].
 - The conserved mechanism couples CysN GTP turnover to sulfate adenylation
-  [PMID:16387658, "conserved switch motifs in the G domain of CysN allosterically
-  mediate interactions between the nucleotide binding sites"].
+  [source: PMID:16387658 "conserved switch motifs in the G domain of CysN allosterically mediate interactions between the nucleotide binding sites"].
 - The imported `enables GO:0004781` relation is too strong for the regulatory
   GTPase subunit. CysNC contributes to the CysD-catalyzed ATP sulfurylase
   activity; its own catalytic activity is GTP hydrolysis.

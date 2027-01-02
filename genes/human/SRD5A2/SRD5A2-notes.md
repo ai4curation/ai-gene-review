@@ -13,9 +13,9 @@ the seeded GOA (`SRD5A2-goa.tsv`), and cached publications.
 
 - **Molecular function**: NADPH-dependent, irreversible stereospecific reduction of the
   Delta-4,5 double bond of 3-oxo-Delta4 steroids -> 5alpha-dihydro-3-oxo products
-  [file:human/SRD5A2/SRD5A2-uniprot.txt "Catalyzes the irreversible stereospecific reduction of the delta 4,5 bond ... of various 3-oxo steroids ... producing their 5alpha dihydro-3-oxo forms"].
+  [source: file:human/SRD5A2/SRD5A2-uniprot.txt "Catalyzes the irreversible stereospecific reduction of the delta 4,5 bond ... of various 3-oxo steroids ... producing their 5alpha dihydro-3-oxo forms"].
   Prototype reaction testosterone -> 5alpha-dihydrotestosterone (DHT), the most potent androgen
-  [PMID:10898110 "catalyses the irreversible conversion of testosterone to dihydrotestosterone (DHT), the most active androgen in the prostate, with NADPH as its cofactor"].
+  [source: PMID:10898110 "catalyses the irreversible conversion of testosterone to dihydrotestosterone (DHT), the most active androgen in the prostate, with NADPH as its cofactor"].
   Also reduces progesterone and other 3-oxo-Delta4 steroids [UniProt CATALYTIC ACTIVITY blocks:
   5alpha-pregnane-3,20-dione + NADP+ = progesterone + NADPH + H+, RHEA:21952].
 - **GO MF terms in GOA**: GO:0003865 (3-oxo-5-alpha-steroid 4-dehydrogenase activity),
@@ -28,7 +28,7 @@ the seeded GOA (`SRD5A2-goa.tsv`), and cached publications.
   androgen biosynthetic process, GO:0061370 testosterone biosynthetic process (IDA),
   GO:0008209 androgen metabolic process (IDA).
 - **Localization**: ER membrane / microsome membrane, multi-pass membrane protein
-  [file:human/SRD5A2/SRD5A2-uniprot.txt "Endoplasmic reticulum membrane"; 4 predicted TM helices].
+  [source: file:human/SRD5A2/SRD5A2-uniprot.txt "Endoplasmic reticulum membrane"] (4 predicted TM helices).
   GO:0005789 endoplasmic reticulum membrane.
 - **Disease / pharmacology**: loss-of-function variants cause 5alpha-reductase-2 deficiency
   (pseudovaginal perineoscrotal hypospadias, PPSH; 46,XY DSD). Target of finasteride and

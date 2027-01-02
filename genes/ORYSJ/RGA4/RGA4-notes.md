@@ -8,21 +8,21 @@ Full text of PMID:23548743 was not retrievable via PMC (PubMed MCP returned abst
 
 ### Identity
 - CC-NB-ARC-LRR (CNL) protein, 996 aa; Pia / Pi-CO39 locus on chr 11, paired head-to-head with RGA5.
-- Both genes required for Pia: [PMID:21251109 "the two NBS-LRR-type R genes, SasRGA4 and SasRGA5"]; [PMID:21251109 "suggesting that SasRGA4 is necessary for Pia function"].
-- Pair recognises two unrelated M. oryzae effectors, but binding is to RGA5 only: [PMID:23548743 "revealed direct binding of AVR-Pia and AVR1-CO39 to RGA5-A"].
+- Both genes required for Pia: [source: PMID:21251109 "the two NBS-LRR-type R genes, SasRGA4 and SasRGA5"]; [source: PMID:21251109 "suggesting that SasRGA4 is necessary for Pia function"].
+- Pair recognises two unrelated M. oryzae effectors, but binding is to RGA5 only: [source: PMID:23548743 "revealed direct binding of AVR-Pia and AVR1-CO39 to RGA5-A"].
 
 ### Executor function (key paper PMID:25024433, full text)
-- Autoactive cell death: [PMID:25024433 "These results suggest that RGA4 acts as a constitutively active cell death inducer."]
-- Repressed by RGA5, de-repressed by AVR-Pia binding to RGA5: [PMID:25024433 "RGA4 triggers an AVR-independent cell death that is repressed in the presence of RGA5"].
-- Physiological, not overexpression artefact: RGA5 RNAi in Sasanishiki protoplasts triggers death that requires RGA4 [PMID:25024433 "the cell death induced by RGA5 depletion relies entirely on RGA4"].
-- P-loop K209R abolishes RGA4 activity; RGA5 P-loop dispensable: [PMID:25024433 "an intact RGA4 nucleotide-binding pocket is required for cell death induction by RGA4"].
+- Autoactive cell death: [source: PMID:25024433 "These results suggest that RGA4 acts as a constitutively active cell death inducer."]
+- Repressed by RGA5, de-repressed by AVR-Pia binding to RGA5: [source: PMID:25024433 "RGA4 triggers an AVR-independent cell death that is repressed in the presence of RGA5"].
+- Physiological, not overexpression artefact: RGA5 RNAi in Sasanishiki protoplasts triggers death that requires RGA4 [source: PMID:25024433 "the cell death induced by RGA5 depletion relies entirely on RGA4"].
+- P-loop K209R abolishes RGA4 activity; RGA5 P-loop dispensable: [source: PMID:25024433 "an intact RGA4 nucleotide-binding pocket is required for cell death induction by RGA4"].
 - Degenerate MHD (TYG500-502) underlies autoactivity; G502D (TYD) kills it.
-- Model: [PMID:25024433 "RGA4 mediates cell death activation, while RGA5 acts as a repressor of RGA4 and as an AVR receptor."]
+- Model: [source: PMID:25024433 "RGA4 mediates cell death activation, while RGA5 acts as a repressor of RGA4 and as an AVR receptor."]
 - Homo- and hetero-complexes via CC domains (Y2H on CC fragments + co-IP in rice protoplasts and N. benthamiana); AVR-Pia does not disrupt hetero-complex.
-- Localisation: [PMID:25024433 "Localization studies in rice protoplast suggest that RGA4 and RGA5 localize to the cytosol."] — no nuclear relocalisation on AVR-Pia.
+- Localisation: [source: PMID:25024433 "Localization studies in rice protoplast suggest that RGA4 and RGA5 localize to the cytosol."] — no nuclear relocalisation on AVR-Pia.
 
 ### Bacterial resistance
-- Only via engineering: [PMID:27289079 "the transactivation of an auto-active NLR by Xoo-delivered designer TAL effectors"] and TAL-induced AVR1-CO39 in Pi-CO39 lines. Not a natural recognition specificity, so non-core.
+- Only via engineering: [source: PMID:27289079 "the transactivation of an auto-active NLR by Xoo-delivered designer TAL effectors"] and TAL-induced AVR1-CO39 in Pi-CO39 lines. Not a natural recognition specificity, so non-core.
 
 ### Mechanism unknowns (deep research)
 - No resistosome / Ca2+ channel data for RGA4; downstream partners unknown.

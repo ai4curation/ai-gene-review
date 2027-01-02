@@ -14,7 +14,7 @@ replaces the provider deep research for this review.
   intermediate domain carrying the RIP homotypic interaction motif (RHIM,
   531-547), C-terminal death domain (DD, 583-669) (UniProt features).
 - Caspase-8 cleavage site D324 separates the kinase domain from the
-  intermediate domain and DD [PMID:10521396 "The cleavage site was mapped to the aspartic acid at position 324 of RIP."].
+  intermediate domain and DD [source: PMID:10521396 "The cleavage site was mapped to the aspartic acid at position 324 of RIP."].
 
 ## Molecular function
 
@@ -23,11 +23,10 @@ replaces the provider deep research for this review.
   Crystal structures of the kinase domain with necrostatins: "Necrostatins, a
   series of small-molecule inhibitors, suppress necroptosis by specifically
   inhibiting RIP1 kinase activity" [PMID:23473668]. Autophosphorylation sites
-  (S14/15, S20, S161, S166) are readouts of activation [PMID:30988283
-  "autophosphorylation of RIPK1 on Ser166—used as a readout for RIPK1 kinase activation"].
+  (S14/15, S20, S161, S166) are readouts of activation [source: PMID:30988283 "autophosphorylation of RIPK1 on Ser166—used as a readout for RIPK1 kinase activation"].
 - Known substrates are few: RIPK1 itself, RIPK3 (reciprocal phosphorylation
-  within the necrosome) [PMID:19524513 "The phosphorylation of RIP1 and RIP3 stabilizes their association within the pronecrotic complex, activates the pronecrotic kinase activity"],
-  and DAB2IP/AIP1 Ser-604 [PMID:17389591 "RIP1 (the Ser/Thr protein kinase receptor-interacting protein) associates with the GAP domain of AIP1 and mediates TNF-induced AIP1 phosphorylation at Ser-604"].
+  within the necrosome) [source: PMID:19524513 "The phosphorylation of RIP1 and RIP3 stabilizes their association within the pronecrotic complex, activates the pronecrotic kinase activity"],
+  and DAB2IP/AIP1 Ser-604 [source: PMID:17389591 "RIP1 (the Ser/Thr protein kinase receptor-interacting protein) associates with the GAP domain of AIP1 and mediates TNF-induced AIP1 phosphorylation at Ser-604"].
 - **Scaffold/adaptor (kinase-independent).** In TNFR1 complex I RIPK1 is
   ubiquitinated (cIAP1/2, LUBAC) and recruits NEMO/IKK and TAB/TAK1, driving
   canonical NF-kB activation. "In contrast to its role in nuclear factor kappa B
@@ -37,18 +36,18 @@ replaces the provider deep research for this review.
   caspase-8-dependent apoptosis and RIPK3/MLKL-dependent necroptosis. As a
   kinase, RIPK1 paradoxically induces these cell death modalities."
   [PMID:30988283]. RIP interacts with IKKgamma via a region homologous to ABIN-2
-  [PMID:14653779 "a portion of RIP, which is similar to this 50-residue domain of ABIN-2, is also essential for RIP interaction with IKKgamma"];
+  [source: PMID:14653779 "a portion of RIP, which is similar to this 50-residue domain of ABIN-2, is also essential for RIP interaction with IKKgamma"];
   p62/SQSTM1 links RIP to aPKC [PMID:10356400].
 - **Death-domain interactions.** DD binds TRADD, FAS, TNFR1, FADD and CRADD
-  [PMID:7538908; PMID:8612133; PMID:9044836 "a COOH-terminal DD that interacts with RIP"].
-  DD-mediated homodimerization activates the kinase [PMID:29440439 "Our study demonstrates the role of RIPK1-DD in mediating RIPK1 dimerization and activation of its kinase activity during necroptosis and RIPK1-dependent apoptosis."].
+  [source: PMID:9044836 "a COOH-terminal DD that interacts with RIP"] (PMID:7538908) (PMID:8612133).
+  DD-mediated homodimerization activates the kinase [source: PMID:29440439 "Our study demonstrates the role of RIPK1-DD in mediating RIPK1 dimerization and activation of its kinase activity during necroptosis and RIPK1-dependent apoptosis."].
 - **RHIM amyloid.** RHIMs of RIP1 and RIP3 form hetero-amyloid fibrils required
-  for necrosis [PMID:22817896 "the RIP homotypic interaction motifs (RHIMs) of RIP1 and RIP3 mediate the assembly of heterodimeric filamentous structures"].
+  for necrosis [source: PMID:22817896 "the RIP homotypic interaction motifs (RHIMs) of RIP1 and RIP3 mediate the assembly of heterodimeric filamentous structures"].
 
 ## Complexes / locations
 
 - Complex I (TNF-RSC), plasma-membrane-bound receptor complex
-  [PMID:12887920 "The initial plasma membrane bound complex (complex I) consists of TNFR1, the adaptor TRADD, the kinase RIP1, and TRAF2 and rapidly signals activation of NF-kappa B."].
+  [source: PMID:12887920 "The initial plasma membrane bound complex (complex I) consists of TNFR1, the adaptor TRADD, the kinase RIP1, and TRAF2 and rapidly signals activation of NF-kappa B."].
 - Complex II / complex IIa (RIPK1-FADD-caspase-8) cytosolic
   [PMID:12887920; PMID:18485876; PMID:21525013].
 - Ripoptosome: "RIP1 is the core component of the complex." [PMID:21737330].
@@ -61,10 +60,10 @@ replaces the provider deep research for this review.
 
 - **Canonical NF-kB activation downstream of TNFR1 (scaffold).**
   Overexpression induces NF-kB; DD alone is dominant negative [PMID:8612133].
-  Cleavage by caspase-8 abolishes NF-kB activation [PMID:10521396 "We demonstrated that the cleavage of RIP resulted in the blockage of TNF-induced NF-kappaB activation."].
+  Cleavage by caspase-8 abolishes NF-kB activation [source: PMID:10521396 "We demonstrated that the cleavage of RIP resulted in the blockage of TNF-induced NF-kappaB activation."].
 - **Pro-survival / anti-death (scaffold).** Inhibits caspase-8 apoptosis and
   RIPK3/MLKL necroptosis [PMID:30988283]; in vivo scaffold function inhibits
-  necroptosis in keratinocytes [PMID:36380021 "these results identify RIPK1 scaffold function as an inhibitor of RIPK3–MLKL-dependent necroptosis in keratinocytes"].
+  necroptosis in keratinocytes [source: PMID:36380021 "these results identify RIPK1 scaffold function as an inhibitor of RIPK3–MLKL-dependent necroptosis in keratinocytes"].
   Caspase-8-resistant RIP protects against apoptosis in vitro [PMID:10521396].
 - **Necroptosis (kinase-dependent).** RIP kinase required for Fas/TNF/TRAIL
   caspase-independent death [PMID:11101870]; RIPK3 recruited to RIPK1 to form

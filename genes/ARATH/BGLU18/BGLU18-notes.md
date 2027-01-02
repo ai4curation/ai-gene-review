@@ -13,7 +13,7 @@
 - Core MF: abscisic acid glucose ester beta-glucosidase activity (GO:0051993), which is_a
   beta-glucosidase activity (GO:0008422) is_a hydrolase activity, hydrolyzing O-glycosyl
   compounds (GO:0004553) (checked with OLS ancestors). The broader MF rows are MODIFIED to GO:0051993.
-- Locations: ER lumen / ER body [PMID:19147648 "BGLU18 protein was exclusively localized in ER bodies formed directly at the wounding site on cotyledons"].
+- Locations: ER lumen / ER body [source: PMID:19147648 "BGLU18 protein was exclusively localized in ER bodies formed directly at the wounding site on cotyledons"].
   High-throughput nucleus/chloroplast/plasmodesma/vacuole/peroxisome rows marked over-annotated
   (ER-retention motif; ER body cargo). Extracellular region (AtSubP ISM) removed: signal peptide is
   real but the C-terminal ER-retention motif retains the protein.
@@ -24,5 +24,5 @@
   "defense response" and "fungus" are both off. MODIFY to response to oomycetes (GO:0002239), with
   a WRONG_TERM source defect.
 - Glucosinolate catabolic process (IBA): BGLU18/PYK10 double mutant fails to hydrolyse 4MI3G
-  [PMID:30696747 "These results suggest that 4MI3G is hydrolyzed by BGLU18 and/or PYK10, but not by TGG1 and TGG2"]; kept as non-core.
+  [source: PMID:30696747 "These results suggest that 4MI3G is hydrolyzed by BGLU18 and/or PYK10, but not by TGG1 and TGG2"]; kept as non-core.
 - No NEW terms proposed.

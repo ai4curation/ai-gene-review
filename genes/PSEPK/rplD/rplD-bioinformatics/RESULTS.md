@@ -1,0 +1,9 @@
+# Sequence and structural evidence for KT2440 uL4
+
+KT2440 uL4 and PAO1 Q9HWD6 (7UNU chain CA) share 170 identities over 200 aligned residue pairs (sequence lengths 200 and 200). KT2440 uL4 and E. coli K-12 P60723 share 136 identities over 200 aligned residue pairs (sequence lengths 200 and 201).
+
+In the PAO1 model, the closest uL4 and 23S rRNA heavy atoms are ASN162 O (chain CA) and G317 O2' (chain Y), 2.2 Å apart. The value is a distance in the deposited coordinate model. The same-genus structure establishes the 23S contact in an assembled ribosome. “We report cryo-EM structures of the Pseudomonas aeruginosa 70S-IC bound to IF2, mRNA, and initiator fMet-tRNAifMet.” “70 S ribosomes were purified from P. aeruginosa PAO1 as previously reported44 with some modifications.” [PMID 35697706](https://pubmed.ncbi.nlm.nih.gov/35697706/) · [PDB entry](https://www.rcsb.org/structure/7UNU)
+
+Run `python check_structure.py 7UNU.cif.gz P60723.txt` in this directory. The script aligns each complete donor sequence to Q88QN4 with BLOSUM62 and checks all modeled heavy atoms on label chains CA (uL4) and Y (23S RNA). The protein sequences used are KT2440 Q88QN4 version 1, PAO1 Q9HWD6 as deposited in 7UNU, and E. coli K-12 P60723 sequence version 1. [Coordinates](https://files.rcsb.org/download/7UNU.cif.gz) · [E. coli sequence](https://rest.uniprot.org/uniprotkb/P60723.txt)
+
+Whole-cell expression comes from Weimer et al. Table S1, worksheet Add. File_2_Tab1, row 165, which names “rplD”, “PP_0455”, “Q88QN4” and “50S ribosomal protein L4”. The extract contains columns A–D and G–I, including all three control intensities. [PMID 39261865](https://pubmed.ncbi.nlm.nih.gov/39261865/) · [Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC11389600.1/12934_2024_2509_MOESM3_ESM.xlsx) · [Extract](Weimer-Table-S1.tsv)

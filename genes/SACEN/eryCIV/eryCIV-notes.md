@@ -2,8 +2,7 @@
 
 ## 2026-10-15 re-review after OpenScientist TreeGrafter control batch
 
-- Blinded run [file:SACEN/eryCIV/eryCIV-hypotheses/function-hypothesis-go-0008483/openscientist.md,
-  "EryCIV has Lys, not His"]: verdict partially supported / too general.
+- Blinded run [source: file:SACEN/eryCIV/eryCIV-hypotheses/function-hypothesis-go-0008483/openscientist.md "EryCIV has Lys, not His"]: verdict partially supported / too general.
 - Reproduced locally (Biopython global NW/BLOSUM62, gap -10/-0.5): EryCIV vs DesI Q9ZGH0
   60.9%, ArnB P77690 36.1%, EryC1 P14290 38.0%, ColD G4WJD4 26.9%. EryCIV K200 aligns to Lys
   in DesI/ArnB/EryC1 and to His in ColD.

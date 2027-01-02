@@ -15,41 +15,26 @@ manually from cached publications in `publications/` and the UniProt record.
 ## Neuronal activity-induced kinase
 
 - Snk mRNA is induced by stimuli that produce synaptic plasticity, including LTP; protein is targeted to
-  dendrites; the C-terminal region binds CIB1 [PMID:10523297 "Stimuli that produce synaptic plasticity,
-  including those that evoke long-term potentiation (LTP), dramatically increase levels of both kinase
-  mRNAs." ; "Induced Fnk and Snk proteins are targeted to the dendrites of activated neurons"].
+  dendrites; the C-terminal region binds CIB1 [source: PMID:10523297 "Stimuli that produce synaptic plasticity, including those that evoke long-term potentiation (LTP), dramatically increase levels of both kinase mRNAs."] [source: PMID:10523297 "Induced Fnk and Snk proteins are targeted to the dendrites of activated neurons"].
 - SNK is targeted to dendritic spines, binds and phosphorylates SPAR (Sipa1l1) causing its degradation,
-  depletes PSD-95/Bassoon clusters and causes loss of mature spines [PMID:14576440 "SNK bound to and
-  phosphorylated spine-associated Rap guanosine triphosphatase activating protein (SPAR), a postsynaptic
-  actin regulatory protein, leading to degradation of SPAR."]. Abstract only.
+  depletes PSD-95/Bassoon clusters and causes loss of mature spines [source: PMID:14576440 "SNK bound to and phosphorylated spine-associated Rap guanosine triphosphatase activating protein (SPAR), a postsynaptic actin regulatory protein, leading to degradation of SPAR."]. Abstract only.
 - Plk2 is required for synaptic scaling during elevated activity; CDK5 primes SPAR for phospho-dependent
-  Plk2 (polo-box) binding [PMID:18498738 "the activity-inducible protein kinase Polo-like kinase 2 (Plk2,
-  also known as SNK) was required for synaptic scaling"]. Abstract only.
+  Plk2 (polo-box) binding [source: PMID:18498738 "the activity-inducible protein kinase Polo-like kinase 2 (Plk2, also known as SNK) was required for synaptic scaling"]. Abstract only.
 - SPAR degradation after Plk2 phosphorylation is mediated by SCF(beta-TRCP) via a DSGIDT phosphodegron;
-  binding of beta-TRCP to SPAR needs active Plk2 (K108M and D201A mutants fail) [PMID:18723513 "SPAR
-  degradation by SCF(beta-TRCP) depended on the activity-inducible protein kinase Polo-like kinase 2
-  (Plk2)."]. The paper notes that direct Plk2 phosphorylation of S1305/T1309 was not demonstrated, and
-  that blocking beta-TRCP did not prevent Plk2-induced spine loss [PMID:18723513 "Although we have clearly
-  established the Plk2-SCFβ-TRCP-SPAR degradative pathway, its function in neurons remains to be resolved."].
+  binding of beta-TRCP to SPAR needs active Plk2 (K108M and D201A mutants fail) [source: PMID:18723513 "SPAR degradation by SCF(beta-TRCP) depended on the activity-inducible protein kinase Polo-like kinase 2 (Plk2)."]. The paper notes that direct Plk2 phosphorylation of S1305/T1309 was not demonstrated, and
+  that blocking beta-TRCP did not prevent Plk2-induced spine loss [source: PMID:18723513 "Although we have clearly established the Plk2-SCFβ-TRCP-SPAR degradative pathway, its function in neurons remains to be resolved."].
 - Kinase-independent: the Plk2 C-terminus binds NSF directly, ATP-dependently, dislodging GluA2 and causing
-  loss of surface GluA2 and decreased AMPAR currents [PMID:20802490 "Plk2 engagement of NSF, but not Plk2
-  kinase activity, was required for this mechanism"]. Adaptins were recovered in GST-Plk2c pulldowns but
-  lost under stringent conditions; dynamin bound GST and GST-Plk2c equally [PMID:20802490 "Dynamin,
-  however, bound equally well to GST and to GST-Plk2c and was not examined further."].
+  loss of surface GluA2 and decreased AMPAR currents [source: PMID:20802490 "Plk2 engagement of NSF, but not Plk2 kinase activity, was required for this mechanism"]. Adaptins were recovered in GST-Plk2c pulldowns but
+  lost under stringent conditions; dynamin bound GST and GST-Plk2c equally [source: PMID:20802490 "Dynamin, however, bound equally well to GST and to GST-Plk2c and was not examined further."].
 - Plk2 phosphorylates RasGRF1, SPAR (degraded), SynGAP and PDZGEF1 (activated) in vitro; net effect
   suppresses Ras and stimulates Rap; required for homeostatic spine shrinkage; DN-Plk2 mice show memory
-  retention defects [PMID:21382555 "CA Plk2, but not KD Plk2, robustly phosphorylated each of these
-  Ras/Rap regulators in this defined system"; "their collective regulation by Plk2 profoundly stimulates
-  Rap and suppresses Ras"]. This paper does not record LTP or LTD.
+  retention defects [source: PMID:21382555 "CA Plk2, but not KD Plk2, robustly phosphorylated each of these Ras/Rap regulators in this defined system"] [source: PMID:21382555 "their collective regulation by Plk2 profoundly stimulates Rap and suppresses Ras"]. This paper does not record LTP or LTD.
 
 ## Cell-cycle/centriole function (human and mouse evidence)
 
 - Human PLK2 localizes to centrosomes/centrioles and its kinase activity is required for centriole
-  duplication near G1/S [PMID:15242618 "the kinase activity of Plk2 is required for centriole
-  duplication"; PMID:19001868 "Plk2 is localized to centrosomes during early G(1) phase where it only
-  associates to the mother centriole"]. Abstract only.
-- Plk2-/- mouse fibroblasts show delayed S-phase entry [PMID:12972611 "Cultured Plk2(-/-) embryonic
-  fibroblasts grow more slowly than normal cells and show delayed entry into S phase."].
+  duplication near G1/S [source: PMID:15242618 "the kinase activity of Plk2 is required for centriole duplication"] [source: PMID:19001868 "Plk2 is localized to centrosomes during early G(1) phase where it only associates to the mother centriole"]. Abstract only.
+- Plk2-/- mouse fibroblasts show delayed S-phase entry [source: PMID:12972611 "Cultured Plk2(-/-) embryonic fibroblasts grow more slowly than normal cells and show delayed entry into S phase."].
 - Snk/Plk2 is a p53 target; its silencing increases apoptosis in taxol-treated cells [PMID:12897130].
 
 ## Other

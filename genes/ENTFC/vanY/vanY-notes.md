@@ -31,21 +31,21 @@ VanY is the accessory, dispensable member of the cluster: a membrane-anchored
 D,D-carboxypeptidase that finishes what VanX starts, by trimming precursors that
 were already assembled with D-Ala-D-Ala.
 
-[PMID:1510448 "VanY was associated with the cell membranes and cleaved the C-terminal D-alanine residue of UDP-muramyl-pentapeptide but did not display transpeptidase or beta-lactamase activities."]
-[PMID:1510448 "VanY released the C-terminal D-hydroxy acid from depsipeptides produced by the vancomycin resistance protein VanA."]
-[PMID:1510448 "These results demonstrate that VanY should contribute in vivo to the hydrolysis of both the D-alanyl-D-alanine- and the depsipeptide-containing peptidoglycan precursors."]
+[source: PMID:1510448 "VanY was associated with the cell membranes and cleaved the C-terminal D-alanine residue of UDP-muramyl-pentapeptide but did not display transpeptidase or beta-lactamase activities."]
+[source: PMID:1510448 "VanY released the C-terminal D-hydroxy acid from depsipeptides produced by the vancomycin resistance protein VanA."]
+[source: PMID:1510448 "These results demonstrate that VanY should contribute in vivo to the hydrolysis of both the D-alanyl-D-alanine- and the depsipeptide-containing peptidoglycan precursors."]
 
 So its specificity is the mirror image of VanX's: VanX spares the depsipeptide,
 while VanY cleaves both the dipeptide- and the depsipeptide-terminated
 precursor. That is also why VanY is not required for resistance and only raises
 its level a little:
-[PMID:8852545 "VanX is required for resistance whereas VanY only slightly increases the level of resistance mediated by VanH, VanA and VanX."]
-[PMID:8852545 "These two proteins act in series to eliminate D-Ala-D-Ala-containing precursors."]
+[source: PMID:8852545 "VanX is required for resistance whereas VanY only slightly increases the level of resistance mediated by VanH, VanA and VanX."]
+[source: PMID:8852545 "These two proteins act in series to eliminate D-Ala-D-Ala-containing precursors."]
 UniProt states the dispensability directly, from two papers.
 
 It is a zinc, not a serine, carboxypeptidase. The functional evidence for that is
 the inhibitor profile:
-[PMID:1510448 "The DD-carboxypeptidase activity was not inhibited by beta-lactam antibiotics."]
+[source: PMID:1510448 "The DD-carboxypeptidase activity was not inhibited by beta-lactam antibiotics."]
 which is what distinguishes the metallo D,D-carboxypeptidases from the
 penicillin-binding serine enzymes; UniProt adds a zinc cofactor and three
 zinc-coordinating residues, and places the protein in the peptidase M15B family.

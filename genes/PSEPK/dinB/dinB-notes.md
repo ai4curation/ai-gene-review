@@ -6,28 +6,28 @@ Evidence level PE 3 (Inferred from homology). Annotation governed by HAMAP-Rule 
 ## FUNCTION
 DinB is the Y-family translesion DNA polymerase Pol IV.
 
-[UniProt "Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis."]
-[UniProt "Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends."]
-[UniProt "These misaligned primers can be extended by PolIV."]
-[UniProt "Exhibits no 3'-5' exonuclease (proofreading) activity."]
-[UniProt "May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII."]
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Poorly processive, error-prone DNA polymerase involved in untargeted mutagenesis."] (UniProt)
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Copies undamaged DNA at stalled replication forks, which arise in vivo from mismatched or misaligned primer ends."] (UniProt)
+[source: file:PSEPK/dinB/dinB-uniprot.txt "These misaligned primers can be extended by PolIV."] (UniProt)
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Exhibits no 3'-5' exonuclease (proofreading) activity."] (UniProt)
+[source: file:PSEPK/dinB/dinB-uniprot.txt "May be involved in translesional synthesis, in conjunction with the beta clamp from PolIII."] (UniProt)
 
 ## CATALYTIC ACTIVITY
-[UniProt "Reaction=DNA(n) + a 2'-deoxyribonucleoside 5'-triphosphate = DNA(n+1) + diphosphate"]
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Reaction=DNA(n) + a 2'-deoxyribonucleoside 5'-triphosphate = DNA(n+1) + diphosphate"] (UniProt)
 EC 2.7.7.7 (DNA-directed DNA polymerase). Template-directed, primer-extending nucleotidyltransferase.
 Catalytic active site residue: ACT_SITE 106. Substrate discrimination residue: SITE 15.
 
 ## COFACTOR
-[UniProt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420"]
-[UniProt "Binds 2 magnesium ions per subunit."]
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Name=Mg(2+); Xref=ChEBI:CHEBI:18420"] (UniProt)
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Binds 2 magnesium ions per subunit."] (UniProt)
 Mg2+ binding residues: BINDING 10 and BINDING 105 (two-metal-ion mechanism).
 
 ## SUBUNIT / LOCALIZATION
-[UniProt "Monomer."]
-[UniProt "Cytoplasm"]
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Monomer."] (UniProt)
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Cytoplasm"] (UniProt)
 
 ## FAMILY / DOMAINS
-[UniProt "Belongs to the DNA polymerase type-Y family."]
+[source: file:PSEPK/dinB/dinB-uniprot.txt "Belongs to the DNA polymerase type-Y family."] (UniProt)
 UmuC domain (residues 6..187); InterPro IPR001126 (UmuC), IPR022880 (DNApol_IV),
 IPR050116 (DNA_polymerase-Y), little-finger domain (IPR017961/IPR036775).
 eggNOG COG0389; PANTHER PTHR11076 (UmuC/DinB family).

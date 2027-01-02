@@ -8,21 +8,12 @@
 ## Core function: cytosolic HSP70 co-chaperone for aromatic amino acid hydroxylases
 - Co-chaperone that participates in proper folding of biopterin (BH4)-dependent aromatic amino acid
   hydroxylases: PAH, TH (tyrosine 3-monooxygenase), TPH1, TPH2.
-  [file:human/DNAJC12/DNAJC12-uniprot.txt "Probable co-chaperone that participates in the proper folding
-  of biopterin-dependent aromatic amino acid hydroxylases, which include phenylalanine-4-hydroxylase
-  (PAH), tyrosine 3-monooxygenase (TH) and peripheral and neuronal tryptophan hydroxylases (TPH1 and
-  TPH2)."]
-  [PMID:28132689 "DNAJC12 encodes a co-chaperone of the HSP70 family which interacts with PAH, tyrosine
-  hydroxylase, and tryptophan hydroxylase."]
+  [source: file:human/DNAJC12/DNAJC12-uniprot.txt "Probable co-chaperone that participates in the proper folding of biopterin-dependent aromatic amino acid hydroxylases, which include phenylalanine-4-hydroxylase (PAH), tyrosine 3-monooxygenase (TH) and peripheral and neuronal tryptophan hydroxylases (TPH1 and TPH2)."]
+  [source: PMID:28132689 "DNAJC12 encodes a co-chaperone of the HSP70 family which interacts with PAH, tyrosine hydroxylase, and tryptophan hydroxylase."]
 - Binds Hsc70 (HSPA8) in unstressed cells; J domain stimulates HSP70 ATPase.
-  [PMID:24122553 "The most frequently identified partner of DNAJC12 in unstressed cells was Hsc70, a
-  cognate Hsp70 chaperone, whereas in stressed cells, the ER chaperone BiP was frequently associated with
-  DNAJC12." ; "These results clarify the role of DNAJC12 in the regulation of Hsp70 function."]
-- J-domain HPD motif stimulates HSP70 ATPase. [PMID:28132689 "the J-domain ... promotes functional
-  interactions with chaperones of the HSP70 family by stimulating their ATPase activity ... HPD motif ...
-  crucial for binding to HSP70 proteins and for ATPase stimulation."]
-- PAH enzyme activity reduced in presence of DNAJC12 mutations [PMID:28132689 "PAH enzyme activity was
-  reduced in the presence of DNAJC12 mutations."]
+  [source: PMID:24122553 "The most frequently identified partner of DNAJC12 in unstressed cells was Hsc70, a cognate Hsp70 chaperone, whereas in stressed cells, the ER chaperone BiP was frequently associated with DNAJC12."] [source: PMID:24122553 "These results clarify the role of DNAJC12 in the regulation of Hsp70 function."]
+- J-domain HPD motif stimulates HSP70 ATPase. [source: PMID:28132689 "the J-domain ... promotes functional interactions with chaperones of the HSP70 family by stimulating their ATPase activity ... HPD motif ... crucial for binding to HSP70 proteins and for ATPase stimulation."]
+- PAH enzyme activity reduced in presence of DNAJC12 mutations [source: PMID:28132689 "PAH enzyme activity was reduced in the presence of DNAJC12 mutations."]
 
 ## Localization
 - Cytoplasm (IDA PMID:24122553; diffusely distributed in cytoplasm). Up-regulated by ER stress.

@@ -15,10 +15,7 @@ interactome screen PMID:21110867 was added from the GOA file.
 - PANTHER places it in PTHR19964 (multiple PDZ domain protein), subfamily
   SF92 "PATJ homolog"; CDD hits are to MUPP1/PATJ PDZ-domain models.
 - It is described as closely related to the mammalian scaffold MUPP1
-  [PMID:22363657 "MPZ-1 is closely related to the mammalian PDZ domain scaffold
-  protein MUPP1"] and as a candidate PATJ ortholog [PMID:35247383 "We also
-  identified MPZ-1 as a candidate ortholog of PATJ based on the physical
-  interaction with MAGU-2 and sequence similarity with PATJ proteins."]. The
+  [source: PMID:22363657 "MPZ-1 is closely related to the mammalian PDZ domain scaffold protein MUPP1"] and as a candidate PATJ ortholog [source: PMID:35247383 "We also identified MPZ-1 as a candidate ortholog of PATJ based on the physical interaction with MAGU-2 and sequence similarity with PATJ proteins."]. The
   N-terminal L27 domain of PATJ/MUPP1 is not evident in MPZ-1 (PMID:35247383).
 - The locus is complex: "at least ten predicted splice variants and seven
   different promoter regions" [PMID:35247383].
@@ -27,15 +24,11 @@ interactome screen PMID:21110867 was added from the GOA file.
 
 - Expressed in ~60 neurons and in body wall and vulval muscles; in neurons
   GFP-tagged MPZ-1 is punctate and colocalizes with synaptobrevin
-  [PMID:16890216 "In neurons, GFP-tagged MPZ-1 is punctate and colocalizes with
-  the synaptic marker, synaptobrevin."].
+  [source: PMID:16890216 "In neurons, GFP-tagged MPZ-1 is punctate and colocalizes with the synaptic marker, synaptobrevin."].
 - MPZ-1::tagRFP is strongest in nerve-ring axons, where it co-localizes with
-  RHGF-2::GFP [PMID:22363657 "MPZ-1::tagRFP was most strongly localized to the
-  axons of the nerve ring where RHGF-2::GFP was also highly distributed"].
+  RHGF-2::GFP [source: PMID:22363657 "MPZ-1::tagRFP was most strongly localized to the axons of the nerve ring where RHGF-2::GFP was also highly distributed"].
 - An endogenous GFP knock-in (mib188) labels nervous system, excretory canal
-  and spermatheca but not most epithelia [PMID:35247383 "we did not observe
-  expression in epithelial tissues, apart from the spermatheca and excretory
-  canal"].
+  and spermatheca but not most epithelia [source: PMID:35247383 "we did not observe expression in epithelial tissues, apart from the spermatheca and excretory canal"].
 - MPZ-1::GFP in head neurons increases under hypoxia but not heat stress
   (PMID:40472775; expression-only observation in a PATJ stroke paper).
 
@@ -52,8 +45,7 @@ interactome screen PMID:21110867 was added from the GOA file.
 | NRX-1 and others (eri-12, C39D10.7, R06F6.12) | PDZ9 | Y2H PDZ-array | PMID:21110867 |
 
 RHGF-2 is a Rho guanine-nucleotide exchange factor, not a GTPase-activating
-protein [PMID:22363657 "RHGF-2 GEF activity is specific to RHO-1, the C.
-elegans RhoA homolog"].
+protein [source: PMID:22363657 "RHGF-2 GEF activity is specific to RHO-1, the C. elegans RhoA homolog"].
 
 ## Functional (genetic) data
 

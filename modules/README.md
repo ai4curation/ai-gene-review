@@ -93,6 +93,15 @@ The module index (`pages/modules/index.html`) surfaces the headline figures
 (reviewed-gene count, leaf-grounding gaps, module deep-research presence) as
 sortable columns.
 
+The index also groups modules by GO category
+(`ai_gene_review.module_process_projection`). The grouping is derived at render
+time from the GO terms in the root node's `concepts`, so nothing is curated or
+stored for it: to change where a module appears, fix its root concepts.
+Categories are `goslim_generic` plus a short list of broader terms
+(`EXTRA_CATEGORIES`), nested by `is_a` and `part_of`. A module with a
+biological-process term is grouped by process; one without (mostly complexes) is
+grouped by cellular component; one with neither is listed as having no such term.
+
 Translate a module's `connections` graph into a Boolean network (BoolNet `.bnet`;
 SBML-qual via biodivine-aeon) and calibrate its signed wiring against external
 Boolean models and SIGNOR (see `projects/BOOLEAN_MODELS.md`, `models/boolean/`):
@@ -222,6 +231,22 @@ Design notes:
   a node's `family` is the PANTHER family it actually belongs to, which may differ
   from the descriptor's primary `PTHR` term (paralogous subfunctions are split
   across families); a family may therefore carry more than one node.
+- Use `clade_nodes` on family descriptors to say which proteins are meant when
+  no single subfamily does: "the proteins below this node of the PANTHER family
+  tree". A clade node adds members: the descriptor selects the union of the
+  proteins below its clade nodes and those matched by `term` and
+  `family_terms`, so a node never narrows the other groundings and may cover
+  only part of the group. It states membership only; it makes no claim about
+  where a function arose and needs no IBD. Read the node
+  from the family tree (the PANTHER `treeinfo` service), never guess it. The
+  descriptor must also name the PANTHER family whose tree the node is in, and
+  its `representative_members` that are leaves of that tree must sit below the
+  node (`ai_gene_review.validation.module_clade_nodes`). Keep the practical
+  hooks beside it in `family_terms`: every subfamily of the ortholog group
+  (PANTHER can split one group between subfamilies of the same name), and the
+  NCBIfam, InterPro or Pfam model that matches it, since those are what a
+  sequence from outside PANTHER's genomes can be classified with. Say in the
+  node's `description` what the clade covers and what it leaves out.
 - Use `active_units` on complex descriptors when the complex has role-bearing
   components that should be visible to module reasoning.
 - Use PANTHER `PTHR` or `PTHR:SF` identifiers for family/subfamily descriptors

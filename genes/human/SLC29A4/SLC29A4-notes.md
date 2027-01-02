@@ -17,14 +17,10 @@ cations — i.e. an "uptake-2" transporter like the OCTs (SLC22A1-3).
   (Km 114 uM), dopamine (Km 329 uM) and the neurotoxin MPP+ (Km 33 uM); "there is no
   significant interaction of PMAT with nucleosides or nucleobases"; "PMAT-mediated monoamine
   transport does not require Na(+) or Cl(-) but appears to be sensitive to changes in membrane
-  potential" [PMID:15448143 "PMAT efficiently transports serotonin (K(m) = 114 mum), dopamine
-  (K(m) = 329 mum), and the neurotoxin 1-methyl-4-phenylpyridinium (K(m) = 33 mum). In
-  contrast, there is no significant interaction of PMAT with nucleosides or nucleobases"].
+  potential" [source: PMID:15448143 "PMAT efficiently transports serotonin (K(m) = 114 mum), dopamine (K(m) = 329 mum), and the neurotoxin 1-methyl-4-phenylpyridinium (K(m) = 33 mum). In contrast, there is no significant interaction of PMAT with nucleosides or nucleobases"].
 - Polyspecific organic cation transporter functionally similar to OCTs: transports TEA,
   guanidine, histamine; inhibited by cimetidine, quinidine; bidirectional
-  [PMID:16099839 "PMAT transports classic OCT substrates, such as tetraethylammonium,
-  guanidine, and histamine... we therefore conclude that PMAT can function as a polyspecific
-  organic cation transporter"].
+  [source: PMID:16099839 "PMAT transports classic OCT substrates, such as tetraethylammonium, guanidine, and histamine... we therefore conclude that PMAT can function as a polyspecific organic cation transporter"].
 - Substrate selectivity hierarchy (uptake-2): "hPMAT is highly selective toward serotonin
   (5-HT) and dopamine, with the rank order of transport efficiency (V(max)/K(m)) being:
   dopamine, 5-HT >> histamine, norepinephrine, epinephrine"; PMAT is "a major uptake(2)
@@ -34,9 +30,7 @@ cations — i.e. an "uptake-2" transporter like the OCTs (SLC22A1-3).
   dominates those) -> non-core.
 - Electrogenic/membrane-potential driven, pH-sensitive: "establish the physiological
   inside-negative membrane potential as a driving force for PMAT-mediated OC transport"
-  [PMID:22396231]. Activated at acidic pH [UniProt ACTIVITY REGULATION; PMID:17018840
-  "PMAT-mediated MPP(+) uptake is strongly dependent on extracellular pH. Lowering
-  extracellular pH from 7.4 to 6.6 greatly stimulated PMAT-mediated MPP(+) uptake"].
+  [PMID:22396231]. Activated at acidic pH [source: PMID:17018840 "PMAT-mediated MPP(+) uptake is strongly dependent on extracellular pH. Lowering extracellular pH from 7.4 to 6.6 greatly stimulated PMAT-mediated MPP(+) uptake"] (UniProt ACTIVITY REGULATION).
 
 ## Adenosine: genuine but secondary, pH-dependent
 
@@ -51,8 +45,7 @@ regulation.
   least 10-fold lower than that of the organic cation substrates... Functionally, PMAT should
   be viewed as a polyspecific organic cation transporter rather than an archetypical nucleoside
   transporter" [PMID:20592246].
-- Bidirectional, allosteric at acidic pH [PMID:31537831 "both the influx and efflux of
-  2-chloroadenosine by hENT4 are enhanced in an acidic environment"].
+- Bidirectional, allosteric at acidic pH [source: PMID:31537831 "both the influx and efflux of 2-chloroadenosine by hENT4 are enhanced in an acidic environment"].
 - UniProt MISCELLANEOUS: "Does not interact with nucleosides, nucleobases or nucleotides,
   other than a moderate activity for adenosine."
 
@@ -75,17 +68,14 @@ from IBA — PAINT correctly did not propagate nucleoside transport to PMAT).
 ## Localization
 
 Plasma membrane (the defining location). Polarized: APICAL in kidney epithelium
-[PMID:17018840] and in choroid plexus (CSF-facing) epithelium [PMID:23255610 "PMAT protein is
-localized to the apical (CSF-facing) membrane of the CP epithelium"]. At the BBB endothelium,
-both luminal and abluminal (basolateral) [PMID:26376205 "Western blotting demonstrated its
-localization at the luminal and abluminal sides of BMECs"].
+[PMID:17018840] and in choroid plexus (CSF-facing) epithelium [source: PMID:23255610 "PMAT protein is localized to the apical (CSF-facing) membrane of the CP epithelium"]. At the BBB endothelium,
+both luminal and abluminal (basolateral) [source: PMID:26376205 "Western blotting demonstrated its localization at the luminal and abluminal sides of BMECs"].
 
 ## Physiological roles / substrate detoxification / barriers
 
 - CNS monoamine homeostasis (uptake-2), especially 5-HT and DA [PMID:15448143, PMID:20858707].
 - Astrocytic histamine clearance: PMAT is the major low-affinity histamine transporter in human
-  astrocytes [PMID:23505051 "Drug inhibition assays and gene knockdown assays revealed the major
-  contribution of PMAT and the minor contribution of OCT3 to histamine transport"].
+  astrocytes [source: PMID:23505051 "Drug inhibition assays and gene knockdown assays revealed the major contribution of PMAT and the minor contribution of OCT3 to histamine transport"].
 - Choroid plexus / blood-CSF barrier: Slc29a4-/- mice show reduced CP uptake of monoamines and
   MPP+; "PMAT is a major transporter for CP uptake of bioactive amines and xenobiotic cations...
   PMAT may play an important role in protecting the brain from cationic neurotoxins"
@@ -125,3 +115,41 @@ localization at the luminal and abluminal sides of BMECs"].
 - GO:0015651 quaternary ammonium group transmembrane transporter activity (organic cation) — obsolete=False
 - GO:0015211 purine nucleoside transmembrane transporter activity (adenosine, non-core) — obsolete=False
 - Obsolete (NOT used): GO:0015101 organic cation transmembrane transporter activity; GO:0015695 organic cation transport.
+
+## Update (2026-12-21): nucleoside-row actions revised (supersedes the MARK_AS_OVER_ANNOTATED prose above)
+
+The earlier sections of this file (the "=> ... OVER-STATE" paragraph at the top of the
+functional-data section, the closing sentence of the PAINT section, and the first
+"Over-annotations / issues identified" bullet) prescribed MARK_AS_OVER_ANNOTATED for the residual
+nucleoside-transporter rows. The reviewed `SLC29A4-ai-review.yaml` does NOT use that action for
+them; this note reconciles the prose with the review and is the authoritative statement. (The
+PAINT-section wording, including the quoted line, is left byte-identical so the GO:0005337 IEA
+row's `supported_by` quote still validates.)
+
+The governing rule is the true-path / term-granularity rule in CLAUDE.md: a parent term is TRUE
+whenever one of its descendants is annotated, so a generic term whose specific descendant is
+asserted in the same review is TOO_GENERAL (or KEEP_AS_NON_CORE), not MARK_AS_OVER_ANNOTATED —
+MARK means the claim goes beyond what the evidence supports, which is not the case here because
+PMAT genuinely transports adenosine (a nucleoside). The review therefore:
+
+- asserts the specific MF **GO:0015211 purine nucleoside transmembrane transporter activity** as a
+  `NEW` IDA row (PMAT's demonstrated adenosine transport), making it the strict descendant that
+  licenses the generic-term verdicts below;
+- marks **GO:0005337 nucleoside transmembrane transporter activity** (IEA InterPro, TAS Reactome x2)
+  and **GO:0015858 nucleoside transport** (IEA ARBA) as **TOO_GENERAL** — true of PMAT but less
+  specific than the asserted GO:0015211 / adenosine terms;
+- keeps **GO:0032238 adenosine transport** and **GO:1901642 nucleoside transmembrane transport** as
+  **KEEP_AS_NON_CORE** — correct, appropriately specific, but peripheral to PMAT's core
+  monoamine/organic-cation function.
+
+## GO:0032238 parentage confirmed (OLS, 2026-12-21)
+
+The GO:1901642 KEEP_AS_NON_CORE reason and the GO:0015858 TOO_GENERAL reason both rest on
+GO:0032238 adenosine transport sitting in the non-transmembrane transport branch. Confirmed via
+OLS live service: GO:0032238's direct parent is GO:0015858 nucleoside transport, and its full
+ancestor set is transport (GO:0006810) / nucleobase-containing compound transport (GO:0015931) /
+nitrogen compound transport / carbohydrate derivative transport / localization — it has **no**
+transmembrane-transport ancestor and in particular does **not** sit under GO:0015860 purine
+nucleoside transmembrane transport. The reasons are therefore correct: GO:0032238 is a descendant
+of GO:0015858 (so GO:0015858 is TOO_GENERAL once GO:0032238 is asserted), and adenosine transport
+is recorded in the plain-transport, not the transmembrane, branch.

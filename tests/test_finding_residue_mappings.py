@@ -20,6 +20,7 @@ from ai_gene_review.validation.finding_residue_mappings import (
 )
 from ai_gene_review.validation.family_residue_validator import SequenceCache
 from ai_gene_review.validation.gene_residue_claims import ClaimOutcome
+from tests.frozen_repo import FROZEN_REPO
 
 
 class StubCache(SequenceCache):
@@ -152,12 +153,12 @@ def test_prefixless_accession_is_still_checked():
 
 @pytest.mark.integration
 def test_real_mappings_pin_current_sequence_versions():
-    """The committed RASAL2 mappings record the versions UniProt currently serves."""
+    """The RASAL2 mappings record the versions UniProt currently serves."""
     from ai_gene_review.validation.family_residue_validator import SequenceCache
 
     cache = SequenceCache(Path(".cache/uniprot_seq"))
     results = validate_finding_residue_mappings(
-        Path("genes/human/RASAL2/RASAL2-ai-review.yaml"), cache
+        FROZEN_REPO.joinpath("genes/human/RASAL2/RASAL2-ai-review.yaml"), cache
     )
     assert results and all(r.outcome is ClaimOutcome.PASS for r in results), [
         str(r) for r in results

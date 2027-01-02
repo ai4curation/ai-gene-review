@@ -12,11 +12,11 @@ NADPH-consuming reduction steps), and the overall reaction is:
 
 > a long-chain fatty acyl-CoA + 2 NADPH + 2 H(+) = a long-chain primary fatty alcohol
 > + 2 NADP(+) + CoA (EC 1.2.1.84, RHEA:52716)
-[file:human/FAR1/FAR1-uniprot.txt "Reaction=a long-chain fatty acyl-CoA + 2 NADPH + 2 H(+) = a long-chain"]
+[source: file:human/FAR1/FAR1-uniprot.txt "Reaction=a long-chain fatty acyl-CoA + 2 NADPH + 2 H(+) = a long-chain"]
 
 Substrate preference: saturated/unsaturated C16 or C18 fatty acyl-CoA. From UniProt
 FUNCTION: "Catalyzes the reduction of saturated and unsaturated C16 or C18 fatty
-acyl-CoA to fatty alcohols" [file:human/FAR1/FAR1-uniprot.txt "Catalyzes the reduction of saturated and unsaturated C16 or"].
+acyl-CoA to fatty alcohols" [source: file:human/FAR1/FAR1-uniprot.txt "Catalyzes the reduction of saturated and unsaturated C16 or"].
 Confirmed enzymatically for palmitoyl-CoA (C16:0), stearoyl-CoA (C18:0), oleoyl-CoA
 (C18:1), plus (in the mouse ortholog / PubMed:35238077) C20, iso-branched C18/C20, and
 linoleoyl-CoA.
@@ -24,9 +24,9 @@ linoleoyl-CoA.
 The abstract of PMID:15220348 (Cheng & Russell 2004): "Fatty acyl-CoA esters were the
 substrate of FAR1, and the enzyme required NADPH as a cofactor. FAR1 preferred saturated
 and unsaturated fatty acids of 16 or 18 carbons as substrates"
-[PMID:15220348 "Fatty acyl-CoA esters were the substrate \nof FAR1, and the enzyme required NADPH as a cofactor. FAR1 preferred saturated \nand unsaturated fatty acids of 16 or 18 carbons as substrates"] and
-"Confocal light microscopy \nindicated that FAR1 and FAR2 were localized in the peroxisome"
-[PMID:15220348 "FAR1 and FAR2 were localized in the peroxisome"].
+[source: PMID:15220348 "Fatty acyl-CoA esters were the substrate of FAR1, and the enzyme required NADPH as a cofactor. FAR1 preferred saturated and unsaturated fatty acids of 16 or 18 carbons as substrates"] and
+"Confocal light microscopy indicated that FAR1 and FAR2 were localized in the peroxisome"
+[source: PMID:15220348 "FAR1 and FAR2 were localized in the peroxisome"].
 
 ## Molecular function GO term choice
 
@@ -47,16 +47,16 @@ FAR1 supplies the fatty alcohols consumed by AGPS (alkyl-DHAP synthase) to form 
 ether bond in ether glycerophospholipids/plasmalogens; it is the rate-limiting enzyme.
 - PMID:20071337 (Honsho 2010) abstract: "the enzyme fatty acyl-CoA reductase 1 (Far1)
   supplies the fatty alcohols used in the formation of ether-linked alkyl bonds"
-  [PMID:20071337 "supplies the fatty alcohols used in the \nformation of ether-linked alkyl bonds"];
-  feedback: "Far1 activity is elevated in \nplasmalogen-deficient cells" and
-  "ether lipid biosynthesis in mammalian cells is regulated by a \nnegative feedback
-  mechanism that senses cellular plasmalogen levels" [PMID:20071337 "negative feedback \nmechanism that senses cellular plasmalogen levels"].
+  [source: PMID:20071337 "supplies the fatty alcohols used in the formation of ether-linked alkyl bonds"];
+  feedback: "Far1 activity is elevated in plasmalogen-deficient cells" and
+  "ether lipid biosynthesis in mammalian cells is regulated by a negative feedback
+  mechanism that senses cellular plasmalogen levels" [source: PMID:20071337 "negative feedback mechanism that senses cellular plasmalogen levels"].
 - PMID:24108123 (Honsho 2013) abstract: "Expression of Far1 increased plasmalogen
-  synthesis in wild-type \nChinese hamster ovary cells, strongly suggesting that Far1 is a
-  rate-limiting \nenzyme for plasmalogen synthesis" [PMID:24108123 "Far1 is a rate-limiting \nenzyme for plasmalogen synthesis"].
+  synthesis in wild-type Chinese hamster ovary cells, strongly suggesting that Far1 is a
+  rate-limiting enzyme for plasmalogen synthesis" [source: PMID:24108123 "Far1 is a rate-limiting enzyme for plasmalogen synthesis"].
 - FAR1 product also feeds wax monoester synthesis (fatty alcohol + acyl-CoA -> wax ester,
-  via AWAT1/2 in cytosol). UniProt: "In parallel, it is\nalso required for wax monoesters
-  production" [file:human/FAR1/FAR1-uniprot.txt "also required for wax monoesters"].
+  via AWAT1/2 in cytosol). UniProt: "In parallel, it is also required for wax monoesters
+  production" [source: file:human/FAR1/FAR1-uniprot.txt "also required for wax monoesters"].
   Reactome R-HSA-9640463 "Wax biosynthesis" and R-HSA-390425 "FAR1 reduces PalmCoA to
   HXOL" support this. Note: wax biosynthesis (GO:0010025) is largely inferred by
   similarity/ortholog transfer in human; sebaceous/preputial-gland wax role is the
@@ -80,10 +80,10 @@ Process terms:
 Peroxisome / peroxisomal membrane. FAR1 is a C-terminally tail-anchored, single-pass
 peroxisomal membrane protein; PEX19 mediates targeting.
 - UniProt SUBCELLULAR LOCATION: "Peroxisome membrane ...; Single-pass membrane protein"
-  [file:human/FAR1/FAR1-uniprot.txt "Single-pass membrane protein"].
-- PMID:24108123 abstract: "Far1 is shown to be \na peroxisomal tail-anchored protein"
-  [PMID:24108123 "Far1 is shown to be \na peroxisomal tail-anchored protein"] and
-  "The hydrophobic C terminus of Far1 binds to \nPex19p" [PMID:24108123 "The hydrophobic C terminus of Far1 binds to"].
+  [source: file:human/FAR1/FAR1-uniprot.txt "Single-pass membrane protein"].
+- PMID:24108123 abstract: "Far1 is shown to be a peroxisomal tail-anchored protein"
+  [source: PMID:24108123 "Far1 is shown to be a peroxisomal tail-anchored protein"] and
+  "The hydrophobic C terminus of Far1 binds to Pex19p" [source: PMID:24108123 "The hydrophobic C terminus of Far1 binds to"].
 - GO:0005778 peroxisomal membrane (IDA 24108123, HDA 21525035, IBA, IEA, TAS) and
   GO:0005777 peroxisome (IDA 20071337, HPA 0000052, IEA) — all correct, core CC.
 - Note PMID:21525035 (HDA, peroxisomal membrane) is a proteomic co-purification of
@@ -95,8 +95,7 @@ peroxisomal membrane protein; PEX19 mediates targeting.
 PMID:32814053 is a large-scale neurodegenerative-disease Y2H interactome
 (Haenig 2020). GOA records three IPI interactions from IntAct (with KLF11/O14901,
 BAG6-isoform/P46379-2, COL26A1-isoform/Q96A83-2). UniProt lists these same three
-interactions (BAG6, COL26A1, KLF11; NbExp=3) [file:human/FAR1/FAR1-uniprot.txt
-"Q8WVX9; O14901: KLF11; NbExp=3"]. These are high-throughput Y2H hits with no established
+interactions (BAG6, COL26A1, KLF11; NbExp=3) [source: file:human/FAR1/FAR1-uniprot.txt "Q8WVX9; O14901: KLF11; NbExp=3"]. These are high-throughput Y2H hits with no established
 biological role for FAR1; bare "protein binding" is uninformative. Per policy: do not
 REMOVE an IPI protein-binding annotation — MARK_AS_OVER_ANNOTATED.
 

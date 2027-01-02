@@ -11,7 +11,7 @@ reference for DEIRA/Q9RSY6. No ProtNLM2 output was consulted.
   "Failed to authenticate"; perplexity-lite HTTP 401 insufficient_quota. No
   deep-research file exists; the review is based on cached primary literature.
 - `just fetch-fitness ECOLI rpsA` failed (no FEBA source reachable). rpsA is essential
-  in any case [PMID:9677288 "This exogenous source of protein S1 was essential for growth."].
+  in any case [source: PMID:9677288 "This exogenous source of protein S1 was essential for growth."].
 - Additionally cached: PMID 24339747, 15340139, 12068815, 7003157, 11593008, 778845,
   25122749, 23653193, 11101533, 17376482, 17392345, 35264790.
 
@@ -25,16 +25,16 @@ reference for DEIRA/Q9RSY6. No ProtNLM2 output was consulted.
 
 ### Experimentally established in E. coli (vs inferred)
 - 30S subunit protein, loosely bound, anchored by N-terminal domain to uS2
-  [PMID:22412910 "the N-terminal domain of S1 (amino acids 1-106; S1(106)) is necessary and sufficient for the interaction with protein S2 as well as for ribosome binding"];
-  [PMID:12068815 "demonstrating that S2 is essential for binding of S1 to the 30S ribosomal subunit"].
-- mRNA binding / ssRNA binding / unwinding [PMID:22908248 "each S1 binds 10 nucleotides of RNA in a multistep fashion"];
-  RNA chaperone in initiation [PMID:24339747 "r-protein S1 endows the 30S with an RNA chaperone activity"].
+  [source: PMID:22412910 "the N-terminal domain of S1 (amino acids 1-106; S1(106)) is necessary and sufficient for the interaction with protein S2 as well as for ribosome binding"];
+  [source: PMID:12068815 "demonstrating that S2 is essential for binding of S1 to the 30S ribosomal subunit"].
+- mRNA binding / ssRNA binding / unwinding [source: PMID:22908248 "each S1 binds 10 nucleotides of RNA in a multistep fashion"];
+  RNA chaperone in initiation [source: PMID:24339747 "r-protein S1 endows the 30S with an RNA chaperone activity"].
 - Required for translation of most natural mRNAs [PMID:9677288], dispensable for leaderless
-  mRNAs [PMID:12068815 "S1 is indeed dispensable for translation of leaderless mRNAs"].
+  mRNAs [source: PMID:12068815 "S1 is indeed dispensable for translation of leaderless mRNAs"].
 - Translational autorepression of rpsA [PMID:2120211].
 - tmRNA binding established; role in trans-translation disputed
-  [PMID:17376482 "S1 does not play a role in the trans-translation machinery"] vs
-  [PMID:17392345 "S1 has a role in tmRNA-mediated tagging that is distinct from its role during canonical translation"]. No trans-translation term proposed.
+  [source: PMID:17376482 "S1 does not play a role in the trans-translation machinery"] vs
+  [source: PMID:17392345 "S1 has a role in tmRNA-mediated tagging that is distinct from its role during canonical translation"]. No trans-translation term proposed.
 - Phage functions (Qbeta replicase subunit, T4 RegB activation, ModB RNAylation) noted
   in description only; not annotated as host processes.
 

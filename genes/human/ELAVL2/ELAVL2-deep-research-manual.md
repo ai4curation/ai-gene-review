@@ -18,27 +18,23 @@ residues 39-117, 125-205, and 276-354, and records two splice isoforms. Isoform
 2 lacks residues 239-251 in the hinge between RRM2 and RRM3. The record describes
 brain-enriched, neural-specific expression and states that the protein binds
 target-mRNA 3'-UTRs, while noting that its GAAA-motif preference and several
-targets are transferred from mouse [file:human/ELAVL2/ELAVL2-uniprot.txt
-"RNA-binding protein that binds to the 3' untranslated region"].
+targets are transferred from mouse [source: file:human/ELAVL2/ELAVL2-uniprot.txt "RNA-binding protein that binds to the 3' untranslated region"].
 
 ## Direct RNA-binding specificity
 
 The original human Hel-N1 study cloned the protein and directly tested binding
-to the Id transcript. The abstract states that Hel-N1 [PMID:8158249 "can bind to
-the 3' untranslated region (3' UTR) of Id mRNA, a transcript that"]. This is
+to the Id transcript. The abstract states that Hel-N1 [source: PMID:8158249 "can bind to the 3' untranslated region (3' UTR) of Id mRNA, a transcript that"]. This is
 direct support for mRNA 3'-UTR binding, but the paper does not demonstrate direct
 control of DNA-templated transcription; Id is merely the protein encoded by the
 bound mRNA.
 
 A second human study selected RNA targets for Hel-N1 and Hel-N2 from randomized
-and naturally derived 3'-UTR libraries. It found that [PMID:7972035
-"combinatorial libraries yielded (A+U)-rich consensus sequences for both Hel-N1"]
+and naturally derived 3'-UTR libraries. It found that [source: PMID:7972035 "combinatorial libraries yielded (A+U)-rich consensus sequences for both Hel-N1"]
 and selected a subset of natural 3'-UTRs bound by Hel-N1. This directly supports
 the more specific mRNA 3'-UTR AU-rich-region-binding activity.
 
 An independent ELAV-family analysis explicitly includes Hel-N1 among the four
-human family members and summarizes that [PMID:10710437 "include HuC, HuD,
-Hel-N1 and HuR. These proteins bind to AU-rich elements in the"]. Its full text
+human family members and summarizes that [source: PMID:10710437 "include HuC, HuD, Hel-N1 and HuR. These proteins bind to AU-rich elements in the"]. Its full text
 further reports that Hel-N1 recognizes U-rich motifs including AUUUG, GUUUUU,
 and AUUUA. This corroborates the direct Hel-N1 selection experiments without
 claiming that the HuC/HuD measurements in that paper were ELAVL2 assays.
@@ -54,7 +50,7 @@ target specificity.
 
 Reduction of ELAVL2 in primary human neurons followed by RNA-seq identified
 ELAVL2-dependent expression and splicing networks. The cached abstract reports
-[PMID:27260404 "spliced genes resulting from haploinsufficient levels of ELAVL2."]
+[source: PMID:27260404 "spliced genes resulting from haploinsufficient levels of ELAVL2."]
 The perturbation supports regulation of alternative mRNA splicing in human
 neurons. The network enrichment for neurodevelopmental, synaptic, and
 autism-associated genes is useful context, but it should not be converted into
@@ -63,8 +59,7 @@ direct annotations for every downstream neuronal process.
 A later primary study gives direct human-neuron evidence for alternative
 polyadenylation/3'-UTR-length control. Combined HuB/HuC/HuD expression globally
 lengthened 3'-UTRs in HEK293T cells, while acute neuronal HuB depletion had the
-strongest individual effect. The abstract states [PMID:37862432 "Depleting
-ELAVL2 in WT neurons led to global shortening of 3'UTR"]. The full text reports
+strongest individual effect. The abstract states [source: PMID:37862432 "Depleting ELAVL2 in WT neurons led to global shortening of 3'UTR"]. The full text reports
 that HuB loss greatly decreased 3'-UTR length, whereas HuC loss had a smaller
 trend and HuD loss had no detectable effect in that assay. This supports mRNA
 alternative polyadenylation as a core ELAVL2-controlled process.

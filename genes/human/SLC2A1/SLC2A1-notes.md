@@ -9,7 +9,7 @@
 
 ## Core molecular function: facilitative (uniport) D-glucose transport
 - GLUT1 catalyses **facilitated diffusion** of glucose (NOT Na+-coupled / not active transport).
-  [PMID:24847886 "The glucose transporter GLUT1 catalyses facilitative diffusion of glucose into"];
+  [source: PMID:24847886 "The glucose transporter GLUT1 catalyses facilitative diffusion of glucose into"];
   the crystal structure "has a canonical major facilitator superfamily fold" captured in an
   inward-open state showing the "alternating access mechanism."
 - UniProt CATALYTIC ACTIVITY: Reaction D-glucose(out) = D-glucose(in) (RHEA:60376, CHEBI:4167),
@@ -20,7 +20,7 @@
   blood-brain barrier and assures the energy-independent, facilitative transport of glucose into the brain."
 - Kinetics: KM ≈ 2.5 mM glucose [PMID:10954735]; KM ≈ 25.6 mM (and 50.1 mM with TPA) [PMID:25982116].
 - Structure-function: TM6 is an outer helix with side chains essential for transport
-  [PMID:18245775 "Transmembrane segment 6 of the Glut1 glucose transporter is an outer helix and"].
+  "Transmembrane segment 6 of the Glut1 glucose transporter is an outer helix and" (PMID:18245775).
   Inhibitors (cytochalasin B, Phe-amides) "all binding sites overlap the glucose-binding site"
   [PMID:27078104]. Exofacial substrate-binding site modeled by scanning mutagenesis [PMID:19449892].
 - Measured D-glucose transport activity IDA: PMID:18245775, PMID:2211693 (GLUT1 assayed alongside GLUT4
@@ -30,7 +30,7 @@
 
 ## Oligomeric state / complex
 - GLUT1 forms homo-oligomers: erythrocyte GLUT1 is a homotetramer in equilibrium with dimer, redox-dependent
-  [PMID:1429721 "Erythrocyte-resident glucose transporter is a GLUT1 homotetramer, binds 1 mol of"].
+  [source: PMID:1429721 "Erythrocyte-resident glucose transporter is a GLUT1 homotetramer, binds 1 mol of"].
   ComplexPortal CPX-3111 "Glucose transporter complex 1" (GO:1990350). Supports identical protein binding
   (GO:0042802) and part_of glucose transporter complex.
 
@@ -45,14 +45,13 @@
   [PMID:18347014], extracellular exosome [PMID:20458337], blood microparticle [PMID:22516433], caveola /
   membrane raft, photoreceptor inner segment, synapse/presynapse, sarcolemma/Z-disc/intercalated disc
   (muscle, rat ortholog), vesicle (recycling pool).
-- Mutant GLUT1 with disease dileucine motifs mislocalizes intracellularly [PMID:30197081 "Mutations in
-  Disordered Regions Can Cause Disease by Creating Dileucine Motifs"].
+- Mutant GLUT1 with disease dileucine motifs mislocalizes intracellularly "Mutations in Disordered Regions Can Cause Disease by Creating Dileucine Motifs" (PMID:30197081).
 
 ## Secondary substrate: dehydroascorbic acid (vitamin C)
 - GLUT1 transports dehydroascorbic acid (DHA), the oxidized form of vitamin C, which is reduced to ascorbate
   intracellularly — a genuine but secondary physiological route for vitamin C uptake.
-  [PMID:9228080 "apparent Km of DHA transport via GLUT1 and GLUT3 was 1.1 +/- 0.2 and 1.7 +/- 0.3"];
-  [PMID:10862609 "transported by GLUT1 and GLUT3 in Xenopus laevis oocytes with transport rates"].
+  [source: PMID:9228080 "apparent Km of DHA transport via GLUT1 and GLUT3 was 1.1 +/- 0.2 and 1.7 +/- 0.3"];
+  [source: PMID:10862609 "transported by GLUT1 and GLUT3 in Xenopus laevis oocytes with transport rates"].
   Linked to Reactome Vitamin C (ascorbate) metabolism (R-HSA-196836), hence L-ascorbic acid metabolic
   process (non-core). Kept as non-core — glucose transport is the core evolved function.
 

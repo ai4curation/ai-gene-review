@@ -22,9 +22,7 @@
 - 3 x protein binding (IPI) from the two Y2H interactome maps: UBQLN1 (Q9UMX0, and isoform
   Q9UMX0-2) from HI-II-14 [PMID:25416956] and UBQLN2 (Q9UHD9) from HuRI [PMID:32296183].
   Ubiquilins are cytosolic chaperones for exposed transmembrane domains
-  [PMID:27345149 "We show that Ubiquilin family proteins bind transmembrane domains in the cytosol
-  to prevent aggregation and temporarily allow opportunities for membrane
-  targeting."]. A Y2H hit between a single-pass TM peptide and UBQLN1/2 is what TMD-client
+  [source: PMID:27345149 "We show that Ubiquilin family proteins bind transmembrane domains in the cytosol to prevent aggregation and temporarily allow opportunities for membrane targeting."]. A Y2H hit between a single-pass TM peptide and UBQLN1/2 is what TMD-client
   recognition predicts; it reports hydrophobicity and says nothing about SMIM2 function. -> REMOVE (no
   informative MF can be substituted).
 - membrane (IEA, GO_REF:0000044 from SubCell SL-0162) -> ACCEPT. Consistent with the single TM helix.

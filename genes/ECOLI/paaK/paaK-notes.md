@@ -6,10 +6,10 @@
 
 ## Function
 - PaaK activates phenylacetate to phenylacetyl-CoA, the first (and committed) step of the aerobic paa "box" pathway.
-  [PMID:9748275 "The paaK gene codes for a phenylacetyl-CoA ligase that catalyzes the activation of PA to phenylacetyl-CoA (PA-CoA)."]
+  [source: PMID:9748275 "The paaK gene codes for a phenylacetyl-CoA ligase that catalyzes the activation of PA to phenylacetyl-CoA (PA-CoA)."]
 - Teufel et al. 2010 used purified PaaK to make phenylacetyl-CoA for pathway reconstitution.
-  [PMID:20660314 "enzymatically converted to phenylacetyl-CoA ( Fig. 1 B , compound II) using phenylacetate-CoA ligase (PaaK, the first enzyme of the pathway)"]
-- Phenylacetyl-CoA (the PaaK product) is the inducer that relieves PaaX repression of the paa operon [PMID:9748275 "As PA-CoA is the true inducer"].
+  [source: PMID:20660314 "enzymatically converted to phenylacetyl-CoA ( Fig. 1 B , compound II) using phenylacetate-CoA ligase (PaaK, the first enzyme of the pathway)"]
+- Phenylacetyl-CoA (the PaaK product) is the inducer that relieves PaaX repression of the paa operon [source: PMID:9748275 "As PA-CoA is the true inducer"].
 - UniProt: curated FUNCTION/CATALYTIC ACTIVITY with ECO:0000269 PubMed:9748275; ANL superfamily (Pfam PF00501 AMP-binding, PF14535), NCBIfam TIGR02155 PA_CoA_ligase, PANTHER PTHR43439.
 
 ## GOA review summary

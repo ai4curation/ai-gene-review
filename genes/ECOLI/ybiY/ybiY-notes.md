@@ -10,11 +10,9 @@ papers, PubMed and the shared genome-context analysis
 - 299 aa radical SAM protein in the PFL-activating-enzyme family (PANTHER PTHR30352:SF14,
   "pyruvate formate-lyase 3-activating enzyme-related"; PIRSF000371; NCBIfam TIGR02494
   PFLE_PFLC). Radical SAM CX3CX2C ligands (C25, C29, C32) and SAM-binding residues
-  annotated by similarity to PflA [file:ECOLI/ybiY/ybiY-uniprot.txt
-  "/evidence=\"ECO:0000250|UniProtKB:P0A9N4\""].
+  annotated by similarity to PflA [source: file:ECOLI/ybiY/ybiY-uniprot.txt "/evidence= ... ECO:0000250|UniProtKB:P0A9N4"].
 - UniProt names it "Putative pyruvate formate-lyase 3-activating enzyme" with EC 1.97.1.4;
-  the function line is by similarity only [file:ECOLI/ybiY/ybiY-uniprot.txt "Activation of
-  pyruvate formate-lyase 2 under anaerobic conditions"; ECO:0000250]. PE level 3.
+  the function line is by similarity only [source: file:ECOLI/ybiY/ybiY-uniprot.txt "Activation of pyruvate formate-lyase 2 under anaerobic conditions"] (ECO:0000250). PE level 3.
 - TIGR02494 text: the E. coli PFLC and PFLE (= YbiY) proteins "appear to lack
   characterization and may activate enzymes with distinctive functions"
   [file:ECOLI/pflC/pflC-bioinformatics/RESULTS.md].
@@ -26,13 +24,9 @@ papers, PubMed and the shared genome-context analysis
   is divergent from fsaA (fructose-6-phosphate aldolase 1), a downstream anhydroglycolysis
   enzyme.
 - YbiW catalyses ring-opening C-O cleavage of 1,5-anhydroglucitol 6-phosphate (AG6P)
-  [PMID:39283600 "YbiW and PflD catalyze ring-opening C-O cleavage of
-  1,5-anhydroglucitol-6-phosphate (AG6P) and 1,5-anhydromannitol-6-phosphate (AM6P),
-  respectively"]. YbiW was crystallised with AG6P (PDB 8ID7). This is the first step of
+  [source: PMID:39283600 "YbiW and PflD catalyze ring-opening C-O cleavage of 1,5-anhydroglucitol-6-phosphate (AG6P) and 1,5-anhydromannitol-6-phosphate (AM6P), respectively"]. YbiW was crystallised with AG6P (PDB 8ID7). This is the first step of
   anhydroglycolysis, supporting anaerobic growth of E. coli on 1,5-anhydroglucitol.
-- YbiW in vitro radical loading was low (0.02 per monomer) [PMID:42361324 "the newly
-  characterized C–O lyases YbiW and PflD (0.02 and 0.06 radicals per monomer,
-  respectively)"]. The cache abstract does not name the activase used; JACS full text was
+- YbiW in vitro radical loading was low (0.02 per monomer) [source: PMID:42361324 "the newly characterized C–O lyases YbiW and PflD (0.02 and 0.06 radicals per monomer, respectively)"]. The cache abstract does not name the activase used; JACS full text was
   inaccessible (publisher 403).
 - YbiW and PflD share the Gly-loop heptamer RVAGYSA, distinct from PFL/TdcE (RVSGYAV)
   [file:ECOLI/pflC/pflC-bioinformatics/RESULTS.md]. Activase specificity tracks the Gly

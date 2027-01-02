@@ -21,26 +21,17 @@ Direct evidence:
 - The main vegetative characterization is PMID:20852022. Exg3 lacks a signal
   peptide or predicted membrane anchor and localized by HA fractionation and
   live Exg3-GFP imaging as a diffuse cytoplasmic protein excluded from the
-  nucleus: [PMID:20852022 Characterization of glycoside hydrolase family 5
-  proteins in Schizosaccharomyces pombe, "Exg3 was found mainly in the
-  cytoplasm (supernatant) of the cell extracts"] and [PMID:20852022
-  Characterization of glycoside hydrolase family 5 proteins in
-  Schizosaccharomyces pombe, "Exg3, we found that this was a cytoplasmic
-  protein"].
+  nucleus: [source: PMID:20852022 "Exg3 was found mainly in the cytoplasm (supernatant) of the cell extracts"] (Characterization of glycoside hydrolase family 5 proteins in Schizosaccharomyces pombe) and [source: PMID:20852022 "Exg3, we found that this was a cytoplasmic protein"] (Characterization of glycoside hydrolase family 5 proteins in Schizosaccharomyces pombe).
 - The same paper supports Exg3 as a beta-1,6-glucanase: overexpression of
   `exg1` and `exg3`, but not `exg2`, increased pustulan-hydrolyzing activity:
-  [PMID:20852022 Characterization of glycoside hydrolase family 5 proteins in
-  Schizosaccharomyces pombe, "overexpression of exg1 + and exg3 + produced a
-  3-fold and 6-fold increase in activity"].
+  [source: PMID:20852022 "overexpression of exg1 + and exg3 + produced a 3-fold and 6-fold increase in activity"] (Characterization of glycoside hydrolase family 5 proteins in Schizosaccharomyces pombe).
 - The normal vegetative role of Exg3 is not genetically resolved. Single
   `exg1`, `exg2`, `exg3`, and triple-deletion strains lacked detectable
   vegetative growth and wall-stress phenotypes in PMID:20852022, so the
   fungal-type cell-wall beta-glucan metabolic process rows should be retained
   as non-core rather than promoted into `core_functions`.
 - PMID:25825517 places Exg3 with the other assayed fission-yeast glucanases at
-  the mating fusion focus: [PMID:25825517 A formin-nucleated actin aster
-  concentrates cell wall hydrolases for cell fusion in fission yeast,
-  "Remarkably, all seven colocalized with Myo52-tdTomato at the fusion focus"].
+  the mating fusion focus: [source: PMID:25825517 "Remarkably, all seven colocalized with Myo52-tdTomato at the fusion focus"] (A formin-nucleated actin aster concentrates cell wall hydrolases for cell fusion in fission yeast).
   The exg3 single-deletion effect was measured in a sensitized `fus1Delta`
   cross, so the mating projection rows are supported but non-core.
 

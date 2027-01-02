@@ -26,9 +26,7 @@
   region) 102 identical of 118 aligned positions (86%). Both end in the cystine-knot motif
   ESCGCR. Neither sequence file is kept in the repo.
 - Orthology: contact (old zebrafish name) maps to LG9 and synteny supports it being the
-  GDF5 ortholog [PMID:10022976 "the mapping data is consistent with contact being the
-  zebrafish ortholog of mammalian GDF5/Gdf5."]; also [PMID:9256353 "Contact, a new zebrafish
-  transforming growth factor-beta (TGF-beta) member is most closely related to mouse GDF5"].
+  GDF5 ortholog [source: PMID:10022976 "the mapping data is consistent with contact being the zebrafish ortholog of mammalian GDF5/Gdf5."]; also [source: PMID:9256353 "Contact, a new zebrafish transforming growth factor-beta (TGF-beta) member is most closely related to mouse GDF5"].
 
 ### Literature (zebrafish gdf5)
 
@@ -40,30 +38,17 @@ other genes). Only one paper reports loss of function of zebrafish gdf5 itself.
 
 - Waldmann et al. 2022 (Dev Dyn), CRISPR/Cas9 knockout. Abstract only in the cache: the
   publisher PDF (CC BY-NC-ND) host is blocked here.
-  [PMID:34242444 "Homozygous gdf5 mutant zebrafish displayed changes in segmentation of the
-  endoskeletal disc and, as a consequence, loss of posterior radials in the pectoral fins."]
-  [PMID:34242444 "Mutant fish also displayed disorganization and reduced length of
-  endoskeletal elements in the median fins, while joints and mineralization seemed
-  unaffected."] The abstract does not say whether the jaw joint was examined.
+  [source: PMID:34242444 "Homozygous gdf5 mutant zebrafish displayed changes in segmentation of the endoskeletal disc and, as a consequence, loss of posterior radials in the pectoral fins."]
+  [source: PMID:34242444 "Mutant fish also displayed disorganization and reduced length of endoskeletal elements in the median fins, while joints and mineralization seemed unaffected."] The abstract does not say whether the jaw joint was examined.
 - Expression, embryo: pharyngeal arches and pectoral fin bud mesenchyme ahead of cartilage
-  [PMID:9256353 "Contact exhibits a dynamic spatial expression pattern in the pharyngeal
-  arches and the pectoral fin buds that much prefigures cartilage formation."]
-- Expression, median fins: [PMID:11862461 "In situ hybridization revealed expression in the
-  mesenchyme between cartilage condensations of the endoskeletal supports of the dorsal,
-  anal, and caudal fins."] and in segmentation zones [PMID:17948314 "bmp2b, bmp4, chordin,
-  and gdf5 in interradial mesenchyme and ZS"].
+  [source: PMID:9256353 "Contact exhibits a dynamic spatial expression pattern in the pharyngeal arches and the pectoral fin buds that much prefigures cartilage formation."]
+- Expression, median fins: [source: PMID:11862461 "In situ hybridization revealed expression in the mesenchyme between cartilage condensations of the endoskeletal supports of the dorsal, anal, and caudal fins."] and in segmentation zones [source: PMID:17948314 "bmp2b, bmp4, chordin, and gdf5 in interradial mesenchyme and ZS"].
 - Jaw joint: gdf5 is a jaw joint marker downstream of the Edn1 target bapx1 (nkx3-2)
-  [PMID:12588851 "Jaw joint expression of chd and gdf5 also requires bapx1 function."];
-  also reduced in the basihyal of nkx3.2 morphants [PMID:34411150 "it displayed both size
-  reduction and down-regulation of gdf5 expression in zebrafish nkx3.2 knockdown
-  experiments"]. These are expression readouts, not gdf5 function.
+  [source: PMID:12588851 "Jaw joint expression of chd and gdf5 also requires bapx1 function."];
+  also reduced in the basihyal of nkx3.2 morphants [source: PMID:34411150 "it displayed both size reduction and down-regulation of gdf5 expression in zebrafish nkx3.2 knockdown experiments"]. These are expression readouts, not gdf5 function.
 - Ligand activity is shown only for human GDF5 protein injected into zebrafish embryos
-  [PMID:36726183 "In contrast, injection of GDF5 or BMP/GDF5 heterodimers induced a
-  dose-dependent expansion of the ventx1/2 expression domain spreading across the top of the
-  gastrula and into the dorsal side"]. Not evidence on zebrafish Gdf5 protein.
-- Mouse/human background [PMID:27902701 "Genetic studies show that Gdf5 has conserved roles
-  in normal formation and maintenance of synovial joints in both mice and humans, as well as
-  control of long bone growth."]
+  [source: PMID:36726183 "In contrast, injection of GDF5 or BMP/GDF5 heterodimers induced a dose-dependent expansion of the ventx1/2 expression domain spreading across the top of the gastrula and into the dorsal side"]. Not evidence on zebrafish Gdf5 protein.
+- Mouse/human background [source: PMID:27902701 "Genetic studies show that Gdf5 has conserved roles in normal formation and maintenance of synovial joints in both mice and humans, as well as control of long bone growth."]
 
 ### Decisions
 

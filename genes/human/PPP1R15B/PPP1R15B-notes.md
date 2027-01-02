@@ -6,9 +6,9 @@ Sources checked: UniProt Q5SWA1 (curated FUNCTION, SUBUNIT, DISEASE); all 11 GOA
 Context only: integrated stress response module, crep_pp1_regulator annoton (module proposed in ai4curation/ai-gene-review#5904).
 
 ## Key findings
-- Constitutive eIF2alpha phosphatase subunit: [PMID:14638860 "Here, we report on identification of a regulatory subunit of a constitutive eIF2α phosphatase complex that regulates basal levels of eIF2α phosphorylation."] (work largely in rodent cells)
-- Human genetics: [PMID:26307080 "We show that patient cells have greatly diminished levels of PPP1R15B-PPP1C interaction, which results in increased eIF2α phosphorylation and resistance to cellular stress."]
-- Substrate recruitment: [PMID:38159565 "We found that R15B binds eIF2 with high affinity, without requiring PP1 or any other factors."]; [PMID:38159565 "H1 and H2 form a clamp that grasps the substrate in a region remote from the phosphorylated residue."]
+- Constitutive eIF2alpha phosphatase subunit: [source: PMID:14638860 "Here, we report on identification of a regulatory subunit of a constitutive eIF2α phosphatase complex that regulates basal levels of eIF2α phosphorylation."] (work largely in rodent cells)
+- Human genetics: [source: PMID:26307080 "We show that patient cells have greatly diminished levels of PPP1R15B-PPP1C interaction, which results in increased eIF2α phosphorylation and resistance to cellular stress."]
+- Substrate recruitment: [source: PMID:38159565 "We found that R15B binds eIF2 with high affinity, without requiring PP1 or any other factors."]; [source: PMID:38159565 "H1 and H2 form a clamp that grasps the substrate in a region remote from the phosphorylated residue."]
 - Localization: no PPP1R15B-specific compartment found in these sources; ER rests only on IBA (GADD34-type targeting).
 
 ## Source defect found

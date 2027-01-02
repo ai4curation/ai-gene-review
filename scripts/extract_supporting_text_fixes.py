@@ -13,11 +13,11 @@ import sys
 import yaml
 from pathlib import Path
 
+from ai_gene_review.validation.reference_scope import reads
 from ai_gene_review.validation.supporting_text import build_supporting_text_validator
 
 
 validator, _ = build_supporting_text_validator(Path("publications"))
-SKIP_PREFIXES = set(validator.config.skip_prefixes)
 
 
 def check_file(filepath: Path):
@@ -35,8 +35,7 @@ def check_file(filepath: Path):
             if "reference_id" in obj and "supporting_text" in obj:
                 ref_id = obj["reference_id"]
                 text = obj["supporting_text"]
-                prefix = ref_id.split(":")[0] if ":" in ref_id else ref_id
-                if prefix not in SKIP_PREFIXES and text:
+                if reads(ref_id) and text:
                     yield path, ref_id, text
             else:
                 for k, v in obj.items():

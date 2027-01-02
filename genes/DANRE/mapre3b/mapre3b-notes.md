@@ -18,9 +18,9 @@
 
 - No functional study. mapre3b is one of 394 genes selected as specific to young thrombocytes
   and knocked down in a screen
-  [PMID:39939668 "This study employed a comprehensive screening approach through a piggyback knockdown strategy targeting 394 protein-encoding genes expressed explicitly in young thrombocytes."];
+  [source: PMID:39939668 "This study employed a comprehensive screening approach through a piggyback knockdown strategy targeting 394 protein-encoding genes expressed explicitly in young thrombocytes."];
   mapre3b appears in the primer table but not among the eight hits
-  [PMID:39939668 "This approach led us to identify eight candidate genes associated with thrombopoiesis, including spi1b, a transcription factor that potentially regulates thrombocyte development."].
+  [source: PMID:39939668 "This approach led us to identify eight candidate genes associated with thrombopoiesis, including spi1b, a transcription factor that potentially regulates thrombocyte development."].
   A negative result in a knockdown screen is weak evidence and I do not use it for GO.
 - ZFIN has a single high-throughput in situ record (anatomy "unspecified", 1-cell to pec-fin).
 

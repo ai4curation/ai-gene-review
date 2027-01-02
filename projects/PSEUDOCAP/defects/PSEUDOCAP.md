@@ -1,6 +1,6 @@
 # Source-record defects for PSEUDOCAP
 
-307 open defect(s), generated from `source_defects` blocks in this repository's reviews. Do not edit by hand.
+306 open defect(s), generated from `source_defects` blocks in this repository's reviews. Do not edit by hand.
 
 ## 1. WRONG_EVIDENCE_CODE (SUSPECTED, NOT_REPORTED)
 
@@ -714,25 +714,25 @@ PseudoCAP row for PA4975 (Q9HUJ0), GO:0003955 NAD(P)H dehydrogenase (quinone) ac
 
 A query rather than a correction, and deliberately at SUSPECTED. Filed as WRONG_GENE_PRODUCT rather than WRONG_REFERENCE because the reference is the right paper: what is in question is which gene the row sits on. PMID:10692150 reports on three genes it names waaP, wapP and wapQ, and gives no PA locus tags in its abstract. Neither KEGG/RefSeq nor UniProt assigns PA5007 any gene name - RefSeq calls it a hypothetical protein - while PA5009 is waaP in both. So the mapping from the paper's gene names to this locus, which the annotation depends on, is not recorded in either database and could not be checked here. What the resource could supply in one line is which of wapP, wapQ or wapG PA5007 is. The answer changes the outcome rather than merely confirming it: wapQ would leave an IMP resting on a mutant the authors describe as having an unaltered novobiocin MIC and only a small SDS decrease, wapP would leave an IMP with no mutant at all since none could be generated, and wapG would make the kinase term wrong. Raised as CHECK with no annotation change requested, because the full text's strain and plasmid tables would probably settle it and I could not read them.
 
-## 58. WRONG_REFERENCE (CONFIRMED, NOT_REPORTED)
+## 58. WRONG_REFERENCE (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HU50 involved_in GO:0007165 signal transduction (IDA, PMID:24928312)
 - **Field:** DB:Reference
-- **Change:** delete the record asserting PMID:24928312
+- **Change:** check PMID:24928312 (alternatives in the explanation)
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/PA5134/PA5134-ai-review.yaml`
 
-PMID:24928312 (Carroll et al. 2014) characterises the lone S41 CTP of Staphylococcus aureus, as its title and abstract state outright; it has no P. aeruginosa data and reports no signal transduction role. The IDA row on PA5134 has no support and should be deleted.
+By its title and abstract, PMID:24928312 (Carroll et al. 2014) characterises the lone S41 CTP of Staphylococcus aureus; the abstract reports no experiment on a P. aeruginosa protein and no signal transduction result. Only the title and abstract were read (the full text is not in the cache and PubMed Central returned none), so this is a query and not a finding. PseudoCAP made three rows from the paper on 2019-03-11, all on PA5134: this one, IDA cell wall biogenesis, and serine-type endopeptidase activity coded ISS with E. coli Prc (P23865) as its source; no other gene product is annotated from it (QuickGO, checked 2026-12-26). Please check whether the paper has an experiment on PA5134. If it has none, the IDA row has no direct assay behind it and should be deleted.
 
-## 59. WRONG_REFERENCE (CONFIRMED, NOT_REPORTED)
+## 59. WRONG_REFERENCE (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HU50 involved_in GO:0042546 cell wall biogenesis (IDA, PMID:24928312)
 - **Field:** DB:Reference
-- **Change:** delete the record asserting PMID:24928312
+- **Change:** check PMID:24928312 (alternatives in the explanation)
 - **Likely cause:** OTHER
 - **Recorded in:** `genes/PSEAE/PA5134/PA5134-ai-review.yaml`
 
-PMID:24928312 characterises the S. aureus CtpA, as the abstract states outright; it shows cell-wall localisation of that protein, not cell wall biogenesis, and has no P. aeruginosa data. The IDA row on PA5134 should be deleted.
+By its title and abstract, PMID:24928312 characterises the S. aureus CtpA and shows cell-wall localisation of that protein; the abstract reports no experiment on a P. aeruginosa protein. Only the title and abstract were read (the full text is not in the cache and PubMed Central returned none), so this is a query and not a finding. Please check whether the paper has an experiment on PA5134. If it has none, the IDA row has no direct assay behind it and needs another reference or deletion. A cell wall role of P. aeruginosa CtpA is reported in PMID:30018106 (full text cached; CtpA degrades peptidoglycan cross-link hydrolases, and a ctpA null mutant has fewer peptidoglycan cross-links), which was in print when the row was made on 2019-03-11. It is named as a candidate for the intended reference only: nothing shows which paper the curator meant, and the term would need checking against it.
 
 ## 60. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
@@ -2813,7 +2813,7 @@ The PseudoCAP IMP row for PA3487/pldA on GO:0004630 cites PMID:24832454, whose a
 - **Change:** delete the record asserting GO:0098567
 - **Recorded in:** `genes/PSEAE/pmpM/pmpM-ai-review.yaml`
 
-PMID:14679249 (full text read) reports no localization, fractionation or topology experiment for PmpM; its only membrane-related assay is H+/drug antiport in everted membrane vesicles from E. coli expressing pmpM, which supports plasma membrane (already annotated by PseudoCAP from the same paper) but not the periplasmic side. PmpM is a 12-transmembrane-helix MATE transporter. Please delete the GO:0098567 row; the GO:0005886 row from the same paper is correct.
+PMID:14679249 (full text read) reports no localization, fractionation or topology experiment for PmpM; its only membrane-related assay is H+/drug antiport in everted membrane vesicles from E. coli expressing pmpM, which supports plasma membrane (already annotated by PseudoCAP from the same paper) and says nothing about a side of the membrane. The term is not false of PmpM, a MATE transporter whose 12 predicted transmembrane helices span both leaflets, but no experiment in the paper is behind an IDA row for it. Please delete the GO:0098567 row; the GO:0005886 row from the same paper states what the assays show.
 
 ## 224. WRONG_EVIDENCE_CODE (SUSPECTED, NOT_REPORTED)
 
@@ -3085,10 +3085,10 @@ PseudoCAP IMP GO:1900378 on PA2426/pvdS cites Juhas et al. 2004, a study of the 
 
 - **Record:** UniProtKB:Q9I190 involved_in GO:0002049 pyoverdine biosynthetic process (IMP, PMID:12686626)
 - **Field:** GO_ID
-- **Change:** delete the record asserting GO:0002049
+- **Change:** GO:0002049 → GO:0044718 (siderophore transmembrane transport)
 - **Recorded in:** `genes/PSEAE/pvdT/pvdT-ai-review.yaml`
 
-The PseudoCAP IMP GO:0002049 pyoverdine biosynthetic process on PA2390 pvdT (PMID:12686626) rests on a mutant screen scored by pyoverdine production. PvdT is the inner membrane ABC component of the PvdRT-OpmQ exporter; pvdT mutants accumulate pyoverdine in the periplasm (PMID:19906986, full text; PMID:21035449), so the lower extracellular level is an export defect. Please delete the row or replace it with siderophore transmembrane transport (GO:0044718). Only the abstract of PMID:12686626 was read. This row does not seed a worklist IBD.
+The PseudoCAP IMP GO:0002049 pyoverdine biosynthetic process on PA2390 pvdT (PMID:12686626) rests on a mutant screen scored by pyoverdine production. PvdT is the inner membrane ABC component of the PvdRT-OpmQ exporter; pvdT mutants accumulate pyoverdine in the periplasm (PMID:19906986, full text; PMID:21035449), so the lower extracellular level is an export defect. Please re-point the row to siderophore transmembrane transport (GO:0044718), or delete it. Only the abstract of PMID:12686626 was read. This row does not seed a worklist IBD.
 
 > nearly all intracellular PVD was associated with the periplasmic fraction of pvdR , pvdT , and opmQ mutants
 > — PMID:19906986
@@ -3689,18 +3689,7 @@ GO:0009276 Gram-negative-bacterium-type cell wall for wzx (G3XD19, PA3153) is co
 > Protein orientation in the inner membrane was confirmed via C-terminal fusion to green fluorescent protein.
 > — PMID:20824106
 
-## 292. WRONG_TERM (CONFIRMED, NOT_REPORTED)
-
-- **Record:** UniProtKB:G3XD19 located_in GO:0098567 periplasmic side of plasma membrane (IDA, PMID:20824106)
-- **Change:** delete the record asserting GO:0098567
-- **Recorded in:** `genes/PSEAE/wzx/wzx-ai-review.yaml`
-
-GO:0098567 periplasmic side of plasma membrane for wzx (G3XD19, PA3153) is coded IDA to PMID:20824106. That paper (full text read) maps Wzx as an integral inner-membrane protein with 12 transmembrane segments and loops on both the cytoplasmic and periplasmic sides; it is not a peripheral protein of the periplasmic face. The periplasmic loops do not make the protein a component of the periplasmic side. Please delete the row; GO:0005886 plasma membrane, already annotated, is the correct location. The row also seeds PTN001250140 through its parent, but the IBD stands on the other seeds.
-
-> requiring the integral inner membrane proteins Wzx (O-antigen [O-Ag] flippase), Wzy (O-Ag polymerase), and WaaL (O-Ag ligase)
-> — PMID:20824106
-
-## 293. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 292. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:P35818 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3710,7 +3699,7 @@ GO:0098567 periplasmic side of plasma membrane for wzx (G3XD19, PA3153) is coded
 
 GO:0015628 is annotated IDA to PMID:9818381 (Filloux, Michel and Bally 1998, FEMS Microbiol Rev 22:177-198). We read the full text; it is a review, and it reports no original experiment showing that this protein acts in type II secretion. Its only new observations are unpublished or in-preparation notes on Xcp protein structure and interactions (XcpT multimerization, XcpR homomultimers and membrane association, XcpP-XcpQ interaction); the secretion roles it describes are attributed to cited primary papers. The term is correct, so the evidence code should be TAS, or the row re-keyed to a primary paper with IMP. This row is a PAINT IBD seed, so the change should be coordinated with PAINT re-seeding.
 
-## 294. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 293. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00512 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3720,7 +3709,7 @@ GO:0015628 is annotated IDA to PMID:9818381 (Filloux, Michel and Bally 1998, FEM
 
 GO:0015628 is annotated IDA to PMID:9818381 (Filloux, Michel and Bally 1998, FEMS Microbiol Rev 22:177-198). We read the full text; it is a review, and it reports no original experiment showing that this protein acts in type II secretion. Its only new observations are unpublished or in-preparation notes on Xcp protein structure and interactions (XcpT multimerization, XcpR homomultimers and membrane association, XcpP-XcpQ interaction); the secretion roles it describes are attributed to cited primary papers. The term is correct, so the evidence code should be TAS, or the row re-keyed to a primary paper with IMP. This row is a PAINT IBD seed, so the change should be coordinated with PAINT re-seeding.
 
-## 295. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 294. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00513 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3733,7 +3722,7 @@ GO:0015628 is annotated IDA to PMID:9818381 (Filloux, Michel and Bally 1998, FEM
 > In this review, we will use the P. aeruginosa Xcp system as a basis
 > — PMID:9818381
 
-## 296. WRONG_REFERENCE (SUSPECTED, NOT_REPORTED)
+## 295. WRONG_REFERENCE (SUSPECTED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00514 part_of GO:0015627 type II protein secretion system complex (IDA, PMID:8331069)
 - **Field:** Reference
@@ -3746,7 +3735,7 @@ GO:0015627 for XcpT (PA3101, Q00514) is annotated IDA to PMID:8331069 (Nunn and 
 > Analysis of cellular fractions from wild-type and pilD mutant strains of P. aeruginosa showed that the precursor forms of XcpT-W are located predominantly in the bacterial inner membrane
 > — PMID:8331069
 
-## 297. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 296. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00514 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3759,7 +3748,7 @@ GO:0015628 for XcpT (Q00514) is annotated IDA to PMID:9818381 (Filloux, Michel a
 > In this review, we will use the P. aeruginosa Xcp system as a basis
 > — PMID:9818381
 
-## 298. WRONG_REFERENCE (SUSPECTED, NOT_REPORTED)
+## 297. WRONG_REFERENCE (SUSPECTED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00515 part_of GO:0015627 type II protein secretion system complex (IDA, PMID:8331069)
 - **Field:** Reference
@@ -3772,7 +3761,7 @@ GO:0015627 for XcpU (PA3100, Q00515) is annotated IDA to PMID:8331069 (Nunn and 
 > Analysis of cellular fractions from wild-type and pilD mutant strains of P. aeruginosa showed that the precursor forms of XcpT-W are located predominantly in the bacterial inner membrane
 > — PMID:8331069
 
-## 299. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 298. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00515 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3785,7 +3774,7 @@ GO:0015628 for XcpU (Q00515) is annotated IDA to PMID:9818381 (Filloux, Michel a
 > In this review, we will use the P. aeruginosa Xcp system as a basis
 > — PMID:9818381
 
-## 300. WRONG_REFERENCE (SUSPECTED, NOT_REPORTED)
+## 299. WRONG_REFERENCE (SUSPECTED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00516 part_of GO:0015627 type II protein secretion system complex (IDA, PMID:8331069)
 - **Field:** Reference
@@ -3798,7 +3787,7 @@ GO:0015627 for XcpV (PA3099, Q00516) is annotated IDA to PMID:8331069 (Nunn and 
 > Analysis of cellular fractions from wild-type and pilD mutant strains of P. aeruginosa showed that the precursor forms of XcpT-W are located predominantly in the bacterial inner membrane
 > — PMID:8331069
 
-## 301. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 300. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00516 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3811,7 +3800,7 @@ GO:0015628 is annotated IDA to PMID:9818381 (Filloux, Michel and Bally 1998, FEM
 > In this review, we will use the P. aeruginosa Xcp system as a basis
 > — PMID:9818381
 
-## 302. WRONG_REFERENCE (SUSPECTED, NOT_REPORTED)
+## 301. WRONG_REFERENCE (SUSPECTED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00517 part_of GO:0015627 type II protein secretion system complex (IDA, PMID:8331069)
 - **Field:** Reference
@@ -3824,7 +3813,7 @@ GO:0015627 for XcpW (PA3098, Q00517) is annotated IDA to PMID:8331069 (Nunn and 
 > Analysis of cellular fractions from wild-type and pilD mutant strains of P. aeruginosa showed that the precursor forms of XcpT-W are located predominantly in the bacterial inner membrane
 > — PMID:8331069
 
-## 303. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 302. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00517 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3837,7 +3826,7 @@ GO:0015628 is annotated IDA to PMID:9818381 (Filloux, Michel and Bally 1998, FEM
 > In this review, we will use the P. aeruginosa Xcp system as a basis
 > — PMID:9818381
 
-## 304. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 303. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q00518 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3850,7 +3839,7 @@ GO:0015628 is annotated IDA to PMID:9818381 (Filloux, Michel and Bally 1998, FEM
 > In this review, we will use the P. aeruginosa Xcp system as a basis
 > — PMID:9818381
 
-## 305. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 304. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:P25060 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3863,7 +3852,7 @@ GO:0015628 for XcpY (P25060) is annotated IDA to PMID:9818381 (Filloux, Michel a
 > In this review, we will use the P. aeruginosa Xcp system as a basis
 > — PMID:9818381
 
-## 306. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
+## 305. WRONG_EVIDENCE_CODE (CONFIRMED, NOT_REPORTED)
 
 - **Record:** UniProtKB:P25061 involved_in GO:0015628 protein secretion by the type II secretion system (IDA, PMID:9818381)
 - **Field:** Evidence_Code
@@ -3876,7 +3865,7 @@ GO:0015628 for XcpZ (P25061) is annotated IDA to PMID:9818381 (Filloux, Michel a
 > In this review, we will use the P. aeruginosa Xcp system as a basis
 > — PMID:9818381
 
-## 307. WRONG_TERM (PROBABLE, NOT_REPORTED)
+## 306. WRONG_TERM (PROBABLE, NOT_REPORTED)
 
 - **Record:** UniProtKB:Q9HT73 involved_in GO:0010043 response to zinc ion (IMP, PMID:24086521)
 - **Change:** GO:0010043 → GO:0071578 (zinc ion import across plasma membrane)

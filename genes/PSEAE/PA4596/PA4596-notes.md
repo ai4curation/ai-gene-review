@@ -11,14 +11,14 @@ reviewer).
 ## Literature
 
 - PA4596 was renamed EsrC (envelope stress-regulated repressor of mexCD-oprJ)
-  [PMID:25143244 "This envelope stress-regulated repressor of mexCD-oprJ has been renamed esrC."].
+  [source: PMID:25143244 "This envelope stress-regulated repressor of mexCD-oprJ has been renamed esrC."].
 - Loss of PA4596 derepresses mexCD-oprJ only under envelope stress
-  [PMID:25143244 "Inactivation of this gene had no impact on mexCD-oprJ expression in cells not exposed to envelope stress although its loss under envelope stress conditions yielded a > 10-fold increase in mexCD-oprJ expression."].
+  [source: PMID:25143244 "Inactivation of this gene had no impact on mexCD-oprJ expression in cells not exposed to envelope stress although its loss under envelope stress conditions yielded a > 10-fold increase in mexCD-oprJ expression."].
 - Purified PA4596 binds the mexCD-oprJ promoter region (EMSA)
-  [PMID:25143244 "the purified protein was able to bind to a DNA fragment carrying the mexCD-oprJ promoter region"].
+  [source: PMID:25143244 "the purified protein was able to bind to a DNA fragment carrying the mexCD-oprJ promoter region"].
 - esrC expression is AlgU-dependent and envelope-stress inducible, and NfxB
   represses esrC; EsrC repressor activity may depend on NfxB
-  [PMID:25143244 "suggesting that PA4596 repressor activity may be dependent on NfxB"].
+  [source: PMID:25143244 "suggesting that PA4596 repressor activity may be dependent on NfxB"].
 - Cached paper is abstract-only (`full_text_available: false`).
 
 ## Gene model

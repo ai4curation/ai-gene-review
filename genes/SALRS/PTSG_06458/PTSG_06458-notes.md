@@ -14,7 +14,7 @@ PTSG_05882, PTSG_11235 and MONBE MBCDH12.
 - **Correction:** the domain list in the project brief and propagation audit gives "cadherin
   repeats + laminin G". InterPro and UniProt show a fibronectin type II domain (PF00040) and
   no laminin G domain
-  [file:MONBE/MBCDH12/MBCDH12-bioinformatics/RESULTS.md "F2UFV3 has a fibronectin type II domain, not a laminin G domain."].
+  [source: file:MONBE/MBCDH12/MBCDH12-bioinformatics/RESULTS.md "F2UFV3 has a fibronectin type II domain, not a laminin G domain."].
 - Canonical calcium motifs are present: 7 PROSITE CADHERIN_1 matches, 13 DXNDN-type and 10
   LDRE-type motifs.
 - FunFam matches for individual repeats: CELSR3, Dachsous 1b, FAT1 and protocadherin 8. These
@@ -27,7 +27,7 @@ PTSG_05882, PTSG_11235 and MONBE MBCDH12.
 - The general choanoflagellate cadherin background is as in the PTSG_05882 notes
   [PMID:22837400; PMID:27189570].
 - The only localized choanoflagellate cadherin is on the collar
-  [PMID:22837400 "one cadherin (MBCDH1) has been shown to localize to the microvillar collar of M. brevicollis"].
+  [source: PMID:22837400 "one cadherin (MBCDH1) has been shown to localize to the microvillar collar of M. brevicollis"].
 
 ## Track C
 

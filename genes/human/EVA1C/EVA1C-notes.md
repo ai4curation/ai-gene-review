@@ -1,0 +1,9 @@
+# EVA1C
+
+Ligand specificity was tested on human C21orf63. The extracellular orientation of a lectin domain and the distribution of the whole protein are distinct questions. [source: PMID:19470522 "By using glycan microarray analysis and other assays, we found that human C21orf63 interacts with heparin and to a lesser extent with heparan sulphate."] [source: PMID:19470522 "Results of real-time polymerase chain reaction and tissue immunostaining imply that C21orf63 is expressed on epithelia of various human tissues."]
+
+The mouse study maps neural expression. The worm study directly identifies the receptor. [source: PMID:24040182 "Here we investigate the expression of the mammalian orthologue EVA1C in regions of the developing mouse nervous system which have been shown to exhibit Robo-dependent and -independent responses to Slit."] [source: PMID:17901337 "We identified enhancer of ventral-axon guidance defects of unc-40 mutants (EVA-1) as a Caenorhabditis elegans transmembrane receptor for SLT-1."]
+
+The human tauopathy model supplies biochemical association evidence. Whether individual EVA1C proteoforms differ in affinity remains open. [source: PMID:41202143 "Using SH-SY5Y cells overexpressing 2N3R Tau, the interactions between EVA1C, HSP70, and BAG1 were examined using Western blotting and immunoprecipitation (IP) assays."] [source: PMID:41202143 "Therefore, further investigation is warranted to verify EVA1C isoform–specific interactions with HSP70 and BAG1."]
+
+Silencing increases survival and growth under oxygen-glucose deprivation. The assay does not locate this effect in the heparin-binding domain. [source: PMID:37786591 "Moreover, it was found that the expression of EVA1C was notably upregulated in SHSY5Y cells and human fetal neurons after OGD."] [source: PMID:37786591 "In addition, cell survival and growth were increased after silencing EVA1C, which might be associated with alternative splicing."]

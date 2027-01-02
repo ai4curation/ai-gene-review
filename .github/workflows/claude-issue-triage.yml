@@ -1,14 +1,40 @@
 name: Claude Issue Triage
-description: "Automatically triage GitHub issues using Claude Code"
+# Everything that runs when an issue is opened, on one runner with one checkout:
+# search for duplicates and post any notice, apply labels, then post a summary.
+# Ported from DisMech.
+#
+# A failed agent step does not stop the next one, but still fails the job, so the
+# PR Shepherd's retry sweep reruns it. A rerun repeats every step; the summary
+# and the duplicate notice are not posted twice.
+#
+# The issue number in the run name is what lets that sweep
+# (scripts/retry_failed_reviews.py) find a failed run's issue again.
+run-name: 'Triage issue #${{ github.event.issue.number || inputs.issue_number }}'
 
 on:
   issues:
     types: [opened]
+  workflow_dispatch:
+    inputs:
+      issue_number:
+        description: Issue number to dedupe, triage and summarize
+        required: true
+        type: string
+      model:
+        description: Model override for the duplicate search (empty uses agent-config.yaml)
+        type: string
+        default: ""
+
+permissions: {}
+
+concurrency:
+  group: issue-triage-${{ github.event.issue.number || inputs.issue_number }}
+  cancel-in-progress: false
 
 jobs:
   triage-issue:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 45
     permissions:
       contents: read
       issues: write
@@ -18,9 +44,100 @@ jobs:
         with:
           persist-credentials: false
 
+      # The duplicate search comes first: the later agents store a write token in
+      # the runner's Claude config, which this one could read.
+      - name: Check issue before searching
+        id: issue
+        uses: actions/github-script@v8
+        env:
+          ISSUE_NUMBER: ${{ github.event.issue.number || inputs.issue_number }}
+        with:
+          script: |
+            const { prepareSearch } = require('./.github/scripts/issue-duplicates.js');
+            const issue = await prepareSearch(github, context.repo, process.env.ISSUE_NUMBER);
+            if (issue) {
+              core.setOutput('number', issue.number);
+              core.setOutput('fingerprint', issue.fingerprint);
+              core.setOutput('last_human_comment', issue.lastHumanComment);
+            }
+
+      - name: Resolve agent config
+        if: steps.issue.outputs.number != ''
+        uses: ./.github/actions/resolve-agent-config
+        with:
+          workflow: claude-issue-triage
+          model-override: ${{ inputs.model }}
+
+      # The job token can write issues, which triage and summarize need. The
+      # duplicate search reads issues opened by anyone, so it gets a read-only
+      # token instead.
+      - name: Create read-only token for the duplicate search
+        id: read-token
+        if: steps.issue.outputs.number != ''
+        uses: actions/create-github-app-token@bcd2ba49218906704ab6c1aa796996da409d3eb1 # v3.2.0
+        with:
+          app-id: ${{ secrets.AI4C_AGENT_APP_ID }}
+          private-key: ${{ secrets.AI4C_AGENT_PRIVATE_KEY }}
+          permission-contents: read
+          permission-issues: read
+
+      - name: Find and verify duplicate issues
+        if: steps.issue.outputs.number != ''
+        id: dedupe
+        timeout-minutes: 15
+        uses: anthropics/claude-code-action@be7b93b1907a4abad570368f3c74b6fe3807510b # v1
+        env:
+          GH_TOKEN: ${{ steps.read-token.outputs.token }}
+          GH_REPO: ${{ github.repository }}
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ steps.read-token.outputs.token }}
+          # Safe for issues opened by outside users or bots: the token and every
+          # allowed tool are read-only. The next step validates and publishes the
+          # result.
+          allowed_non_write_users: "*"
+          allowed_bots: "*"
+          prompt: "/dedupe ${{ github.repository }} ${{ steps.issue.outputs.number }}"
+          claude_args: |
+            --model ${{ env.AGENT_MODEL }}
+            --allowedTools "Agent,Task,Read,TodoWrite,Bash(gh issue view:*),Bash(gh issue list:*),Bash(gh search issues:*)"
+            --json-schema '{"type":"object","properties":{"duplicates":{"type":"array","maxItems":3,"items":{"type":"object","properties":{"number":{"type":"integer","minimum":1},"reason":{"type":"string","minLength":1,"maxLength":1000}},"required":["number","reason"],"additionalProperties":false}}},"required":["duplicates"],"additionalProperties":false}'
+
+      # Plain code, not an agent. The search above has no tool that can edit
+      # files, so it cannot alter this code.
+      - name: Post duplicate notice
+        if: steps.dedupe.outputs.structured_output != ''
+        timeout-minutes: 5
+        uses: actions/github-script@v8
+        env:
+          ISSUE_NUMBER: ${{ steps.issue.outputs.number }}
+          ISSUE_FINGERPRINT: ${{ steps.issue.outputs.fingerprint }}
+          LAST_HUMAN_COMMENT: ${{ steps.issue.outputs.last_human_comment }}
+          CANDIDATES: ${{ steps.dedupe.outputs.structured_output }}
+        with:
+          script: |
+            const { proposeDuplicates } = require('./.github/scripts/issue-duplicates.js');
+            await proposeDuplicates(github, context.repo, {
+              number: Number(process.env.ISSUE_NUMBER),
+              fingerprint: process.env.ISSUE_FINGERPRINT,
+              lastHumanComment: Number(process.env.LAST_HUMAN_COMMENT),
+              result: JSON.parse(process.env.CANDIDATES),
+            });
+
       - name: Run Claude Issue Triage
+        if: ${{ !cancelled() }}
+        timeout-minutes: 12
         uses: ./.github/actions/claude-issue-triage-action
         with:
-          anthropic_api_key: ${{ secrets.ANTHROPIC_API_KEY }}
-          cborg_api_key: ${{ secrets.CBORG_API_KEY }}
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
           github_token: ${{ secrets.GITHUB_TOKEN }}
+          issue_number: ${{ github.event.issue.number || inputs.issue_number }}
+
+      - name: Run Claude Issue summarize
+        if: ${{ !cancelled() }}
+        timeout-minutes: 12
+        uses: ./.github/actions/claude-issue-summarize-action
+        with:
+          claude_code_oauth_token: ${{ secrets.CLAUDE_CODE_OAUTH_TOKEN }}
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          issue_number: ${{ github.event.issue.number || inputs.issue_number }}

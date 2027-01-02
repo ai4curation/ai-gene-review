@@ -8,9 +8,9 @@ the UniProt record (O95274) and cached publications.
 - LYPD3 = C4.4A, a uPAR (PLAUR) homologue with two Ly6/uPAR (LU) domains, a C-terminal Ser/Thr/Pro-rich
   O-glycosylated region, signal peptide 1-30, and a C-terminal propeptide (327-346) replaced by a
   GPI anchor at Cys326 (UniProt FT, ECO:0000255). UniProt: "Cell membrane; Lipid-anchor, GPI-anchor."
-- [PMID:11179665 "both molecules have a glycolipid anchor site"]
-- [PMID:15012588 "By immunohistochemistry we observed a pronounced surface staining for C4.4A in suprabasal keratinocytes of chronic human wounds"]
-- [PMID:15012588 "MCF 7 cells, which express significant amounts of GPI-anchored C4.4A"]; no uPA binding,
+- [source: PMID:11179665 "both molecules have a glycolipid anchor site"]
+- [source: PMID:15012588 "By immunohistochemistry we observed a pronounced surface staining for C4.4A in suprabasal keratinocytes of chronic human wounds"]
+- [source: PMID:15012588 "MCF 7 cells, which express significant amounts of GPI-anchored C4.4A"]; no uPA binding,
   so not a functional uPAR paralog.
 - Soluble/shed forms: GPLD1 hydrolysis (Reactome R-HSA-8940388); detected in colostrum proteomics
   (PMID:16502470). Shedding of GPI-anchored ectodomain explains extracellular region annotations.

@@ -40,34 +40,15 @@ plus one HCRT mutation). None of it is in GOA for O43612.
 
 - **GO:0005184 neuropeptide hormone activity** (and parent-level `GO:0048018 receptor
   ligand activity`) — **IDA**. Orexin-A/orexin-B activate the cloned *human* receptors in
-  recombinant cells: [PMID:10498827 "the pharmacology of the recombinant human orexin
-  receptors was studied using FLIPR"], [PMID:10498827 "In conclusion, orexins cause a
-  phospholipase C-mediated release of calcium from intracellular stores, with subsequent
-  calcium influx."]; [PMID:12606634 "we have compared the abilities of orexin-A and
-  orexin-B and variants of orexin-A to activate different Ca(2+) responses (influx and
-  release) in human OX(1) and OX(2) receptor- expressing Chinese hamster ovary cells"];
-  [PMID:18599270 "In HEK-293 cells stably over-expressing recombinant human OX2R,
-  orexin-A/B resulted in a rapid, dose and time dependent increase in activation of
-  ERK(1/2) and p38 MAPK"]. Also at the human receptor in the Affinage-cited EMPA paper:
-  [PMID:19751316 "EMPA competitively antagonized orexin-A- and orexin-B-evoked accumulation
-  of [(3)H]IP at hOX(2) receptors with pA(2) values of 8.6 and 8.8 respectively."].
-  Native human tissue: [PMID:11600547 "Both orexins A and B stimulated catecholamine
-  secretion from pheochromocytoma slices"], [PMID:11600547 "Orexins A and B (10(-8)
-  mol/liter) increased IP3, but not cAMP production, by tumor slices, and the effect was
-  blocked by the PLC inhibitor U-73122."].
+  recombinant cells: [source: PMID:10498827 "the pharmacology of the recombinant human orexin receptors was studied using FLIPR"], [source: PMID:10498827 "In conclusion, orexins cause a phospholipase C-mediated release of calcium from intracellular stores, with subsequent calcium influx."]; [source: PMID:12606634 "we have compared the abilities of orexin-A and orexin-B and variants of orexin-A to activate different Ca(2+) responses (influx and release) in human OX(1) and OX(2) receptor- expressing Chinese hamster ovary cells"];
+  [source: PMID:18599270 "In HEK-293 cells stably over-expressing recombinant human OX2R, orexin-A/B resulted in a rapid, dose and time dependent increase in activation of ERK(1/2) and p38 MAPK"]. Also at the human receptor in the Affinage-cited EMPA paper:
+  [source: PMID:19751316 "EMPA competitively antagonized orexin-A- and orexin-B-evoked accumulation of [(3)H]IP at hOX(2) receptors with pA(2) values of 8.6 and 8.8 respectively."].
+  Native human tissue: [source: PMID:11600547 "Both orexins A and B stimulated catecholamine secretion from pheochromocytoma slices"], [source: PMID:11600547 "Orexins A and B (10(-8) mol/liter) increased IP3, but not cAMP production, by tumor slices, and the effect was blocked by the PLC inhibitor U-73122."].
 - **GO:0031772 type 2 orexin receptor binding** — **IPI/IDA**. Cryo-EM of the active human
-  receptor with the endogenous peptide: [PMID:33547286 "Here we report cryo-electron
-  microscopy structures of active-state OX2R bound to an endogenous peptide agonist and a
-  small-molecule agonist."], [PMID:33547286 "The extended carboxy-terminal segment of the
-  peptide reaches into the core of OX2R to stabilize an active conformation"].
+  receptor with the endogenous peptide: [source: PMID:33547286 "Here we report cryo-electron microscopy structures of active-state OX2R bound to an endogenous peptide agonist and a small-molecule agonist."], [source: PMID:33547286 "The extended carboxy-terminal segment of the peptide reaches into the core of OX2R to stabilize an active conformation"].
 - **GO:0031771 type 1 orexin receptor binding** — **IPI**. Direct competition binding at
   the human OX1R, and the structural basis of orexin-A recognition by hOX1R:
-  [PMID:14691055 "Competition studies in whole cells revealed that the native orexin
-  peptides display a low affinity for the OX(1) receptor, with orexin-A displaying a
-  approximately five-fold higher affinity than orexin-B (K(i) values of 318+/-158 and
-  1516+/-597 nm, respectively)."]; [PMID:26950369 "The hOX1R structures also reveal a
-  conserved amphipathic α-helix, in the extracellular N-terminal region, that interacts with
-  orexin-A and is essential for high-potency neuropeptide activation at both receptors."].
+  [source: PMID:14691055 "Competition studies in whole cells revealed that the native orexin peptides display a low affinity for the OX(1) receptor, with orexin-A displaying a approximately five-fold higher affinity than orexin-B (K(i) values of 318+/-158 and 1516+/-597 nm, respectively)."]; [source: PMID:26950369 "The hOX1R structures also reveal a conserved amphipathic α-helix, in the extracellular N-terminal region, that interacts with orexin-A and is essential for high-potency neuropeptide activation at both receptors."].
   Caveat: the Ki values in PMID:14691055 (whole-cell, non-peptide radioligand displacement)
   are orders of magnitude weaker than the functional pEC50s; the binding claim is safe, the
   affinity figure is assay-dependent.
@@ -77,14 +58,9 @@ plus one HCRT mutation). None of it is in GOA for O43612.
 
 ### Biological process
 
-- **GO:0030431 sleep** — **IMP** (human loss of function). [PMID:10973318 "One Hcrt
-  mutation, impairing peptide trafficking and processing, was found in a single case with
-  early onset narcolepsy."], [PMID:10973318 "most cases of human narcolepsy are associated
-  with a deficient hypocretin system"]. Supporting human measurements:
-  [PMID:11558795 "We conclude that the hypocretin ligand is deficient in most cases of human
-  narcolepsy, providing possible diagnostic applications."], [PMID:11055430 "Here we show
-  that human narcoleptics have an 85%-95% reduction in the number of Hcrt neurons."],
-  [PMID:12374492 "Hypocretin-1 levels below 110 pg/mL were diagnostic for narcolepsy."].
+- **GO:0030431 sleep** — **IMP** (human loss of function). [source: PMID:10973318 "One Hcrt mutation, impairing peptide trafficking and processing, was found in a single case with early onset narcolepsy."], [source: PMID:10973318 "most cases of human narcolepsy are associated with a deficient hypocretin system"]. Supporting human measurements:
+  [source: PMID:11558795 "We conclude that the hypocretin ligand is deficient in most cases of human narcolepsy, providing possible diagnostic applications."], [source: PMID:11055430 "Here we show that human narcoleptics have an 85%-95% reduction in the number of Hcrt neurons."],
+  [source: PMID:12374492 "Hypocretin-1 levels below 110 pg/mL were diagnostic for narcolepsy."].
   Note the ladder: the HCRT *mutation* row is a genuine IMP; the deficiency/cell-loss papers
   establish loss of the gene product's signal in patients but not a lesion in the gene, so a
   curator would cite them as supporting (IC/IEP-like) rather than as the IMP.
@@ -93,24 +69,16 @@ plus one HCRT mutation). None of it is in GOA for O43612.
 - **GO:0007200 phospholipase C-activating G protein-coupled receptor signaling pathway** —
   **IDA** at the human receptors ([PMID:10498827], [PMID:11600547] quotes above).
 - Feeding: the orexigenic effect is rodent (see below). The only human-side data are
-  correlative ([PMID:11558795 "CSF leptin and adjusted BMI were significantly higher in
-  patients versus controls."]), so human feeding evidence is **not** IDA/IMP-grade.
+  correlative ([source: PMID:11558795 "CSF leptin and adjusted BMI were significantly higher in patients versus controls."]), so human feeding evidence is **not** IDA/IMP-grade.
 
 ### Cellular component
 
-- **GO:0005576 extracellular region** — **IDA** in human. [PMID:11179609 "This study has
-  shown for the first time the presence of orexin-A in human plasma."];
-  [PMID:11558795 "Hypocretin-1 was measurable (169 to 376 pg/ml) in all controls."].
+- **GO:0005576 extracellular region** — **IDA** in human. [source: PMID:11179609 "This study has shown for the first time the presence of orexin-A in human plasma."];
+  [source: PMID:11558795 "Hypocretin-1 was measurable (169 to 376 pg/ml) in all controls."].
 - Human brain localisation (peptide, not a specific organelle):
-  [PMID:10822113 "The highest concentration of orexin-A-like immunoreactivity in the human
-  brain was found in hypothalamus (17.8 +/- 4.3 pmol/g wet weight, mean +/- SEM, n = 7),
-  followed by thalamus, medulla oblongata, and pons."],
-  [PMID:10822113 "These findings suggest that orexin-A is produced in the hypothalamus and
-  transported to various brain regions via axons."]; human hypothalamic Ox-ir neurons across
-  ages [PMID:25212464 "These results demonstrate a decrease in Ox expression with normal
-  human maturation and aging."]; human axonal distribution [PMID:12946023 "Human narcolepsy
-  is correlated with a greatly reduced number of hypocretin (orexin) containing neurons and
-  axons, and an elevated level of hypothalamic gliosis."]. None of these resolves the
+  [source: PMID:10822113 "The highest concentration of orexin-A-like immunoreactivity in the human brain was found in hypothalamus (17.8 +/- 4.3 pmol/g wet weight, mean +/- SEM, n = 7), followed by thalamus, medulla oblongata, and pons."],
+  [source: PMID:10822113 "These findings suggest that orexin-A is produced in the hypothalamus and transported to various brain regions via axons."]; human hypothalamic Ox-ir neurons across
+  ages [source: PMID:25212464 "These results demonstrate a decrease in Ox expression with normal human maturation and aging."]; human axonal distribution [source: PMID:12946023 "Human narcolepsy is correlated with a greatly reduced number of hypocretin (orexin) containing neurons and axons, and an elevated level of hypothalamic gliosis."]. None of these resolves the
   vesicle-level compartment in human tissue — that claim is rat-only (next section).
 
 ## Non-human evidence behind the ISS / Ensembl rows
@@ -118,28 +86,14 @@ plus one HCRT mutation). None of it is in GOA for O43612.
 The ISS rows (GO_REF:0000024, `UniProtKB:O55232` = rat Hcrt) and the GO_REF:0000107 rows
 (Ensembl Compara from rat O55232 or mouse O55241) rest on:
 
-- **Rat, founding papers.** [PMID:9419374 "Hcrt immunoreactivity is associated with large
-  granular vesicles at synapses."] and [PMID:9419374 "One of the Hcrt peptides was excitatory
-  when applied to cultured, synaptically coupled hypothalamic neurons, but not hippocampal
-  neurons."] — this is the sole source for the `rough endoplasmic reticulum`, `cytoplasmic
+- **Rat, founding papers.** [source: PMID:9419374 "Hcrt immunoreactivity is associated with large granular vesicles at synapses."] and [source: PMID:9419374 "One of the Hcrt peptides was excitatory when applied to cultured, synaptically coupled hypothalamic neurons, but not hippocampal neurons."] — this is the sole source for the `rough endoplasmic reticulum`, `cytoplasmic
   vesicle`, `synapse`, `synaptic vesicle`, `chemical synaptic transmission` and
   `excitatory postsynaptic potential` claims, and for UniProt's SUBCELLULAR LOCATION block.
-  [PMID:9491897 "We have identified two novel neuropeptides, both derived from the same
-  precursor by proteolytic processing, that bind and activate two closely related
-  (previously) orphan G protein-coupled receptors."], [PMID:9491897 "When administered
-  centrally to rats, these peptides stimulate food consumption."], [PMID:9491897
-  "prepro-orexin mRNA level is up-regulated upon fasting"] — behind `eating behavior`,
+  [source: PMID:9491897 "We have identified two novel neuropeptides, both derived from the same precursor by proteolytic processing, that bind and activate two closely related (previously) orphan G protein-coupled receptors."], [source: PMID:9491897 "When administered centrally to rats, these peptides stimulate food consumption."], [source: PMID:9491897 "prepro-orexin mRNA level is up-regulated upon fasting"] — behind `eating behavior`,
   `feeding behavior` and `response to starvation`.
-- **Mouse.** [PMID:10481909 "orexin knockout mice exhibit a phenotype strikingly similar to
-  human narcolepsy patients, as well as canarc-1 mutant dogs, the only known monogenic model
-  of narcolepsy."] — the sleep/arousal role. The one ISS row with a real reference,
-  `GO:0120162` on PMID:23700511, is mouse: [PMID:23700511 "Brown preadipocytes in OX-null
-  mice display undifferentiated histological appearance and fail to support both diet- and
-  cold-induced thermogenesis."], [PMID:23700511 "We show that the OXR1-null mice phenocopies
-  the differentiation defect observed in the ligand-null mice indicating that OXR1 relays
-  OX's differentiation and thermogenic function."].
-- **Dog.** [PMID:21525270 "We conclude that Hcrt-r2 is a vital element in a feedback loop
-  integrating Hcrt, acetylcholine, and norepinephrine function."] — a receptor-side result.
+- **Mouse.** [source: PMID:10481909 "orexin knockout mice exhibit a phenotype strikingly similar to human narcolepsy patients, as well as canarc-1 mutant dogs, the only known monogenic model of narcolepsy."] — the sleep/arousal role. The one ISS row with a real reference,
+  `GO:0120162` on PMID:23700511, is mouse: [source: PMID:23700511 "Brown preadipocytes in OX-null mice display undifferentiated histological appearance and fail to support both diet- and cold-induced thermogenesis."], [source: PMID:23700511 "We show that the OXR1-null mice phenocopies the differentiation defect observed in the ligand-null mice indicating that OXR1 relays OX's differentiation and thermogenic function."].
+- **Dog.** [source: PMID:21525270 "We conclude that Hcrt-r2 is a vital element in a feedback loop integrating Hcrt, acetylcholine, and norepinephrine function."] — a receptor-side result.
 - Note on species identity: orexin-A is identical in human and rat, and human/rat orexin-B
   differ by one residue, so the "orexin-A/orexin-B" used in the human-receptor pharmacology
   papers is the human sequence; the rodent dependence is in the *in vivo* and localisation

@@ -25,13 +25,13 @@
 Wargo, Szwergold and Hogan 2008 (PMID:17951379) mapped the glycine betaine (GB)
 catabolic route of *P. aeruginosa* genetically. For `dgcAB`:
 
-- [PMID:17951379, "with mutations in the dgcAB (PA5398-PA5399) genes, which exhibit homology to"]
-  [PMID:17951379, "genes that encode other enzymes with demethylase activity, are required for the"]
-  [PMID:17951379, "conversion of DMG to sarcosine."]
+- [source: PMID:17951379 "with mutations in the dgcAB (PA5398-PA5399) genes, which exhibit homology to"]
+  [source: PMID:17951379 "genes that encode other enzymes with demethylase activity, are required for the"]
+  [source: PMID:17951379 "conversion of DMG to sarcosine."]
 - GB is a choline catabolite:
-  [PMID:17951379, "intermediate in the catabolism of choline and carnitine, can serve as a sole"].
+  [source: PMID:17951379 "intermediate in the catabolism of choline and carnitine, can serve as a sole"].
 - `dgcAB` is induced by GB and DMG through the AraC-family regulator GbdR:
-  [PMID:17951379, "growth on GB and DMG and for the induction of gbcA, gbcB, and dgcAB in response"].
+  [source: PMID:17951379 "growth on GB and DMG and for the induction of gbcA, gbcB, and dgcAB in response"].
 
 The evidence for the DMG → sarcosine step is a **transposon-mutant growth
 phenotype plus 13C NMR metabolite accumulation**, not an enzyme assay. The full

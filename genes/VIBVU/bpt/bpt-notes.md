@@ -6,10 +6,10 @@ No provider deep research was run for this gene. I reviewed Bpt from the fetched
 
 ## Biology
 
-- Bpt is an ATE1 (R-transferase) relative with a hybrid specificity. It takes Leu from Leu-tRNA and adds it to N-terminal Asp or Glu [PMID:16492767 "Although it is a sequelog of eukaryotic R(D,E,C*)-transferases, this prokaryotic transferase exhibits a "hybrid" specificity, conjugating Nd(p) Leu to Nd(s) Asp or Glu."].
-- This is the N-degron-creating step of the bacterial N-end rule pathway [PMID:16492767 "The recognition of secondary destabilizing N-terminal residues (Nd(s)) is preceded by conjugation of an Nd(p) residue to Nd(s) of a polypeptide substrate."].
-- In bacteria the degradation step uses ClpAP, not ubiquitin [PMID:16492767 "In prokaryotes, substrates bearing the Nd(p) residues Leu, Phe, Trp, or Tyr are degraded by the proteasome-like ClpAP protease."].
-- E. coli Aat, by contrast, modifies N-terminal Arg or Lys. That is the EC 2.3.2.6 reaction behind GO:0008914 [PMID:16492767 "In prokaryotes such as Escherichia coli, Nd(p) residues Leu (L) or Phe (F) are conjugated, by the aat-encoded Leu/Phe-transferase (L/F(K,R)-transferase), to N-terminal Arg or Lys"].
+- Bpt is an ATE1 (R-transferase) relative with a hybrid specificity. It takes Leu from Leu-tRNA and adds it to N-terminal Asp or Glu [source: PMID:16492767 "Although it is a sequelog of eukaryotic R(D,E,C*)-transferases, this prokaryotic transferase exhibits a hybrid specificity, conjugating Nd(p) Leu to Nd(s) Asp or Glu."].
+- This is the N-degron-creating step of the bacterial N-end rule pathway [source: PMID:16492767 "The recognition of secondary destabilizing N-terminal residues (Nd(s)) is preceded by conjugation of an Nd(p) residue to Nd(s) of a polypeptide substrate."].
+- In bacteria the degradation step uses ClpAP, not ubiquitin [source: PMID:16492767 "In prokaryotes, substrates bearing the Nd(p) residues Leu, Phe, Trp, or Tyr are degraded by the proteasome-like ClpAP protease."].
+- E. coli Aat, by contrast, modifies N-terminal Arg or Lys. That is the EC 2.3.2.6 reaction behind GO:0008914 [source: PMID:16492767 "In prokaryotes such as Escherichia coli, Nd(p) residues Leu (L) or Phe (F) are conjugated, by the aat-encoded Leu/Phe-transferase (L/F(K,R)-transferase), to N-terminal Arg or Lys"].
 
 ## Annotation decisions
 

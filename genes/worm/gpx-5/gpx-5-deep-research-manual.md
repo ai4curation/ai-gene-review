@@ -28,16 +28,11 @@ PubMed search "gpx-5 AND elegans" (Oct 2026) returned only two recent papers, ne
 which characterises GPX-5 specifically. The key experimental paper is the GSH-metabolism
 RNAi screen of Lüersen et al. 2013:
 
-- [PMID:23593298 "knockdown of an alpha-class related GST (gst-32), an omega-class GST
-  (gst-44) and an extracellular glutathione peroxidase (C11E4.1) less profoundly affected
-  the survival rate under arsenite stress"]. In the screen table, C11E4.1/gpx-5 RNAi gave
+- [source: PMID:23593298 "knockdown of an alpha-class related GST (gst-32), an omega-class GST (gst-44) and an extracellular glutathione peroxidase (C11E4.1) less profoundly affected the survival rate under arsenite stress"]. In the screen table, C11E4.1/gpx-5 RNAi gave
   80.0+/-14.5 % survival under juglone (no significant effect) and 13.3+/-9.4 % (***)
   under arsenite.
 - The authors interpret the arsenite result through GSH-dependent peroxide reduction
-  [PMID:23593298 "Both, the alpha-class related gst-32 and the GPX are implicated in the
-  oxidative stress response by way of their GSH-dependent reduction of inorganic and
-  organic peroxides or by their ability to eliminate secondary products of lipid
-  peroxidation."] - an inference from the family, not a measurement on GPX-5.
+  [source: PMID:23593298 "Both, the alpha-class related gst-32 and the GPX are implicated in the oxidative stress response by way of their GSH-dependent reduction of inorganic and organic peroxides or by their ability to eliminate secondary products of lipid peroxidation."] - an inference from the family, not a measurement on GPX-5.
 - PMID:42822957 (Wan et al. 2026, abstract only): expression of gpx-1 to gpx-6 decreased on
   6-PPD quinone exposure and RNAi of the gpx genes exacerbated 6-PPDQ neurotoxicity. Not
   gene-specific mechanistic evidence.

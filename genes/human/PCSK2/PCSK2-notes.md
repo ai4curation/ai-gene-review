@@ -29,14 +29,11 @@ targeted PubMed (eutils) search, cached with `cache_publication`.
 
 - Serine-type endopeptidase activity at dibasic sites, calcium-dependent, pH optimum 5.0-5.5;
   cleaves des-31,32-proinsulin at the CA junction (recombinant human PC2 in Xenopus oocytes)
-  [PMID:7626024 "Recombinant PC2 had the same substrate specificity as the Type-2 endopeptidase,
-  cleaving at the CA-junction (Lys64, Arg65) of human des-31,32-proinsulin to generate insulin"].
+  [source: PMID:7626024 "Recombinant PC2 had the same substrate specificity as the Type-2 endopeptidase, cleaving at the CA-junction (Lys64, Arg65) of human des-31,32-proinsulin to generate insulin"].
 - Glucagon liberation from human proglucagon by human PC2 in GH4C1 cells; auto-activation of
-  secreted proPC2 [PMID:28719828 "we also evaluated the cleavage of co-transfected proglucagon to
-  glucagon; the liberation of this peptide is known to be dependent on PC2 expression"].
+  secreted proPC2 [source: PMID:28719828 "we also evaluated the cleavage of co-transfected proglucagon to glucagon; the liberation of this peptide is known to be dependent on PC2 expression"].
 - Human islets: PC2 is in alpha cells, not healthy beta cells; PC2 inhibition blocks glucagon but
-  not insulin production [PMID:32291281 "healthy human β-cells process proinsulin by PC1/3 but not
-  PC2"].
+  not insulin production [source: PMID:32291281 "healthy human β-cells process proinsulin by PC1/3 but not PC2"].
 - Secretion and trafficking requirements in COS-7 cells [PMID:9020868].
 - proPC2 acid-pH membrane association [PMID:8034613, Xenopus oocyte expression].
 - 7B2 dependence of human proPC2 activation [PMID:25811241, human PC2 in SK-N-MC cells].

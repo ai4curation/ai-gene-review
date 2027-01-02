@@ -11,22 +11,22 @@ provider file (no keys). LysR comparators already reviewed: genes/PSEAE/ampR, tr
 
 - MexT is a LysR-type activator encoded upstream of mexEF-oprN; nfxC-type mutants
   overexpress the pump
-  [PMID:10515918 "Sequencing of the DNA region upstream of the mexEF-oprN operon revealed the presence of an open reading frame (ORF) of 304 amino acids encoding a LysR-type transcriptional activator, termed MexT."];
+  [source: PMID:10515918 "Sequencing of the DNA region upstream of the mexEF-oprN operon revealed the presence of an open reading frame (ORF) of 304 amino acids encoding a LysR-type transcriptional activator, termed MexT."];
   MexT also activates qrh (mexS)
-  [PMID:10515918 "Expression of a qrh::lacZ fusion was also found to be activated by MexT."].
+  [source: PMID:10515918 "Expression of a qrh::lacZ fusion was also found to be activated by MexT."].
 - Purified MexT binds the mexT-proximal nod box of the mexE promoter
-  [PMID:20727012 "The mexT-proximal nod box was identified as the MexT-binding site by gel-shift assays using purified MexT."];
+  [source: PMID:20727012 "The mexT-proximal nod box was identified as the MexT-binding site by gel-shift assays using purified MexT."];
   DNase I footprinting finds two sites
-  [PMID:31722511 "A DNase I footprinting assay of full-length MexT identified two MexT-binding sequence in the mexEF oprN promoter."].
+  [source: PMID:31722511 "A DNase I footprinting assay of full-length MexT identified two MexT-binding sequence in the mexEF oprN promoter."].
 - MexT directly activates a regulon of ~12 genes with a conserved motif, independent of
-  MexEF-OprN [PMID:19846594 "Thus, a novel regulon directly modulated by MexT, that includes but is independent of mexEF-oprN, has been identified."].
+  MexEF-OprN [source: PMID:19846594 "Thus, a novel regulon directly modulated by MexT, that includes but is independent of mexEF-oprN, has been identified."].
 - Full-length MexT is a homotetramer (SEC-MALS), RD a dimer
-  [PMID:31722511 "FL MexT and MexT RD were homotetrameric and homodimeric in solution, respectively, as determined using SEC-MALS"].
+  [source: PMID:31722511 "FL MexT and MexT RD were homotetrameric and homodimeric in solution, respectively, as determined using SEC-MALS"].
 - Indirect/pleiotropic roles: in PAO1, mexT (with mexS) represses T3SS (ExoS secretion),
   elastase and pyocyanin (PMID:21075931, full text); loss of MexT raises aminoglycoside
   and colistin resistance and virulence (PMID:39708318); MexT shapes the QS hierarchy,
   mostly through MexEF-OprN export of quinolones
-  [PMID:41128522 "we hypothesized that constitutive MexT activity induces mexEF-oprN expression, leading to the repression of PQS QS, delayed pqsE expression, and delayed RhlR activation."].
+  [source: PMID:41128522 "we hypothesized that constitutive MexT activity induces mexEF-oprN expression, leading to the repression of PQS QS, delayed pqsE expression, and delayed RhlR activation."].
 
 ## Annotation judgements (summary)
 

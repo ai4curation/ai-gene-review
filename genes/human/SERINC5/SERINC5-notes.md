@@ -21,7 +21,7 @@
 
 ## Mechanistic boundary
 
-SERINC5-dependent PS scrambling is experimentally established, but PS exposure alone is not sufficient to explain HIV-1 restriction [PMID:38785977, "PS externalization is likely not the key driver for infectivity reduction by SER5."]. Avoid descriptions that state scrambling directly causes restriction as settled fact.
+SERINC5-dependent PS scrambling is experimentally established, but PS exposure alone is not sufficient to explain HIV-1 restriction [source: PMID:38785977 "PS externalization is likely not the key driver for infectivity reduction by SER5."]. Avoid descriptions that state scrambling directly causes restriction as settled fact.
 
 ## Experimental priorities
 

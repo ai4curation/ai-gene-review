@@ -11,11 +11,11 @@
 
 PMID:22219196 (Kim et al. 2012, "Glutathione s-transferase omega 1 activity is sufficient to
 suppress neurodegeneration in a Drosophila model of Parkinson disease") is about **CG6673**,
-which that paper calls DmGSTO1 [PMID:22219196 "CG6673 is also called D. melanogaster GSTO1 (DmGSTO1)"].
+which that paper calls DmGSTO1 [source: PMID:22219196 "CG6673 is also called D. melanogaster GSTO1 (DmGSTO1)"].
 CG6673 is FlyBase **GstO2** (already reviewed at `genes/DROME/GstO2`). The paper's only
 GstO1 (CG6662) data are a negative result for ATP synthase beta glutathionylation
-[PMID:22219196 "Another DmGSTO, CG6662, did not affect glutathionylation of the ATP synthase β subunit"].
-Hossain et al. 2023 confirm the renaming [PMID:37389657 "CG6673 was originally named DmGSTO1 (Kim et al., 2012), but later renamed as GstO2 (Kim and Yim, 2013)."].
+[source: PMID:22219196 "Another DmGSTO, CG6662, did not affect glutathionylation of the ATP synthase β subunit"].
+Hossain et al. 2023 confirm the renaming [source: PMID:37389657 "CG6673 was originally named DmGSTO1 (Kim et al., 2012), but later renamed as GstO2 (Kim and Yim, 2013)."].
 No GOA row for GstO1 cites PMID:22219196, so there is no source defect to report, but the
 paper must not be used as evidence for GstO1 function.
 

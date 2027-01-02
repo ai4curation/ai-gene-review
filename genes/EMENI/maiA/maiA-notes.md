@@ -14,12 +14,8 @@ in this session; none was generated. Notes are from cached publications
 
 ## Function
 
-- First MAAI gene from any organism; recombinant MaiA active [PMID:9417084 "The MaiA
-  protein shows strong amino acid sequence identity to glutathione S-transferases and
-  has MAAI activity when expressed in Escherichia coli."].
-- Disruption [PMID:9417084 "maiA disruption prevents growth on phenylalanine (Phe)
-  and phenylacetate and results in the absence of MAAI activity in vitro and Phe
-  toxicity."]; disruptants are succinylacetone-negative and secrete
+- First MAAI gene from any organism; recombinant MaiA active [source: PMID:9417084 "The MaiA protein shows strong amino acid sequence identity to glutathione S-transferases and has MAAI activity when expressed in Escherichia coli."].
+- Disruption [source: PMID:9417084 "maiA disruption prevents growth on phenylalanine (Phe) and phenylacetate and results in the absence of MAAI activity in vitro and Phe toxicity."]; disruptants are succinylacetone-negative and secrete
   2,4-dioxohept-2-enoic acid isomers [PMID:9417084].
 - Led to identification of human MAAI (GSTZ1) [PMID:9417084].
 - UniProt: cytoplasm by similarity (ECO:0000250); induced by Phe/phenylacetate.

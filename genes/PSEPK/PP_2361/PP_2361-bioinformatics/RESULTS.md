@@ -1,0 +1,7 @@
+# Evidence for PP_2361 in Pseudomonas putida KT2440
+
+[Wu-Table-S10.tsv](Wu-Table-S10.tsv) contains the header and complete CsuC row from sheet 1, row 25 of the [authors’ Table S10](https://pmc-oa-opendata.s3.amazonaws.com/PMC3056050.1/fmr0035-0299-SD11.xls). W619 is the reference genome. The plus sign in the KT2440 column signifies a predicted homolog. The table gives a strain-level prediction without a KT2440 locus tag. [Wu et al.](https://pubmed.ncbi.nlm.nih.gov/20796030/)
+
+[Weimer-Table-S1.tsv](Weimer-Table-S1.tsv) retains the three identifiers and all three control log2 label-free quantification columns from worksheet “Add. File_2_Tab1”, header row 3 and data row 1415 of [Table S1](https://pmc-oa-opendata.s3.amazonaws.com/PMC11389600.1/12934_2024_2509_MOESM3_ESM.xlsx). Weimer et al. identify csuC as PP_2361 and Q88KC9 in the KT2440 total proteome. The control samples all have reported values. Detection establishes native expression and leaves the cellular compartment and biological activity inferred. [Weimer et al.](https://pubmed.ncbi.nlm.nih.gov/39261865/)
+
+[RS-counts.csv](RS-counts.csv) contains the header and complete PP_2361 row of the [authors’ ribosome-footprint matrix](https://github.com/jdtibochab/pputidame/blob/8a02709511296499fee154285661ac27ad8c9c62/datasets/omics/RS-counts.csv). Three glucose-grown KT2440 replicates yielded 1332, 1287 and 964 counts for PP_2361 (PP_RS12320). [Tibocha-Bonilla et al.](https://pubmed.ncbi.nlm.nih.gov/40413180/)

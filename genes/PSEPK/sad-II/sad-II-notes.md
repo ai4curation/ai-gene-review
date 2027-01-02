@@ -13,7 +13,7 @@ from *P. putida*. The smaller enzyme was induced by 4-hydroxyphenylacetate and
 preferred NAD while retaining 9% activity with NADP; the larger enzyme was
 NADP-dependent and putrescine-induced. The abstract does not name a strain,
 gene, or accession, so it supports organism-level enzyme diversity but does not
-identify either activity as Q88I50. [PMID:3355840 "Two forms of succinic-semialdehyde dehydrogenase have been isolated in Pseudomonas putida."]
+identify either activity as Q88I50. [source: PMID:3355840 "Two forms of succinic-semialdehyde dehydrogenase have been isolated in Pseudomonas putida."]
 
 The completed OpenScientist report proposes that Q88I50 is a Sad/YneI-like,
 NAD-preferring candidate and maps the published YneI cofactor determinant to

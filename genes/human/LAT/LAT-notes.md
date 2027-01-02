@@ -14,13 +14,13 @@
 ## Biology summary
 
 - Palmitoylated (C26/C29) single-pass type III transmembrane adaptor, no catalytic domain
-  [PMID:9729044 "palmitoylation at C26 and C29 is essential for efficient partitioning into GEMs"].
+  [source: PMID:9729044 "palmitoylation at C26 and C29 is essential for efficient partitioning into GEMs"].
 - Phosphorylated by ZAP70/SYK (also reported LCK, ITK) on Y132, Y171, Y191, Y226
-  [PMID:9489702 "phosphorylated by ZAP-70/Syk protein tyrosine kinases leading to recruitment of multiple signaling molecules"].
+  [source: PMID:9489702 "phosphorylated by ZAP-70/Syk protein tyrosine kinases leading to recruitment of multiple signaling molecules"].
 - Docking map: Y132 -> PLCG1; Y171/Y191/Y226 -> GRB2; Y171/Y191 -> GADS
   [PMID:10811803]; Y171/Y226 -> VAV1 [PMID:12186560].
 - Forms TCR signalosome / microclusters; phospho-LAT + GRB2-SOS1 phase separate into liquid-like
-  condensates [PMID:27056844 "pLAT microclusters are liquid-like, phase-separated structures"].
+  condensates [source: PMID:27056844 "pLAT microclusters are liquid-like, phase-separated structures"].
 - Also scaffold in FcepsilonRI mast cell signaling [PMID:10843385] and platelet GPVI signaling
   [PMID:10567557].
 - Mouse KO: block at DN stage [PMID:10204488]; human LOF: combined immunodeficiency + autoimmunity
@@ -72,8 +72,7 @@ the review's decisions, 4 not relevant or unsupported. One claim exposed an erro
   I verified this against peer-reviewed primary papers: PMID:29789604 [surface LAT phosphorylated first,
   vesicular pool recruited later], PMID:23666293 [VAMP7 required for recruitment of LAT vesicles;
   abstract-only], PMID:29440364 [Rab6/syntaxin-16 retrograde transport to Golgi-TGN], and
-  PMID:33572370 [the Saez study as published in Cells 2021: "more abundantly in intracellular
-  compartments"]. Changes: one description sentence added; the four papers added to `references` with
+  PMID:33572370 [source: PMID:33572370 "more abundantly in intracellular compartments"] (the Saez study as published in Cells 2021). Changes: one description sentence added; the four papers added to `references` with
   findings; PMID:29789604 added to supported_by for core function 1.
 - **Report quote as core-function context.** The report's scaffold sentence was added to
   core function 1 supported_by.

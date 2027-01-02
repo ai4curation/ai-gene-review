@@ -6,11 +6,11 @@
 - Deep research API unavailable; wrote NAI1-deep-research-manual.md from cached literature.
 - PMID:23155454 (ERMO3/MVP1/GOLD36 paper, full text) is the source of the two TAIR IMP rows.
   The paper's NAI1 data: ermo3-1 nai1-1 double mutant lacks ER aggregates
-  [PMID:23155454 "Depletion of NAI1 in ermo3-1 suppressed the formation of ER-aggregates"],
+  [source: PMID:23155454 "Depletion of NAI1 in ermo3-1 suppressed the formation of ER-aggregates"],
   and NAI2/PYK10 expression is positively regulated by NAI1
-  [PMID:23155454 "the expression of both of these proteins is positively regulated by NAI1 (Figure S4B)"].
+  [source: PMID:23155454 "the expression of both of these proteins is positively regulated by NAI1 (Figure S4B)"].
 - DNA binding and promoter activation: PMID:33315514 (abstract only)
-  ["NAI1 binds to the promoter region of NAI2 and activates the NAI2 promoter"; "Subcellular localization of NAI1 was evident in the nucleus"].
+  [source: PMID:33315514 "NAI1 binds to the promoter region of NAI2 and activates the NAI2 promoter"] [source: PMID:33315514 "Subcellular localization of NAI1 was evident in the nucleus"].
 
 ## Decisions
 

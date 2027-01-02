@@ -32,9 +32,7 @@ marked as no longer used.
   claim that ZFP7 is the "direct ortholog" does not hold. ZFP7 is placed in PTHR47593:SF8
   by the UniProt cross-reference (HMM) but in PTHR45730 by the PANTHER tree.
 - Conclusion: no ABA-signalling (GO:0009788) transfer. The family-level claim that ZFP1,
-  ZFP3, ZFP4, ZFP6 and ZFP7 overexpression confers ABA insensitivity [PMID:24808098
-  "regulated overexpression of ZFP3 and the closely related ZFP1, ZFP4, ZFP6, and ZFP7 zinc
-  finger factors confers ABA insensitivity to seed germination"] concerns Arabidopsis
+  ZFP3, ZFP4, ZFP6 and ZFP7 overexpression confers ABA insensitivity [source: PMID:24808098 "regulated overexpression of ZFP3 and the closely related ZFP1, ZFP4, ZFP6, and ZFP7 zinc finger factors confers ABA insensitivity to seed germination"] concerns Arabidopsis
   genes, and the Arabidopsis "ZFP1" there is not soybean ZFP1/C6T1A2.
 
 ### Decisions

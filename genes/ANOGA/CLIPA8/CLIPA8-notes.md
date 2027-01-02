@@ -18,8 +18,7 @@ ProtNLM2 file or prediction-evidence folder was opened. This review stands on it
   activation cleavage after IMLR(66) (UniProt FT, by similarity to Q9GRW0).
 - Catalytic triad scan (`CLIPA8-bioinformatics/RESULTS.md`): His163 and Asp212 kept;
   the catalytic Ser position (311, in CDGDGGSG) is Gly. Agrees with the UniProt curated
-  caution [file:ANOGA/CLIPA8/CLIPA8-uniprot.txt "lacks the conserved Ser residue within
-  the catalytic triad (Asp-His-Ser) which is replaced by a Gly residue"]. CLIPA8 is a
+  caution [source: file:ANOGA/CLIPA8/CLIPA8-uniprot.txt "lacks the conserved Ser residue within the catalytic triad (Asp-His-Ser) which is replaced by a Gly residue"]. CLIPA8 is a
   serine protease homolog (cSPH), not a protease.
 - UniProt PANTHER cross-reference: PTHR24258:SF129 (LP15124P-RELATED). GOA IBA rows
   for innate immune response and extracellular region trace to PTN000667087 (Ecdysozoa).
@@ -34,10 +33,9 @@ ProtNLM2 file or prediction-evidence folder was opened. This review stands on it
 
 ### Experimental findings in A. gambiae (all RNAi knockdown + biochemistry in hemolymph)
 - Plasmodium: in refractory L3-5 mosquitoes CLIPA8 is needed for melanization of
-  P. berghei ookinetes [PMID:16922859 "CLIPA8 is essential for parasite melanization"];
+  P. berghei ookinetes [source: PMID:16922859 "CLIPA8 is essential for parasite melanization"];
   in susceptible G3 it is needed for melanization caused by CTL4 knockdown, and co-
-  silencing rescues viable oocysts [PMID:33045027 "CLIPA8/CTL4 co-silencing potently
-  inhibited ookinete melanization and rescued viable oocysts"]. Single knockdown in G3
+  silencing rescues viable oocysts [source: PMID:33045027 "CLIPA8/CTL4 co-silencing potently inhibited ookinete melanization and rescued viable oocysts"]. Single knockdown in G3
   changes nothing.
 - Bacteria: needed for PPO activation and melanization of bacteria in hemolymph, not for
   wound melanization or melanotic pseudotumours, and not for survival after infection
@@ -47,15 +45,13 @@ ProtNLM2 file or prediction-evidence folder was opened. This review stands on it
   susceptible [PMID:23166497].
 - Secreted into hemolymph as full-length protein and cleaved after infection into two
   disulfide-linked chains [PMID:17537726, UniProt PTM]. Cleavage depends on TEP1 and
-  SPCLIP1 [PMID:24039584 "silencing SPCLIP1 inhibited completely CLIPA8 cleavage"];
+  SPCLIP1 [source: PMID:24039584 "silencing SPCLIP1 inhibited completely CLIPA8 cleavage"];
   SRPN2 knockdown increases cleavage [PMID:31765430].
 - Hierarchy of the noncatalytic module SPCLIP1 > CLIPA8 > CLIPA28 (> CLIPA14):
-  [PMID:31765430 "the positive regulatory cSPHs are activated in a hierarchical manner,
-  with SPCLIP1 being upstream followed by CLIPA8 then CLIPA28"].
+  [source: PMID:31765430 "the positive regulatory cSPHs are activated in a hierarchical manner, with SPCLIP1 being upstream followed by CLIPA8 then CLIPA28"].
 - Downstream protease processing: CLIPA8 knockdown blocks cleavage of CLIPA28 and
   CLIPC9 and CLIPC9 localisation to E. coli [PMID:33045027], and abolishes CLIPB10
-  cleavage [PMID:37918462 "silencing either CLIPA8 or CLIPA28 abolished CLIPB10
-  cleavage"].
+  cleavage [source: PMID:37918462 "silencing either CLIPA8 or CLIPA28 abolished CLIPB10 cleavage"].
 - In vitro: recombinant CLIPA8 is cleaved by activated CLIPB4, CLIPB9 and CLIPB10,
   probably after IMLR [PMID:37918462]. This shows CLIPA8 is a substrate of catalytic
   CLIPBs; it does not by itself show a cofactor activity.
@@ -63,8 +59,7 @@ ProtNLM2 file or prediction-evidence folder was opened. This review stands on it
 ### What is not established
 - No biochemical evidence that CLIPA8 directly acts as a cofactor for a PPO-activating
   protease (as Manduca SPH1/SPH2 do) or binds PPO, PO or microbial surfaces. Osta's group
-  wrote [PMID:23166497 "there is no evidence yet for the direct involvement of CLIPA8 in
-  the processing of PPO"]. So no molecular function term is asserted; the core function is
+  wrote [source: PMID:23166497 "there is no evidence yet for the direct involvement of CLIPA8 in the processing of PPO"]. So no molecular function term is asserted; the core function is
   recorded at process level (positive regulation of melanization / protein processing).
 - The protease that cleaves CLIPA8 in vivo is unknown; CLIPB4/B9/B10 are candidates.
 

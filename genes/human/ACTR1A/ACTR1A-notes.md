@@ -40,17 +40,17 @@ Results:
 - ACTR1A retains **19 of 25** of beta-actin's nucleotide-contact residues
   (76%); ACTR1B 20/25; **ACTR10 only 10/25** (40%), and the ones it loses
   include actin's D157/G158 phosphate-binding pair, which becomes Y143/R144
-  [file:human/ACTR1A/ACTR1A-bioinformatics/RESULTS.md "| ACTR10 | 28.0 | 25 | 10 | 40.0 |"].
+  [source: file:human/ACTR1A/ACTR1A-bioinformatics/RESULTS.md "| ACTR10 | 28.0 | 25 | 10 | 40.0 |"].
 - In the human dynactin structure, **all eight ACTR1A protomers have ADP
   modelled** (the single beta-actin subunit has AMPPNP instead)
-  [file:human/ACTR1A/ACTR1A-bioinformatics/RESULTS.md "ACTR1A chains with a modelled nucleotide: **8/8**, ligand(s) ADP."].
+  [source: file:human/ACTR1A/ACTR1A-bioinformatics/RESULTS.md "ACTR1A chains with a modelled nucleotide: **8/8**, ligand(s) ADP."].
   20 of the 22 nucleotide-contacting ACTR1A positions align onto residues that
   contact ATP in beta-actin, i.e. the nucleotide is in the conserved actin cleft.
 - The ACTR1A-ACTR1A interfaces split cleanly by contact count into **six** large
   intra-protofilament contacts (>= 230 heavy-atom contacts: A-C, B-D, C-E, D-F,
   E-G, G-I) and a set of smaller lateral ones. All six large interfaces share
   ACTR1A residues **44-49, 51, 52, 65-68, 205, 213 and 243-246**
-  [file:human/ACTR1A/ACTR1A-bioinformatics/RESULTS.md "splitting the ACTR1A-ACTR1A interfaces at the largest gap in their contact counts separates 6 large (>= 230 atom contacts, intra-protofilament) interfaces from the smaller lateral ones"].
+  [source: file:human/ACTR1A/ACTR1A-bioinformatics/RESULTS.md "splitting the ACTR1A-ACTR1A interfaces at the largest gap in their contact counts separates 6 large (>= 230 atom contacts, intra-protofilament) interfaces from the smaller lateral ones"].
   In beta-actin numbering the subdomain-2 members of that consensus are 40-45, 47,
   48 and 61-64 — actin's own DNase-I-binding loop, the canonical longitudinal
   polymerisation contact; the rest (beta-actin 200, 208, 242-245) are
@@ -64,27 +64,15 @@ Results:
 
 Independent literature support for the same two facts:
 
-- Polymerisation: [PMID:7518465 "Antibodies to the actin-related protein Arp1
-  (previously referred to as actin-RPV), bound at various sites along the
-  filament, demonstrating that this protein assembles in a polymer similar to
-  conventional actin."]; [PMID:10074429 "Arp1 was found to polymerize rapidly
-  into short filaments that were similar, but not identical, in length to those
-  in dynactin."]
-- Nucleotide site: [PMID:25814576 "Both consist of four subdomains surrounding a
-  nucleotide binding site (fig. S4)."] — said of Arp1 and actin together, in the
+- Polymerisation: [source: PMID:7518465 "Antibodies to the actin-related protein Arp1 (previously referred to as actin-RPV), bound at various sites along the filament, demonstrating that this protein assembles in a polymer similar to conventional actin."]; [source: PMID:10074429 "Arp1 was found to polymerize rapidly into short filaments that were similar, but not identical, in length to those in dynactin."]
+- Nucleotide site: [source: PMID:25814576 "Both consist of four subdomains surrounding a nucleotide binding site (fig. S4)."] — said of Arp1 and actin together, in the
   same sentence as "the high (53%) sequence identity between".
 
 **But the transfer is not unlimited.** The Arp1 polymer is not an actin
 filament and does not behave like one:
 
-- Fixed length, not dynamic: [PMID:25814576 "Together with CapZαβ binding to the
-  barbed end this results in a highly stable complex of an exactly defined
-  length."], and the free polymer is explicitly *different*: [PMID:25814576
-  "What makes the filament in dynactin short and defined, when purified Arp1
-  filaments vary in length (18)?"]
-- Even free Arp1 never reaches F-actin lengths: [PMID:10074429 "With time, these
-  filaments appeared to anneal to form longer assemblies but never attained the
-  length of conventional actin filaments."]
+- Fixed length, not dynamic: [source: PMID:25814576 "Together with CapZαβ binding to the barbed end this results in a highly stable complex of an exactly defined length."], and the free polymer is explicitly *different*: [source: PMID:25814576 "What makes the filament in dynactin short and defined, when purified Arp1 filaments vary in length (18)?"]
+- Even free Arp1 never reaches F-actin lengths: [source: PMID:10074429 "With time, these filaments appeared to anneal to form longer assemblies but never attained the length of conventional actin filaments."]
 
 Curation consequence: `GO:0051258 protein polymerization` transfers;
 `GO:0030041 actin filament polymerization` does **not**, because the polymer is
@@ -92,8 +80,7 @@ an Arp1 mini-filament (eight Arp1 + one beta-actin) rather than an actin
 filament, and the monomers added are Arp1, not actin. Terms about actin filament
 *dynamics*, treadmilling, severing or depolymerisation should not be applied at
 all. Note also that Bingham & Schroer's ATP statement is a *prediction*, not a
-measurement: [PMID:10074429 "on the basis of conserved sequence features, is
-predicted to bind ATP and possibly polymerize"] — the direct observation is the
+measurement: [source: PMID:10074429 "on the basis of conserved sequence features, is predicted to bind ATP and possibly polymerize"] — the direct observation is the
 ADP in 9B85, which is why I propose `GO:0043531 ADP binding` rather than
 `GO:0005524 ATP binding`.
 
@@ -180,11 +167,7 @@ Notes on method, for the record:
   carry its own IDA).
 - `Q5BBX7` is likewise unreviewed. Its *name* ("Uncharacterized protein") says
   nothing; its *evidence* is a real IMP from a real nuclear-migration mutant
-  screen, in which nudK was cloned and identified as Arp1: [PMID:10467007 "We
-  have cloned one of the genes, nudK, and determined that it encodes the
-  actin-related protein Arp1, which is a component of the dynactin complex. This
-  provides the first evidence that dynactin is involved in nuclear migration in
-  A. nidulans."]
+  screen, in which nudK was cloned and identified as Arp1: [source: PMID:10467007 "We have cloned one of the genes, nudK, and determined that it encodes the actin-related protein Arp1, which is a component of the dynactin complex. This provides the first evidence that dynactin is involved in nuclear migration in A. nidulans."]
 - So for `GO:0005869`, 4 of the 5 resolvable sources carry their own
   experimental evidence. "The sources only carry the same family-level
   inference" would have been factually false here; `SOURCE_WEAK_OR_INFERRED` is
@@ -225,13 +208,11 @@ Against transferring it to human ACTR1A:
    p50 shoulder, and (from PMID:25814576) the dynein heavy-chain tail. None is
    a membrane or a membrane protein.
 2. In human cells the cortical link is supplied by Galphai-LGN-NuMA and dynactin is
-   the *anchored* partner, not the anchor: [PMID:22327364 "we found that LGN was
-   required for the cortical localization of dynein-dynactin"]. The direction of
+   the *anchored* partner, not the anchor: [source: PMID:22327364 "we found that LGN was required for the cortical localization of dynein-dynactin"]. The direction of
    dependency is the opposite of an anchor activity residing in dynactin.
 3. The donor evidence is a single fission-yeast EXP annotation on arp1, where
    the cortical anchor is Num1/Mcp5 and dynactin *cooperates* with it:
-   [PMID:25736293 "These subunits transiently colocalized with dynein foci at
-   the cell cortex and were essential for the cortical anchoring of dynein."]
+   [source: PMID:25736293 "These subunits transiently colocalized with dynein foci at the cell cortex and were essential for the cortical anchoring of dynein."]
 
 For REMOVE I would need to show the complex-level activity is false, and I
 cannot: the `contributes_to` qualifier only asserts that *dynactin* has the
@@ -257,9 +238,7 @@ kept, with the donor problems recorded.
 
 - `GO:0005938 cell cortex` IDA (PMID:22327364) is sound and specific: ACTR1A was
   imaged at the cortex and its distribution is *regulated* —
-  [PMID:22327364 "In contrast, Arp1A accumulated asymmetrically at the cell
-  cortex during metaphase such that it is preferentially localized to the cortex
-  that is distal to the mitotic spindle"]. The construct was GFP-Arp1A; GO uses
+  [source: PMID:22327364 "In contrast, Arp1A accumulated asymmetrically at the cell cortex during metaphase such that it is preferentially localized to the cortex that is distal to the mitotic spindle"]. The construct was GFP-Arp1A; GO uses
   IDA for fusion-protein localisation (`GO_REF:0000054` is exactly that), so the
   code is appropriate. Accepted.
 - `GO:0005813 centrosome` has both an IDA (PMID:21399614, centrosome proteomics
@@ -291,9 +270,7 @@ kept, with the donor problems recorded.
 
 ## `GO:0005515 protein binding` / BCCIP
 
-The IPI is real and isoform-resolved: [PMID:28394342 "BCCIPα, but not BCCIPβ or
-GST itself, was sufficient to pull down the dynactin components, p150 glued and
-Arp-1"], matching GOA's `with` value `UniProtKB:Q9P287-2` (BCCIP isoform
+The IPI is real and isoform-resolved: [source: PMID:28394342 "BCCIPα, but not BCCIPβ or GST itself, was sufficient to pull down the dynactin components, p150 glued and Arp-1"], matching GOA's `with` value `UniProtKB:Q9P287-2` (BCCIP isoform
 2/alpha). This is not screen noise. But p150Glued came down in the same
 pull-down, i.e. what was captured was intact dynactin from mitotic lysate, so
 the experiment does not localise a binding surface to ACTR1A and does not
@@ -309,25 +286,18 @@ does not support.
 - `GO:0043531 ADP binding` (enables, IDA, PMID:40186871) — the nucleotide
   actually modelled, in the conserved actin cleft, in all eight protomers.
 - `GO:0045504 dynein heavy chain binding` (contributes_to, ISS from pig
-  F2Z5G5) — [PMID:25814576 "The dynein tail binds directly to the Arp1
-  filament"], at sites that are inter-subunit clefts, hence `contributes_to`
-  rather than `enables`: [PMID:25814576 "They bind adjacent clefts between
-  Arp1-D & F (chain-1) and Arp1-F & β-actin-H (chain-2) (Fig. 5F,G)."]
+  F2Z5G5) — [source: PMID:25814576 "The dynein tail binds directly to the Arp1 filament"], at sites that are inter-subunit clefts, hence `contributes_to`
+  rather than `enables`: [source: PMID:25814576 "They bind adjacent clefts between Arp1-D & F (chain-1) and Arp1-F & β-actin-H (chain-2) (Fig. 5F,G)."]
 - `GO:0051258 protein polymerization` (involved_in, IDA, PMID:40186871).
 - MODIFY `GO:0016192 vesicle-mediated transport` to `GO:0047496 vesicle
   transport along microtubule`, which is what the cited paper actually reports:
-  [PMID:1528266 "Actin-RPV is a major component of the dynactin complex, an
-  activator of dynein-driven vesicle movement, indicating that unlike
-  conventional actins which work in conjunction with myosin motors, actin-RPV
-  may be involved in cytoplasmic movements via a microtubule-based system."]
+  [source: PMID:1528266 "Actin-RPV is a major component of the dynactin complex, an activator of dynein-driven vesicle movement, indicating that unlike conventional actins which work in conjunction with myosin motors, actin-RPV may be involved in cytoplasmic movements via a microtubule-based system."]
 
 And one genuinely missing term. GO has `GO:0005869 dynactin complex` (CC) and
 `GO:0034452 dynactin binding` (MF) but **no dynactin assembly process** — a
 QuickGO ontology search for "dynactin" returns only those two plus two obsolete
 terms. Yet dynactin assembly is a well-studied, mechanistically distinctive
-process with its own length-control logic: [PMID:25814576 "The shoulder and ERs
-recruit eight Arp1s and stabilize their polymerization into a structure with 5
-subunits on the top protofilament and three on the bottom."] GO already has the
+process with its own length-control logic: [source: PMID:25814576 "The shoulder and ERs recruit eight Arp1s and stabilize their polymerization into a structure with 5 subunits on the top protofilament and three on the bottom."] GO already has the
 sibling `GO:0070286 axonemal dynein complex assembly`, so `dynactin complex
 assembly` under `GO:0065003` is a natural addition, and it is the only process
 in which Arp1's polymerisation activity is deployed. Filed in
@@ -335,18 +305,15 @@ in which Arp1's polymerisation activity is deployed. Filed in
 
 ## Deliberately not annotated
 
-- **TLR2 signalling.** [PMID:31221720 "RNA interference studies revealed an
-  important role for ACTR1A in induction of pro-inflammatory cytokines."] One
+- **TLR2 signalling.** [source: PMID:31221720 "RNA interference studies revealed an important role for ACTR1A in induction of pro-inflammatory cytokines."] One
   paper, cross-linking proteomics plus knockdown, no mechanism, and dynactin's
   general role in receptor trafficking could produce the phenotype indirectly.
   Raised as a question, not annotated.
-- **SETD3 methylation.** [PMID:41142317 "In this study, we report the
-  identification of α-centractin (ACTR1A) as a novel SETD3 substrate in vitro."]
+- **SETD3 methylation.** [source: PMID:41142317 "In this study, we report the identification of α-centractin (ACTR1A) as a novel SETD3 substrate in vitro."]
   In vitro only, no in-cell site, and the authors themselves hedge. A PTM
   observation, not a function of ACTR1A.
 - **Dre1.** The *Chlamydia* effector binds the **pointed end**, not the Arp1
-  filament: [PMID:40186871 "these results suggest that Dre1 binds to the
-  pointed-end complex of dynactin"]. Cited only for the human structure, not for
+  filament: [source: PMID:40186871 "these results suggest that Dre1 binds to the pointed-end complex of dynactin"]. Cited only for the human structure, not for
   an ACTR1A interaction.
 
 ## Distinction from ACTR1B (reviewed in parallel)
@@ -357,17 +324,11 @@ nonetheless distinguishable, and the discriminating experiment is the very paper
 that GOA cites for two of ACTR1A's TAS rows:
 
 - **Stoichiometry in the complex.** Isoform-specific antibodies plus 2D gels put
-  the two isoforms in dynactin at [PMID:7696711 "The isoforms were found in a
-  constant ratio of approximately 15:1 (alpha:beta) in the dynactin complex."]
+  the two isoforms in dynactin at [source: PMID:7696711 "The isoforms were found in a constant ratio of approximately 15:1 (alpha:beta) in the dynactin complex."]
   So ACTR1A is the filament subunit and ACTR1B a minor variant component.
-- **Expression does not explain the ratio.** [PMID:7696711 "alpha-centractin and
-  beta-centractin mRNAs are equally distributed in all populations of mRNA
-  examined"] — so the 15:1 protein ratio inside dynactin reflects incorporation,
+- **Expression does not explain the ratio.** [source: PMID:7696711 "alpha-centractin and beta-centractin mRNAs are equally distributed in all populations of mRNA examined"] — so the 15:1 protein ratio inside dynactin reflects incorporation,
   not transcription. (Gamma-centractin, by contrast, is tissue-specific.)
-- **Neither has a free pool.** [PMID:7696711 "Both isoforms were found
-  predominantly in the cytosolic fraction as a part of a previously identified
-  20S complex (referred to as the dynactin complex) with no evidence for a free
-  pool of either isoform."] So neither should acquire annotations that presuppose
+- **Neither has a free pool.** [source: PMID:7696711 "Both isoforms were found predominantly in the cytosolic fraction as a part of a previously identified 20S complex (referred to as the dynactin complex) with no evidence for a free pool of either isoform."] So neither should acquire annotations that presuppose
   an independent monomeric role.
 - **Structure.** All eight filament positions in the human dynactin structure are
   assigned to ACTR1A; the deposition's entity sequence is 100% identical to
@@ -394,9 +355,7 @@ other. ACTR1A: 8 copies, polymerises through actin's subdomain-2 loop, keeps
 19/25 nucleotide-site residues, ADP-bound, provides the dynein-tail platform.
 ACTR10/Arp11: 1 copy, keeps 10/25 nucleotide-site residues, no nucleotide
 modelled in 9B85, contacts only the two terminal protofilament chains, and its
-function is to *stop* elongation — [PMID:25814576 "Only Arp11 directly caps the
-pointed end, suggesting that the other components have a different role such as
-cargo attachment (28)."] Consequently `GO:0005200` belongs on ACTR1A at least as
+function is to *stop* elongation — [source: PMID:25814576 "Only Arp11 directly caps the pointed end, suggesting that the other components have a different role such as cargo attachment (28)."] Consequently `GO:0005200` belongs on ACTR1A at least as
 much as on ACTR10, and any nucleotide-binding or polymerisation annotation
 should go to ACTR1A and not to ACTR10.
 
