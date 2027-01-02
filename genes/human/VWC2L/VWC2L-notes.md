@@ -1,0 +1,13 @@
+# Human VWC2L (Brorin-like)
+
+## Extracellular signaling
+
+The 2009 paper reports secretion and two responses to recombinant Brorin-like in mouse cells. The abstract identifies the responding species and leaves the recombinant construct's species unspecified. MGI assigns mouse Vwc2l (Q505H4) positive regulation of neuron differentiation by IDA from this experiment. The human proposal is an orthology inference. The endogenous extracellular target of human VWC2L remains unknown. [source: PMID:19852960 "We identified a gene encoding a novel secreted protein in mice, humans, and zebrafish."] [source: PMID:19852960 "Recombinant Brorin-like protein weakly but significantly inhibited the activity of BMP in mouse preosteoblastic cells and promoted neurogenesis in mouse neural precursor cells."]
+
+Native anti-GluA purifications recovered both Brorin paralogs. The Brorin deletion experiment tests Vwc2, so the physiological contribution of Vwc2l to postsynaptic receptor retention is still a separate question. [source: PMID:37591201 "The second class of interactors were secreted/soluble proteins comprising Brorin, Brorin-like (VWC2l), Clusterin (CLUS) and protein HPLN4; Brorin and Brorin-like have been consistently retrieved in previous anti-GluA APs 7,31 in contrast to Clusterin and HPLN4."] [source: PMID:37591201 "Strikingly, the number of AMPARs detected by immuno-EM in the surface membrane was significantly reduced in both synapses and dendrites of Brorin-ablated neurons (Figure 5A), albeit to a lesser extent than by the removal of either Noe1-3 or Noe1 (Figure 2C), while the concomitant increase in AMPAR-free (silent) synapses was again about two-fold (Figure 5A)."]
+
+## Isoforms and bone
+
+Human UniProt B2RUY7 lists two splice isoforms. In isoform 2, residues 131–138 change and residues 139–222 are absent. A separate osteoblast experiment found faster matrix mineralization after stable Vwc2l transfection. Human isoform-specific ligand binding and effects on matrix remain untested. [source: PMID:22209847 "When Vwc2l was stably transfected into osteoblasts, the matrix mineralization was markedly accelerated in Vwc2l-expressing clones compared to that in the control, indicating the modulatory effect of Vwc2l protein on osteoblastic cell function."]
+
+I compared the human GOA and UniProt records, the mouse Vwc2l experimental annotations, the primary papers and the accession-specific human IntAct MITAB export for B2RUY7. The interaction screens establish named pairs under the assay conditions. The confirmed activin-binding activity of Brorin belongs to a different subfamily.
