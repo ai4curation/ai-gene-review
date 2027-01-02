@@ -77,9 +77,34 @@ ontology_adapters:
   # here: they carry stronger PAINT/IBD evidence checks (see validate_paint_ptns).
   PANTHER: simpleobo:interpro/panther/panther.obo
 
+# --- Term-validation severity (docs/term_validation_severity.md, #8825) ---
+# Every linkml-term-validator finding blocks at the severity LTV gives it or the
+# one declared here, and a label mismatch is an error. These are LTV's own keys:
+# releases after 0.4.5 read them natively (linkml/linkml-term-validator#87; a
+# release is requested in #91). Until then ai_gene_review.validation.term_severity
+# applies them to LTV 0.4.5's output, which still reports both checks as WARN.
+severity_overrides:
+  binding_label_mismatch: ERROR
+  binding_label_invalid: ERROR
+
+# The one exception, an ai-gene-review extension until LTV can tell a stale label
+# from a wrong one (linkml/linkml-term-validator#90). A label mismatch on one of
+# these prefixes only warns when the label the data uses is known to be current:
+# it is listed in term_label_aliases below, or it is the label the newest GOA
+# fetch carries for that term among the corpus's genes/**/*-goa.tsv files (older
+# fetches keep a renamed term's old name, which therefore blocks; a label GOA
+# marks obsolete does not count). That is release lag between GO, GOA and what
+# LTV compares against: the committed label cache (cache/go/terms.csv), which
+# answers before the sqlite:obo:go build. Every other label mismatch blocks, on
+# every path. A lag warning is cleared by refreshing the cache row
+# (just refresh-ontology-cache).
+label_lag_prefixes:
+  - GO
+
 # Reviewed labels from the authoritative live service that are newer than the
-# sqlite:obo:go snapshot. Remove entries once the snapshot exposes each label
-# as its primary label or a synonym.
+# sqlite:obo:go snapshot or the committed label cache. The term-validation policy
+# above accepts them as current, and module_validator accepts them too. Remove
+# entries once the snapshot exposes each label as its primary label or a synonym.
 term_label_aliases:
   GO:0008883:
     - glutamyl-tRNA reductase (NADP+) activity
@@ -87,3 +112,9 @@ term_label_aliases:
     - protoporphyrinogen oxidase activity, quinone as acceptor
   GO:0004729:
     - protoporphyrinogen oxidase activity, oxygen as acceptor
+  # QuickGO primary labels checked 2027-01-01; the committed cache and every
+  # corpus GOA file still carry the previous names (#8825).
+  GO:0006001:
+    - D-fructose catabolic process
+  GO:2001136:
+    - negative regulation of endosome to plasma membrane transport

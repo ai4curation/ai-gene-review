@@ -59,6 +59,8 @@ def test_recipes_preserve_path_arguments(justfile: str) -> None:
         ("validate-predictions", [PREDICTION],
          ["run", "linkml-validate", "--schema", SCHEMA, "--target-class", "PredictionReview", PREDICTION,
           "validate-data", PREDICTION, "-s", SCHEMA, "-t", "PredictionReview", "--labels", "-c", "conf/oak_config.yaml",
+          "run", "python", "-m", "ai_gene_review.validation.term_severity", "--returncode", "0",
+          "--what", "prediction term validation",
           "run", "validate-goa-support", PREDICTION,
           "run", "python", "-m", "ai_gene_review.validation.prediction_evidence", "--fetch",
           "--require-excerpts", "--report", "reports/prediction-evidence.json", PREDICTION]),

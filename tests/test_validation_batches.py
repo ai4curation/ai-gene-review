@@ -47,13 +47,31 @@ def test_batch_recipe_retains_files_and_failure(tmp_path, recipe, failed_phase):
 
     # Exercise the actual recipe, replacing only its external validators. Later
     # successful phases must never erase an earlier phase's failure.
+    #
+    # The severity policy is deliberately NOT stubbed: the term phase now reads
+    # `uv run python -m ...term_severity` to decide whether LTV's findings block,
+    # so a stub answering for it would exit 0 and swallow the very failure this
+    # test exists to pin (the stub sees no "linkml-term-validator" in that argv).
+    # Forward that one invocation to the real module instead.
     stub = f"""#!{sys.executable}
 import json, os, sys
 args = sys.argv[1:]
 with open(os.environ['BATCH_CALLS'], 'a') as out:
     out.write(json.dumps(args) + '\\n')
 phase = os.environ['FAILED_PHASE']
-sys.exit(1 if phase and phase in args else 0)
+if 'ai_gene_review.validation.term_severity' in args:
+    forward = args[args.index('python') + 1:]
+    env = dict(os.environ, PYTHONPATH={str(ROOT / "src")!r})
+    os.execve(sys.executable, [sys.executable, *forward], env)
+if phase and phase in args:
+    if 'linkml-term-validator' in args:
+        # Shaped like a real LTV finding, so the policy blocks under rule 1 (an
+        # ERROR blocks) and not merely under rule 4 (nonzero exit, nothing to
+        # explain it) -- the term phase is then pinned by the path production
+        # takes for a genuine term error.
+        print('\\u274c ERROR: stubbed failure')
+    sys.exit(1)
+sys.exit(0)
 """
     bin_dir = tmp_path / "bin"
     bin_dir.mkdir()

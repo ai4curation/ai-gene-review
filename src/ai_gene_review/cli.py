@@ -1,6 +1,7 @@
 """CLI interface for ai-gene-review."""
 
 import multiprocessing
+import os
 import re
 import shlex
 import shutil
@@ -44,6 +45,8 @@ from ai_gene_review.validation import (
 )
 from ai_gene_review.defense_go import DEFAULT_SOURCE_METHOD as DEFENSE_DEFAULT_SOURCE_METHOD
 from ai_gene_review.validation.goa_validator import GOAValidator
+from ai_gene_review.validation.term_severity import judge as judge_term_validation
+from ai_gene_review.validation.term_severity import outage_message
 from ai_gene_review.validation.validator import get_project_root, get_schema_path
 from ai_gene_review.draw import ReviewVisualizer
 from aigr_benchmark.cli import benchmark_app
@@ -425,8 +428,9 @@ def _summarize_validator_output(output: str, max_chars: int = 1800) -> str:
 
 
 def _warning_lines(output: str) -> list[str]:
-    # Matches both the linkml-reference-validator "[WARN]" / leading "WARN" style
-    # and the linkml-term-validator "⚠️  WARN:" emoji style (ontology label drift).
+    # Matches the linkml-reference-validator "[WARN]" / leading "WARN" style and
+    # any "⚠" line. Not used for linkml-term-validator, whose findings are judged
+    # by ai_gene_review.validation.term_severity (#8825).
     return [
         line.strip()
         for line in output.splitlines()
@@ -435,27 +439,9 @@ def _warning_lines(output: str) -> list[str]:
     ]
 
 
-# NCBITaxon label mismatches block, unlike GO label drift: the advisory policy
-# exists for GOA/GO release lag, which does not apply to NCBITaxon labels.
-BLOCKING_LABEL_MISMATCH = re.compile(r"Label mismatch for '?NCBITaxon:")
-
-
-def _split_blocking_label_warnings(warnings: list[str]) -> tuple[list[str], list[str]]:
-    """Split term-validator warnings into (blocking, advisory).
-
-    >>> _split_blocking_label_warnings([
-    ...     "WARN: Label mismatch for 'NCBITaxon:3055': expected 'X', got 'CHLRE'",
-    ...     "WARN: Label mismatch for 'GO:0140597': expected 'a', got 'b'",
-    ... ])
-    (["WARN: Label mismatch for 'NCBITaxon:3055': expected 'X', got 'CHLRE'"], ["WARN: Label mismatch for 'GO:0140597': expected 'a', got 'b'"])
-    """
-    blocking = [w for w in warnings if BLOCKING_LABEL_MISMATCH.search(w)]
-    return blocking, [w for w in warnings if not BLOCKING_LABEL_MISMATCH.search(w)]
-
-
 def _has_error_output(output: str) -> bool:
-    # "❌ ERROR" is the linkml-term-validator error marker; the "❌ ... issue(s):"
-    # header (also emitted for warning-only results) intentionally does not match.
+    # Error markers of the non-term validators ("[ERROR]", "❌ ERROR", a crash or
+    # a click usage error); the "❌ ... issue(s):" header does not match.
     return bool(
         re.search(
             r"^\s*\[ERROR\]|❌\s*ERROR|Traceback|^Error:",
@@ -463,6 +449,72 @@ def _has_error_output(output: str) -> bool:
             re.IGNORECASE | re.MULTILINE,
         )
     )
+
+
+def _report_term_validation(
+    report: ValidationReport,
+    phase: str,
+    output: str,
+    returncode: int,
+    details: dict,
+    validation_category: str,
+) -> None:
+    """Record a linkml-term-validator run under the shared severity policy.
+
+    The verdict comes from ``term_severity.judge``, the same function the bash
+    term-validation recipes call, so ``validate-changed`` and
+    ``validate-families`` cannot disagree about one finding (#8825). It also
+    maps ``scripts/term_validate.sh``'s outage codes: a skipped check is a
+    warning, a strict-pass outage an error.
+    """
+    verdict = judge_term_validation(output, returncode)
+    path = str(report.file_path) if report.file_path else None
+
+    def joined(lines: list[str], max_chars: int = 1800) -> str:
+        text = "; ".join(lines)
+        return text if len(text) <= max_chars else text[: max_chars - 3] + "..."
+
+    if verdict.outage is not None:
+        report.add_issue(
+            ValidationSeverity.ERROR
+            if verdict.outage == "strict"
+            else ValidationSeverity.WARNING,
+            outage_message(verdict.outage, phase.lower()),
+            path=path,
+            details=details,
+            validation_category=validation_category,
+            check_type="linkml_term_validator",
+        )
+        return
+    if verdict.blocks:
+        # An unexplained block has no findings by definition, so carry the
+        # validator's own output with it. Otherwise the message says only that
+        # the exit status was unaccounted for, and the lines explaining it reach
+        # `details`, which ValidationReport.summary() never renders.
+        reasons = (
+            [verdict.unexplained, _summarize_validator_output(output)]
+            if verdict.unexplained
+            else []
+        )
+        reasons += [f.describe() for f in verdict.blocking]
+        report.add_issue(
+            ValidationSeverity.ERROR,
+            f"{phase} failed: {joined(reasons)}",
+            path=path,
+            details=details,
+            validation_category=validation_category,
+            check_type="linkml_term_validator",
+        )
+    if verdict.advisory:
+        report.add_issue(
+            ValidationSeverity.WARNING,
+            f"{phase} reported advisory findings: "
+            f"{joined([f.describe() for f in verdict.advisory])}",
+            path=path,
+            details=details,
+            validation_category=validation_category,
+            check_type="linkml_term_validator",
+        )
 
 
 def _run_validation_command(
@@ -473,6 +525,7 @@ def _run_validation_command(
     check_type: str,
     cwd: Path,
     show_timing: bool = False,
+    env: Optional[dict[str, str]] = None,
 ) -> None:
     start = time.perf_counter()
     try:
@@ -482,6 +535,7 @@ def _run_validation_command(
             capture_output=True,
             text=True,
             check=False,
+            env=env,
         )
     except FileNotFoundError:
         report.add_issue(
@@ -502,6 +556,14 @@ def _run_validation_command(
         "return_code": completed.returncode,
         "output": output,
     }
+
+    if check_type == "linkml_term_validator":
+        _report_term_validation(
+            report, phase, output, completed.returncode, details, validation_category
+        )
+        if show_timing:
+            typer.echo(f"  {phase}: {time.perf_counter() - start:.2f}s")
+        return
 
     warnings = _warning_lines(output)
 
@@ -526,18 +588,6 @@ def _run_validation_command(
             check_type=check_type,
         )
     else:
-        if check_type == "linkml_term_validator":
-            blocking, warnings = _split_blocking_label_warnings(warnings)
-            if blocking:
-                report.add_issue(
-                    ValidationSeverity.ERROR,
-                    f"{phase}: taxon label does not match NCBITaxon: "
-                    f"{_summarize_validator_output(chr(10).join(blocking))}",
-                    path=str(report.file_path) if report.file_path else None,
-                    details=details,
-                    validation_category=validation_category,
-                    check_type=check_type,
-                )
         if warnings:
             report.add_issue(
                 ValidationSeverity.WARNING,
@@ -604,7 +654,12 @@ def _validate_gene_review_cli(
         )
 
     if check_terms:
-        term_wrapper = project_root / "scripts" / "run_term_validator.sh"
+        # scripts/term_validate.sh only turns an ontology-service outage into exit
+        # 97 (skip) or 96 (strict); every finding is then judged once, by the
+        # shared policy in _report_term_validation. (The strict wrapper,
+        # run_term_validator.sh, backs `just validate-terms` and is not used here:
+        # running it and then re-judging its output would be two severity layers.)
+        term_wrapper = project_root / "scripts" / "term_validate.sh"
         oak_config = project_root / "conf" / "oak_config.yaml"
         term_command = (
             [str(term_wrapper)]
@@ -631,6 +686,13 @@ def _validate_gene_review_cli(
             "linkml_term_validator",
             cwd=project_root,
             show_timing=show_timing,
+            # One file per call: a retry on an outage is paid per file and cannot
+            # short-circuit across files, so default to none (the helper's header
+            # prescribes 0 for per-file loops); an explicit value still wins.
+            env={
+                **os.environ,
+                "TERM_VALIDATE_RETRIES": os.environ.get("TERM_VALIDATE_RETRIES", "0"),
+            },
         )
 
     if check_references:
