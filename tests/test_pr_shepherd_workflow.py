@@ -318,7 +318,7 @@ def test_pages_deployment_requires_opt_in_and_publishable_artifact():
     assert deploy["environment"]["name"] == "github-pages"
     assert (
         _step(deploy, "Deploy validated Pages artifact")["uses"]
-        == "actions/deploy-pages@v4"
+        == "actions/deploy-pages@v5"
     )
 
 
