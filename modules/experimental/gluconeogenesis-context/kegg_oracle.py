@@ -35,6 +35,11 @@ STEP_KO = {
     "metC": "K01760",  # cystathionine beta-lyase
     "metY": "K01740",  # O-acylhomoserine sulfhydrylase (direct, O-acetyl)
     "metZ": "K10764",  # O-succinylhomoserine sulfhydrylase (direct, O-succinyl)
+    # Plant route: homoserine is phosphorylated, not acylated. KEGG gives the plant
+    # gamma-synthase its own KO; K00872 alone proves nothing, because most bacteria
+    # have homoserine kinase for threonine synthesis.
+    "HSK": "K00872",  # homoserine kinase
+    "CGS1": "K27857",  # plant cystathionine gamma-synthase (O-phosphohomoserine)
     # Homoserine-independent route: sulfide transferred straight onto L-aspartate
     # semialdehyde (EC 2.8.1.16). Two obligate subunits. PMID:25938369.
     "MJ0100": "K23975",  # L-aspartate semialdehyde sulfurtransferase

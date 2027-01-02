@@ -985,20 +985,25 @@ cited paper's own title: copy it from `publications/`, never write it from memor
 Quotes from a web page (`url:`) are checked against the copy in `publications/`; commit
 that copy with the quote.
 
-**Quotes in markdown.** In project pages and gene notes, write a quote as
-`[source: PMID:12345 "exact words"]`: on one line, with no double quote inside the excerpt
-(leave out a passage with `...`). This is the marker linkml-reference-validator uses for
-markdown reports. `just validate-quotes` checks every marker in the
-markdown we write under `projects/`, `genes/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `terms/`
-and `issues/`. Any other quotation in square brackets is an error there, whatever it names as its
-source: the older `[PMID:12345 "words"]`, `[UniProt FUNCTION: "words"]`, `["words" PMID:12345]` and a
-bare `["words"]`. Put a label after the marker, and use round brackets for words that are not quoted
-from a source. A marker formatted as code is an example and is not checked. Quoted text without a marker is not
-checked, so mark every sentence you quote from a paper. The check cannot see two mistakes:
-your own emphasis inside the quote (keep it outside), and a title that matches only because
-the cited paper lists it in its references. Write a title as `"Title" (PMID:12345)`.
-When our copy of a source does not hold the words, drop the quotation marks and say so:
-`[PMID:12345; quoted from the paper, not in our copy: words]`.
+**Quotes in markdown.** To have a quote in a project page checked, write it as
+`[source: PMID:12345 "exact words"]`: on one line, with no double quote inside the excerpt (leave out a
+passage with `...`). This is the marker linkml-reference-validator uses for markdown reports.
+The marker is optional: a plain citation such as `[PMID:12345]`, with or without a quotation,
+is never an error. `just validate-quotes` checks only the markers, in the markdown we write
+under `projects/`, `modules/`, `interpro/`, `gocams/`, `rules/`, `terms/`, `issues/` and `genes/`
+(not gene notes or provider research). A marker must be verbatim and readable,
+so a quote that is not in its source, or a marker split over two lines, is an error. A marker
+formatted as code is an example and is not checked. The check cannot see two mistakes: your own
+emphasis inside the quote (keep it outside), and a title that matches only because the cited
+paper lists it in its references. When our copy of a source does not hold the words, do not
+present them as a checked quote: say `[PMID:12345; quoted from the paper, not in our copy: words]`.
+
+**Gene notes are not checked.** `GENE-notes.md` and its variants (`GENE-pn-notes.md`) are
+working notes: still cite a source for each claim, but do not spend time repairing the quotes
+or citation format in them, and do not block a PR on them. A curated YAML file that quotes a
+notes file is still checked against it, but that shows only that the notes say so. In
+`supporting_text`, quote the paper or record behind a claim, not the notes (an accepted ND may
+still quote notes as the record of a literature search).
 
 **Signed excerpts.** A literature quote missing
 from `publications/` also verifies on an exact match against
@@ -1066,6 +1071,24 @@ or a core function. One real item
 clears it, and the flagged quotes beside it stay warnings. Follow the record to the paper behind the label (its
 `RP` lines and the PubMed ids in its evidence tags), or drop the label quotes
 and say in `reason` that no evidence was found.
+
+**Say why you quote a label, or drop it.** A UniProt label beside real evidence
+is usually noise: drop it when it repeats evidence already cited. When you quote
+one on purpose, say so with `support_role` on the `supported_by` item. The role
+is relative to the annotated term, not to your verdict: `CONSISTENT_WITH` (the
+record agrees with the term, but this is not evidence) or `CONTRADICTS` (the
+quote stands against the term). On a `REMOVE` row, the ARBA line the annotation
+rests on is `CONTRADICTS`, and so is a paper that refutes the term; the paper
+is the evidence for the removal. A declared label quote does not raise the
+per-quote label warnings but is still a label, so it never clears
+`uniprot_quote_label_only_support`. What counts as evidence there, and for the
+compliance score's literature quote, is a `SUPPORTS` item (the default), or a
+`CONTRADICTS` item on a `REMOVE`, `MARK_AS_OVER_ANNOTATED` or `MODIFY` row (a
+sign correction such as positive to negative regulation included);
+`CONSISTENT_WITH` never is. On a `negated: true` (NOT) row the role is still
+relative to the term, so the paper showing the gene lacks the function is
+`CONTRADICTS`, and it counts unless the verdict withdraws the negation (`REMOVE`,
+`MARK_AS_OVER_ANNOTATED`); refining a NOT term with `MODIFY` keeps it. A `DR   GO;` quote stays an error whatever its role.
 
 **Quoting an InterPro2GO or PANTHER/PAINT mapping line is optional** (maintainer
 ruling, 2026-12-26). For an automated annotation, `supported_by` may quote the

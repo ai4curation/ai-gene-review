@@ -2,6 +2,7 @@
 
 import os
 import fnmatch
+import re
 import shutil
 from pathlib import Path
 import subprocess
@@ -84,6 +85,46 @@ def test_queue_runs_required_check_without_cancelling_other_groups():
             assert "github.event_name == 'merge_group'" in step["if"]
     paint = next(s for s in steps if s.get("name", "").startswith("Verify PAINT slices"))
     assert "merge_group" not in paint["if"]
+
+
+MAIN = ROOT / ".github/workflows/main.yaml"
+REVIEW = ROOT / ".github/workflows/claude-code-review.yml"
+
+
+def _slot_block(path: Path, job: str) -> dict:
+    return yaml.safe_load(path.read_text())["jobs"][job]["concurrency"]
+
+
+def _slots(path: Path, job: str) -> dict[str, str]:
+    """Map the last digit of a PR number to the runner slot its job waits for."""
+    pairs = re.findall(
+        r"endsWith\(github\.event\.pull_request\.number, '(\d)'\) && '([\w-]+)'",
+        _slot_block(path, job)["group"],
+    )
+    assert len(pairs) == 10
+    return dict(pairs)
+
+
+@pytest.mark.parametrize("path,job", [(MAIN, "test"), (REVIEW, "claude-review")])
+def test_only_pull_request_jobs_take_a_runner_slot(path, job):
+    """A merge_group or push build must never wait for a PR's slot."""
+    block = _slot_block(path, job)
+    assert block["group"].startswith("${{ github.event_name == 'pull_request' && (")
+    assert block["group"].endswith(") || github.run_id }}")
+    # Without queue: max GitHub cancels the job already waiting for the slot,
+    # which would be another PR's required check. It cannot be combined with
+    # cancel-in-progress: true.
+    assert block["queue"] == "max"
+    assert not block.get("cancel-in-progress")
+
+
+def test_builds_and_reviews_share_ten_runner_slots():
+    build, review = _slots(MAIN, "test"), _slots(REVIEW, "claude-review")
+    assert set(build) == set(review) == set("0123456789")
+    assert len(set(build.values())) == 10
+    assert set(build.values()) == set(review.values())
+    # A PR's own build and review must be able to run side by side.
+    assert all(build[digit] != review[digit] for digit in build)
 
 
 def test_queue_template_bounds_builds_and_introduces_no_bypass_actors():

@@ -88,11 +88,15 @@ from typing import Any, Dict, FrozenSet, List, Optional, Set, Tuple
 
 import yaml
 
+from ai_gene_review.evidence import (
+    NON_EVIDENCE_ROLES,
+    counts_as_evidence,
+    declared_support_role,
+)
 from ai_gene_review.validation.local_source_text import (
     PROJECT_ROOT,
     _validator,
     iter_local_quote_items,
-    iter_local_quotes,
     resolve_local_source,
 )
 from ai_gene_review.validation.validation_report import (
@@ -773,13 +777,19 @@ def _cross_reference_kind(resolved: Resolved) -> Optional[str]:
 
 @dataclass(frozen=True)
 class QuoteFinding:
-    """A flagged UniProt quote."""
+    """A flagged UniProt quote.
+
+    ``support_role`` is the quote item's declared ``support_role``:
+    ``SUPPORTS`` (evidence for the claim, the default), ``CONSISTENT_WITH`` or
+    ``CONTRADICTS``.
+    """
 
     path: str
     reference_id: str
     check_type: str
     statements: Tuple[Statement, ...]
     quote: str
+    support_role: str = "SUPPORTS"
 
 
 _ELEMENT = re.compile(r"^(existing_annotations|core_functions)\[(\d+)\]")
@@ -828,7 +838,8 @@ def _is_nd(data: Any, path: str) -> bool:
 def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[QuoteFinding]:
     """Flagged UniProt quotes in a review document."""
     findings: List[QuoteFinding] = []
-    for path, reference_id, quote in iter_local_quotes(data):
+    for item_path, reference_id, item in iter_local_quote_items(data):
+        path, quote, role = f"{item_path}.supporting_text", item["supporting_text"], declared_support_role(item)
         source = resolve_local_source(reference_id, project_root)
         if source is None or not is_uniprot_source(source):
             continue
@@ -840,16 +851,16 @@ def quote_source_findings(data: Any, project_root: Path = PROJECT_ROOT) -> List[
         if cross_reference == DR_GO_CHECK:
             # A GO line's label (and, for an IEA line, its electronic source)
             # is what DR_GO_CHECK reports, so it replaces those warnings.
-            findings.append(QuoteFinding(path, reference_id, DR_GO_CHECK, tuple(statements), quote))
+            findings.append(QuoteFinding(path, reference_id, DR_GO_CHECK, tuple(statements), quote, role))
             continue
         if cross_reference == DR_FAMILY_CHECK and _accepts(data, path):
-            findings.append(QuoteFinding(path, reference_id, DR_FAMILY_CHECK, tuple(statements), quote))
+            findings.append(QuoteFinding(path, reference_id, DR_FAMILY_CHECK, tuple(statements), quote, role))
         if unvetted:
-            findings.append(QuoteFinding(path, reference_id, UNVETTED_CHECK, tuple(statements), quote))
+            findings.append(QuoteFinding(path, reference_id, UNVETTED_CHECK, tuple(statements), quote, role))
         if restating or quotes_only_names(quote, source):
-            findings.append(QuoteFinding(path, reference_id, FIELD_CHECK, tuple(statements), quote))
+            findings.append(QuoteFinding(path, reference_id, FIELD_CHECK, tuple(statements), quote, role))
         if existence and _accepts(data, path):
-            findings.append(QuoteFinding(path, reference_id, EXISTENCE_CHECK, tuple(statements), quote))
+            findings.append(QuoteFinding(path, reference_id, EXISTENCE_CHECK, tuple(statements), quote, role))
     return findings
 
 
@@ -868,36 +879,49 @@ LABEL_CHECKS = frozenset({UNVETTED_CHECK, FIELD_CHECK, DR_GO_CHECK, EXISTENCE_CH
 _SUPPORTED_BY = re.compile(r"^((?:existing_annotations\[\d+\]\.review|core_functions\[\d+\])\.supported_by)\[(\d+)\]")
 
 
-def _supported_by_items(data: Any) -> Dict[str, int]:
-    """Number of ``supported_by`` items per claim: annotation rows (not ND) and core functions.
+def _supported_by_items(data: Any) -> Dict[str, Set[int]]:
+    """Indices of the items of each claim that count as evidence (:func:`counts_as_evidence`).
+
+    Claims are annotation rows (not ND) and core functions; a claim with no
+    items is left out.
 
     >>> _supported_by_items({"existing_annotations": [
-    ...     {"evidence_type": "IEA", "review": {"supported_by": [{}, {}]}},
+    ...     {"evidence_type": "IEA", "review": {"action": "ACCEPT",
+    ...      "supported_by": [{}, {"support_role": "CONTRADICTS"}, {}]}},
+    ...     {"evidence_type": "IEA", "review": {"action": "REMOVE",
+    ...      "supported_by": [{"support_role": "CONTRADICTS"}]}},
     ...     {"evidence_type": "ND", "review": {"supported_by": [{}]}}],
-    ...     "core_functions": [{"supported_by": [{}]}, {}]})
-    {'existing_annotations[0].review.supported_by': 2, 'core_functions[0].supported_by': 1}
+    ...     "core_functions": [{"supported_by": [{"support_role": "CONSISTENT_WITH"}]}, {}]})
+    {'existing_annotations[0].review.supported_by': {0, 2}, 'existing_annotations[1].review.supported_by': {0}, 'core_functions[0].supported_by': set()}
     """
-    counts: Dict[str, int] = {}
+    claims: Dict[str, Tuple[List[Any], Optional[str], bool]] = {}
     for i, row in enumerate((data or {}).get("existing_annotations") or []):
         row = row or {}
         if row.get("evidence_type") == "ND":
             continue
-        items = (row.get("review") or {}).get("supported_by") or []
-        if items:
-            counts[f"existing_annotations[{i}].review.supported_by"] = len(items)
+        review = row.get("review") or {}
+        claims[f"existing_annotations[{i}].review.supported_by"] = (
+            review.get("supported_by") or [], review.get("action"), bool(row.get("negated")))
     for i, cf in enumerate((data or {}).get("core_functions") or []):
-        items = (cf or {}).get("supported_by") or []
-        if items:
-            counts[f"core_functions[{i}].supported_by"] = len(items)
-    return counts
+        claims[f"core_functions[{i}].supported_by"] = ((cf or {}).get("supported_by") or [], None, False)
+    return {
+        claim: {j for j, item in enumerate(items) if counts_as_evidence(item, action, negated=negated)}
+        for claim, (items, action, negated) in claims.items() if items
+    }
 
 
 def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List[str]:
-    """Claims whose every ``supported_by`` item is a UniProt label or unvetted prediction.
+    """Claims with UniProt labels or unvetted predictions and no evidence beside them.
 
     Returns the ``supported_by`` path of each annotation row (other than ND) or
-    core function in which every item has a ``LABEL_CHECKS`` finding. One real
-    item clears the claim; the flagged items then stay per-quote warnings.
+    core function that cites at least one quote with a ``LABEL_CHECKS`` finding
+    and has no item that counts as evidence (:func:`counts_as_evidence`)
+    without one. One real item clears the claim; the flagged items then stay
+    per-quote warnings. What counts is decided by :func:`counts_as_evidence`: a
+    ``SUPPORTS`` item (the default) always; a ``CONTRADICTS`` item where the
+    row's verdict stands against the term (an action that rejects the term, or a
+    NOT row unless the verdict withdraws the negation); ``CONSISTENT_WITH`` never. A label declared either way
+    still puts the claim in scope.
 
     A quote that
     cannot be located in its record has no finding and counts as an item;
@@ -912,6 +936,9 @@ def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List
     []
     >>> label_only_support_findings(data, [f(0, FIELD_CHECK), f(1, DR_FAMILY_CHECK)])
     []
+    >>> data["core_functions"][0]["supported_by"][1] = {"support_role": "CONTRADICTS"}
+    >>> label_only_support_findings(data, [f(0, FIELD_CHECK)])
+    ['core_functions[0].supported_by']
     """
     flagged: Dict[str, Set[int]] = {}
     for finding in findings:
@@ -921,8 +948,8 @@ def label_only_support_findings(data: Any, findings: List[QuoteFinding]) -> List
         if m:
             flagged.setdefault(m.group(1), set()).add(int(m.group(2)))
     return [
-        claim for claim, n in _supported_by_items(data).items()
-        if len(flagged.get(claim, ())) == n
+        claim for claim, supporting in _supported_by_items(data).items()
+        if flagged.get(claim) and supporting <= flagged[claim]
     ]
 
 
@@ -969,12 +996,18 @@ def validate_uniprot_quote_sources(
     """Report UniProt quotes that are unvetted predictions, labels or only cross-references.
 
     Two findings are errors. A quote of only ``DR   GO;`` lines is an error.
-    A claim whose every
-    ``supported_by`` item is a label or unvetted prediction
-    (:func:`label_only_support_findings`) is an error. Every other finding is a warning.
+    A claim that cites a label or unvetted prediction and has no other item
+    that counts as evidence (:func:`label_only_support_findings`) is an error. Every other finding is a
+    warning, except that a quote declared ``CONSISTENT_WITH`` or ``CONTRADICTS``
+    (``support_role``) is cited on purpose as not evidence and is not reported;
+    a ``DR   GO;`` quote is an error whatever its role.
     """
     findings = quote_source_findings(data, project_root)
     for f in findings:
+        if f.support_role in NON_EVIDENCE_ROLES and f.check_type != DR_GO_CHECK:
+            # Declared as not evidence, so not reported as if it were;
+            # label_only_support_findings still never counts it as support.
+            continue
         severity = ValidationSeverity.WARNING
         if f.check_type in CROSS_REFERENCE_MESSAGES:
             message, suggestion = CROSS_REFERENCE_MESSAGES[f.check_type]
@@ -1030,14 +1063,20 @@ def validate_uniprot_quote_sources(
     for claim in label_only_support_findings(data, findings):
         report.add_issue(
             ValidationSeverity.ERROR,
-            "Every supporting_text for this claim quotes a UniProt label (name, keyword, "
-            "DR GO line, sequence), protein existence, or an unvetted prediction (ARBA, "
-            "submitter import, machine-generated name); the claim has no evidence behind it",
+            "This claim cites a UniProt label (name, keyword, DR GO line, sequence), protein "
+            "existence, or an unvetted prediction (ARBA, submitter import, machine-generated "
+            "name), and none of its supported_by items that counts as evidence under its "
+            "support_role is anything else; the claim has no evidence behind it",
             path=claim,
             suggestion=(
                 "Cite real support: curated UniProt text with PubMed, HAMAP or RuleBase "
                 "evidence, family or domain signatures, sequence features, the publication "
                 "behind the record (its RP lines and evidence tags name it), or deep research. "
+                "An item counts as evidence when its support_role is SUPPORTS (the default), "
+                "or CONTRADICTS where the verdict stands against the term: a REMOVE, "
+                "MARK_AS_OVER_ANNOTATED or MODIFY row, or a negated (NOT) row unless the "
+                "verdict withdraws the negation (REMOVE, MARK_AS_OVER_ANNOTATED). Items "
+                "declared CONSISTENT_WITH never count as evidence. "
                 "If nothing supports the claim, remove the label quotes from supported_by "
                 "(changing the action alone does not clear this) and say in review.reason "
                 "that no evidence was found"
