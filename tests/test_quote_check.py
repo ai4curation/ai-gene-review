@@ -231,7 +231,8 @@ def test_dr_go_only_quote_in_a_non_uniprot_file_is_not_flagged(tmp_path):
         (f'A claim [source: {TP53} "{GOOD_TP53}"].', 0, "1 verified"),
         (f'Say [source: {TP53} "words the record does not have"].', 1, "line 1 ["),
         (f'Split [source: {TP53} "Nucleus.\nCytoplasm."].', 1, "1 malformed markdown marker;"),
-        (f'Older [{TP53} "Nucleus. Cytoplasm."].', 1, "1 malformed markdown marker;"),
+        (f'Plain [{TP53} "words the record does not have"].', 0, "0 malformed markdown markers;"),
+        (f'Plain [source: {TP53}] and ["no source"].', 0, "0 malformed markdown markers;"),
         ('Code `[source: PMID:N "words"]` quotes nothing.', 0, "0 verified"),
     ],
 )
@@ -243,22 +244,23 @@ def test_main_checks_markdown_markers(tmp_path: Path, capsys, page, status, mess
 
 
 def test_default_markdown_scope(tmp_path: Path):
-    marker, older = 'A [source: PMID:1 "b"].', '[UniProt FUNCTION; PMID:1 "b"]'
+    marker = 'A [source: PMID:1 "b"].'
     checked = {
         "projects/P.md": marker,
-        "projects/P/sub.md": older,
-        "genes/human/X/X-notes.md": older,
-        "genes/human/X/X-deep-research-manual.md": older,
+        "projects/P/sub.md": marker,
+        "genes/human/X/X-deep-research-manual.md": marker,
         "genes/human/X/X-bioinformatics/RESULTS.md": marker,
         "modules/m-notes.md": marker,
         "interpro/panther/PTHR1/PTHR1-notes.md": marker,
         "gocams/G/G-notes.md": marker,
         "rules/arba/R/R-notes.md": marker,
         "terms/t/t-notes.md": marker,
-        "issues/tracker/1/shadow.md": '["b"]',
+        "issues/tracker/1/shadow.md": marker,
     }
     skipped = {
-        "projects/plain.md": "A claim [PMID:1].",
+        "projects/plain.md": 'A claim [PMID:1] and [UniProt FUNCTION; PMID:1 "b"].',
+        "genes/human/X/X-notes.md": marker,
+        "genes/human/X/X-pn-notes.md": marker,
         "genes/human/X/X-deep-research-falcon.md": marker,
         "genes/human/X/X-citations.md": marker,
         "publications/PMID_1.md": marker,
@@ -309,21 +311,20 @@ def test_main_reports_an_excerpt_that_names_no_source(tmp_path: Path, capsys):
 @pytest.mark.parametrize(
     "page,status",
     [
-        ('[SGD: "a b c"]', 1),
-        ('[GO:0015291 "a b c"]', 1),
-        ('["a b c" PMID:1]', 1),
-        ('["a b\nc"]', 1),
-        ('[`X-uniprot.txt` "a b c"]', 1),
-        ('[PMID:1, "a b c"](https://example.org)', 1),
-        ('(see "section 2") and ["A title"](x.md)', 0),
-        ('---\nautolink_exclude: [A, "B"]\n---\ntext', 0),
-        ('| [{"k": "v", "m": ["75%"]}] |', 0),
-        ('| {"m":["75%"]} |', 0),
-        ('[SGD:"a b c"]', 1),
+        # plain citations and other brackets are never errors, quotation or not
+        ('[SGD: "a b c"]', 0),
+        ('["a b c" PMID:1]', 0),
+        ('["a b\nc"]', 0),
+        ('[PMID:1, "a b c"](https://example.org)', 0),
+        ("[source: PMID:1]", 0),
+        ("[source: UniProt,\nPMID:1]", 0),
+        # a page that uses the marker has it checked
         ('[source: file:no/x.md "2-[5-amino-4-"]', 1),
+        ('[source: PMID:1 "a b\nc"]', 1),
+        ('[source: "a b c"]', 1),
     ],
 )
-def test_a_quotation_in_square_brackets_must_be_a_marker(tmp_path: Path, page, status):
+def test_only_markers_are_checked(tmp_path: Path, page, status):
     path = tmp_path / "page.md"
     path.write_text(page + "\n")
     assert main([str(path)]) == status
