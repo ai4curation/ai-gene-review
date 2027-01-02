@@ -6,6 +6,6 @@ Individual SMARCE1 knockdown allowed NANOG reactivation after human ectoderm ind
 
 An independent guide reproduced the phenotype (Extended Data Fig. 2e). [source: DOI:10.64898/2026.12.24.776660 "This experiment entailed different CRISPRi sgRNAs than those used in Fig. 2e, thus serving as independent verification."]
 
-SMARCE1 (BAF57) is a subunit of nuclear SWI/SNF complexes that remodel nucleosomes to regulate transcription. [source: file:human/SMARCE1/SMARCE1-uniprot.txt "Component of SWI/SNF chromatin remodeling complexes"]
+BAF57 is a SWI/SNF subunit. [source: file:human/SMARCE1/SMARCE1-uniprot.txt "Component of SWI/SNF chromatin remodeling complexes"]
 
 The mouse embryo experiment used transient inhibitors of the complexes (Fig. 5) and cannot resolve individual subunits. [source: DOI:10.64898/2026.12.24.776660 "Transient PRC2 or BAF pharmacological inhibition in ex utero mouse embryos disrupts ectoderm commitment."]
