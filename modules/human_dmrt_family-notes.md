@@ -8,4 +8,6 @@ Explicitly excluded/deferred: DMRTC1 (alias DMRT8) and DMRTC1B. They belong to t
 
 ## Interpretation
 
-This is a family module, not a single-cell pathway. Annotons are grouped by paralog and developmental context: gonadal DMRT1, somitic DMRT2, neural DMRT3/DMRTA1/DMRTA2, spermatogonial DMRTB1 and XY-body DMRTC2. No sign is transferred between paralogs. DMRTC2 is deliberately modeled as sequence-specific DNA binding at sex chromatin, with accepted NOT Pol II transcription-factor activity.
+This is a family module, not a single-cell pathway. Annotons are grouped by paralog and developmental context: gonadal DMRT1, somitic DMRT2, neural DMRT3/DMRTA2, unsigned DMRTA1 with folliculogenesis context, spermatogonial DMRTB1 and XY-body DMRTC2. No sign is transferred between paralogs. DMRTC2 is deliberately modeled as sequence-specific DNA binding at sex chromatin, with accepted NOT Pol II transcription-factor activity.
+
+DMRTA1 cortex is not modeled: PMID:31371378 abstract names Dmrt3 and Dmrta2 only. DMRT2 is modeled at somite development (GO:0061053) grain, not somitogenesis. The sex-differentiation concept is male sex differentiation (GO:0046661), the term DMRT1 retains.
