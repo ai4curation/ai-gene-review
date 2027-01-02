@@ -32,10 +32,10 @@ each subfamily the review names as affected lie below the node.
 
 | | Batches | Rows read | Applied | Left for adjudication |
 |---|---:|---:|---:|---:|
-| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 211, two of them by hand | 65, and 2 not read |
+| Gene reviews, candidate genes (`g001` to `g012`) | 12 of 73 | 278 | 212, three of them by hand | 64, and 2 not read |
 | Gene reviews, pilot of the corrected rules (`g013`, `g014`) | 2 of 73 | 47 | 41 | 6 |
 | Gene reviews, the next sixteen batches (`g015` to `g030`) | 16 of 73 | 359 | 300, 11 of them by hand | 42, and 17 not read |
-| Gene reviews, twenty more batches (`g031` to `g050`) | 20 of 73 | 444 | 418, 26 of them by hand | 26 |
+| Gene reviews, twenty more batches (`g031` to `g050`) | 20 of 73 | 444 | 416, 26 of them by hand | 28 |
 | Gene reviews, twelve more batches (`g051` to `g062`) | 12 of 73 | 271 | 246, 22 of them by hand | 25 |
 | Gene reviews, the last eleven batches (`g063` to `g073`) | 11 of 73 | 244 | 224, 19 of them by hand | 20 |
 | Family reviews (`f001` to `f018`) | 18 of 18 | 386 | 295, three of them by hand | 91 |
@@ -69,7 +69,7 @@ corrected, 24 of them by hand (below). In one the verifier did not accept the
 contradiction and its own sentence was added instead, and it faulted the other seven
 readings. While these batches were being read, main re-reviewed two families that hold
 four of their genes; four applied rows were given up to it at the merge of 2026-12-23
-(below), which is why 418 rows are applied and not 422.
+(below), which is why 418 rows were applied then and not 422.
 
 Batches `g051` to `g062` were read on 2026-12-22 and 2026-12-23 in the same way. Of
 their 271 rows, 157 rest on something the tree cannot settle, in 81 the tree agrees with
@@ -96,13 +96,24 @@ over-propagated inference (FBXO22). The reason the reader drafted and the verifi
 checked took the place of those statements, with the extract quoted. No verdict was
 changed: each reason says that the verdict is left as it was given and what is left to a
 curator, and the record's `correction` names the verdict the reader proposed. That is
-why the range still shows 418 applied rows, 26 of them by hand. One row of this kind is
-still with the curator, worm dyn-1 `GO:0005874` of `g010`: its drafted reason waits on
-the worm annotation behind the gene's own seed. The gene's annotation file has one
-experimental row under microtubule, on spindle microtubule (`GO:0005876`, IDA,
-PMID:12498685), and the review leaves that row undecided because the cached abstract
-gives the spindle result for mammalian cells. Four smaller corrections were made by hand
-on that day after the same review. Yeast SSZ1 `GO:0005886` now says in its reason that
+why the range still showed 418 applied rows, 26 of them by hand. The third row of this
+kind, worm dyn-1 `GO:0005874` of `g010`, was first left with the curator: its drafted
+reason ends by saying that the row cannot be called an over-annotation until the worm
+annotation behind the gene's own seed has been read, and the hand does not change a
+verdict. The next review of this work pointed out that the row's false statements can be
+corrected without that conclusion: the row said that no C. elegans study places DYN-1 on
+microtubules and that the transfer traces to the purification of mammalian dynamin,
+while dyn-1 is itself one of the three seeds of the term, with human DNM2 and
+Arabidopsis DRP1A. The row was applied by hand later that day: the drafted
+reason up to its conclusion, a summary and a source note that no longer make the two
+statements, and the extract quoted. The verdict, root cause and failure mode are
+untouched. In place of the draft's conclusion the reason says what the review leaves
+open: the gene's annotation file has one experimental row under microtubule, on spindle
+microtubule (`GO:0005876`, IDA, PMID:12498685), and the review leaves that row undecided
+because the cached abstract gives the spindle result for mammalian cells. The source
+note had been in a block shared with the row on microtubule binding (`GO:0008017`),
+which keeps the old text in a copy of its own. Four smaller corrections were made by hand
+on that day after the first of the two reviews. Yeast SSZ1 `GO:0005886` now says in its reason that
 removing the row as stale is open again. The summary of the IEA row of human CYP27B1
 `GO:0042369` names its source, a projection from the mouse ortholog. The source note of
 the kept row human MC4R `GO:0007189` names the nine seeds as they are, seven
@@ -111,6 +122,13 @@ behind its one seed and quotes it for the kind of evidence it is, a localization
 of the fission yeast proteome; the abstract cannot show the result for arg82 itself. The
 five family reviews that quoted their node listing without listing it under `references`
 now have a `references` list (PTHR11022, PTHR11058, PTHR11432, PTHR22773, PTHR43507).
+After the second review the summary of human FBXO22 `GO:0048742` names the single seed,
+the mouse one-to-one ortholog, as its reason already did.
+
+Later on 2027-01-02 another agent merged main a third time, after main's new review of
+human ARL6IP1 conflicted with this work. Two more applied rows of `g031` to `g050` were
+given up, ARL6IP1 `GO:0005784` and `GO:0006613` (below), which leaves that range with 416
+applied rows.
 
 Every gene batch of the plan has now been read. The 19 rows recorded as `not_read` are
 the only rows of the plan no reader has judged: one each in `g005` and `g009`, for which
@@ -323,7 +341,7 @@ is left for a curator, with the reason in the run record:
     (149 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
-    left (`outcome_detail`) and says what main changed. Twenty-one of the 147 are of this
+    left (`outcome_detail`) and says what main changed. Twenty-one of the 149 are of this
     kind.
   - **A sentence is never reworded at a merge.** New wording is a new reading. It is
     made by hand, checked against the tree file and recorded in `correction`.
@@ -458,7 +476,18 @@ is left for a curator, with the reason in the run record:
   twice). Twenty-seven gene reviews of `g015` to `g073` lost every row this work had
   applied. They are main's files again, and the history records written for them were
   dropped with the edits; in twenty of them that meant taking out the entry for the
-  extract under `references`, which main's own text quotes without listing it.
+  extract under `references`, which main's own text quotes without listing it. Later that
+  day another agent merged main a third time. One review conflicted, human ARL6IP1, which
+  main had reviewed again, and main had changed two recorded rows, both applied rows of
+  `g035`: ARL6IP1 `GO:0005784` and `GO:0006613`. Main's refreshed annotation file no
+  longer has either IBA row. Its review keeps both as retired rows, with the verdict
+  `UNDECIDED` in place of `REMOVE` and a reason about the mouse source of the
+  annotation. Both are given up, the review is main's file again and the history record
+  of the edit is dropped. The gene's new extract has no row for either term, so the two
+  quotes of it could not have stayed. Both texts read `agrees`: main says that the old
+  assignment at PTN002719799 is no longer in the PAINT table, and the extract lists four
+  IBA rows, all at another node; and the one-to-one ortholog that the given-up sentence
+  named does not stand against `UNDECIDED`.
 - **Every applied row is vouched for.** The record of an applied row carries a digest of
   the review row as the edit left it (`row_digest`): the verdict, the reason and the
   other fields a reading depends on (the summary, failure modes and source notes of a
@@ -472,8 +501,8 @@ is left for a curator, with the reason in the run record:
   anyone, that changes such a row makes `check` name the row until it has been read
   again and vouched for. The digest says that the row has not changed since it was
   vouched for; the comparison of texts says that what was vouched for is what was read.
-  Of the 1,733 applied rows, 1,706 hold their recorded text word for word and the other
-  27 are excused by a `correction`. 102 applied rows carry a correction in all;
+  Of the 1,734 applied rows, 1,706 hold their recorded text word for word and the other
+  28 are excused by a `correction`. 103 applied rows carry a correction in all;
   75 of them hold their recorded text as well.
 - **The test suite holds that only while the re-read is in flight.** The script names
   the branch on which the re-read is merged with main until it lands (`IN_FLIGHT_ON`).
