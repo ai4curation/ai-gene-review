@@ -240,3 +240,42 @@ Addressing the blocking items in the `ai4c-reviewer` CHANGES_REQUESTED review of
 5. **Two non-verbatim `file:` quotes repaired** (not flagged by the review). `supporting_text` must be a verbatim substring of its source, but two `core_functions[0]` entries were paraphrases: the falcon deep-research quote ("DEG1 disruption abolishes the synthase activity...") and the PANTHER metadata quote ("PANTHER family PTHR11142 is named PSEUDOURIDYLATE SYNTHASE and includes the tRNA pseudouridine(38/39) synthase subfamily"). Neither string occurs in its cited file, and the PANTHER one additionally asserted a subfamily claim absent from `PTHR11142-metadata.yaml`. Both now quote real text from those files, with the unsupported subfamily clause dropped. This branch predates the repo's `validate-quotes` check, which is why neither CI nor the reviewer caught them; they would fail once the branch is brought up to current `main`.
 
 Left for the author / next pass (non-blocking suggestions 4 and 7 in the review): whether GO:0003723 RNA binding should become `MODIFY` → GO:0000049 tRNA binding, and the uncited "translation fidelity / ribosome binding affinity" clauses in `core_functions[0]`. Both need a curation judgement beyond repairing the flagged contradictions, so they were deliberately not guessed at here.
+
+## 2027-01-02 PR #3744 review follow-up: cytoplasm rows and the PANTHER paraphrase
+
+Partially addresses the 2026-12-14 pre-review on head `d48e70`.
+
+**Cytoplasm.** The three `GO:0005737` rows (IBA, IDA, IMP) were all `ACCEPT`, and
+cytoplasm was listed beside nucleus in `core_functions.locations`. Cytoplasm has been
+dropped from the core location, leaving nucleus, and the three rows are now
+`KEEP_AS_NON_CORE`. In a eukaryote the term contains every organelle, and this review
+separately retains a mitochondrion row, which GO places under cytoplasm, so cytoplasm
+adds nothing once that is asserted.
+
+The reviewer asked for `TOO_GENERAL` on these rows, which is the right action under the
+current policy. It cannot be written here: this branch's merge base predates that
+value, and its `ActionEnum` is `ACCEPT`, `KEEP_AS_NON_CORE`, `REMOVE`, `MODIFY`,
+`MARK_AS_OVER_ANNOTATED`, `UNDECIDED`, `PENDING`, `NEW`. The demotion is recorded as the
+closest available action and each `reason` says explicitly that `TOO_GENERAL` is
+intended, so the rows can be relabelled in one pass once the branch carries the current
+schema.
+
+None was refined to cytosol. The IBA row is propagated and stops at cytoplasm by
+construction. The IDA and IMP rows both rest on the same immunofluorescence result,
+which reports only that Deg1p is in the nucleus and the cytoplasm and describes no
+staining pattern, so the assay does not resolve the compartment.
+
+**PANTHER paraphrase.** The `PTHR11142-metadata.yaml` finding carried a paraphrase
+("PANTHER family PTHR11142 is named PSEUDOURIDYLATE SYNTHASE and integrates InterPro
+IPR001406") as its `supporting_text`. It is now two findings, each quoting the actual
+metadata field verbatim -- `name: PSEUDOURIDYLATE SYNTHASE` and `integrated: IPR001406`
+-- matching the quote already used in `core_functions`.
+
+**Not done here.** The reviewer's second bullet asks what the original InterPro mapping
+for `GO:0006396`/`GO:0009982` actually supports before both substrate-specific
+replacements are proposed, and whether the independent mRNA experiment should sit on its
+own row. That is a curation judgement about the mapping's scope, not a mechanical
+repair, so it is left for the author. The `:360` isomerase-keyword row is blocked by the
+same missing `TOO_GENERAL` value as the cytoplasm rows. The batch-wide
+`projects/IBA_REVIEW/rereview-2026-09-20/` artifacts are outside the shepherd's edit
+scope.
