@@ -585,3 +585,10 @@ IDA rows, which is what makes that IBA well-founded), `PMID:21949878` (the neura
 in the description) and `PMID:31959557` (cited by UniProt's FUNCTION line and by the isoform
 question). All five were cited in prose while absent from `references:` — a gap the reviewer
 found and that no gate checks.
+
+
+## Human ectoderm commitment — Qu et al., bioRxiv v1 (2026-12-30)
+
+AEBP2 depletion did not reproduce the JARID2 phenotype in the 24-hour human ectoderm challenge (Fig. 3a and Extended Data Fig. 3b–c). This result does not exclude roles in other PRC2.2 contexts. [source: DOI:10.64898/2026.12.24.776660 "While JARID2 was critical for ectoderm commitment, interestingly the other PRC2.2 subunit, AEBP2, was dispensable"]
+
+The mouse embryo experiment used transient inhibitors of the complexes (Fig. 5) and cannot resolve individual subunits. [source: DOI:10.64898/2026.12.24.776660 "Transient PRC2 or BAF pharmacological inhibition in ex utero mouse embryos disrupts ectoderm commitment."]
