@@ -76,3 +76,14 @@ I read abstracts only for both papers.
 ## Follow-up (after PR 8230 merged)
 
 - The GO:0022407 reason no longer names GO:0098742, which is obsolete; the round-1 note above refers to the same retired term and is kept as a record of what was considered.
+
+## Dependence-receptor function (candidate papers for a future fetch)
+
+EphB3 has been reported to act as a dependence receptor, triggering cell death in the absence of
+its ephrin-B ligand after CNS injury. None of these papers is cached yet and none supports an
+annotation here; they are listed for a future fetch and review:
+
+- PMID:24810043 — EphrinB3 blocks EphB3 dependence receptor functions to prevent cell death following traumatic brain injury (2014).
+- PMID:26469970 — EphB3 receptors function as dependence receptors to mediate oligodendrocyte cell death following contusive spinal cord injury (2015).
+- PMID:29311672 — EphB3 signaling induces cortical endothelial cell death and disrupts the blood-brain barrier after traumatic brain injury (2018).
+- PMID:33305261 — EphB3 interacts with initiator caspases and FHL-2 to activate dependence receptor cell death in oligodendrocytes after brain injury (2020).
