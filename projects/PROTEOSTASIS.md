@@ -481,6 +481,8 @@ PN authors. Applied as a policy:
 
 - Review the remaining candidate gene–term pairs, using the list of unusual
   propagations as a block list.
+- Exclude FBXL21P from the `Cul1 substrate receptor` node. The node still gives it
+  `GO:1990756`, which its own review marks as an over-annotation.
 - Submit the ontology proposals in section 4.4 and the workbook points in 4.5.
 - Build GO-CAM models for the ER pathway (targeting through ERAD), using the PN's
   ordered groups as an outline.

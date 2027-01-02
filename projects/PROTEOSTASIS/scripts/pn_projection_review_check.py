@@ -52,6 +52,8 @@ def verdict(rows: Iterable[dict[str, Any]]) -> str:
     'refined'
     >>> verdict([{"negated": True, "review": {"action": "ACCEPT"}}])
     'rejected'
+    >>> verdict([{"negated": True, "review": {"action": "MODIFY"}}])
+    'rejected'
     >>> verdict([{"negated": True, "review": {"action": "REMOVE"}}])
     'absent'
     >>> verdict([{"review": {"action": "ACCEPT"}}, {"negated": True, "review": {"action": "ACCEPT"}}])
