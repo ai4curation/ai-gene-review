@@ -34,7 +34,9 @@ modules merged since are not yet counted). 136 now have a matching module, none
 is left to model, 1 (titanium dioxide nanoparticle response) is left without a module
 by decision, 7 have too few curated genes, and 56 are disease or drug pathways and out
 of scope. The modules derived from RGD diagrams, starting with the pilot
-`srebp_signaling` and continuing through fifteen modelling sets (below; the sixteenth to twenty-sixth sets are follow-ups, triage changes and gene reviews, and add no modules), cite
+`srebp_signaling` and continuing through fifteen modelling sets (below; the sixteenth to
+twenty-sixth sets are follow-ups, triage changes and gene reviews, and add no modules),
+cite
 their PW pathways as evidence. 86 modules now cite a PW id as evidence (a count over
 all modules, not only those built from RGD diagrams), and each passes schema and module validation.
 
@@ -1418,7 +1420,8 @@ The sixteenth set closes follow-ups from the earlier sets rather than adding mod
   SBDS, RIOK1, RIOK2 and RIOK3.
 - 183 rows, of which 30 removed and 14 marked `TOO_GENERAL`. One `NEW` row. Two source
   defects: a `WRONG_TERM` against UniProt on EIF6, where the HAMAP rule MF_03132 carries
-  `GO:0003743` (corrected to `GO:0043023`), and a `WRONG_STATEMENT` against GOA_EBI on
+  `GO:0003743` (`GO:0043023` proposed, filed as a CHECK at PROBABLE confidence), and a
+  `WRONG_STATEMENT` against GOA_EBI on
   RIOK3 for `GO:0007059`.
 
 ### Twenty-second set: the fibrinolysis core
