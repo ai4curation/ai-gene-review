@@ -62,3 +62,45 @@ protein-binding molecular-function annotation.
 I searched PubMed and the open web for exact CNE1/Cne1p/YAL058W hits from
 2024-2026. The search surfaced no newer direct CNE1 paper that changes this
 curation; recent broad *S. cerevisiae* engineering papers were not CNE1-specific.
+
+## 2027-01-02 follow-ups from the 2026-12-19 re-review
+
+**The proposed lectin NTR was dropped; this file's carbohydrate-binding paragraph above is
+stale on that point.** The paragraph beginning "The UniProt keyword `carbohydrate binding` row
+has disappeared from GOA" still describes the core lectin function as `GO:0070492 oligosaccharide
+binding` "plus the proposed `monoglucosylated oligosaccharide binding` term". That NTR was removed
+in 3422d1d and `proposed_new_terms` is now empty; the family-level question of whether GO needs a
+monoglucosylated-oligosaccharide child sits in `suggested_questions` instead, which is where an
+ontology gap belongs rather than in a per-gene term request. Everything else in that paragraph
+stands.
+
+Two clarifications on the same paragraph, neither of which changes an action:
+
+- The disappearance of the `GO:0030246 carbohydrate binding` row is a keyword-to-GO mapping
+  change, not a withdrawn assertion. UniProt still carries the `Lectin` keyword for Cne1p
+  (`CNE1-uniprot.txt:150`), so the lectin biology is as well supported as before.
+- The round-2 worry that `GO:0070492` might be too small-oligosaccharide-flavoured for
+  Glc1Man9GlcNAc2 resolves the other way on in-repo precedent: `genes/mouse/Fbxo2` uses
+  `GO:0070492` for high-mannose N-glycan binding, so the term is in practice used at this size.
+  Recorded here so the question is not reopened a fourth time.
+
+**The two generic protein-binding rows now carry distinct reasons.** The paragraph above treats
+the EPS1 and MPD1 `GO:0005515` IPI rows as one case; the review YAML no longer does, because the
+cached abstract treats them differently. `SGD:S000005814` is MPD1, the one pairing the abstract
+characterises functionally in both directions, and the row now says explicitly that a regulator MF
+was considered and why it was declined — the abstract reports
+[source: PMID:16002399 "Cne1p increases the reductive activity of Mpd1p"], which is an effect on a
+partner enzyme rather than interaction alone, but it is a single in vitro measurement, reciprocal
+in the same sentence, and without mechanism. `SGD:S000001267` is EPS1, whose partners the abstract
+enumerates as [source: PMID:16002399 "Eps1p interacts with Pdi1p, Eug1p, Mpd1p, and Kar2p"] —
+Cne1p is not among them, so that row cites no `supported_by` by design rather than by oversight.
+The SGD IPI itself is not disputed in either case; the curator read the full text.
+
+**The ER-membrane rows now rest on the assay rather than the topology line.** The two
+`GO:0005789` rows whose own source is PMID:7814381 previously leaned on the paper's title span
+plus the UniProt `Endoplasmic reticulum membrane {ECO:0000250}` line. That ECO code is
+by-similarity to the calnexin family whose `GO:0005509` transfer this review rejects on
+target-specific grounds, so the rows now quote the extraction assay instead:
+[source: PMID:7814381 "On the basis of its solubility in detergents and its lack of extraction from membranes by 2.5 M urea, high salt, and sodium carbonate at pH 11.5, we have established that Cne1p is an integral membrane protein."].
+The UniProt line stays on the `GO_REF:0000044` row, which is the UniProt subcellular-location
+mapping and so is that row's own source.
