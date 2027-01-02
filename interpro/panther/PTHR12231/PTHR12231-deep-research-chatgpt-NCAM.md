@@ -1,3 +1,9 @@
+---
+provider: chatgpt
+scope: NCAM subset of PTHR12231
+added_to_repo: '2027-01-01'
+---
+
 > This report covers only the NCAM subset of PTHR12231, not the whole family. It came from ChatGPT deep research.
 
 # The NCAM gene family
