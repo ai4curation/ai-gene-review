@@ -176,6 +176,11 @@ The review therefore does not depend on an automated deep-research file.
 
 ## 2026-10-01 current GOA and PAINT refresh
 
+> **Partly superseded 2027-01-02.** The last bullet of this section understates PMID:38287338
+> as a combination-only effect. See "2027-01-02 correction: the laccase phenotype is a validated
+> single-deletion hit" at the end of this file for the reading that stands; the rest of this
+> section is unchanged.
+
 - Forced a current GOA/UniProt refresh. OCA6 still has the same six GOA rows:
   one `GO:0016791` phosphatase-activity IBA, one EC/RHEA-derived `GO:0004725`
   protein tyrosine phosphatase IEA, cytoplasm via UniProt SubCell and SGD HDA,
@@ -255,3 +260,48 @@ Neither changes any annotation action; both point the same way as the delivered 
   the PFA-DSP/OCA split. The contrast with `PTN001258901` is instructive: there the narrower activity
   (inositol diphosphate tetrakisphosphate diphosphatase) is placed at a fungal node seeded by a single
   SGD donor — the same family, annotated at a depth the evidence actually supports.
+
+## 2027-01-02 correction: the laccase phenotype is a validated single-deletion hit
+
+The 2026-10-01 literature-search bullet above described PMID:38287338 as showing only that
+`oca6` deletion "can combine with `pmt1`, `pmt2`, or `ski3` deletions to increase engineered
+laccase secretion". That understates the paper, and the delivered review YAML already carries
+the corrected reading; this entry records the correction in the journal as well.
+
+- `oca6`Δ was recovered as a single-deletion hit in its own right. The screen assayed a library
+  of single-gene deletion mutants — [source: PMID:38287338 "we screened a library of 4,790 single gene, non-essential deletion mutants for effects on recombinant laccase expression and secretion"] —
+  and OCA6 was among the positive hits carried forward to liquid culture.
+- The single deletion was validated by plasmid-borne complementation, which is the strongest
+  part of the evidence and was missing from the earlier summary:
+  [source: PMID:38287338 "expression of OCA1, OCA6, and SND3 fully abrogated the gain of laccase activity in the mutant strains back to the reference strain levels"].
+- The double-deletion result is an additional, separate finding, and the SKI3 arm of it is
+  qualified in the paper itself: [source: PMID:38287338 "Deletion of SKI3 also led to an increase of the average activity, albeit not always in a significant manner"].
+  The PMT1/PMT2 combinations are the significant ones.
+
+**What this does and does not change.** It does not change any annotation action. The readout is
+recombinant laccase production in an engineered secretion strain, so it still identifies neither
+an Oca6 substrate nor a native biological process, and the `GO:0008150`/ND row is still declined
+on that ground rather than on the strength of the phenotype. What it does change is the weight of
+the reference: PMID:38287338 `reference_review.relevance` is raised LOW → MEDIUM in the review
+YAML, since this is the only primary paper with an OCA6-specific validated phenotype and the only
+one making an OCA6-specific mechanistic claim (the complex-membership claim, held as `DISPUTED`
+against PMID:42347707).
+
+**Still open, outside this note.** `projects/IBA_REVIEW/rereview-2026-09-20/oca6-current-goa.yaml`
+also carries the combination-only framing in its `literature_search.result`. That sidecar is the
+campaign record rather than a journal, so it needs restating rather than a superseded marker; it
+sits outside the gene folder and is left for the branch owner along with the `main` reconciliation.
+
+## 2027-01-02 clade wording in the review YAML
+
+`description` and `core_functions[0].description` previously listed Siw14/Oca3 inside the group
+OCA6 belongs to. That blurs the distinction the `REMOVE` turns on, since Siw14/Oca3 is the
+catalytically active PFA-DSP and the OCA clade is its degenerate sister clade
+[source: PMID:42347707 "The PFA‐DSP family has a sister clade, the OCA clade, that shares overall sequence conservation and the CC1 structural fold; however, these proteins have substitutions or deletions in the critical active site residues"],
+with the yeast census being [source: PMID:42347707 "S. cerevisiae has SIW14 and four genes from the OCA clade"].
+Both now read "the fungal OCA clade (Oca1, Oca2, Oca4 and Oca6), the sister clade of the
+catalytically active PFA-DSP clade typified in this yeast by Siw14/Oca3", matching what this file
+already said at the clade-census bullet. The oxidative-stress clause in `core_functions[0]` also
+gained its missing citation
+[source: PMID:42347707 "Saccharomyces strains with mutations in the SIW14 and the OCA genes are necessary for the oxidative stress response"];
+the PMID:21409566 quote beside it covers caffeine and rapamycin only.
