@@ -450,12 +450,12 @@ Three things follow.
   More than half of the disputed node assessments make a placement argument that the tree
   bears out.
 
-275 rows are left for adjudication, each with its reason in the run records: 91 where the
+277 rows are left for adjudication, each with its reason in the run records: 91 where the
 verifier did not accept the reading or its correction (among them 1 verdict the reader
 found unsupported and 2 kept rows under a PAINT loss), 23 family rows whose node or term
 is not in the listing (all read as `CANNOT_TELL`; the run records give them as "a row
 that must be verified was not checked by the verifier", since the verifier was not asked
-about a reading with nothing to check), 147 rows that changed on main after they were
+about a reading with nothing to check), 149 rows that changed on main after they were
 read, 9 kept rows under a PAINT loss, and 5 verdicts or assessments the tree does not
 support (four family assessments and worm dyn-1 `GO:0005874`). Two more such rows, human
 DNAJC28 `GO:0001659` and FBXO22 `GO:0048742`, were applied by hand on 2027-01-02: the

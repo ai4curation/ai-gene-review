@@ -320,7 +320,7 @@ is left for a curator, with the reason in the run record:
     describes the row, the row stays main's. So does a row main has split into two
     assessments or given another verdict: the script's edit has to reach exactly one
     row, and a reading was of one verdict. The work list marks it `needs_new_reading`
-    (147 today): its `action`, `tree_reading` and `note` describe the review as it was
+    (149 today): its `action`, `tree_reading` and `note` describe the review as it was
     read and may no longer describe the committed one. A row that was already waiting
     for a curator when main rewrote it gets the same mark: its record keeps why it was
     left (`outcome_detail`) and says what main changed. Twenty-one of the 147 are of this
@@ -472,7 +472,7 @@ is left for a curator, with the reason in the run record:
   anyone, that changes such a row makes `check` name the row until it has been read
   again and vouched for. The digest says that the row has not changed since it was
   vouched for; the comparison of texts says that what was vouched for is what was read.
-  Of the 1,735 applied rows, 1,708 hold their recorded text word for word and the other
+  Of the 1,733 applied rows, 1,706 hold their recorded text word for word and the other
   27 are excused by a `correction`. 102 applied rows carry a correction in all;
   75 of them hold their recorded text as well.
 - **The test suite holds that only while the re-read is in flight.** The script names

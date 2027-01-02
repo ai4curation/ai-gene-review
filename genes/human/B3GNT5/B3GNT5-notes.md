@@ -115,5 +115,14 @@ Key facts grounded in the authoritative UniProt record
   membrane; MODIFY to GO:0000139.
 - GO:0005515 protein binding (IPI, DCDC2) — bare protein binding; per policy
   MARK_AS_OVER_ANNOTATED (not removed).
-</content>
-</invoke>
+
+## 2027-01-01 — PANTHER PTHR11214 family-level & Affinage synthesis
+
+Integrated `PANTHER:PTHR11214` (`PTHR11214:SF21`), `B3GNT5-phylo.yaml`, mouse knockout studies `PMID:19014510` and `PMID:21087515`, human N-glycosylation (`PMID:35526049`, `Asn59`/`Asn167`/`Asn276`/`Asn335`) and CRISPR lipidomics (`PMID:40847295`), and `B3GNT5-deep-research-affinage.md` (`193-DDD-195` `DxD` motif and `282-DDV-284` catalytic motif; preserving all historical notes above):
+
+- **Action transitions & full-text requests on abstract-only primary papers (`PMID:11283017`, `PMID:11384981`)**:
+  - `GO:0007417` (`central nervous system development`, `IDA` `PMID:11384981`): Updated from `KEEP_AS_NON_CORE` to `MARK_AS_OVER_ANNOTATED` (not `REMOVE`, respecting the rule against removing experimental rows whose cited paper has `full_text_available: false`), paired with a `full_text_request` (`reason: FIND_SUPPORT`) and a `PROBABLE`/`CHECK` `source_defect`. Under the participation test, elevated E11 CNS mRNA expression reflects expression rather than morphogenetic participation, and exon-4 `B3gnt5`-null mice preserve major brain gangliosides without overt CNS defects [source: PMID:21087515 "The obvious phenotypic changes were not in the CNS, as in the a- and b-series ganglioside mutant mice, but in reproductive output and spleen B-cell abnormality."].
+  - `GO:0009101` (`glycoprotein biosynthetic process`, `IEA` `InterPro:IPR002659` + `TAS` `PMID:11384981`): Updated from `MARK_AS_OVER_ANNOTATED` to `REMOVE` because `B3GNT5` acts strictly on ceramide-linked glycolipid acceptors (`LacCer`, `nLc4Cer`, gangliosides) rather than glycoproteins (`full_text_request` added on `PMID:11384981` `TAS` with `PROBABLE`/`CHECK` `source_defect`, plus `UNIPROT` `CC:PATHWAY` defect).
+  - `GO:0009247` (`glycolipid biosynthetic process`, `TAS` `PMID:11384981`): Refined via `MODIFY` -> `GO:0006688` (`glycosphingolipid biosynthetic process`).
+  - `GO:0016757` (`IBA`/`IEA`), `GO:0016758` (`IEA`), and `GO:0016020` (`IEA`): Harmonized to `TOO_GENERAL` under the 2026-11-14 maintainer ruling; bare `GO:0005515` (`IPI` `PMID:32296183`) updated to `REMOVE` per `protein_binding_policy`.
+  - **Secondary `nLc4Cer` extension activity (`RHEA:23004` / `GO:0008532`)**: Documented in `description`, `core_functions`, and `PMID:11283017` `reference_review.review_notes` (with `full_text_request` `CHECK_FIGURES_TABLES`) rather than proposed as a separate `NEW` row while kinetic tables in `PMID:11283017` remain uncached [source: PMID:11283017 "beta3Gn-T5 exhibited strong activity to transfer GlcNAc to glycolipid substrates, such as lactosylceramide (LacCer) and neolactotetraosylceramide (nLc(4)Cer; paragloboside), resulting in the synthesis of Lc(3)Cer and neolactopentaosylceramide (nLc(5)Cer), respectively."].
