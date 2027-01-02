@@ -801,6 +801,15 @@
 </li>
       
         <li class="md-nav__item">
+  <a href="#merge-queue-builds-go-ahead-of-pull-request-jobs" class="md-nav__link">
+    <span class="md-ellipsis">
+      Merge-queue builds go ahead of pull-request jobs
+    </span>
+  </a>
+  
+</li>
+      
+        <li class="md-nav__item">
   <a href="#shepherd-admission" class="md-nav__link">
     <span class="md-ellipsis">
       Shepherd admission
@@ -882,6 +891,17 @@ merges otherwise cancel every main build. A newer merge replaces only the pendin
 run, which GitHub still lists as cancelled. Revisit this if the queue is turned on.
 Integration, scheduled and manual runs have unique concurrency groups. Queue CI failure is blocking; GitHub removes
 the failing entry.</p>
+<h2 id="merge-queue-builds-go-ahead-of-pull-request-jobs">Merge-queue builds go ahead of pull-request jobs</h2>
+<p>GitHub Actions has no job priority. To keep runners free for the merge queue, as in
+dismech, all <code>pull_request</code> builds (<code>main.yaml</code>) and automatic Claude reviews
+(<code>claude-code-review.yml</code>) share ten slots, so together they hold at most ten of our
+20 runners. Each slot is a job-level concurrency group picked by the last digit of the
+PR number, with <code>queue: max</code> so waiting jobs line up instead of cancelling each other.</p>
+<p>A PR check shown as pending may therefore be waiting for a slot, not for a runner.
+Merge-queue builds, builds of <code>main</code>, scheduled and manual builds, <code>/review</code> comments
+and dispatched reviews take no slot. GitHub keeps up to 100 jobs waiting per slot and
+cancels any beyond that. To change the cap, edit the slot names in both workflows;
+<code>tests/test_merge_group_ci.py</code> checks that they agree.</p>
 <h2 id="shepherd-admission">Shepherd admission</h2>
 <p>The deterministic controller discovers queue configuration and all entries before
 processing PRs. An unreadable, partial or inconsistent response aborts without
